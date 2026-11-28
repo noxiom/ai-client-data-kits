@@ -91,8 +91,8 @@
 
 /* Tags: identity (personal / work), not status */
 .tag { display: inline-block; font-size: 0.66em; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
-.tag-personal { background: rgba(232, 67, 198, 0.14); color: #f5a6e4; }
-.tag-work { background: rgba(40, 247, 216, 0.12); color: var(--accent); }
+.tag-personal { background: rgba(194, 91, 249, 0.14); color: #e3b1fd; }
+.tag-work { background: rgba(4, 196, 251, 0.12); color: var(--accent); }
 
 /* Status pills: icon carries the colour, the label stays in text ink */
 .pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 4px; border-radius: 999px; font-size: 0.86em; line-height: 1.3; color: #ececec; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); text-align: left; }
@@ -114,7 +114,7 @@
 /* The answer: personal vs work */
 .guide-versus { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 4px 0 10px; }
 .versus-card { border-radius: 14px; padding: 14px 18px; border: 1px solid var(--field-border); background: rgba(255, 255, 255, 0.025); }
-.versus-personal { border-top: 3px solid #e843c6; }
+.versus-personal { border-top: 3px solid #c25bf9; }
 .versus-work { border-top: 3px solid var(--accent); }
 .guide .versus-card h2 { font-size: 1.12em; color: #f0f0f0; margin: 8px 0 12px; }
 .versus-list { list-style: none; padding: 0; margin: 0 0 14px; display: flex; flex-direction: column; gap: 9px; }
@@ -129,7 +129,7 @@
 .guide-controls[hidden] { display: none; }
 .guide-filter { display: flex; gap: 6px; flex-wrap: wrap; }
 .guide-filter button { background: var(--field-bg); border: 1px solid var(--field-border); color: var(--text-soft); border-radius: 999px; padding: 5px 13px; font: inherit; font-size: 0.86em; cursor: pointer; }
-.guide-filter button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: rgba(40, 247, 216, 0.07); }
+.guide-filter button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: rgba(4, 196, 251, 0.07); }
 .guide button:focus-visible, .guide summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .guide tr[hidden] { display: none !important; }
 .guide-matrix { font-size: 0.92em; }
@@ -137,7 +137,7 @@
 .guide-matrix th { vertical-align: bottom; }
 .guide-matrix th.sortable { padding: 0; }
 .guide-matrix button.sort { all: unset; box-sizing: border-box; display: flex; gap: 6px; align-items: flex-end; justify-content: space-between; width: 100%; padding: 11px 12px; cursor: pointer; color: var(--accent); font-weight: 700; font-size: 0.94em; line-height: 1.3; }
-.guide-matrix button.sort:hover { background: rgba(40, 247, 216, 0.06); }
+.guide-matrix button.sort:hover { background: rgba(4, 196, 251, 0.06); }
 .sort-mark::after { content: "\2195"; opacity: 0.45; font-size: 0.9em; }
 th[aria-sort="ascending"] .sort-mark::after { content: "\25B2"; opacity: 1; font-size: 0.7em; }
 th[aria-sort="descending"] .sort-mark::after { content: "\25BC"; opacity: 1; font-size: 0.7em; }
@@ -146,14 +146,14 @@ th[aria-sort="descending"] .sort-mark::after { content: "\25BC"; opacity: 1; fon
 .matrix-account a::after { content: " \2192"; }
 .matrix-account a:hover { text-decoration: underline; }
 .guide-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
-.guide-chips a { font-size: 0.88em; font-weight: 600; text-decoration: none; padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(40, 247, 216, 0.35); }
-.guide-chips a:hover { background: rgba(40, 247, 216, 0.08); }
+.guide-chips a { font-size: 0.88em; font-weight: 600; text-decoration: none; padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(4, 196, 251, 0.35); }
+.guide-chips a:hover { background: rgba(4, 196, 251, 0.08); }
 .guide-note { font-size: 0.86em; color: var(--text-muted) !important; }
 
 /* Steps for the self-check */
 .guide-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 6px 0 10px; }
 .step-card { border: 1px solid var(--field-border); border-radius: 12px; padding: 14px 16px; background: rgba(255, 255, 255, 0.02); display: flex; flex-direction: column; gap: 6px; }
-.step-num { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 0.85em; background: rgba(40, 247, 216, 0.14); color: var(--accent); }
+.step-num { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 0.85em; background: rgba(4, 196, 251, 0.14); color: var(--accent); }
 .step-card p { font-size: 0.92em; margin: 0 !important; }
 .step-card details summary { font-size: 0.86em; color: var(--accent); padding: 4px 0 0; }
 .step-card details[open] summary { margin-bottom: 6px; }
@@ -178,7 +178,7 @@ th[aria-sort="descending"] .sort-mark::after { content: "\25BC"; opacity: 1; fon
 /* Plan cards on tool pages */
 .guide-plans { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 6px 0 8px; }
 .plan-card { border: 1px solid var(--field-border); border-radius: 14px; padding: 14px 16px; background: rgba(255, 255, 255, 0.025); display: flex; flex-direction: column; scroll-margin-top: 100px; }
-.plan-personal { border-top: 3px solid #e843c6; }
+.plan-personal { border-top: 3px solid #c25bf9; }
 .plan-work { border-top: 3px solid var(--accent); }
 .plan-head { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; margin-bottom: 10px; }
 .guide .plan-head h3 { font-size: 1.02em; color: #f0f0f0; }
@@ -202,7 +202,7 @@ sup.cite { font-size: 0.68em; margin-left: 2px; line-height: 0; }
 sup.cite a { text-decoration: none; }
 .guide-sources { font-size: 0.86em; padding-left: 22px; }
 .guide-sources li { margin-bottom: 6px; color: var(--text-muted); overflow-wrap: anywhere; }
-.guide-bridge { border: 1px solid rgba(40, 247, 216, 0.3); border-radius: 14px; padding: 18px 20px; background: rgba(40, 247, 216, 0.05); margin: 26px 0; }
+.guide-bridge { border: 1px solid rgba(4, 196, 251, 0.3); border-radius: 14px; padding: 18px 20px; background: rgba(4, 196, 251, 0.05); margin: 26px 0; }
 .guide .guide-bridge h2 { margin-top: 0; font-size: 1.2em; }
 .guide-cta-row { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
 .guide-text-link { font-weight: 600; }
