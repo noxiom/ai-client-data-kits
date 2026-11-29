@@ -49,7 +49,7 @@ node src/stale.mjs             # is the monthly check due?
 ## The rules the tests enforce
 
 - Every fact (7 fields x 11 account types) has a short value, a sentence, at least one source and a check date.
-- No fact is dated after the dataset's last full check, or more than 45 days before it.
+- No fact or source is dated after the dataset's last full check (`checked`) or a later correction (`corrected`), and no fact more than 45 days before the last full check. A correction between checks sets `corrected`, and its change log line starts with "Correction"; the pages then show it next to the check date.
 - Every listed source is cited somewhere, every cited source is listed, and every URL is https.
 - No tool is called safe, compliant, certified or guaranteed in the facts, summaries or verdicts.
 - A tool without a work plan says so.

@@ -1,8 +1,9 @@
 {
   "title": "Personal or work account? What AI tools do with your business data",
   "description": "What ChatGPT, Microsoft Copilot, Gemini, Claude and DeepSeek do with business data, per account type: training, retention, human review, storage location, contract and admin control. Every fact is sourced to the vendor's own page and dated.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "checked": "2026-11-22",
+  "corrected": "2026-11-29",
   "next_review": "2026-12-22",
   "publisher": {
     "name": "Noxiom",
@@ -60,7 +61,7 @@
       "vendor": "OpenAI",
       "slug": "chatgpt-personal-vs-business",
       "page_title": "ChatGPT personal vs Business: what happens to your business data",
-      "seo_title": "ChatGPT personal vs Business account: what happens to your data",
+      "seo_title": "ChatGPT personal vs Business: training, retention",
       "meta_description": "ChatGPT Free and Plus train on what you type by default; Business does not. Training, retention, admin access and contracts compared, sourced and dated.",
       "summary": "ChatGPT's personal plans (Free, Plus, Pro) can train on what you type unless each person switches it off, and they give your firm no contract and no control. Business and Enterprise don't train on your data by default, come with a processor agreement and are managed by your admins. What matters most is which account someone is signed in to when they paste client data, not which plan the company pays for.",
       "how_to_tell": [
@@ -153,7 +154,7 @@
                 "oai-train",
                 "oai-controls"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "retention": {
               "short": "Until deleted",
@@ -162,7 +163,7 @@
               "sources": [
                 "oai-retention"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "human_review": {
               "short": "Not stated",
@@ -226,12 +227,13 @@
             "training": {
               "short": "No, by default",
               "tone": "good",
-              "text": "OpenAI says it doesn't use Business inputs or outputs to improve its models by default. Training would need a separate agreement signed by your organisation.",
+              "text": "OpenAI says it doesn't use Business inputs or outputs to improve its models by default. Training would need a separate agreement signed by your organisation. Feedback someone chooses to share (OpenAI calls these opt-in feedback mechanisms) can be used for training.",
               "sources": [
                 "oai-train",
-                "oai-bizdata"
+                "oai-bizdata",
+                "oai-entprivacy"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "retention": {
               "short": "Admins decide",
@@ -240,7 +242,7 @@
               "sources": [
                 "oai-entprivacy"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "human_review": {
               "short": "Limited",
@@ -305,12 +307,12 @@
             "training": {
               "short": "No, by default",
               "tone": "good",
-              "text": "OpenAI says it does not use Enterprise business data to train its models by default.",
+              "text": "OpenAI says it does not use Enterprise business data to train its models by default. Feedback someone chooses to share (OpenAI calls these opt-in feedback mechanisms) can be used for training.",
               "sources": [
                 "oai-entprivacy",
                 "oai-train"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "retention": {
               "short": "Admins decide",
@@ -319,7 +321,7 @@
               "sources": [
                 "oai-entprivacy"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "human_review": {
               "short": "Incidents only",
@@ -382,11 +384,12 @@
       "vendor": "Microsoft",
       "slug": "copilot-personal-vs-work",
       "page_title": "Copilot personal vs work account: what happens to your business data",
-      "seo_title": "Copilot work vs personal account: the green shield explained",
-      "meta_description": "Consumer Copilot, Copilot Chat and Microsoft 365 Copilot handle business data differently. Training, storage, contracts and the green shield, sourced.",
-      "summary": "\"Copilot\" is three different products. The consumer app with a personal Microsoft account has no contract with your firm. Microsoft 365 Copilot Chat, used with a work account, is covered by Microsoft's Data Protection Addendum, shows a green shield and costs nothing extra. The paid Microsoft 365 Copilot licence adds access to your organisation's mail and files. In both work versions, web search queries sit outside the DPA.",
+      "seo_title": "Copilot personal vs work: what you paste or upload",
+      "meta_description": "Free Copilot Chat on a work account, consumer Copilot and paid Microsoft Copilot treat what you paste or upload differently. The green shield, sourced.",
+      "summary": "\"Copilot\" is three different products. The consumer app with a personal Microsoft account has no contract with your firm. Copilot Chat (now Microsoft Copilot Chat), used with a work account, is covered by Microsoft's Data Protection Addendum, shows a green shield and costs nothing extra. The paid Microsoft Copilot licence (formerly Microsoft 365 Copilot) adds access to your organisation's mail and files. In both work versions, web search queries sit outside the DPA.",
       "how_to_tell": [
         "Work account with enterprise data protection: Microsoft shows a green shield at the top of Copilot, next to the New Chat button.",
+        "Microsoft has renamed its work products: Microsoft 365 Copilot is now Microsoft Copilot, and Microsoft 365 Copilot Chat is now Microsoft Copilot Chat. The personal app is also called Microsoft Copilot, so the name alone doesn't tell you which one someone uses. The green shield does.",
         "No green shield means a personal Microsoft account, under consumer terms.",
         "Copilot inside Word or Outlook from a Microsoft 365 Personal or Family subscription is the consumer product too, even on a work laptop."
       ],
@@ -395,7 +398,7 @@
         "Decide on web search. Queries sent to Bing aren't covered by the DPA or the EU Data Boundary. The \"Allow web search in Copilot\" policy switches it off.",
         "Stop personal-account sign-in to Copilot on company devices with tenant restrictions. Microsoft advises against simply blocking the Copilot address.",
         "Check the Copilot Chat usage report to see who uses it.",
-        "Before buying Microsoft 365 Copilot licences, review who can open which SharePoint sites, Teams and shared files. Copilot surfaces everything a user can open."
+        "Before buying Microsoft Copilot licences (formerly Microsoft 365 Copilot), review who can open which SharePoint sites, Teams and shared files. Copilot surfaces everything a user can open."
       ],
       "incident_note": "In the consumer app, delete the conversation from the chat list. Microsoft's pages for the updated app don't state how long deleted or kept chats are retained, so record that you could not confirm it.",
       "incident_sources": [
@@ -412,16 +415,17 @@
         },
         {
           "q": "What's the difference between Copilot Chat and Microsoft 365 Copilot?",
-          "a": "Copilot Chat comes with eligible Microsoft 365 work accounts at no extra cost and works from the web plus whatever people paste or upload. Microsoft 365 Copilot is a paid licence that can also draw on your organisation's mail, files, meetings and Teams through Microsoft Graph, limited to what each user is allowed to open.",
+          "a": "Microsoft now calls them Microsoft Copilot Chat and Microsoft Copilot. Copilot Chat comes with eligible Microsoft 365 work accounts at no extra cost. On the web it works from the web plus whatever people paste or upload; in Outlook it can also read the user's own mail, calendar and some files. Microsoft Copilot (formerly Microsoft 365 Copilot) is a paid licence that can draw on your organisation's mail, files, meetings and Teams through Microsoft Graph, limited to what each user is allowed to open.",
           "sources": [
             "ms-copilot-overview",
             "ms-m365-privacy",
-            "ms-edp"
+            "ms-edp",
+            "ms-chat-privacy"
           ]
         },
         {
           "q": "Is Microsoft 365 Copilot GDPR compliant?",
-          "a": "No tool is compliant on its own; compliance depends on how your firm uses it. Microsoft 365 Copilot gives you what compliant use needs from the vendor: a DPA with Microsoft as processor, no training on your prompts, and EU Data Boundary processing for EU customers. Two things fall outside: web search queries sent to Bing, and Anthropic models, which Microsoft lists as currently excluded from the EU Data Boundary.",
+          "a": "No tool is compliant on its own; compliance depends on how your firm uses it. Microsoft Copilot (formerly Microsoft 365 Copilot) gives you what compliant use needs from the vendor: a DPA with Microsoft as processor, no training on your prompts, and EU Data Boundary processing for EU customers. Two things fall outside: web search queries sent to Bing, and Anthropic models, which Microsoft lists as currently excluded from the EU Data Boundary.",
           "sources": [
             "ms-m365-privacy",
             "ms-chat-privacy"
@@ -451,7 +455,7 @@
                 "ms-consumer-history",
                 "ms-consumer-faq"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "retention": {
               "short": "Not stated",
@@ -461,7 +465,7 @@
                 "ms-consumer-history",
                 "ms-consumer-faq"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "human_review": {
               "short": "Not stated",
@@ -470,7 +474,7 @@
               "sources": [
                 "ms-consumer-faq"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "location": {
               "short": "Not stated",
@@ -518,7 +522,7 @@
         },
         {
           "id": "copilot-chat-work",
-          "name": "Microsoft 365 Copilot Chat, work account",
+          "name": "Microsoft Copilot Chat (formerly Microsoft 365 Copilot Chat), work account",
           "short_name": "Copilot Chat (work)",
           "account": "work",
           "fields": {
@@ -530,7 +534,7 @@
                 "ms-chat-privacy",
                 "ms-edp"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "retention": {
               "short": "Your policies",
@@ -539,16 +543,16 @@
               "sources": [
                 "ms-chat-privacy"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "human_review": {
               "short": "Opted out",
               "tone": "good",
-              "text": "Microsoft says its Copilot services have opted out of the human abuse-monitoring review used in Azure OpenAI (stated on its Microsoft 365 Copilot privacy page).",
+              "text": "Microsoft says its Copilot services have opted out of the human abuse-monitoring review used in Azure OpenAI (stated on its Microsoft Copilot privacy page).",
               "sources": [
                 "ms-m365-privacy"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "location": {
               "short": "EU, except web search",
@@ -557,7 +561,7 @@
               "sources": [
                 "ms-chat-privacy"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "contract": {
               "short": "DPA included",
@@ -572,12 +576,12 @@
             "admin": {
               "short": "Yes",
               "tone": "good",
-              "text": "Admins can remove access, switch web search off with the \"Allow web search in Copilot\" policy, and see a usage report. Users see a green shield next to New Chat when enterprise data protection applies. Copilot Chat can't search your organisation's mail and files by itself; people bring data in by pasting or uploading.",
+              "text": "Admins can remove access, switch web search off with the \"Allow web search in Copilot\" policy, and see a usage report. Users see a green shield next to New Chat when enterprise data protection applies. On the web, Copilot Chat only uses organisational content that people paste or upload. In Outlook it can also read the user's own mail, calendar, meetings, chats and some OneDrive and SharePoint files.",
               "sources": [
                 "ms-chat-privacy",
                 "ms-copilot-overview"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "price": {
               "short": "Included",
@@ -596,8 +600,8 @@
         },
         {
           "id": "m365-copilot",
-          "name": "Microsoft 365 Copilot (paid licence, including Copilot Business)",
-          "short_name": "Microsoft 365 Copilot",
+          "name": "Microsoft Copilot (formerly Microsoft 365 Copilot), paid licence including Copilot Business",
+          "short_name": "Microsoft Copilot",
           "account": "work",
           "fields": {
             "training": {
@@ -607,7 +611,7 @@
               "sources": [
                 "ms-m365-privacy"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "retention": {
               "short": "Your policies",
@@ -616,7 +620,7 @@
               "sources": [
                 "ms-m365-privacy"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "human_review": {
               "short": "Opted out",
@@ -625,7 +629,7 @@
               "sources": [
                 "ms-m365-privacy"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "location": {
               "short": "EU, with exceptions",
@@ -635,7 +639,7 @@
                 "ms-m365-privacy",
                 "ms-chat-privacy"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "contract": {
               "short": "DPA included",
@@ -680,7 +684,7 @@
       "vendor": "Google",
       "slug": "gemini-personal-vs-workspace",
       "page_title": "Gemini personal vs Workspace: what happens to your business data",
-      "seo_title": "Gemini personal vs Workspace: training, review and retention",
+      "seo_title": "Gemini personal vs Workspace: training, retention",
       "meta_description": "A personal Google account and a Workspace account get very different Gemini terms: training, human review, retention, EU data regions and contracts, sourced.",
       "summary": "With a personal Google account, Gemini trains on chats by default, human reviewers read some of them, and reviewed chats are kept for up to three years. With a Google Workspace work account, Google doesn't train on your data without permission, prompts fall under its Cloud Data Processing Addendum, and admins set retention and, on most editions, a European data region.",
       "how_to_tell": [
@@ -741,12 +745,12 @@
             "training": {
               "short": "Yes, by default",
               "tone": "critical",
-              "text": "With the History setting on, which is the default for adults, Google uses your future chats to train generative AI models. Switching History off stops that, except for chats you give feedback on.",
+              "text": "Google trains generative AI models on your chats while \"Chat content including text & uploads\" is on, which is the default if you are over 18. Untick it under Settings > History to keep your history without training, or switch History off, which stops training too. Chats you give feedback on can still be used.",
               "sources": [
                 "g-gemini-hub",
                 "g-gemini-history"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "retention": {
               "short": "18 months by default",
@@ -756,7 +760,7 @@
                 "g-gemini-hub",
                 "g-gemini-history"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "human_review": {
               "short": "Yes",
@@ -822,7 +826,7 @@
               "sources": [
                 "g-ws-hub"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "retention": {
               "short": "Admins decide",
@@ -840,7 +844,7 @@
               "sources": [
                 "g-ws-hub"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "location": {
               "short": "EU option, most editions",
@@ -892,7 +896,7 @@
       "vendor": "Anthropic",
       "slug": "claude-personal-vs-team",
       "page_title": "Claude personal vs Team: what happens to your business data",
-      "seo_title": "Claude personal vs Team plan: training, retention, contract",
+      "seo_title": "Claude personal vs Team: training, retention, DPA",
       "meta_description": "Claude Free, Pro and Max versus Team and Enterprise: training on chats, 30-day or 5-year retention, the DPA, US storage and admin controls, sourced.",
       "summary": "Claude's personal plans (Free, Pro, Max) use chats for training unless each person switches it off, and keep that data for up to five years if they don't. Team and Enterprise don't train on customer content and include Anthropic's Data Processing Addendum. Data on the work plans is stored in the US, and only Enterprise can set a retention limit.",
       "how_to_tell": [
@@ -901,6 +905,7 @@
       ],
       "admin_checks": [
         "Leave the Development Partner Program off unless you mean to share your data with Anthropic for training.",
+        "Decide whether staff may send feedback (thumbs up or down) on chats: Anthropic may train on chats sent as feedback. Owners can switch it off under Organization settings > Data and Privacy > \"Rate chats\".",
         "Verify your domain and switch on single sign-on (both available on Team).",
         "Team has no custom retention setting. If you need a retention limit, that is an Enterprise feature.",
         "Enterprise: use domain capture to bring personal accounts created with your work domain into the organisation.",
@@ -962,7 +967,7 @@
                 "a-consumer-training",
                 "a-pricing"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "retention": {
               "short": "30 days, or up to 5 years",
@@ -972,7 +977,7 @@
                 "a-consumer-terms",
                 "a-consumer-retention"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "human_review": {
               "short": "Not stated",
@@ -1034,14 +1039,15 @@
           "account": "work",
           "fields": {
             "training": {
-              "short": "No",
+              "short": "No, by default",
               "tone": "good",
-              "text": "Anthropic's Commercial Terms say it may not train models on customer content. The exception is an organisation that opts into Anthropic's Development Partner Program.",
+              "text": "Anthropic's Commercial Terms say it may not train models on customer content. Two exceptions: chats people send as feedback or bug reports, and data from an organisation that joins Anthropic's Development Partner Program. Owners can switch feedback off under Organization settings > Data and Privacy > \"Rate chats\".",
               "sources": [
                 "a-commercial-terms",
-                "a-processor"
+                "a-processor",
+                "a-commercial-training"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "retention": {
               "short": "Until deleted; Enterprise can limit",
@@ -1052,7 +1058,7 @@
                 "a-ent-retention",
                 "a-pricing"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "human_review": {
               "short": "Not stated",
@@ -1115,7 +1121,7 @@
       "vendor": "DeepSeek",
       "slug": "deepseek-business-data",
       "page_title": "DeepSeek and business data: what the app does with what you type",
-      "seo_title": "DeepSeek and GDPR: what the app does with your business data",
+      "seo_title": "DeepSeek and GDPR: what it does with business data",
       "meta_description": "DeepSeek's app stores personal data in China and uses it for training unless you opt out by email. What that means for client data, with sources and dates.",
       "summary": "DeepSeek's own app and website store personal data in China, use it for training unless you opt out by email, and have no business plan or processor agreement. This page covers the DeepSeek service itself, not other companies that run DeepSeek's models on their own infrastructure.",
       "how_to_tell": [
@@ -1167,7 +1173,7 @@
               "sources": [
                 "ds-privacy"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "retention": {
               "short": "While the account exists",
@@ -1194,7 +1200,7 @@
               "sources": [
                 "ds-privacy"
               ],
-              "checked": "2026-11-22"
+              "checked": "2026-11-29"
             },
             "contract": {
               "short": "None",
@@ -1245,7 +1251,7 @@
     },
     {
       "q": "Is it safe to put company data into ChatGPT, Copilot or Gemini?",
-      "a": "It depends on the account someone is signed in to, not on the brand. A personal account has no contract with your firm, and most personal accounts may use what is typed for training unless it is switched off. Work accounts (ChatGPT Business, Microsoft 365 Copilot Chat with a work login, Gemini in Google Workspace) don't train on your data by default and come with a processing agreement. Which data may go in is then your firm's decision. The comparison above shows each account, with sources.",
+      "a": "It depends on the account someone is signed in to, not on the brand. A personal account has no contract with your firm, and most personal accounts may use what is typed for training unless it is switched off. Work accounts (ChatGPT Business, Microsoft Copilot Chat with a work login, Gemini in Google Workspace) don't train on your data by default and come with a processing agreement. Which data may go in is then your firm's decision. The comparison above shows each account, with sources.",
       "sources": [
         "oai-train",
         "ms-chat-privacy",
@@ -1289,12 +1295,17 @@
   ],
   "known_gaps": [
     "Consumer Copilot (the app updated on 18 August 2026): Microsoft's pages don't state the retention period, human review or data location.",
+    "Microsoft Copilot Chat: Microsoft's pages disagree on whether it can use organisational content. Its privacy page says Copilot Chat in Outlook can read the user's mail, calendar and some files; its web search page says Copilot Chat users can't call up organisational content.",
     "ChatGPT Business: OpenAI doesn't list which storage regions are offered, and its pages disagree on whether admins can read members' chats.",
     "Claude Team and Enterprise: we found no EU data residency option.",
     "DeepSeek: an in-app training opt-out is described by third parties only; the policy describes opting out by email.",
     "Microsoft 365 Copilot: only the Copilot Business price was checked, from a March 2026 Microsoft post; Microsoft's pricing page did not load."
   ],
   "changelog": [
+    {
+      "date": "2026-11-29",
+      "change": "Corrections after re-reading 22 vendor pages. Gemini personal accounts now have a separate training setting, \"Chat content including text & uploads\". Microsoft has renamed Microsoft 365 Copilot to Microsoft Copilot and Microsoft 365 Copilot Chat to Microsoft Copilot Chat. Copilot Chat in Outlook can read the user's own mail and some files. On Claude Team and Enterprise, chats sent as feedback can be used for training. On ChatGPT Business and Enterprise, feedback people choose to share can be used for training. Sources we did not re-read keep their 22 November date; the next full check is still due by 22 December 2026."
+    },
     {
       "date": "2026-11-23",
       "change": "Added the questions people ask in their own words (company data in ChatGPT, confidential information, whether an employer can see chats). The register is now an Excel file, which opens correctly in Dutch Excel too. Linked to the new incident kit. No vendor facts changed."
@@ -1311,7 +1322,7 @@
       "title": "How your data is used to improve model performance",
       "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
       "page_date": null,
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "oai-controls",
@@ -1319,7 +1330,7 @@
       "title": "Data Controls FAQ",
       "url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
       "page_date": null,
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "oai-retention",
@@ -1327,7 +1338,7 @@
       "title": "Chat and file retention policies in ChatGPT",
       "url": "https://help.openai.com/en/articles/8983778-chat-and-file-retention-policies-in-chatgpt",
       "page_date": null,
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "oai-euprivacy",
@@ -1343,7 +1354,7 @@
       "title": "Enterprise privacy at OpenAI",
       "url": "https://openai.com/enterprise-privacy/",
       "page_date": "2026-01-08",
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "oai-bizdata",
@@ -1351,7 +1362,7 @@
       "title": "Business data privacy, security, and compliance",
       "url": "https://openai.com/business-data/",
       "page_date": null,
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "oai-bizfaq",
@@ -1359,7 +1370,7 @@
       "title": "ChatGPT Business: General FAQ",
       "url": "https://help.openai.com/en/articles/12111915-chatgpt-business-rename-faq",
       "page_date": null,
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "oai-bizstorage",
@@ -1407,7 +1418,7 @@
       "title": "Microsoft Copilot activity history (updated app)",
       "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/activity-history",
       "page_date": null,
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "ms-consumer-faq",
@@ -1415,15 +1426,15 @@
       "title": "Privacy FAQ for Microsoft Copilot (older app)",
       "url": "https://support.microsoft.com/en-us/topic/privacy-faq-for-microsoft-copilot-27b3a435-8dc9-4b55-9a4b-58eeb9647a7f",
       "page_date": null,
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "ms-chat-privacy",
       "publisher": "Microsoft",
-      "title": "Privacy and protections for Microsoft 365 Copilot Chat",
+      "title": "Microsoft Copilot Chat privacy and protections",
       "url": "https://learn.microsoft.com/en-us/copilot/privacy-and-protections",
       "page_date": "2026-11-19",
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "ms-edp",
@@ -1444,10 +1455,10 @@
     {
       "id": "ms-m365-privacy",
       "publisher": "Microsoft",
-      "title": "Data, privacy, and security for Microsoft 365 Copilot",
+      "title": "Data, privacy, and security for Microsoft Copilot",
       "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
       "page_date": "2026-11-04",
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "ms-license",
@@ -1470,8 +1481,8 @@
       "publisher": "Google",
       "title": "Gemini Apps Privacy Hub",
       "url": "https://support.google.com/gemini/answer/13594961?hl=en",
-      "page_date": "2026-11-16",
-      "checked": "2026-11-22"
+      "page_date": null,
+      "checked": "2026-11-29"
     },
     {
       "id": "g-gemini-history",
@@ -1479,7 +1490,7 @@
       "title": "Manage and delete your history in Gemini Apps",
       "url": "https://support.google.com/gemini/answer/13278892?hl=en",
       "page_date": null,
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "g-ws-hub",
@@ -1487,7 +1498,7 @@
       "title": "Generative AI in Google Workspace Privacy Hub",
       "url": "https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub?hl=en",
       "page_date": "2026-11-10",
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "g-ws-regions",
@@ -1519,7 +1530,7 @@
       "title": "Updates to our consumer terms",
       "url": "https://www.anthropic.com/news/updates-to-our-consumer-terms",
       "page_date": "2025-08-28",
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "a-consumer-training",
@@ -1527,7 +1538,7 @@
       "title": "Is my data used for model training?",
       "url": "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training",
       "page_date": "2026-03-16",
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "a-consumer-retention",
@@ -1535,7 +1546,7 @@
       "title": "How long do you store my data?",
       "url": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data",
       "page_date": "2026-07-01",
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "a-org-retention",
@@ -1543,7 +1554,7 @@
       "title": "How long do you store my organization's data?",
       "url": "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data",
       "page_date": "2026-07-01",
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "a-ent-retention",
@@ -1551,7 +1562,7 @@
       "title": "Configure custom data retention controls for Enterprise plans",
       "url": "https://privacy.claude.com/en/articles/10440198-configure-custom-data-retention-controls-for-enterprise-plans",
       "page_date": null,
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "a-processor",
@@ -1559,7 +1570,7 @@
       "title": "Does Anthropic act as a data processor or controller?",
       "url": "https://privacy.claude.com/en/articles/9267385-does-anthropic-act-as-a-data-processor-or-controller",
       "page_date": null,
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "a-dpa",
@@ -1578,12 +1589,20 @@
       "checked": "2026-11-22"
     },
     {
+      "id": "a-commercial-training",
+      "publisher": "Anthropic",
+      "title": "Is my data used for model training? (commercial products)",
+      "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
+      "page_date": "2026-08-18",
+      "checked": "2026-11-29"
+    },
+    {
       "id": "a-commercial-terms",
       "publisher": "Anthropic",
       "title": "Commercial Terms of Service",
       "url": "https://www.anthropic.com/legal/commercial-terms",
       "page_date": "2025-06-17",
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "a-pricing",
@@ -1599,7 +1618,7 @@
       "title": "DeepSeek Privacy Policy",
       "url": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
       "page_date": "2026-02-10",
-      "checked": "2026-11-22"
+      "checked": "2026-11-29"
     },
     {
       "id": "ds-ap-warning",

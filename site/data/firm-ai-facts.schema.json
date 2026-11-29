@@ -86,11 +86,11 @@
           },
           {
             "const": "copilot-chat-work",
-            "title": "Microsoft 365 Copilot Chat, work account (work account)"
+            "title": "Microsoft Copilot Chat (formerly Microsoft 365 Copilot Chat), work account (work account)"
           },
           {
             "const": "m365-copilot",
-            "title": "Microsoft 365 Copilot (paid licence, including Copilot Business) (work account)"
+            "title": "Microsoft Copilot (formerly Microsoft 365 Copilot), paid licence including Copilot Business (work account)"
           },
           {
             "const": "gemini-personal",

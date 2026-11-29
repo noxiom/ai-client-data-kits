@@ -6,7 +6,7 @@ _Example Payroll BV (an invented firm). Statement of 23 November 2026._
 
 ## In short
 
-- We use ChatGPT Business (work account) and Microsoft 365 Copilot Chat (work account).
+- We use ChatGPT Business (work account) and Microsoft Copilot Chat (work account).
 - Each AI vendor we use is bound by a processing agreement with us.
 - Client material goes in only with names and other identifying details removed.
 - A person checks AI output before anything goes to a client, and whoever signs it off is responsible for it.
@@ -23,12 +23,12 @@ These are the AI tools the firm provides or allows for work:
 
 **What OpenAI states about this account (the vendor's own pages, not checked by us)**
 
-- Training on inputs: No, by default [1, 2]
+- Training on inputs: No, by default [1, 2, 3]
 - Retention: Set by the account's admins [3]
 - Storage: New workspaces can pick a region [4]
 - Processing agreement: Available [3, 5]
 
-### Microsoft 365 Copilot Chat (work account)
+### Microsoft Copilot Chat (work account)
 
 - Processing agreement with Microsoft: in place.
 - Training on our data: switched off. We checked the setting.
@@ -73,12 +73,12 @@ These are the AI tools the firm provides or allows for work:
 
 ### Sources for the vendor statements
 
-1. OpenAI: How your data is used to improve model performance. https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance (checked 22 November 2026)
-2. OpenAI: Business data privacy, security, and compliance. https://openai.com/business-data/ (checked 22 November 2026)
-3. OpenAI: Enterprise privacy at OpenAI. https://openai.com/enterprise-privacy/ (checked 22 November 2026)
+1. OpenAI: How your data is used to improve model performance. https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance (checked 29 November 2026)
+2. OpenAI: Business data privacy, security, and compliance. https://openai.com/business-data/ (checked 29 November 2026)
+3. OpenAI: Enterprise privacy at OpenAI. https://openai.com/enterprise-privacy/ (checked 29 November 2026)
 4. OpenAI: Where your ChatGPT Business content is stored. https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored (checked 22 November 2026)
 5. OpenAI: Data Processing Addendum. https://openai.com/policies/data-processing-addendum/ (checked 22 November 2026)
-6. Microsoft: Privacy and protections for Microsoft 365 Copilot Chat. https://learn.microsoft.com/en-us/copilot/privacy-and-protections (checked 22 November 2026)
+6. Microsoft: Microsoft Copilot Chat privacy and protections. https://learn.microsoft.com/en-us/copilot/privacy-and-protections (checked 29 November 2026)
 7. Microsoft: Enterprise data protection in Microsoft 365 Copilot and Copilot Chat. https://learn.microsoft.com/en-us/copilot/microsoft-365/enterprise-data-protection (checked 22 November 2026)
 
 _Vendor statements come from the vendors' own pages, as collected in the AI accounts guide at noxiom.com/ai-accounts (checked 22 November 2026). They are the vendors' promises, not facts checked by us. Made with noxiom.com/client-asks-about-ai (CC BY 4.0)._
