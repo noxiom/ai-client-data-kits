@@ -256,7 +256,7 @@
     },
     "literacy": {
       "title": "Do staff know the rules and the tools' limits?",
-      "description": "The AI Act's Article 4 asks firms that use AI systems to see to their staff's AI literacy.",
+      "description": "The AI Act's Article 4 asks firms that use AI systems to take measures to support their staff's AI literacy.",
       "oneOf": [
         {
           "const": "trained",
