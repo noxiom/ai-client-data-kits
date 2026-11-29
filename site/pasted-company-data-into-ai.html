@@ -11,7 +11,7 @@
     <link rel="alternate" hreflang="en" href="https://noxiom.com/pasted-company-data-into-ai" />
     <link rel="alternate" hreflang="nl" href="https://noxiom.com/nl/klantgegevens-in-ai-tool" />
     <link rel="alternate" hreflang="x-default" href="https://noxiom.com/pasted-company-data-into-ai" />
-    <meta property="article:modified_time" content="2026-11-23" />
+    <meta property="article:modified_time" content="2026-11-29" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -22,7 +22,7 @@
   "mainEntityOfPage": "https://noxiom.com/pasted-company-data-into-ai",
   "inLanguage": "en",
   "datePublished": "2026-11-23",
-  "dateModified": "2026-11-23",
+  "dateModified": "2026-11-29",
   "author": {
     "@type": "Person",
     "@id": "https://noxiom.com/about#founder",
@@ -123,7 +123,7 @@
 .tag-work { background: rgba(4, 196, 251, 0.12); color: var(--accent); }
 
 /* Status pills: icon carries the colour, the label stays in text ink */
-.pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 4px; border-radius: 999px; font-size: 0.86em; line-height: 1.3; color: #ececec; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); text-align: left; }
+.pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 4px; border-radius: 14px; font-size: 0.86em; line-height: 1.3; color: #ececec; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); text-align: left; }
 .pill-neutral { padding-left: 10px; }
 .pill-icon { flex: 0 0 auto; width: 18px; height: 18px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 0.72em; font-weight: 800; color: #fff; }
 .pill-good { background: rgba(12, 163, 12, 0.1); border-color: rgba(12, 163, 12, 0.4); }
@@ -171,7 +171,7 @@ th[aria-sort="ascending"] .sort-mark::after { content: "\25B2"; opacity: 1; font
 th[aria-sort="descending"] .sort-mark::after { content: "\25BC"; opacity: 1; font-size: 0.7em; }
 .matrix-account { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
 .matrix-account a { font-weight: 600; text-decoration: none; }
-.matrix-account a::after { content: " \2192"; }
+.matrix-account a::after { content: "\00a0\2192"; }
 .matrix-account a:hover { text-decoration: underline; }
 .guide-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
 .guide-chips a { font-size: 0.88em; font-weight: 600; text-decoration: none; padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(4, 196, 251, 0.35); }
@@ -245,7 +245,11 @@ sup.cite a { text-decoration: none; }
   .guide-matrix td { align-items: center; padding: 8px 0; }
   .guide-matrix td::before { font-size: 0.86em; }
   .guide-matrix td[data-label="Account"]::before { content: none; }
-  .guide-matrix td[data-label="Account"] { justify-content: flex-start; }
+  .guide-matrix td[data-label="Account"] { justify-content: flex-start; text-align: left; }
+  /* On a phone the label wraps and the answer keeps its width, so a long
+     answer stays one or two lines instead of one word per line. */
+  .guide .guide-matrix td::before { flex: 1 1 0; min-width: 0; padding-right: 4px; }
+  .guide .guide-matrix td .pill { flex: 0 1 auto; max-width: 62%; }
   .guide-matrix thead { display: none; }
   .guide-compare td { display: block; text-align: left; }
   .guide-compare td::before { display: block; margin-bottom: 6px; color: #e5e5e5 !important; }
@@ -475,7 +479,7 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
             <h1>I put company information into an AI tool. What now?</h1>
             <p class="guide-lead">It happens, and it can be handled. What matters most is that the right person at your firm hears about it today, from you.</p>
             <p class="guide-meta">
-              <span>Checked <strong><time datetime="2026-11-23">23 November 2026</time></strong></span>
+              <span>Checked <strong><time datetime="2026-11-29">29 November 2026</time></strong></span>
               <span>A two-minute read</span>
               <span><a href="/ai-data-incident">For the person you tell</a></span>
             </p>
@@ -573,12 +577,13 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
           <h2 id="about">About this page</h2>
           <details class="guide-more">
             <summary>What it does and doesn't tell you</summary>
-            <p><strong>It tells you</strong> what to do as an employee, and what each AI vendor says happens to a deleted conversation, as checked in the <a href="/ai-accounts">AI accounts guide</a> on 22 November 2026.</p>
+            <p><strong>It tells you</strong> what to do as an employee, and what each AI vendor says happens to a deleted conversation, as checked in the <a href="/ai-accounts">AI accounts guide</a> on 29 November 2026.</p>
             <p><strong>It doesn't</strong> replace your firm's own rules, decide whether anything must be reported, or give legal advice. If your firm has its own procedure, follow that.</p>
           </details>
           <details class="guide-more" id="changes">
-            <summary>Change log and corrections <span class="summary-hint">version 1.2.1</span></summary>
+            <summary>Change log and corrections <span class="summary-hint">version 1.2.2</span></summary>
 <ul class="report-list">
+<li><strong>29 November 2026:</strong> Full check: every source re-read on 29 November 2026. The EDPB guidelines and the AP's reporting page still say what the steps rely on; the AP page now shows its date (last edited 22 July 2026). The per-tool notes and account facts come from the AI accounts guide, fully checked the same day (guide 1.3.0). No change to the steps or the record.</li>
 <li><strong>23 November 2026:</strong> The staff pages state the reporting rule as the law puts it: report unless the breach is unlikely to put anyone at risk, as soon as possible and within 72 hours where possible, tell the people concerned when the risk is high, and if the firm handles the data for a client, tell that client, who decides. Dutch wording fixes on the Dutch page.</li>
 <li><strong>23 November 2026:</strong> A Dutch version of the staff page at /nl/klantgegevens-in-ai-tool, with a Dutch staff handout in Word. The Dutch text was written with AI.</li>
 <li><strong>23 November 2026:</strong> Easier on phones (larger touch targets, a save bar, Share). An AI assistant can now fill in the record: copy its instructions, paste its answer back. Save to continue later as .json; the record itself saves as Word.</li>
@@ -590,8 +595,8 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
             <summary>Sources</summary>
             <p class="guide-note">&quot;Checked&quot; is the date we last read the page.</p>
             <ol class="guide-sources">
-<li id="src-1"><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" rel="noopener">EUR-Lex: Regulation (EU) 2016/679 (General Data Protection Regulation)</a>. Page dated 27 April 2016. Checked 22 November 2026.</li>
-<li id="src-2"><a href="https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf" rel="noopener">European Data Protection Board: Guidelines 9/2022 on personal data breach notification under GDPR, version 2.0</a>. Page dated 28 March 2023. Checked 23 November 2026.</li>
+<li id="src-1"><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" rel="noopener">EUR-Lex: Regulation (EU) 2016/679 (General Data Protection Regulation)</a>. Page dated 27 April 2016. Checked 29 November 2026.</li>
+<li id="src-2"><a href="https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf" rel="noopener">European Data Protection Board: Guidelines 9/2022 on personal data breach notification under GDPR, version 2.0</a>. Page dated 28 March 2023. Checked 29 November 2026.</li>
 <li id="src-3"><a href="https://help.openai.com/en/articles/8983778-chat-and-file-retention-policies-in-chatgpt" rel="noopener">OpenAI: Chat and file retention policies in ChatGPT</a>. Checked 29 November 2026.</li>
 <li id="src-4"><a href="https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance" rel="noopener">OpenAI: How your data is used to improve model performance</a>. Checked 29 November 2026.</li>
 <li id="src-5"><a href="https://support.microsoft.com/en-us/privacy/microsoft-copilot/activity-history" rel="noopener">Microsoft: Microsoft Copilot activity history (updated app)</a>. Checked 29 November 2026.</li>
@@ -599,7 +604,7 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
 <li id="src-7"><a href="https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data" rel="noopener">Anthropic: How long do you store my data?</a>. Page dated 1 July 2026. Checked 29 November 2026.</li>
 <li id="src-8"><a href="https://www.anthropic.com/news/updates-to-our-consumer-terms" rel="noopener">Anthropic: Updates to our consumer terms</a>. Page dated 28 August 2025. Checked 29 November 2026.</li>
 <li id="src-9"><a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html" rel="noopener">DeepSeek: DeepSeek Privacy Policy</a>. Page dated 10 February 2026. Checked 29 November 2026.</li>
-<li id="src-10"><a href="https://www.autoriteitpersoonsgegevens.nl/en/current/caution-use-of-ai-chatbot-may-lead-to-data-breaches" rel="noopener">Autoriteit Persoonsgegevens (Dutch data protection authority): Caution: use of AI chatbot may lead to data breaches</a>. Page dated 6 August 2024. Checked 22 November 2026.</li>
+<li id="src-10"><a href="https://www.autoriteitpersoonsgegevens.nl/en/current/caution-use-of-ai-chatbot-may-lead-to-data-breaches" rel="noopener">Autoriteit Persoonsgegevens (Dutch data protection authority): Caution: use of AI chatbot may lead to data breaches</a>. Page dated 6 August 2024. Checked 29 November 2026.</li>
 </ol>
           </details>
 

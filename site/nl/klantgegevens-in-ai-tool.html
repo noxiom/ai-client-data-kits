@@ -11,7 +11,7 @@
     <link rel="alternate" hreflang="en" href="https://noxiom.com/pasted-company-data-into-ai" />
     <link rel="alternate" hreflang="nl" href="https://noxiom.com/nl/klantgegevens-in-ai-tool" />
     <link rel="alternate" hreflang="x-default" href="https://noxiom.com/pasted-company-data-into-ai" />
-    <meta property="article:modified_time" content="2026-11-23" />
+    <meta property="article:modified_time" content="2026-11-29" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -22,7 +22,7 @@
   "mainEntityOfPage": "https://noxiom.com/nl/klantgegevens-in-ai-tool",
   "inLanguage": "nl",
   "datePublished": "2026-11-23",
-  "dateModified": "2026-11-23",
+  "dateModified": "2026-11-29",
   "author": {
     "@type": "Person",
     "@id": "https://noxiom.com/about#founder",
@@ -131,7 +131,7 @@
 .tag-work { background: rgba(4, 196, 251, 0.12); color: var(--accent); }
 
 /* Status pills: icon carries the colour, the label stays in text ink */
-.pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 4px; border-radius: 999px; font-size: 0.86em; line-height: 1.3; color: #ececec; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); text-align: left; }
+.pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 4px; border-radius: 14px; font-size: 0.86em; line-height: 1.3; color: #ececec; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); text-align: left; }
 .pill-neutral { padding-left: 10px; }
 .pill-icon { flex: 0 0 auto; width: 18px; height: 18px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 0.72em; font-weight: 800; color: #fff; }
 .pill-good { background: rgba(12, 163, 12, 0.1); border-color: rgba(12, 163, 12, 0.4); }
@@ -179,7 +179,7 @@ th[aria-sort="ascending"] .sort-mark::after { content: "\25B2"; opacity: 1; font
 th[aria-sort="descending"] .sort-mark::after { content: "\25BC"; opacity: 1; font-size: 0.7em; }
 .matrix-account { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
 .matrix-account a { font-weight: 600; text-decoration: none; }
-.matrix-account a::after { content: " \2192"; }
+.matrix-account a::after { content: "\00a0\2192"; }
 .matrix-account a:hover { text-decoration: underline; }
 .guide-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
 .guide-chips a { font-size: 0.88em; font-weight: 600; text-decoration: none; padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(4, 196, 251, 0.35); }
@@ -253,7 +253,11 @@ sup.cite a { text-decoration: none; }
   .guide-matrix td { align-items: center; padding: 8px 0; }
   .guide-matrix td::before { font-size: 0.86em; }
   .guide-matrix td[data-label="Account"]::before { content: none; }
-  .guide-matrix td[data-label="Account"] { justify-content: flex-start; }
+  .guide-matrix td[data-label="Account"] { justify-content: flex-start; text-align: left; }
+  /* On a phone the label wraps and the answer keeps its width, so a long
+     answer stays one or two lines instead of one word per line. */
+  .guide .guide-matrix td::before { flex: 1 1 0; min-width: 0; padding-right: 4px; }
+  .guide .guide-matrix td .pill { flex: 0 1 auto; max-width: 62%; }
   .guide-matrix thead { display: none; }
   .guide-compare td { display: block; text-align: left; }
   .guide-compare td::before { display: block; margin-bottom: 6px; color: #e5e5e5 !important; }
@@ -483,7 +487,7 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
             <h1>Klantgegevens in een AI-tool gezet. Wat nu?</h1>
             <p class="guide-lead">Het gebeurt, en het is op te lossen. Het belangrijkste is dat de juiste persoon in je bedrijf het vandaag hoort, van jou.</p>
             <p class="guide-meta">
-              <span>Gecontroleerd <strong><time datetime="2026-11-23">23 november 2026</time></strong></span>
+              <span>Gecontroleerd <strong><time datetime="2026-11-29">29 november 2026</time></strong></span>
               <span>Leestijd: twee minuten</span><span>De Nederlandse tekst is geschreven met hulp van AI</span>
               <span><a href="/ai-data-incident" hreflang="en">Voor degene bij wie je het meldt (Engels)</a></span>
             </p>
@@ -582,12 +586,13 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
           <h2 id="about">Over deze pagina</h2>
           <details class="guide-more">
             <summary>Wat deze pagina wel en niet zegt</summary>
-            <p><strong>Ze zegt</strong> wat je als medewerker doet, en wat elke AI-leverancier zegt over een verwijderd gesprek, zoals nagekeken in <a href="/nl/ai-tools-bedrijfsgegevens">AI-tools en je bedrijfsgegevens</a> op 22 november 2026.</p>
+            <p><strong>Ze zegt</strong> wat je als medewerker doet, en wat elke AI-leverancier zegt over een verwijderd gesprek, zoals nagekeken in <a href="/nl/ai-tools-bedrijfsgegevens">AI-tools en je bedrijfsgegevens</a> op 29 november 2026.</p>
             <p><strong>Ze vervangt niet</strong> de eigen regels van je bedrijf, beslist niet of iets gemeld moet worden, en is geen juridisch advies. Heeft je bedrijf een eigen procedure, volg die dan.</p>
           </details>
           <details class="guide-more" id="changes">
-            <summary>Wijzigingen en correcties <span class="summary-hint">versie 1.2.1</span></summary>
+            <summary>Wijzigingen en correcties <span class="summary-hint">versie 1.2.2</span></summary>
 <ul class="report-list">
+<li><strong>29 november 2026:</strong> Alle bronnen opnieuw gecontroleerd. De informatie per AI-tool komt uit de gids over AI-accounts, die dezelfde dag volledig is gecontroleerd. De stappen zijn niet veranderd.</li>
 <li><strong>23 november 2026:</strong> Eerste Nederlandse versie van de pagina voor medewerkers, met een Word-instructie om uit te delen.</li>
 </ul>
             <p>Klopt er iets niet, of is iets verouderd? Mail naar <a href="mailto:contact@noxiom.com">contact@noxiom.com</a>. We zoeken het uit, verbeteren het en zetten de wijziging hier. De bron staat openbaar op <a href="https://github.com/noxiom/ai-client-data-kits" rel="noopener">GitHub</a>.</p>
@@ -596,8 +601,8 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
             <summary>Bronnen</summary>
             <p class="guide-note">&quot;Gecontroleerd&quot; is de datum waarop we de pagina het laatst lazen. De bronnen zijn Engelstalig.</p>
             <ol class="guide-sources">
-<li id="src-1"><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" rel="noopener">EUR-Lex: Regulation (EU) 2016/679 (General Data Protection Regulation)</a>. Pagina gedateerd 27 april 2016. Gecontroleerd 22 november 2026.</li>
-<li id="src-2"><a href="https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf" rel="noopener">European Data Protection Board: Guidelines 9/2022 on personal data breach notification under GDPR, version 2.0</a>. Pagina gedateerd 28 maart 2023. Gecontroleerd 23 november 2026.</li>
+<li id="src-1"><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" rel="noopener">EUR-Lex: Regulation (EU) 2016/679 (General Data Protection Regulation)</a>. Pagina gedateerd 27 april 2016. Gecontroleerd 29 november 2026.</li>
+<li id="src-2"><a href="https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf" rel="noopener">European Data Protection Board: Guidelines 9/2022 on personal data breach notification under GDPR, version 2.0</a>. Pagina gedateerd 28 maart 2023. Gecontroleerd 29 november 2026.</li>
 <li id="src-3"><a href="https://help.openai.com/en/articles/8983778-chat-and-file-retention-policies-in-chatgpt" rel="noopener">OpenAI: Chat and file retention policies in ChatGPT</a>. Gecontroleerd 29 november 2026.</li>
 <li id="src-4"><a href="https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance" rel="noopener">OpenAI: How your data is used to improve model performance</a>. Gecontroleerd 29 november 2026.</li>
 <li id="src-5"><a href="https://support.microsoft.com/en-us/privacy/microsoft-copilot/activity-history" rel="noopener">Microsoft: Microsoft Copilot activity history (updated app)</a>. Gecontroleerd 29 november 2026.</li>
@@ -605,7 +610,7 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
 <li id="src-7"><a href="https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data" rel="noopener">Anthropic: How long do you store my data?</a>. Pagina gedateerd 1 juli 2026. Gecontroleerd 29 november 2026.</li>
 <li id="src-8"><a href="https://www.anthropic.com/news/updates-to-our-consumer-terms" rel="noopener">Anthropic: Updates to our consumer terms</a>. Pagina gedateerd 28 augustus 2025. Gecontroleerd 29 november 2026.</li>
 <li id="src-9"><a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html" rel="noopener">DeepSeek: DeepSeek Privacy Policy</a>. Pagina gedateerd 10 februari 2026. Gecontroleerd 29 november 2026.</li>
-<li id="src-10"><a href="https://www.autoriteitpersoonsgegevens.nl/en/current/caution-use-of-ai-chatbot-may-lead-to-data-breaches" rel="noopener">Autoriteit Persoonsgegevens (Dutch data protection authority): Caution: use of AI chatbot may lead to data breaches</a>. Pagina gedateerd 6 augustus 2024. Gecontroleerd 22 november 2026.</li>
+<li id="src-10"><a href="https://www.autoriteitpersoonsgegevens.nl/en/current/caution-use-of-ai-chatbot-may-lead-to-data-breaches" rel="noopener">Autoriteit Persoonsgegevens (Dutch data protection authority): Caution: use of AI chatbot may lead to data breaches</a>. Pagina gedateerd 6 augustus 2024. Gecontroleerd 29 november 2026.</li>
 </ol>
           </details>
 

@@ -2,6 +2,20 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 29 November 2026 (later)
+
+- **AI accounts guide** 1.3.0: full check. All 41 sources re-read on 29 Nov 2026, so every fact and source now carries that date and the "Corrected" note is gone. What changed:
+  - ChatGPT Business: the storage region doesn't decide where requests are processed, and with a region outside the US a copy of every prompt and response is also kept in the US for a limited time (was: "requests are still processed outside the chosen region, and abuse-monitoring logs stay in the US").
+  - ChatGPT Enterprise: data at rest in Europe is at no additional cost; OpenAI doesn't say whether processing in Europe costs extra (was: both "at no additional cost").
+  - Microsoft Copilot Chat: on the web it can also use organisational content through a pay-as-you-go agent that has access to it. Its "included at no extra cost" now cites Microsoft's licensing overview and Copilot Chat privacy page instead of the enterprise data protection page, which doesn't say it.
+  - Microsoft 365 Copilot Business is now Microsoft Copilot Business (price unchanged, "paid yearly"). Three Microsoft Learn pages moved under /copilot/plan/ and their links follow.
+  - Google Workspace: the listed prices are with a one-year commitment, and Business Starter also includes Gemini in Vids and basic Gemini Notebook, not Gemini in Docs, Sheets, Slides, Drive, Meet or Chat (was: "only the Gemini app and Gemini in Gmail").
+  - Claude: Enterprise is billed annually; the FAQ says Team doesn't train on your content "by default", as Anthropic's pricing page does.
+  - DeepSeek: the Dutch data protection authority's warning now follows the article ("think twice before entering personal or sensitive information"; was "be very careful").
+  - New known gaps: ChatGPT Go and Claude Ultra. Both vendors' pricing pages list them as personal plans, but their training pages name only Free, Plus and Pro, and Free, Pro and Max, so the guide doesn't add them to those plans yet.
+- **Client data went into an AI tool** 1.2.2: every source re-read on 29 Nov 2026. The AP's page on reporting a data breach was read in full this time (it was only located before) and shows its date, 22 July 2026. Re-rendered on guide 1.3.0. No change to the steps or the record.
+- **A client asks how you use AI with their data** 1.0.2: every source re-read on 29 Nov 2026 (AI Act, KvK, ACC, Purdue, EU model clauses). Re-rendered on guide 1.3.0. No change to the questions, sentences or letter.
+
 ## 29 November 2026
 
 - **AI accounts guide** 1.2.0: corrections after re-reading 22 vendor pages on 29 Nov 2026. Gemini personal accounts now have a separate training setting ("Chat content including text & uploads", on by default over 18). Microsoft has renamed Microsoft 365 Copilot to Microsoft Copilot and Microsoft 365 Copilot Chat to Microsoft Copilot Chat; plan names follow, with "formerly". Copilot Chat in Outlook can read the user's own mail and some files, and Microsoft's pages disagree on this (now a known gap). Claude Team and Enterprise: chats sent as feedback can be used for training, next to the Development Partner Program. ChatGPT Business and Enterprise: feedback people choose to share can be used for training. Pages show "Corrected 29 November 2026" next to the last full check (22 Nov); sources not re-read keep their old date.

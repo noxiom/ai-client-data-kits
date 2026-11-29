@@ -2,7 +2,7 @@
 
 # Hoe wij AI-tools gebruiken met klantgegevens
 
-_Voorbeeld Salarisadministratie BV (een verzonnen bedrijf). Verklaring van 23 november 2026._
+_Voorbeeld Salarisadministratie BV (een verzonnen bedrijf). Verklaring van 29 november 2026._
 
 ## In het kort
 
@@ -76,9 +76,9 @@ Dit zijn de AI-tools die ons bedrijf aanbiedt of toestaat voor het werk:
 1. OpenAI: How your data is used to improve model performance. https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance (gecontroleerd 29 november 2026)
 2. OpenAI: Business data privacy, security, and compliance. https://openai.com/business-data/ (gecontroleerd 29 november 2026)
 3. OpenAI: Enterprise privacy at OpenAI. https://openai.com/enterprise-privacy/ (gecontroleerd 29 november 2026)
-4. OpenAI: Where your ChatGPT Business content is stored. https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored (gecontroleerd 22 november 2026)
-5. OpenAI: Data Processing Addendum. https://openai.com/policies/data-processing-addendum/ (gecontroleerd 22 november 2026)
-6. Microsoft: Microsoft Copilot Chat privacy and protections. https://learn.microsoft.com/en-us/copilot/privacy-and-protections (gecontroleerd 29 november 2026)
-7. Microsoft: Enterprise data protection in Microsoft 365 Copilot and Copilot Chat. https://learn.microsoft.com/en-us/copilot/microsoft-365/enterprise-data-protection (gecontroleerd 22 november 2026)
+4. OpenAI: Where your ChatGPT Business content is stored. https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored (gecontroleerd 29 november 2026)
+5. OpenAI: Data Processing Addendum. https://openai.com/policies/data-processing-addendum/ (gecontroleerd 29 november 2026)
+6. Microsoft: Microsoft Copilot Chat privacy and protections. https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections (gecontroleerd 29 november 2026)
+7. Microsoft: Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat. https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection (gecontroleerd 29 november 2026)
 
-_Wat de leveranciers zeggen, komt van hun eigen pagina's, zoals verzameld in de AI accounts guide op noxiom.com/ai-accounts (gecontroleerd 22 november 2026). Het zijn beloften van de leveranciers, geen feiten die wij hebben gecontroleerd. De Nederlandse tekst is geschreven met hulp van AI. Gemaakt met noxiom.com/client-asks-about-ai (CC BY 4.0)._
+_Wat de leveranciers zeggen, komt van hun eigen pagina's, zoals verzameld in de AI accounts guide op noxiom.com/ai-accounts (gecontroleerd 29 november 2026). Het zijn beloften van de leveranciers, geen feiten die wij hebben gecontroleerd. De Nederlandse tekst is geschreven met hulp van AI. Gemaakt met noxiom.com/client-asks-about-ai (CC BY 4.0)._
