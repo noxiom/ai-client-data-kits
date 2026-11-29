@@ -6,7 +6,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
-import { loadData, ROOT } from "../src/render.mjs";
+import { loadData, lastChanged, ROOT } from "../src/render.mjs";
 
 const data = loadData();
 const FIELD_IDS = data.fields.map((f) => f.id);
@@ -28,6 +28,13 @@ test("top-level metadata is complete", () => {
   assert.match(data.next_review, ISO);
   assert.ok(days(data.next_review, data.checked) > 0 && days(data.next_review, data.checked) <= 35, "next review should be within about a month of the last check");
   assert.equal(data.license.name, "CC BY 4.0");
+  // A correction between full checks is dated after the last check, and
+  // never later than the next one is due.
+  if (data.corrected != null) {
+    assert.match(data.corrected, ISO);
+    assert.ok(days(data.corrected, data.checked) > 0, "corrected must come after the last full check");
+    assert.ok(days(data.next_review, data.corrected) >= 0, "a correction after the review date means the full check is overdue");
+  }
 });
 
 test("tools, slugs and plan ids are unique", () => {
@@ -70,7 +77,7 @@ test("every plan has every field, each with a short value, text, sources and a c
         assert.ok(Array.isArray(f.sources) && f.sources.length > 0, `${p.id}.${id}: a fact without a source`);
         for (const s of f.sources) assert.ok(sourceIds.has(s), `${p.id}.${id}: unknown source ${s}`);
         assert.match(f.checked, ISO, `${p.id}.${id}: checked must be YYYY-MM-DD`);
-        assert.ok(days(f.checked, data.checked) <= 0, `${p.id}.${id}: checked after the dataset's own check date`);
+        assert.ok(days(f.checked, lastChanged(data)) <= 0, `${p.id}.${id}: checked after the dataset's own check or correction date`);
         assert.ok(days(data.checked, f.checked) <= MAX_FACT_AGE_DAYS, `${p.id}.${id}: last checked ${f.checked}, more than ${MAX_FACT_AGE_DAYS} days before the last full check`);
       }
       for (const extra of Object.keys(p.fields)) assert.ok(FIELD_IDS.includes(extra), `${p.id}: unexpected field ${extra}`);
@@ -124,6 +131,7 @@ test("sources are well formed, dated and all used", () => {
     assert.match(s.url, /^https:\/\//, `${s.id}: url must be https`);
     assert.ok(s.title && s.publisher, `${s.id}: needs title and publisher`);
     assert.match(s.checked, ISO, `${s.id}: checked date`);
+    assert.ok(days(s.checked, lastChanged(data)) <= 0, `${s.id}: checked after the dataset's own check or correction date`);
     if (s.page_date !== null) assert.match(s.page_date, ISO, `${s.id}: page_date must be YYYY-MM-DD or null`);
     assert.ok(used.has(s.id), `${s.id}: listed but never cited`);
   }
@@ -137,7 +145,9 @@ test("change log and known gaps are present and dated", () => {
     assert.ok(c.change.length > 10);
     // Editorial changes (wording, new questions, formats) may come between
     // checks; they must say so, so nobody reads them as a re-check of facts.
-    assert.ok(days(c.date, data.checked) <= 0 || /No vendor facts changed/.test(c.change), "a change log entry is dated after the last check");
+    // Corrections between checks must say so too, and match data.corrected.
+    const correction = data.corrected != null && /^Correction/.test(c.change) && days(c.date, data.corrected) <= 0;
+    assert.ok(days(c.date, data.checked) <= 0 || /No vendor facts changed/.test(c.change) || correction, "a change log entry is dated after the last check");
   }
   const dates = data.changelog.map((c) => c.date);
   assert.deepEqual(dates, [...dates].sort().reverse(), "change log must be newest first");

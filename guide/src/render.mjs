@@ -57,6 +57,10 @@ export function loadData(path = join(ROOT, "data", "ai-accounts.json")) {
   return JSON.parse(readFileSync(path, "utf8"));
 }
 
+// The last day any fact changed: the last full check, or a correction made
+// between checks (data.corrected), whichever is later.
+export const lastChanged = (data) => [data.checked, data.corrected].filter(Boolean).sort().pop();
+
 // ---------------------------------------------------------------- helpers
 
 export function esc(value) {
@@ -175,7 +179,7 @@ function articleLd(data, { headline, description, url, lang = "en" }) {
     mainEntityOfPage: url,
     inLanguage: lang,
     datePublished: data.changelog[data.changelog.length - 1].date,
-    dateModified: [data.checked, data.changelog[0].date].sort().pop(),
+    dateModified: [lastChanged(data), data.changelog[0].date].sort().pop(),
     author: founder(data),
     publisher: publisher(data),
     isAccessibleForFree: true,
@@ -321,6 +325,11 @@ function common(data) {
     guide_js: readFileSync(join(ROOT, "templates", "guide.js"), "utf8").trim(),
     checked_human: humanDate(data.checked),
     checked_iso: data.checked,
+    // A correction between full checks shows next to the check date.
+    corrected_note:
+      lastChanged(data) > data.checked
+        ? `<span>Corrected <strong><time datetime="${data.corrected}">${humanDate(data.corrected)}</time></strong></span>`
+        : "",
     next_review_human: humanDate(data.next_review),
     tool_count: String(data.tools.length),
     plan_count: String(plans.length),
@@ -344,7 +353,7 @@ function renderHub(data) {
       license: data.license.url,
       isAccessibleForFree: true,
       creator: publisher(data),
-      dateModified: data.checked,
+      dateModified: lastChanged(data),
       version: data.version,
       keywords: ["ChatGPT", "Microsoft Copilot", "Gemini", "Claude", "DeepSeek", "GDPR", "data processing agreement", "model training", "data retention"],
       distribution: [{ "@type": "DataDownload", encodingFormat: "application/json", contentUrl: data.urls.data }],
