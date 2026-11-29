@@ -2,7 +2,7 @@
   "id": "client-asks-about-ai",
   "title": "A client asks how you use AI with their data",
   "description": "A one-page AI statement and a short answer letter, in English and Dutch, built in the browser from what the firm has confirmed about its AI tools. Unconfirmed points become open points, never claims.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "release",
   "checked": "2026-11-23",
   "next_review": "2026-12-22",
@@ -13,6 +13,10 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "changelog": [
+    {
+      "date": "2026-11-29",
+      "change": "Microsoft's new names in the statement and letter: Microsoft Copilot Chat (was Microsoft 365 Copilot Chat) and Microsoft Copilot (was Microsoft 365 Copilot); the tool list shows both names. The guide's corrected vendor facts (guide 1.2.0) flow into the statement. No other change."
+    },
     {
       "date": "2026-11-29",
       "change": "Released. Before release the AI Act wording was checked against the Official Journal: Article 50's duties for deployers include biometric categorisation, and Article 4 reads as amended by Regulation (EU) 2026/1744 (firms take measures to support their staff's AI literacy)."

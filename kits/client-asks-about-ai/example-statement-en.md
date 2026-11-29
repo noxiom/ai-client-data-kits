@@ -6,7 +6,7 @@ _Example Payroll BV (an invented firm). Statement of 23 November 2026._
 
 ## In short
 
-- We use ChatGPT Business (work account) and Microsoft 365 Copilot Chat (work account).
+- We use ChatGPT Business (work account) and Microsoft Copilot Chat (work account).
 - Each AI vendor we use is bound by a processing agreement with us.
 - Client material goes in only with names and other identifying details removed.
 - A person checks AI output before anything goes to a client, and whoever signs it off is responsible for it.
@@ -28,7 +28,7 @@ These are the AI tools the firm provides or allows for work:
 - Storage: New workspaces can pick a region [4]
 - Processing agreement: Available [3, 5]
 
-### Microsoft 365 Copilot Chat (work account)
+### Microsoft Copilot Chat (work account)
 
 - Processing agreement with Microsoft: in place.
 - Training on our data: switched off. We checked the setting.

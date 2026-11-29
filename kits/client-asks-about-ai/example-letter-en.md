@@ -8,7 +8,7 @@ Dear [name],
 
 Thank you for asking how we use AI tools with your data. It is a fair question, and here is our answer.
 
-Yes, we use AI tools in our work: ChatGPT Business (work account) and Microsoft 365 Copilot Chat (work account).
+Yes, we use AI tools in our work: ChatGPT Business (work account) and Microsoft Copilot Chat (work account).
 
 Our AI statement of 23 November 2026 is attached. The main points:
 

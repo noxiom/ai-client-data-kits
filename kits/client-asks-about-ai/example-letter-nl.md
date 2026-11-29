@@ -8,7 +8,7 @@ Beste [naam],
 
 Dank voor uw vraag hoe wij AI-tools gebruiken met uw gegevens. Een terechte vraag, en dit is ons antwoord.
 
-Ja, wij gebruiken AI-tools in ons werk: ChatGPT Business (werkaccount) en Microsoft 365 Copilot Chat (werkaccount).
+Ja, wij gebruiken AI-tools in ons werk: ChatGPT Business (werkaccount) en Microsoft Copilot Chat (werkaccount).
 
 Bijgevoegd is onze AI-verklaring van 23 november 2026. De belangrijkste punten:
 

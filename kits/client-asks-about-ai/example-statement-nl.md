@@ -6,7 +6,7 @@ _Voorbeeld Salarisadministratie BV (een verzonnen bedrijf). Verklaring van 23 no
 
 ## In het kort
 
-- We gebruiken ChatGPT Business (werkaccount) en Microsoft 365 Copilot Chat (werkaccount).
+- We gebruiken ChatGPT Business (werkaccount) en Microsoft Copilot Chat (werkaccount).
 - Met elke AI-leverancier die we gebruiken, hebben we een verwerkersovereenkomst.
 - Klantmateriaal gaat er alleen in als namen en andere herleidbare gegevens eruit zijn gehaald.
 - Een mens controleert AI-uitvoer voordat er iets naar een klant gaat, en wie het aftekent, is ervoor verantwoordelijk.
@@ -28,7 +28,7 @@ Dit zijn de AI-tools die ons bedrijf aanbiedt of toestaat voor het werk:
 - Opslag: Nieuwe werkruimtes kunnen een regio kiezen [4]
 - Verwerkersovereenkomst: Beschikbaar [3, 5]
 
-### Microsoft 365 Copilot Chat (werkaccount)
+### Microsoft Copilot Chat (werkaccount)
 
 - Verwerkersovereenkomst met Microsoft: afgesloten.
 - Training op onze gegevens: uitgezet. We hebben de instelling gecontroleerd.

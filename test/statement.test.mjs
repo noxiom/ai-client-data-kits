@@ -202,7 +202,7 @@ test("the letter names the tools, lists confirmed points only, and points to the
   const { state } = L.normalizeFacts(K, EXAMPLE_FACTS);
   const lt = L.letterBlocks(K, state, NOW);
   const all = texts(lt);
-  assert.ok(all.some((t) => t.startsWith("Yes, we use AI tools in our work: ChatGPT Business (work account) and Microsoft 365 Copilot Chat (work account)")));
+  assert.ok(all.some((t) => t.startsWith("Yes, we use AI tools in our work: ChatGPT Business (work account) and Microsoft Copilot Chat (work account)")));
   assert.ok(all.includes(kit.documents.letter.en.open));
   const c = L.collect(K, state, "en");
   for (const open of c.open) assert.ok(!all.includes(open), "open points stay in the statement");
