@@ -22,11 +22,11 @@
     {
       "id": "ai-act",
       "publisher": "EUR-Lex",
-      "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), Articles 4, 50 and 113",
+      "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), Articles 4, 50 and 113, as amended by Regulation (EU) 2026/1744",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
       "page_date": "2024-07-12",
-      "checked": "2026-11-23",
-      "note": "EUR-Lex refused automated reading on 23 Nov 2026. Article 50 was read on artificialintelligenceact.eu, which marks it as amended by Regulation (EU) 2026/1744.",
+      "checked": "2026-11-29",
+      "note": "EUR-Lex refused automated reading on 23 and 29 Nov 2026. On 29 Nov 2026 both acts were read in the Official Journal PDFs from the Publications Office: 2024/1689 at https://publications.europa.eu/resource/cellar/dc8116a1-3fe6-11ef-865a-01aa75ed71a1.0006.01/DOC_1 (OJ L, 12.7.2024) and 2026/1744 at https://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1 (OJ L, 24.7.2026). 2026/1744 leaves Article 50(1) to (4) as they were, replaces 50(7) (codes of practice), adds Article 111(4) (providers of generative systems on the market before 2 August 2026 meet 50(2) by 2 December 2026), leaves the 2 August 2026 date in Article 113 for Chapter IV, and replaces Article 4: providers and deployers take measures to support the development of their staff's AI literacy, with no specific level required of any individual.",
       "needs_manual_check": "Open Article 50 on EUR-Lex (the consolidated text, which includes Regulation (EU) 2026/1744) and confirm: paragraphs 1 and 2 bind providers; paragraph 3 covers emotion recognition and biometric categorisation; paragraph 4 covers deep fakes and AI-generated text published to inform the public on matters of public interest, with the human review exception; it applies from 2 August 2026. Also confirm that Article 4 still applies to deployers."
     },
     {
@@ -148,7 +148,7 @@
       },
       {
         "title": "Not the AI Act, mostly",
-        "text": "Article 50 of the AI Act, which applies from 2 August 2026, sets transparency duties for providers of AI systems, and for deployers of emotion recognition, of deep fakes, and of AI-written text published to inform the public on matters of public interest. Using ChatGPT or Copilot on client work is none of those. A KvK page explains those duties; it doesn't answer your client's question.",
+        "text": "Article 50 of the AI Act, which applies from 2 August 2026, sets transparency duties for providers of AI systems, and for deployers of emotion recognition or biometric categorisation, of deep fakes, and of AI-written text published to inform the public on matters of public interest. Using ChatGPT or Copilot on client work is none of those. A KvK page explains those duties; it doesn't answer your client's question.",
         "sources": [
           "ai-act",
           "kvk-ai"
@@ -160,7 +160,7 @@
     "faq": [
       {
         "q": "Does the AI Act require us to tell clients that we use AI?",
-        "a": "Not for ordinary internal use. Article 50 sets transparency duties for providers of AI systems, such as the makers of chatbots, and for deployers of emotion recognition, deep fakes, and AI-written text published to inform the public on matters of public interest. Using an AI tool on client work isn't one of those. What you owe a client comes from your contract with them, from the GDPR where you are their processor, and from your professional rules. Separately, Article 4 asks firms that use AI systems to see to their staff's AI literacy.",
+        "a": "Not for ordinary internal use. Article 50 sets transparency duties for providers of AI systems, such as the makers of chatbots, and for deployers of emotion recognition or biometric categorisation, deep fakes, and AI-written text published to inform the public on matters of public interest. Using an AI tool on client work isn't one of those. What you owe a client comes from your contract with them, from the GDPR where you are their processor, and from your professional rules. Separately, Article 4 asks firms that use AI systems to take measures to support their staff's AI literacy.",
         "sources": [
           "ai-act",
           "kvk-ai"
