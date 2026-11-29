@@ -60,7 +60,7 @@
       "vendor": "OpenAI",
       "slug": "chatgpt-personal-vs-business",
       "page_title": "ChatGPT personal vs Business: what happens to your business data",
-      "seo_title": "ChatGPT personal vs Business account: what happens to your data",
+      "seo_title": "ChatGPT personal vs Business: training, retention",
       "meta_description": "ChatGPT Free and Plus train on what you type by default; Business does not. Training, retention, admin access and contracts compared, sourced and dated.",
       "summary": "ChatGPT's personal plans (Free, Plus, Pro) can train on what you type unless each person switches it off, and they give your firm no contract and no control. Business and Enterprise don't train on your data by default, come with a processor agreement and are managed by your admins. What matters most is which account someone is signed in to when they paste client data, not which plan the company pays for.",
       "how_to_tell": [
@@ -382,8 +382,8 @@
       "vendor": "Microsoft",
       "slug": "copilot-personal-vs-work",
       "page_title": "Copilot personal vs work account: what happens to your business data",
-      "seo_title": "Copilot work vs personal account: the green shield explained",
-      "meta_description": "Consumer Copilot, Copilot Chat and Microsoft 365 Copilot handle business data differently. Training, storage, contracts and the green shield, sourced.",
+      "seo_title": "Copilot personal vs work: what you paste or upload",
+      "meta_description": "Free Copilot Chat on a work account, consumer Copilot and paid Microsoft 365 Copilot treat what you paste or upload differently. The green shield, sourced.",
       "summary": "\"Copilot\" is three different products. The consumer app with a personal Microsoft account has no contract with your firm. Microsoft 365 Copilot Chat, used with a work account, is covered by Microsoft's Data Protection Addendum, shows a green shield and costs nothing extra. The paid Microsoft 365 Copilot licence adds access to your organisation's mail and files. In both work versions, web search queries sit outside the DPA.",
       "how_to_tell": [
         "Work account with enterprise data protection: Microsoft shows a green shield at the top of Copilot, next to the New Chat button.",
@@ -680,7 +680,7 @@
       "vendor": "Google",
       "slug": "gemini-personal-vs-workspace",
       "page_title": "Gemini personal vs Workspace: what happens to your business data",
-      "seo_title": "Gemini personal vs Workspace: training, review and retention",
+      "seo_title": "Gemini personal vs Workspace: training, retention",
       "meta_description": "A personal Google account and a Workspace account get very different Gemini terms: training, human review, retention, EU data regions and contracts, sourced.",
       "summary": "With a personal Google account, Gemini trains on chats by default, human reviewers read some of them, and reviewed chats are kept for up to three years. With a Google Workspace work account, Google doesn't train on your data without permission, prompts fall under its Cloud Data Processing Addendum, and admins set retention and, on most editions, a European data region.",
       "how_to_tell": [
@@ -892,7 +892,7 @@
       "vendor": "Anthropic",
       "slug": "claude-personal-vs-team",
       "page_title": "Claude personal vs Team: what happens to your business data",
-      "seo_title": "Claude personal vs Team plan: training, retention, contract",
+      "seo_title": "Claude personal vs Team: training, retention, DPA",
       "meta_description": "Claude Free, Pro and Max versus Team and Enterprise: training on chats, 30-day or 5-year retention, the DPA, US storage and admin controls, sourced.",
       "summary": "Claude's personal plans (Free, Pro, Max) use chats for training unless each person switches it off, and keep that data for up to five years if they don't. Team and Enterprise don't train on customer content and include Anthropic's Data Processing Addendum. Data on the work plans is stored in the US, and only Enterprise can set a retention limit.",
       "how_to_tell": [
@@ -1115,7 +1115,7 @@
       "vendor": "DeepSeek",
       "slug": "deepseek-business-data",
       "page_title": "DeepSeek and business data: what the app does with what you type",
-      "seo_title": "DeepSeek and GDPR: what the app does with your business data",
+      "seo_title": "DeepSeek and GDPR: what it does with business data",
       "meta_description": "DeepSeek's app stores personal data in China and uses it for training unless you opt out by email. What that means for client data, with sources and dates.",
       "summary": "DeepSeek's own app and website store personal data in China, use it for training unless you opt out by email, and have no business plan or processor agreement. This page covers the DeepSeek service itself, not other companies that run DeepSeek's models on their own infrastructure.",
       "how_to_tell": [

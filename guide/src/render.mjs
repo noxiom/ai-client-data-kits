@@ -354,7 +354,7 @@ function renderHub(data) {
   const html = fill(readFileSync(join(ROOT, "templates", "hub.html"), "utf8"), {
     res_key: resKey(HUB_SLUG),
     ...common(data),
-    seo_title: "Personal vs work AI accounts: what happens to business data",
+    seo_title: "Personal vs work AI accounts: your business data",
     meta_description: description,
     canonical: url,
     title: esc(data.title),
