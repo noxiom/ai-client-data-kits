@@ -224,7 +224,7 @@
           "id": "literacy",
           "type": "radio",
           "label": "Do staff know the rules and the tools' limits?",
-          "hint": "The AI Act's Article 4 asks firms that use AI systems to see to their staff's AI literacy.",
+          "hint": "The AI Act's Article 4 asks firms that use AI systems to take measures to support their staff's AI literacy.",
           "options": [
             [
               "trained",

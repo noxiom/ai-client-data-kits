@@ -2,6 +2,10 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 29 November 2026
+
+- **A client asks how you use AI with their data** 1.0.0: released at noxiom.com/client-asks-about-ai (website PR #13). Before release the AI Act wording was checked against the Official Journal (Regulation (EU) 2024/1689 and the Digital Omnibus on AI, Regulation (EU) 2026/1744, read as PDFs from the Publications Office because EUR-Lex refuses automated reading). Article 50's duties for deployers now name biometric categorisation next to emotion recognition, and Article 4 reads as amended: firms take measures to support their staff's AI literacy, with no specific level required. The Dutch statement and letter were written with AI and have not yet been read by a Dutch reader; the page and the Word files say so.
+
 ## 28 November 2026
 
 - **All pages:** colours follow the Noxiom logo, the same as noxiom.com: cyan #04C4FB and violet #C25BF9 replace teal #28F7D8 and pink #E843C6, with their darker and lighter shades mapped the same way. No content or version change.
