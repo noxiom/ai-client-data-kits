@@ -2,10 +2,10 @@
   "id": "client-asks-about-ai",
   "title": "A client asks how you use AI with their data",
   "description": "A one-page AI statement and a short answer letter, in English and Dutch, built in the browser from what the firm has confirmed about its AI tools. Unconfirmed points become open points, never claims.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "status": "release",
-  "checked": "2026-11-23",
-  "next_review": "2026-12-22",
+  "checked": "2026-11-29",
+  "next_review": "2026-12-29",
   "uses_dataset": "ai-accounts",
   "uses_facts": "firm-ai-facts",
   "license": {
@@ -13,6 +13,10 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "changelog": [
+    {
+      "date": "2026-11-29",
+      "change": "Full check: every source re-read on 29 November 2026: the AI Act, the KvK page, the ACC and Purdue questionnaires and the EU model clauses. The vendor facts in the statement come from the AI accounts guide, fully checked the same day (guide 1.3.0). No change to the questions, sentences or letter."
+    },
     {
       "date": "2026-11-29",
       "change": "Microsoft's new names in the statement and letter: Microsoft Copilot Chat (was Microsoft 365 Copilot Chat) and Microsoft Copilot (was Microsoft 365 Copilot); the tool list shows both names. The guide's corrected vendor facts (guide 1.2.0) flow into the statement. No other change."
@@ -42,7 +46,7 @@
       "title": "Moet je laten weten dat je AI gebruikt in je bedrijf?",
       "url": "https://www.kvk.nl/wetten-en-regels/moet-je-laten-weten-dat-je-ai-gebruikt-in-je-bedrijf/",
       "page_date": "2026-10-12",
-      "checked": "2026-11-23"
+      "checked": "2026-11-29"
     },
     {
       "id": "acc-dd",
@@ -50,7 +54,7 @@
       "title": "AI Vendor Due Diligence Checklist and Questionnaire",
       "url": "https://acc.com/sites/default/files/2024-08/AI---Vendor-Due-Diligence-Checklist-525861.1-.docx",
       "page_date": "2024-08-01",
-      "checked": "2026-11-23"
+      "checked": "2026-11-29"
     },
     {
       "id": "purdue-ai",
@@ -58,7 +62,7 @@
       "title": "AI Use Case Vendor Questionnaire",
       "url": "https://www.purdue.edu/ai/wp-content/uploads/2026/07/AI_Use_Case_Vendor_Questionnaire-DEC.docx",
       "page_date": "2026-07-01",
-      "checked": "2026-11-23"
+      "checked": "2026-11-29"
     },
     {
       "id": "mcc-ai",
@@ -66,7 +70,7 @@
       "title": "EU model contractual clauses for the procurement of AI (MCC-AI-Light), updated version",
       "url": "https://public-buyers-community.ec.europa.eu/communities/procurement-ai/news/updated-eu-ai-model-contractual-clauses-now-available",
       "page_date": "2025-03-05",
-      "checked": "2026-11-23"
+      "checked": "2026-11-29"
     }
   ],
   "page": {

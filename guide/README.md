@@ -2,7 +2,7 @@
 
 **What it is.** A free, sourced reference on what ChatGPT, Microsoft Copilot, Gemini, Claude and DeepSeek do with business data, organised around the question small firms actually face: is a colleague using a **personal account** or the company's **work account**? One data file drives seven web pages, an open dataset and a one-page register.
 
-**Status:** version 1.0.0, every fact checked against the vendors' own pages on 22 November 2026. Published 23 November 2026 (noxiom.com/website PR #9). To publish an update, re-render and copy `site/` into the website repo (steps in Noxiom's research notes, `first-public-asset/publishing-checklist.md`). This folder moved here, into the kits repository, on 23 Nov 2026.
+**Status:** version 1.3.0, every fact checked against the vendors' own pages on 29 November 2026 (41 sources). First published 23 November 2026 (noxiom.com/website PR #9). To publish an update, re-render and copy `site/` into the website repo (steps in Noxiom's research notes, `first-public-asset/publishing-checklist.md`). This folder moved here, into the kits repository, on 23 Nov 2026.
 
 ## What's here
 
