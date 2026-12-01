@@ -233,3 +233,7 @@ test("files: the blank checklist is a valid Word file with every question and an
   const example = texts(exampleBlocks(kit, data)).join("\n");
   assert.ok(example.includes("an invented"), "the example says it is invented");
 });
+
+test("the page gives the header's skip link its target", () => {
+  assert.equal((html.match(/<main id="main"[ >]/g) || []).length, 1);
+});

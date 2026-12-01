@@ -189,6 +189,7 @@ for (const [name, html] of Object.entries(pages)) {
     const desc = html.match(/<meta name="description" content="(.*?)"/)[1];
     assert.ok(desc.length >= 110 && desc.length <= 165, `description length ${desc.length}`);
     assert.ok(!DASHES.test(html), "dash in page");
+    assert.equal((html.match(/<main id="main"[ >]/g) || []).length, 1, "one <main id=\"main\">, the target of the header's skip link");
   });
 
   test(`${name} page: JSON-LD parses and matches the questions`, () => {
@@ -424,7 +425,7 @@ test("Dutch staff page: language, header, hreflang pair, and it says AI wrote th
   assert.ok(nl.startsWith('<!doctype html>\n<html lang="nl">'));
   assert.ok(nl.includes("<!-- include: header-nl -->") && !nl.includes("<!-- include: header -->"));
   assert.ok(en.includes("<!-- include: header -->"));
-  assert.ok(nl.includes("<!-- include: footer-nl -->") && !nl.includes("<!-- include: footer -->"), "the Dutch page has the Dutch footer");
+  assert.ok(nl.includes("<!-- include: footer -->") && !nl.includes("footer-nl"), "the website has one footer for both languages, and no footer-nl partial");
   assert.ok(en.includes("<!-- include: footer -->"));
   const pairs = (html) => [...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)" \/>/g)].map((m) => `${m[1]} ${m[2]}`);
   assert.deepEqual(pairs(nl), pairs(en), "both pages carry the same three hreflang tags");

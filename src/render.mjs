@@ -201,7 +201,9 @@ ${toolNotes(data, { ...e, lang })}
     html_lang: lang,
     res_key: resKey(e.slug),
     header: nl ? "<!-- include: header-nl -->" : "<!-- include: header -->",
-    footer: nl ? "<!-- include: footer-nl -->" : "<!-- include: footer -->",
+    // The website has one footer for both languages (checked 1 Dec 2026: no
+    // footer-nl partial on its main branch), so a Dutch page includes it too.
+    footer: "<!-- include: footer -->",
     scripts_src: nl ? "/scripts.js" : "scripts.js",
     alternates: alternates(kit),
     language_note: ui.language_note ? `<span>${esc(ui.language_note)}</span>` : "",

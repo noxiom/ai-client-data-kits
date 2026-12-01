@@ -379,3 +379,7 @@ test("page: carries the site's breadcrumb and 'more in this topic' includes", ()
   assert.ok(html.includes(`<!-- include: res-${kit.page.slug}-more -->`));
   assert.ok(!/"BreadcrumbList"/.test(html));
 });
+
+test("the page gives the header's skip link its target", () => {
+  assert.equal((html.match(/<main id="main"[ >]/g) || []).length, 1);
+});

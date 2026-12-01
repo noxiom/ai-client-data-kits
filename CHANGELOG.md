@@ -2,6 +2,10 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 1 December 2026 (evening)
+
+- **All kit pages:** the page's `<main>` carries `id="main"`, so the website header's "Skip to content" link lands on it, as on the guide pages. The Dutch staff page includes the website's one footer (`footer`): the site has no separate Dutch footer, so a copy into the website no longer needs a hand fix. No content or version change.
+
 ## 1 December 2026 (later)
 
 - **AI accounts guide** 2.0.1: what changed, on its own page at noxiom.com/ai-accounts-changes and as an Atom feed at noxiom.com/ai-accounts-changes.xml, both rendered from the guide's change log. Each change log entry now has a version, kind and title, and one-sentence items tagged with the tools and topics they are about; each item links to its tool page. Price changes are left off the page and the feed; the hub's change log keeps every entry's full text. Every guide page links to the changes page and advertises the feed. `node src/changes.mjs linkedin` prints the month's LinkedIn draft from the same items. No vendor facts changed.
