@@ -46,7 +46,7 @@ Content used for training can't be taken back out of a model.
 **Where to look:** The privacy policy (search the page for "train", "improve" or "model"), the help article on data or AI settings, and for a work plan the business terms or trust page.
 
 - [ ] **No, not by default.** In your favour: Note where the vendor says so, and whether feedback people send (a thumbs up or down) is an exception.
-- [ ] **Yes, unless someone switches it off.** Has a catch: Only acceptable if the setting is off on every account before anything goes in. On personal accounts your firm can't check that.
+- [ ] **Yes, unless someone switches it off.** Has a catch: Only acceptable if the setting is **off** on every account before anything goes in. On personal accounts your firm can't check that.
 - [ ] **Yes, and it can't be switched off.** A problem for client data: Anything entered may be used to train the vendor's models. Keep client data out.
 - [ ] **The vendor's pages don't say.** The vendor doesn't say: Treat it as open until the vendor confirms in writing.
 
@@ -150,7 +150,7 @@ Browser extensions, meeting note-takers and connected apps can see far more than
 **Where to look:** The permissions the app or extension asks for when it is installed, and the vendor's page on integrations or connectors.
 
 - [ ] **Only what someone types, pastes or uploads.** In your favour: The risk is limited to what people choose to enter.
-- [ ] **Connected mail, files, calendars or meetings, and an admin decides which.** Has a catch: Decide which connections are allowed, and switch the rest off.
+- [ ] **Connected mail, files, calendars or meetings, and an admin decides which.** Has a catch: Decide which connections are allowed, and switch the rest **off**.
 - [ ] **Every page, screen or meeting it can reach, with no admin control.** A problem for client data: It can collect client data nobody chose to enter. Keep it off devices and calls that carry client data.
 - [ ] **The vendor's pages don't say.** The vendor doesn't say: Look at the permissions it asks for when installed, and ask the vendor.
 

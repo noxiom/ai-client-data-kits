@@ -60,6 +60,7 @@ node src/stale.mjs             # is the monthly check due?
 - A tool without a work plan says so.
 - No en or em dashes anywhere (the website's house rule).
 - Rendered pages: no unfilled slots or unresolved citations, exactly one h1, the right canonical URL, a title and description of sensible length, JSON-LD that parses, internal links that resolve, citations numbered 1..n with nothing cited but unlisted or listed but uncited, only the four known `data-cta` tags, and inline scripts that touch no storage or network.
+- "on" and "off" are bold where they describe a setting's state, and nowhere else (not in scripts, titles, links or the sources list). The hub's personal-account card names every personal plan whose verdict isn't "Keep it out".
 
 ## How to update it (the monthly check)
 
@@ -73,7 +74,9 @@ About 60 to 90 minutes a month: 40 sources at roughly two minutes each, plus wri
 6. Run the tests, render, preview, then publish (see the checklist).
 7. If a change is newsworthy (a vendor starts or stops training on business data, a new EU storage option), it's a LinkedIn post. See `../distribution-plan.md`.
 
-**Adding a tool:** add an object to `tools` with the same shape (including `faq`, `how_to_tell`, `admin_checks`, `incident_note`), add its sources, and run the tests. Between full checks, give the tool its own `checked` date (see the rules above). The kits read every tool too: kit 1 needs a Dutch tool note in `data/client-data-in-ai.json`, and kit 2 a client-facing name and statement wording in `data/firm-ai-facts.json`; their tests say what is missing. They will tell you what is missing. The renderer creates its page automatically; the publishing checklist lists the website files to update for a new page.
+**Adding a tool:** add an object to `tools` with the same shape (including `faq`, `how_to_tell`, `admin_checks`, `incident_note`), add its sources, and run the tests. Between full checks, give the tool its own `checked` date (see the rules above). The kits read every tool too: kit 1 needs a Dutch tool note in `data/client-data-in-ai.json`, and kit 2 a client-facing name and statement wording in `data/firm-ai-facts.json`; their tests say what is missing. The renderer creates its page automatically; the publishing checklist lists the website files to update for a new page.
+
+**Writing "on" and "off":** write them plainly. `src/states.cjs` bolds them where they describe a setting ("training is on until an admin switches it off"), on the pages, in the kits' Word records and live previews, and Dutch "aan" and "uit" the same way. If a new sentence uses one in another sense and it comes out bold, add that case to the exceptions in `states.cjs` and to its test.
 
 ## Not built (deliberately)
 

@@ -13,12 +13,14 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { docx, markdown } from "./docx.mjs";
+import { docx, markdown, useStates } from "./docx.mjs";
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const GUIDE_DIR = resolve(process.env.GUIDE_DIR || join(ROOT, "guide"));
 const guide = await import(pathToFileURL(join(GUIDE_DIR, "src", "render.mjs")).href);
-const { esc, pill, humanDate, fill, resolveCitations, jsonLd, faqLd, faqHtml, cite, publisher, founder, TONES, SITE_ORIGIN, HUB_SLUG, resKey, checkedPhrase, toolChecked, lastChanged } = guide;
+const { esc, pill, humanDate, fill, resolveCitations, jsonLd, faqLd, faqHtml, cite, publisher, founder, TONES, SITE_ORIGIN, HUB_SLUG, resKey, checkedPhrase, toolChecked, lastChanged, boldStates, statesJs } = guide;
+useStates(guide.states);
+export { boldStates, statesJs };
 export { resKey };
 
 export const KIT_DIR = join(ROOT, "kits", "client-data-in-ai");
@@ -223,7 +225,7 @@ ${toolNotes(data, { ...e, lang })}
     faq: faqHtml(e.faq),
     kit_js: tpl("kit.js").trim(),
   });
-  return resolveCitations(html, { sources: allSources(kit, data) }, lang);
+  return boldStates(resolveCitations(html, { sources: allSources(kit, data) }, lang));
 }
 
 // ---------------------------------------------------------------- owner page
@@ -479,10 +481,11 @@ export function renderOwner(kit, data) {
     faq: faqHtml(o.faq),
     kit_data: JSON.stringify(kitData(kit, data)).replaceAll("</", "<\\/"),
     logic_js: tpl("incident-logic.js").trim(),
+    states_js: statesJs(),
     docx_js: tpl("docx-core.js").trim(),
     incident_js: tpl("incident.js").trim(),
   });
-  return resolveCitations(html, { sources: allSources(kit, data) });
+  return boldStates(resolveCitations(html, { sources: allSources(kit, data) }));
 }
 
 // ---------------------------------------------------------------- templates as Word and Markdown

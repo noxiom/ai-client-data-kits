@@ -89,6 +89,14 @@ export function zip(files, isoDate) {
 // browser are made the same way.
 const core = createRequire(import.meta.url)("../templates/docx-core.js");
 
+// The guide's state-word helper (guide/src/states.cjs), for Word and Markdown.
+let states = null;
+export function useStates(s) {
+  states = s;
+  core.states = s;
+}
+const mark = (t) => (states ? states.markText(t) : t);
+
 export function docx(blocks, { title, date, lang }) {
   return zip(core.parts(blocks, { title, date, lang }), date);
 }
@@ -101,14 +109,14 @@ export function markdown(blocks) {
       case "title": out.push(`# ${b.text}`, ""); break;
       case "h1": out.push(`## ${b.text}`, ""); break;
       case "h2": out.push(`### ${b.text}`, ""); break;
-      case "p": out.push(b.text.replaceAll("\t", " "), ""); break;
-      case "small": out.push(`_${b.text}_`, ""); break;
-      case "bullets": out.push(...b.items.map((i) => `- ${i}`), ""); break;
-      case "numbers": out.push(...b.items.map((i, n) => `${n + 1}. ${i}`), ""); break;
-      case "checks": out.push(...b.items.map((i) => `- [ ] ${i}`), ""); break;
-      case "kv": out.push(`**${b.label}**  \n${b.value}`, ""); break;
+      case "p": out.push(mark(b.text).replaceAll("\t", " "), ""); break;
+      case "small": out.push(`_${mark(b.text)}_`, ""); break;
+      case "bullets": out.push(...b.items.map((i) => `- ${mark(i)}`), ""); break;
+      case "numbers": out.push(...b.items.map((i, n) => `${n + 1}. ${mark(i)}`), ""); break;
+      case "checks": out.push(...b.items.map((i) => `- [ ] ${mark(i)}`), ""); break;
+      case "kv": out.push(`**${b.label}**  \n${mark(b.value)}`, ""); break;
       case "field":
-        out.push(`**${b.label}**${b.hint ? `  \n_${b.hint}_` : ""}`, "");
+        out.push(`**${b.label}**${b.hint ? `  \n_${mark(b.hint)}_` : ""}`, "");
         if (b.lines !== 0) out.push("> ", "");
         break;
       default: throw new Error(`unknown block type: ${b.type}`);

@@ -58,7 +58,7 @@ Where it says so: not noted.
 
 ### 9. What can it read beyond what someone types?
 
-**Answer:** Connected mail, files, calendars or meetings, and an admin decides which. Decide which connections are allowed, and switch the rest off.
+**Answer:** Connected mail, files, calendars or meetings, and an admin decides which. Decide which connections are allowed, and switch the rest **off**.
 
 Where it says so: not noted.
 

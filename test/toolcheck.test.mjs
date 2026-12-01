@@ -182,6 +182,13 @@ test("page: sends and stores nothing", () => {
   for (const [tag] of html.matchAll(/<(input|textarea|select)\b[^>]*>/g)) assert.ok(tag.includes('autocomplete="off"'), `autocomplete on: ${tag.slice(0, 80)}`);
 });
 
+test("page: on and off are bold where they describe a setting, in the page and in live text", () => {
+  assert.ok(html.includes("root.NoxStates = api"), "the state-word helper is inlined for the live preview");
+  assert.ok(html.includes("NoxStates.watch("), "the page keeps live text painted");
+  assert.ok(/switches it <strong>off<\/strong>/.test(html), "a setting's state is bold in the page");
+  assert.ok(!/autocomplete="<strong>/.test(html), "attributes are never touched");
+});
+
 test("page: call-to-action tags are registered and used, and the check's buttons carry none", () => {
   const used = [...html.matchAll(/data-cta="([^"]+)"/g)].map((m) => m[1]);
   for (const tag of used) assert.ok(CTA_TAGS_4.includes(tag), `unregistered ${tag}`);
@@ -216,6 +223,7 @@ test("files: the blank checklist is a valid Word file with every question and an
       for (const o of q.options) assert.ok(doc.includes(xmlText(o.label)), o.label);
     }
     assert.ok(!DASHES.test(doc));
+    assert.ok(doc.includes('<w:b/></w:rPr><w:t xml:space="preserve">off</w:t>'), "a setting's state (off) is bold in the Word file");
   } finally {
     rmSync(out, { recursive: true, force: true });
   }

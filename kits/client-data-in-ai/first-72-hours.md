@@ -12,7 +12,7 @@ The GDPR requires a record of every personal data breach, including the ones you
 
 ## 2. Contain it (first hour)
 
-Delete the conversation, remove share links, switch off training, change any password or key that went in.
+Delete the conversation, remove share links, switch **off** training, change any password or key that went in.
 
 What deletion does differs per vendor and per account. Choose the tool and account in the record builder to see it, with sources.
 
@@ -43,7 +43,7 @@ One incident is usually the first one you hear about, not the only one. The AI a
 ## Factors that point towards reporting
 
 - **Who received it.** A personal account has no processor agreement with your firm, so the vendor isn't bound by your instructions about this data.
-- **Can it be undone.** Training was on, or may have been. The vendor may use the data to train its models, and deleting the chat may not undo that.
+- **Can it be undone.** Training was **on**, or may have been. The vendor may use the data to train its models, and deleting the chat may not undo that.
 - **Is it a breach.** The Dutch authority says personal data entered into a chatbot against the employer's agreements is a data breach.
 - **Sensitivity of the data.** Health, other special categories or criminal data: the harm to the people concerned can be especially severe.
 - **Sensitivity of the data.** Identity numbers or financial details can cause harm on their own, and together they can be used for identity theft.
@@ -60,7 +60,7 @@ One incident is usually the first one you hear about, not the only one. The AI a
 - **Is it a breach.** Within your own rules, the Dutch authority doesn't treat chatbot use as a data breach, though it says such use is often not permitted by law. Record it and check the basis for the use.
 - **Sensitivity of the data.** Only names and contact details of a few people. In ordinary circumstances that is unlikely to cause substantial damage, though context can change that.
 - **Is it a breach.** No personal data: this is not a personal data breach under the GDPR. Check your client contract's confidentiality clause all the same.
-- **Can it be undone.** Deleted, with training off: this lowers the chance of further use. It doesn't undo what the vendor has already received.
+- **Can it be undone.** Deleted, with training **off**: this lowers the chance of further use. It doesn't undo what the vendor has already received.
 
 ## Questions
 

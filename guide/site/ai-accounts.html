@@ -100,7 +100,7 @@
       "name": "Is it safe to put company data into ChatGPT, Copilot or Gemini?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It depends on the account someone is signed in to, not on the brand. A personal account has no contract with your firm, and most personal accounts may use what is typed for training unless it is switched off. Work accounts (ChatGPT Business, Microsoft Copilot Chat with a work login, Gemini in Google Workspace) don't train on your data by default and come with a processing agreement. Which data may go in is then your firm's decision. The comparison above shows each account, with sources."
+        "text": "It depends on the account someone is signed in to, not on the brand. A personal account has no contract with your firm, and most personal accounts may use what is typed for training by default; switching it off, where that is possible at all, is up to each person. Work accounts (ChatGPT Business, Microsoft Copilot Chat with a work login, Gemini in Google Workspace) don't train on your data by default and come with a processing agreement. Which data may go in is then your firm's decision. The comparison above shows each account, with sources."
       }
     },
     {
@@ -205,6 +205,7 @@
 .versus-list li { display: flex; gap: 10px; align-items: flex-start; color: var(--text-soft); line-height: 1.45; }
 .versus-list .pill-icon { margin-top: 1px; }
 .versus-bottom { font-weight: 700; color: #f0f0f0 !important; margin: 0 !important; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+.versus-except { display: block; margin-top: 4px; font-weight: 400; color: var(--text-soft); font-size: 0.92em; }
 .guide-alert { display: flex; gap: 10px; align-items: flex-start; padding: 10px 14px; border-radius: 10px; background: rgba(250, 178, 25, 0.06); border: 1px solid rgba(250, 178, 25, 0.25); color: var(--text-soft); font-size: 0.94em; margin: 0 0 8px !important; }
 .guide-alert .pill-icon { background: #fab219; color: #0b0b0b; margin-top: 2px; }
 
@@ -342,11 +343,11 @@ sup.cite a { text-decoration: none; }
               <span class="tag tag-personal">Personal account</span>
               <h2 id="personal-title">Free or paid, signed up by the employee</h2>
               <ul class="versus-list">
-                <li><span class="pill-icon is-critical" aria-hidden="true">&#x2715;</span><span>No processor agreement with your firm</span></li>
-                <li><span class="pill-icon is-critical" aria-hidden="true">&#x2715;</span><span>Most train on what people type, unless it is switched off</span></li>
+                <li><span class="pill-icon is-critical" aria-hidden="true">&#x2715;</span><span>Most have no processor agreement with your firm</span></li>
+                <li><span class="pill-icon is-critical" aria-hidden="true">&#x2715;</span><span>Most train on what people type by default; switching it <strong>off</strong>, where possible, is up to each person</span></li>
                 <li><span class="pill-icon is-critical" aria-hidden="true">&#x2715;</span><span>Your firm can't see, manage or delete it</span></li>
               </ul>
-              <p class="versus-bottom">Keep client data out</p>
+              <p class="versus-bottom">Keep client data out<span class="versus-except">The exception: <a href="/deepl-free-vs-pro#plan-deepl-individual">DeepL Pro Individual</a> (with conditions)</span></p>
             </section>
             <section class="versus-card versus-work" aria-labelledby="work-title">
               <span class="tag tag-work">Work account</span>
@@ -354,7 +355,7 @@ sup.cite a { text-decoration: none; }
               <ul class="versus-list">
                 <li><span class="pill-icon is-good" aria-hidden="true">&#x2713;</span><span>A processor agreement (DPA) with your firm</span></li>
                 <li><span class="pill-icon is-good" aria-hidden="true">&#x2713;</span><span>Most don't train on your data by default</span></li>
-                <li><span class="pill-icon is-good" aria-hidden="true">&#x2713;</span><span>Your admins control access, retention and settings</span></li>
+                <li><span class="pill-icon is-good" aria-hidden="true">&#x2713;</span><span>Your admins control access and settings, and on most plans how long data is kept</span></li>
               </ul>
               <p class="versus-bottom">Can carry client data, within your own rules</p>
             </section>
@@ -463,7 +464,7 @@ sup.cite a { text-decoration: none; }
 </tr>
 <tr data-account="personal" data-tool="claude" data-order="8">
   <td data-label="Account" data-sort="8"><span class="matrix-account"><span class="tag tag-personal">Personal</span><a href="/claude-personal-vs-team#plan-claude-personal">Claude Free, Pro or Max</a></span></td>
-  <td data-label="Trains on what you type?" data-sort="3"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes, unless switched off</span></td>
+  <td data-label="Trains on what you type?" data-sort="3"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes, unless switched <strong>off</strong></span></td>
   <td data-label="Processor agreement with your firm" data-sort="3"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>None with your firm</span></td>
   <td data-label="Your firm controls it" data-sort="3"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>No</span></td>
   <td data-label="Where it's stored" data-sort="2"><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>Not stated</span></td>
@@ -496,7 +497,7 @@ sup.cite a { text-decoration: none; }
 <tr data-account="personal" data-tool="deepl" data-order="12">
   <td data-label="Account" data-sort="12"><span class="matrix-account"><span class="tag tag-personal">Personal</span><a href="/deepl-free-vs-pro#plan-deepl-individual">DeepL Pro Individual</a></span></td>
   <td data-label="Trains on what you type?" data-sort="0"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No</span></td>
-  <td data-label="Processor agreement with your firm" data-sort="1"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>In the terms; the firm has no control</span></td>
+  <td data-label="Processor agreement with your firm" data-sort="1"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>DPA on request; the firm has no control</span></td>
   <td data-label="Your firm controls it" data-sort="3"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>No</span></td>
   <td data-label="Where it's stored" data-sort="1"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>DeepL decides: EU, US or Japan</span></td>
   <td data-label="Client data in it?" data-sort="0"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>With conditions</span></td>
@@ -504,14 +505,14 @@ sup.cite a { text-decoration: none; }
 <tr data-account="work" data-tool="deepl" data-order="13">
   <td data-label="Account" data-sort="13"><span class="matrix-account"><span class="tag tag-work">Work</span><a href="/deepl-free-vs-pro#plan-deepl-team">DeepL Pro Team, Business and Enterprise</a></span></td>
   <td data-label="Trains on what you type?" data-sort="0"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No</span></td>
-  <td data-label="Processor agreement with your firm" data-sort="0"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>DPA included</span></td>
+  <td data-label="Processor agreement with your firm" data-sort="0"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>DPA on request</span></td>
   <td data-label="Your firm controls it" data-sort="0"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Yes</span></td>
   <td data-label="Where it's stored" data-sort="1"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>EU, US or Japan by default</span></td>
   <td data-label="Client data in it?" data-sort="0"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>With conditions</span></td>
 </tr>
 <tr data-account="personal" data-tool="grammarly" data-order="14">
   <td data-label="Account" data-sort="14"><span class="matrix-account"><span class="tag tag-personal">Personal</span><a href="/grammarly-personal-vs-work#plan-grammarly-personal">Grammarly Free, Premium and single-user Pro</a></span></td>
-  <td data-label="Trains on what you type?" data-sort="3"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes, unless switched off</span></td>
+  <td data-label="Trains on what you type?" data-sort="3"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes, unless switched <strong>off</strong></span></td>
   <td data-label="Processor agreement with your firm" data-sort="3"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>None with your firm</span></td>
   <td data-label="Your firm controls it" data-sort="3"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>No</span></td>
   <td data-label="Where it's stored" data-sort="1"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>US</span></td>
@@ -519,7 +520,7 @@ sup.cite a { text-decoration: none; }
 </tr>
 <tr data-account="work" data-tool="grammarly" data-order="15">
   <td data-label="Account" data-sort="15"><span class="matrix-account"><span class="tag tag-work">Work</span><a href="/grammarly-personal-vs-work#plan-grammarly-team">Grammarly Pro for teams, bought online</a></span></td>
-  <td data-label="Trains on what you type?" data-sort="1"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Yes, until an admin switches it off</span></td>
+  <td data-label="Trains on what you type?" data-sort="1"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Yes, until an admin switches it <strong>off</strong></span></td>
   <td data-label="Processor agreement with your firm" data-sort="0"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>DPA included</span></td>
   <td data-label="Your firm controls it" data-sort="0"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Yes, without single sign-on</span></td>
   <td data-label="Where it's stored" data-sort="1"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>US</span></td>
@@ -559,7 +560,7 @@ sup.cite a { text-decoration: none; }
 </tr>
 <tr data-account="personal" data-tool="perplexity" data-order="20">
   <td data-label="Account" data-sort="20"><span class="matrix-account"><span class="tag tag-personal">Personal</span><a href="/perplexity-personal-vs-enterprise#plan-perplexity-personal">Perplexity Free, Pro and Max</a></span></td>
-  <td data-label="Trains on what you type?" data-sort="3"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes, unless switched off</span></td>
+  <td data-label="Trains on what you type?" data-sort="3"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes, unless switched <strong>off</strong></span></td>
   <td data-label="Processor agreement with your firm" data-sort="3"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>None with your firm</span></td>
   <td data-label="Your firm controls it" data-sort="3"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>No</span></td>
   <td data-label="Where it's stored" data-sort="1"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>US</span></td>
@@ -616,7 +617,7 @@ sup.cite a { text-decoration: none; }
                 <summary>Where to look</summary>
                 <ul>
                   <li>Microsoft 365: the Copilot Chat usage report, and the web search setting.</li>
-                  <li>Google Workspace: whether the Gemini app is on, and how long chats are kept.</li>
+                  <li>Google Workspace: whether the Gemini app is <strong>on</strong>, and how long chats are kept.</li>
                   <li>ChatGPT Business or Claude Team: the member list next to your staff list.</li>
                 </ul>
               </details>
@@ -655,7 +656,7 @@ sup.cite a { text-decoration: none; }
             <summary>Client data already went into a personal account? <span class="summary-hint">6 steps</span></summary>
             <ol class="report-list">
               <li><strong>Write it down now:</strong> which tool and account, when, what data and whose, who entered it, what has been done since. The GDPR requires you to document every personal data breach, including ones you don't report.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a></sup></li>
-              <li><strong>Remove what you can:</strong> delete the conversation and, if training was on, switch it off. Each tool page says what that vendor does after deletion.</li>
+              <li><strong>Remove what you can:</strong> delete the conversation and, if training was <strong>on</strong>, switch it <strong>off</strong>. Each tool page says what that vendor does after deletion.</li>
               <li><strong>Assess the risk</strong> to the people whose data it was. Health information, identity numbers or financial details weigh heavier than a name and an email address.</li>
               <li><strong>Decide on notification within 72 hours.</strong> Unless the breach is unlikely to put those people at any risk, it must be reported to the data protection authority without undue delay and within 72 hours of becoming aware of it; if the risk is high, the people affected must be told too.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a></sup> The Dutch authority says reporting is mandatory in many chatbot cases.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></li>
               <li><strong>Check your client contracts</strong> for clauses on reporting incidents to the client.</li>
@@ -684,7 +685,7 @@ sup.cite a { text-decoration: none; }
           <h2 id="faq">Questions</h2>
 <div class="guide-accordion">
 <details class="guide-faq"><summary>Is ChatGPT (or Copilot, Gemini, Claude) GDPR compliant?</summary><p>No tool is GDPR compliant or non-compliant by itself. The GDPR applies to how your firm uses it. What a vendor can give you is a processor agreement (GDPR Article 28), no training on your data, admin control and clear storage terms. Work plans offer those; personal accounts don't, because the contract is between the vendor and the individual.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a></sup></p></details>
-<details class="guide-faq"><summary>Is it safe to put company data into ChatGPT, Copilot or Gemini?</summary><p>It depends on the account someone is signed in to, not on the brand. A personal account has no contract with your firm, and most personal accounts may use what is typed for training unless it is switched off. Work accounts (ChatGPT Business, Microsoft Copilot Chat with a work login, Gemini in Google Workspace) don't train on your data by default and come with a processing agreement. Which data may go in is then your firm's decision. The comparison above shows each account, with sources.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-4" aria-label="Source 4">4</a>, <a href="#src-5" aria-label="Source 5">5</a></sup></p></details>
+<details class="guide-faq"><summary>Is it safe to put company data into ChatGPT, Copilot or Gemini?</summary><p>It depends on the account someone is signed in to, not on the brand. A personal account has no contract with your firm, and most personal accounts may use what is typed for training by default; switching it <strong>off</strong>, where that is possible at all, is up to each person. Work accounts (ChatGPT Business, Microsoft Copilot Chat with a work login, Gemini in Google Workspace) don't train on your data by default and come with a processing agreement. Which data may go in is then your firm's decision. The comparison above shows each account, with sources.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-4" aria-label="Source 4">4</a>, <a href="#src-5" aria-label="Source 5">5</a></sup></p></details>
 <details class="guide-faq"><summary>Is it a data breach if an employee puts client data into ChatGPT?</summary><p>In the Netherlands, the Dutch data protection authority (Autoriteit Persoonsgegevens) says that if employees enter personal data into a chatbot contrary to the agreements made with their employer, that is a data breach. If chatbot use is the organisation's own policy, it is not a breach, but it is often not permitted by law. Notifying the authority and the people affected is mandatory in many cases.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></p></details>
 <details class="guide-faq"><summary>Does buying a business plan solve it?</summary><p>Only for the people who use it. A business plan covers work accounts. It does nothing about a colleague who keeps using a personal account on the same laptop, and from the outside you often can't tell which one was used. That's why the check below starts with asking.</p></details>
 <details class="guide-faq"><summary>Can we just block personal AI accounts?</summary><p>Partly. Microsoft lets admins stop personal-account sign-in to Copilot on company devices with tenant restrictions, and network filters can block whole sites. None of that reaches personal phones or home computers, so clear rules and a work account people actually like using matter more than blocking.<sup class="cite"><a href="#src-4" aria-label="Source 4">4</a></sup></p></details>
@@ -714,11 +715,12 @@ sup.cite a { text-decoration: none; }
 <li>DeepL: its terms say the processor agreement is part of the contract, while its privacy policy asks customers to email privacy@deepl.com to conclude one. We haven't seen the agreement or its sub-processor list, which sit in DeepL's trust centre.</li>
 <li>DeepL free version: DeepL doesn't say how long texts are kept for training.</li>
 <li>DeepL prices: the pricing page showed prices for Germany, VAT included. Prices for the Netherlands may differ.</li>
-<li>Grammarly: its Enterprise page says business customers always have training off by default, but its help article says team accounts bought on the website start with training on. The guide follows the help article.</li>
-<li>Grammarly: it doesn't say how long text checked outside the Grammarly Editor is kept, or whether switching training off affects text already used.</li>
-<li>Notion: its security page says customer data is never used to train AI models, its help pages say not by default, and a workspace owner can opt in to share data to improve Notion AI.</li>
+<li>Grammarly: its Enterprise page says business customers always have training <strong>off</strong> by default, but its help article says team accounts bought on the website start with training <strong>on</strong>. The guide follows the help article.</li>
+<li>Grammarly: it doesn't say how long text checked outside the Grammarly Editor is kept, or whether switching training <strong>off</strong> affects text already used.</li>
+<li>Grammarly: Superhuman's plans page also lists Superhuman Business, which bundles Grammarly with Superhuman's Mail, Docs and Go. The guide covers Grammarly's own plans only and hasn't checked Superhuman Business.</li>
+<li>Notion: its security page says customer data is never used to train AI models, its help pages say not by default, and workspace owners and admins can opt in to share data to improve Notion AI.</li>
 <li>Notion: its AI terms say feedback (a thumbs up or down) may be used to improve its models; its AI FAQ says feedback isn't used to train Notion AI.</li>
-<li>Perplexity Enterprise: its help pages say uploaded files are deleted after 7 days, its Enterprise page says &quot;automatic file deletion up to 1 day&quot;, and neither says how long sessions are kept without a custom retention policy.</li>
+<li>Perplexity Enterprise: its help pages say uploaded files are deleted after 7 days, while its Enterprise page says &quot;automatic file deletion up to 1 day&quot;.</li>
 <li>Perplexity Free, Pro and Max: Perplexity doesn't say whether the AI providers it uses train on personal-plan data.</li>
 </ul>
           </details>
@@ -732,7 +734,7 @@ sup.cite a { text-decoration: none; }
                   <tr><td data-label="Layer">The tool</td><td data-label="Example">ChatGPT, Copilot, Gemini</td><td data-label="Who decides">The vendor</td></tr>
                   <tr><td data-label="Layer">The account</td><td data-label="Example">A colleague's personal login, or the firm's workspace</td><td data-label="Who decides">Whoever signs in</td></tr>
                   <tr><td data-label="Layer">The plan</td><td data-label="Example">Free, Plus, Business, Enterprise</td><td data-label="Who decides">Whoever pays</td></tr>
-                  <tr><td data-label="Layer">The settings</td><td data-label="Example">Training on or off, how long chats are kept, web search</td><td data-label="Who decides">The user, or your admin on work plans</td></tr>
+                  <tr><td data-label="Layer">The settings</td><td data-label="Example">Training <strong>on</strong> or <strong>off</strong>, how long chats are kept, web search</td><td data-label="Who decides">The user, or your admin on work plans</td></tr>
                   <tr><td data-label="Layer">The actual use</td><td data-label="Example">What someone pastes in on a busy afternoon</td><td data-label="Who decides">Nobody, unless there are rules and you know what is used</td></tr>
                 </tbody>
               </table>

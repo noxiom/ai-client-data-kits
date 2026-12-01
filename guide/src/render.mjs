@@ -17,7 +17,14 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync, copyFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { createRequire } from "node:module";
 import { xlsx, parseCsv } from "./xlsx.mjs";
+
+// "on" and "off" in bold where text describes a setting's state. The kits
+// use the same file for their pages, Word records and live previews.
+export const states = createRequire(import.meta.url)("./states.cjs");
+export const boldStates = (html) => states.boldHtml(html);
+export const statesJs = () => readFileSync(new URL("./states.cjs", import.meta.url), "utf8").trim();
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const SITE_ORIGIN = "https://noxiom.com";
@@ -371,6 +378,19 @@ function common(data) {
   };
 }
 
+// The personal-account card says to keep client data out. A personal plan
+// whose verdict says otherwise is named under it, so the card never
+// contradicts the comparison.
+function personalException(data) {
+  const out = data.tools.flatMap((t) =>
+    t.plans
+      .filter((p) => p.account === "personal" && p.verdict.status !== "not-for-client-data")
+      .map((p) => `<a href="/${t.slug}#plan-${p.id}">${esc(p.name)}</a> (${verdictLabel(p.verdict.status).toLowerCase()})`),
+  );
+  if (!out.length) return "";
+  return `<span class="versus-except">${out.length === 1 ? "The exception" : "Exceptions"}: ${listJoin(out)}</span>`;
+}
+
 function renderHub(data) {
   const url = `${SITE_ORIGIN}/${HUB_SLUG}`;
   const description =
@@ -403,13 +423,14 @@ function renderHub(data) {
     jsonld: jsonLd(ld),
     matrix: matrix(data),
     tool_links: toolLinks(data),
+    personal_exception: personalException(data),
     faq: faqHtml(data.hub_faq),
     known_gaps: list(data.known_gaps),
     changelog: changelogHtml(data),
     data_url: "/data/ai-accounts.json",
     register_url: "/downloads/ai-accounts-register.xlsx",
   });
-  return resolveCitations(html, data);
+  return boldStates(resolveCitations(html, data));
 }
 
 function renderTool(data, tool) {
@@ -444,7 +465,7 @@ function renderTool(data, tool) {
     faq: faqHtml(tool.faq),
     other_tools: toolLinks(data, tool),
   });
-  return resolveCitations(html, data);
+  return boldStates(resolveCitations(html, data));
 }
 
 // The accounts register as a spreadsheet, from the CSV template (the source).

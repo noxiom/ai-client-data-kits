@@ -31,7 +31,7 @@ These are the AI tools the firm provides or allows for work:
 ### Microsoft Copilot Chat (work account)
 
 - Processing agreement with Microsoft: in place.
-- Training on our data: switched off. We checked the setting.
+- Training on our data: switched **off**. We checked the setting.
 - Storage: in the EU or EEA.
 - Retention: we set how long chats are kept.
 

@@ -18,7 +18,7 @@ import { docx, markdown } from "./docx.mjs";
 import { ROOT, GUIDE_DIR, writeIfChanged, tpl, guideTpl, loadGuide, articleLd, choiceList, resKey } from "./render.mjs";
 
 const guide = await import(pathToFileURL(join(GUIDE_DIR, "src", "render.mjs")).href);
-const { esc, pill, humanDate, fill, resolveCitations, jsonLd, faqLd, faqHtml, cite, TONES, SITE_ORIGIN, HUB_SLUG } = guide;
+const { esc, pill, humanDate, fill, resolveCitations, jsonLd, faqLd, faqHtml, cite, TONES, SITE_ORIGIN, HUB_SLUG, boldStates, statesJs } = guide;
 
 export const KIT4_DIR = join(ROOT, "kits", "new-tool-check");
 export const BLANK_PATH = "/downloads/ai-tool-check.docx";
@@ -159,10 +159,11 @@ export function renderCheckPage(kit, data) {
     changelog: changelog(kit),
     kit_data: JSON.stringify(checkData(kit, data)).replaceAll("</", "<\\/"),
     logic_js: tpl("toolcheck-logic.js").trim(),
+    states_js: statesJs(),
     docx_js: tpl("docx-core.js").trim(),
     check_js: tpl("toolcheck.js").trim(),
   });
-  return resolveCitations(html, { sources: allSources4(kit, data) });
+  return boldStates(resolveCitations(html, { sources: allSources4(kit, data) }));
 }
 
 // ---------------------------------------------------------------- documents

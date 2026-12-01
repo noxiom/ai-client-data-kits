@@ -170,4 +170,6 @@
   });
 
   update();
+  // "on" and "off" in bold where they describe a setting, in live text too.
+  if (window.NoxStates) window.NoxStates.watch(document.querySelector("main"));
 })();

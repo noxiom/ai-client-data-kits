@@ -1249,7 +1249,7 @@
       "page_title": "DeepL free vs DeepL Pro: what happens to business data",
       "seo_title": "Is DeepL safe for work? Free vs Pro and your business data",
       "meta_description": "DeepL's free version trains on what you enter, and its own terms rule out personal data. DeepL Pro deletes texts after translation. Sourced and dated.",
-      "summary": "DeepL's free version trains on what you enter, and DeepL's own terms say it may not be used for confidential or personal data. DeepL Pro doesn't train on your texts, deletes them once translated and includes a processor agreement. Pro Individual is a single-user licence your firm can't manage; Team, Business and Enterprise are managed by the firm.",
+      "summary": "DeepL's free version trains on what you enter, and DeepL's own terms say it may not be used for confidential or personal data. DeepL Pro doesn't train on your texts, deletes them once translated and offers a processor agreement, which DeepL's privacy policy says to conclude by emailing privacy@deepl.com. Pro Individual is a single-user licence your firm can't manage; Team, Business and Enterprise are managed by the firm.",
       "how_to_tell": [
         "The free version works without signing in. DeepL Pro's terms apply only while someone is signed in to a Pro account; in the apps, the settings show that account's email address.",
         "A firm's account can show the company's logo instead of DeepL's, a company web address or a team banner. In the admin's Users tab, the Licenses column shows who has a licence."
@@ -1268,7 +1268,7 @@
       "faq": [
         {
           "q": "Is DeepL GDPR compliant?",
-          "a": "We don't label any tool compliant or not. What matters is the version. DeepL's own terms say the free version may not be used for confidential or personal data, and it trains on what you enter. DeepL Pro doesn't train on your texts, deletes them after translation and includes a processor agreement.",
+          "a": "We don't label any tool compliant or not. What matters is the version. DeepL's own terms say the free version may not be used for confidential or personal data, and it trains on what you enter. DeepL Pro doesn't train on your texts, deletes them after translation and offers a processor agreement, which DeepL's privacy policy says to conclude by emailing privacy@deepl.com.",
           "sources": [
             "dl-free-terms",
             "dl-privacy",
@@ -1424,11 +1424,12 @@
               "checked": "2026-12-01"
             },
             "contract": {
-              "short": "In the terms; the firm has no control",
+              "short": "DPA on request; the firm has no control",
               "tone": "warning",
-              "text": "DeepL's Pro terms include its processor agreement. If someone orders in a business capacity, the terms make their employer the customer, but the person holding the single-user licence controls all its settings.",
+              "text": "DeepL's Pro terms say its processor agreement forms an integral part of the contract and becomes binding once concluded; its privacy policy asks customers to email privacy@deepl.com to conclude one. If someone orders in a business capacity, the terms make their employer the customer, but the person holding the single-user licence controls all its settings.",
               "sources": [
                 "dl-pro-terms",
+                "dl-privacy",
                 "dl-single-user"
               ],
               "checked": "2026-12-01"
@@ -1446,7 +1447,7 @@
             "price": {
               "short": "€7.49 a month, billed annually",
               "tone": "neutral",
-              "text": "€7.49 a month billed annually, as DeepL's pricing page showed it for Germany, VAT included. Write Pro costs €6.99 a month extra.",
+              "text": "€7.49 a month billed annually, as DeepL's pricing page showed it for Germany, VAT included. Write Pro costs €6.99 per user a month extra, billed annually.",
               "sources": [
                 "dl-pricing"
               ],
@@ -1455,7 +1456,7 @@
           },
           "verdict": {
             "status": "conditional",
-            "text": "No training, texts deleted after translation, and a processor agreement in DeepL's terms. But it is one person's licence that your firm can't manage: it only fits if the firm orders it in its own name and keeps control of the login.",
+            "text": "No training, texts deleted after translation, and a processor agreement DeepL concludes on request. But it is one person's licence that your firm can't manage: it only fits if the firm orders it in its own name and keeps control of the login.",
             "sources": [
               "dl-privacy",
               "dl-pro-terms",
@@ -1509,9 +1510,9 @@
               "checked": "2026-12-01"
             },
             "contract": {
-              "short": "DPA included",
+              "short": "DPA on request",
               "tone": "good",
-              "text": "DeepL's Pro terms say its processor agreement forms an integral part of the contract. Its privacy policy asks customers to email privacy@deepl.com to conclude one.",
+              "text": "DeepL's Pro terms say its processor agreement forms an integral part of the contract and becomes binding once concluded. Its privacy policy asks customers to email privacy@deepl.com to conclude one.",
               "sources": [
                 "dl-pro-terms",
                 "dl-privacy"
@@ -1542,8 +1543,9 @@
           },
           "verdict": {
             "status": "conditional",
-            "text": "No training, texts deleted after translation, and a processor agreement. By default data may be processed in the US or Japan, and team members without a licence fall back to the free version unless an admin turns that off.",
+            "text": "No training, texts deleted after translation, and a processor agreement DeepL concludes on request. By default data may be processed in the US or Japan, and team members without a licence fall back to the free version unless an admin turns that off.",
             "sources": [
+              "dl-pro-terms",
               "dl-trust",
               "dl-free-access"
             ]
@@ -1878,7 +1880,7 @@
       "page_title": "Notion AI and business data: personal, Business and Enterprise",
       "seo_title": "Notion AI and your data: training, retention and GDPR",
       "meta_description": "Notion AI doesn't train on your data by default, but below Enterprise its AI providers keep it for up to 30 days. Personal, Business, Enterprise, sourced.",
-      "summary": "Notion says neither it nor its AI providers train on your data by default. What differs is the workspace. In an employee's own workspace your firm has no contract and no control. The firm's Business workspace has a processor agreement, which rules out sensitive personal data such as tax return data and ID numbers, and the AI providers keep data for up to 30 days. Enterprise adds zero retention at most AI providers and an EU storage option.",
+      "summary": "Notion says neither it nor its AI providers train on your data by default. What differs is the workspace. In an employee's own workspace your firm has no contract and no control. The firm's Business workspace has a processor agreement, which rules out sensitive personal data such as tax return data, ID numbers, health data and data about children, and the AI providers keep data for up to 30 days. Enterprise adds zero retention at most AI providers and an EU storage option.",
       "how_to_tell": [
         "The workspace name sits at the bottom of the sidebar; clicking it lists every workspace on the same email address, so a firm's workspace and a personal one can sit side by side.",
         "Settings shows who the workspace owners are. If the owner is the colleague and not the firm, it is a personal workspace. Only owners can see the plan."
@@ -1887,7 +1889,7 @@
         "Check \"Share data to improve Notion AI\" under Settings, Notion AI, and leave it off unless you decided otherwise.",
         "Decide which AI connectors may link Notion AI to other apps. Only workspace owners can set them up.",
         "Decide on AI web search and AI Meeting Notes: owners can switch either off for the whole workspace.",
-        "Tell staff which client data stays out: Notion's processor agreement rules out financial information such as tax return data, health information and government ID numbers."
+        "Tell staff which client data stays out: Notion's processor agreement rules out financial information such as tax return data, health and biometric information, government ID numbers, credit reports, payment card data, information about children under 16 and GDPR special-category data. That matters for HR, health care and childcare clients."
       ],
       "incident_note": "Delete the page. It stays in the trash for 30 days and is kept 30 more days before it is permanently deleted; Notion AI's embeddings of it go within 60 days. On Free, Plus and Business, the AI provider deletes its copy within 30 days. Privacy questions go to privacy@makenotion.com. Record what you did and when.",
       "incident_sources": [
@@ -1898,7 +1900,7 @@
       "faq": [
         {
           "q": "Is Notion AI GDPR compliant?",
-          "a": "We don't label any tool compliant or not. On the firm's own Business or Enterprise workspace, Notion includes a processor agreement and says neither it nor its AI providers train on your data by default. That agreement rules out sensitive personal data such as tax return data and ID numbers. An employee's own workspace gives your firm no contract and no control.",
+          "a": "We don't label any tool compliant or not. On the firm's own Business or Enterprise workspace, Notion includes a processor agreement and says neither it nor its AI providers train on your data by default. That agreement rules out sensitive personal data, including tax return data, ID numbers, health and biometric data, payment card data, data about children under 16 and GDPR special-category data. An employee's own workspace gives your firm no contract and no control.",
           "sources": [
             "nt-msa",
             "nt-dpa",
@@ -1907,7 +1909,7 @@
         },
         {
           "q": "Does Notion AI use my data for training?",
-          "a": "Notion says that by default neither Notion nor its AI providers use your data to train models, and its contracts with the providers prohibit it. A workspace owner can opt in to a programme that shares workspace data with Notion to improve Notion AI.",
+          "a": "Notion says that by default neither Notion nor its AI providers use your data to train models, and its contracts with the providers prohibit it. Workspace owners and admins can opt in to a programme that shares workspace data with Notion to improve Notion AI.",
           "sources": [
             "nt-ai-security",
             "nt-leap"
@@ -1931,10 +1933,11 @@
             "training": {
               "short": "No, by default",
               "tone": "good",
-              "text": "Notion says that by default neither it nor its AI providers use your data to train models, and its contracts bar the providers from doing so. A workspace owner can opt in to sharing data to improve Notion AI; in an employee's own workspace, that owner is the employee.",
+              "text": "Notion says that by default neither it nor its AI providers use your data to train models, and its contracts bar the providers from doing so. Workspace owners and admins can opt in to sharing data to improve Notion AI; in an employee's own workspace, that is the employee.",
               "sources": [
                 "nt-ai-security",
-                "nt-ai-faqs"
+                "nt-ai-faqs",
+                "nt-leap"
               ],
               "checked": "2026-12-01"
             },
@@ -2016,7 +2019,7 @@
             "training": {
               "short": "No, by default",
               "tone": "good",
-              "text": "Notion says that by default neither it nor its AI providers use your data to train models; its contracts bar the providers from training on it. The workspace owner decides whether to opt in to sharing data to improve Notion AI.",
+              "text": "Notion says that by default neither it nor its AI providers use your data to train models; its contracts bar the providers from training on it. Workspace owners and admins decide whether to opt in to sharing data to improve Notion AI.",
               "sources": [
                 "nt-ai-security",
                 "nt-leap"
@@ -2057,7 +2060,7 @@
             "contract": {
               "short": "DPA, excluding sensitive data",
               "tone": "warning",
-              "text": "Notion's Master Subscription Agreement incorporates its Data Processing Addendum, deemed executed when the firm accepts the agreement. In Notion's processor agreement, the customer promises not to provide sensitive personal data, which Notion defines to include financial information such as tax return data, health information and government ID numbers.",
+              "text": "Notion's Master Subscription Agreement incorporates its Data Processing Addendum, deemed executed when the firm accepts the agreement. In Notion's processor agreement, the customer promises not to provide sensitive personal data, which Notion defines to include financial information such as tax return data, health information, biometric information, government ID numbers, credit reports, payment card data, information about children under 16 and any special category of data under the GDPR.",
               "sources": [
                 "nt-msa",
                 "nt-dpa"
@@ -2088,7 +2091,7 @@
           },
           "verdict": {
             "status": "conditional",
-            "text": "No training by default, a processor agreement and admin control. The AI providers keep data for up to 30 days, data is in the US, and the agreement rules out sensitive personal data such as tax return data and ID numbers.",
+            "text": "No training by default, a processor agreement and admin control. The AI providers keep data for up to 30 days, data is in the US, and the agreement rules out sensitive personal data, from tax return data and ID numbers to health data, data about children under 16 and GDPR special-category data.",
             "sources": [
               "nt-ai-security",
               "nt-dpa"
@@ -2104,7 +2107,7 @@
             "training": {
               "short": "No, by default",
               "tone": "good",
-              "text": "Notion says that by default neither it nor its AI providers use your data to train models; its contracts bar the providers from training on it. The workspace owner decides whether to opt in to sharing data to improve Notion AI.",
+              "text": "Notion says that by default neither it nor its AI providers use your data to train models; its contracts bar the providers from training on it. Workspace owners and admins decide whether to opt in to sharing data to improve Notion AI.",
               "sources": [
                 "nt-ai-security",
                 "nt-leap"
@@ -2143,7 +2146,7 @@
             "contract": {
               "short": "DPA, excluding sensitive data",
               "tone": "warning",
-              "text": "As on Business, Notion's Master Subscription Agreement incorporates its Data Processing Addendum. In Notion's processor agreement, the customer promises not to provide sensitive personal data, which Notion defines to include financial information such as tax return data, health information and government ID numbers.",
+              "text": "As on Business, Notion's Master Subscription Agreement incorporates its Data Processing Addendum. In Notion's processor agreement, the customer promises not to provide sensitive personal data, which Notion defines to include financial information such as tax return data, health information, biometric information, government ID numbers, credit reports, payment card data, information about children under 16 and any special category of data under the GDPR.",
               "sources": [
                 "nt-msa",
                 "nt-dpa"
@@ -2174,7 +2177,7 @@
           },
           "verdict": {
             "status": "conditional",
-            "text": "No training by default, zero retention at most AI providers, an EU storage option and the most admin control. The processor agreement still rules out sensitive personal data such as tax return data and ID numbers.",
+            "text": "No training by default, zero retention at most AI providers, an EU storage option and the most admin control. The processor agreement still rules out sensitive personal data, from tax return data and ID numbers to health data, data about children under 16 and GDPR special-category data.",
             "sources": [
               "nt-ai-security",
               "nt-residency",
@@ -2201,7 +2204,7 @@
       "admin_checks": [
         "Set up single sign-on with your verified domains, so nobody joins the organisation with a personal email address.",
         "Decide on public sharing: anyone with the link can open a shared session or page. Switch it off unless you need it.",
-        "With 50 or more seats, or one Enterprise Max seat: set a data retention period and turn on audit logs. Below that, Perplexity doesn't say how long sessions are kept.",
+        "With 50 or more seats, or one Enterprise Max seat: set a data retention period and turn on audit logs. Below that, sessions are kept until someone deletes them.",
         "Add removing people from the organisation to your leavers checklist. Their sessions aren't deleted when they leave; they just lose access."
       ],
       "incident_note": "Delete the session in the Library; that also deletes its uploaded files. Then switch off \"AI data retention\" under Settings, Preferences. Perplexity says the switch only covers data from then on, and data already collected for training can't be removed. Deleting the account removes personal data within 30 days. Record what you did and when.",
@@ -2340,9 +2343,9 @@
               "checked": "2026-12-01"
             },
             "retention": {
-              "short": "Chats: not stated; files 7 days",
-              "tone": "unknown",
-              "text": "Files uploaded to sessions are deleted after 7 days. Perplexity doesn't say how long sessions are kept by default. Admins can set a retention period only with 50 or more seats or one Enterprise Max seat. At the end of the contract, the DPA says personal data is deleted within 30 days.",
+              "short": "Until deleted; files 7 days",
+              "tone": "warning",
+              "text": "Files uploaded to sessions are deleted after 7 days. Perplexity's DPA says personal data in what people type is stored until the firm deletes it, or until 30 days after Perplexity stops providing the service. Admins can set a retention period only with 50 or more seats or one Enterprise Max seat.",
               "sources": [
                 "px-ent-files",
                 "px-ent-retention",
@@ -2373,7 +2376,7 @@
             "contract": {
               "short": "DPA included",
               "tone": "good",
-              "text": "Perplexity's Enterprise terms incorporate its Data Processing Addendum, which the firm accepts when it creates the organisation. The firm is controller and Perplexity processor. A sub-processor list is published, with 10 business days' notice of changes.",
+              "text": "Perplexity's Enterprise terms incorporate its Data Processing Addendum, which the firm accepts when it creates the organisation. The firm is controller and Perplexity processor. A sub-processor list is published. New sub-processors come with 10 business days' notice, but for a new AI model provider the DPA sets no notice period, and the firm's only recourse is to stop using that model.",
               "sources": [
                 "px-ent-terms",
                 "px-dpa",
@@ -2402,10 +2405,11 @@
           },
           "verdict": {
             "status": "conditional",
-            "text": "No training on your data, a processor agreement and admin control. Data is processed in the US, and below 50 seats Perplexity doesn't say how long chats are kept.",
+            "text": "No training on your data, a processor agreement and admin control. Data is processed in the US, and below 50 seats admins can't set a retention period: chats are kept until someone deletes them.",
             "sources": [
               "px-data",
-              "px-ent-retention"
+              "px-ent-retention",
+              "px-dpa"
             ]
           }
         }
@@ -2422,7 +2426,7 @@
     },
     {
       "q": "Is it safe to put company data into ChatGPT, Copilot or Gemini?",
-      "a": "It depends on the account someone is signed in to, not on the brand. A personal account has no contract with your firm, and most personal accounts may use what is typed for training unless it is switched off. Work accounts (ChatGPT Business, Microsoft Copilot Chat with a work login, Gemini in Google Workspace) don't train on your data by default and come with a processing agreement. Which data may go in is then your firm's decision. The comparison above shows each account, with sources.",
+      "a": "It depends on the account someone is signed in to, not on the brand. A personal account has no contract with your firm, and most personal accounts may use what is typed for training by default; switching it off, where that is possible at all, is up to each person. Work accounts (ChatGPT Business, Microsoft Copilot Chat with a work login, Gemini in Google Workspace) don't train on your data by default and come with a processing agreement. Which data may go in is then your firm's decision. The comparison above shows each account, with sources.",
       "sources": [
         "oai-train",
         "ms-chat-privacy",
@@ -2479,9 +2483,10 @@
     "DeepL prices: the pricing page showed prices for Germany, VAT included. Prices for the Netherlands may differ.",
     "Grammarly: its Enterprise page says business customers always have training off by default, but its help article says team accounts bought on the website start with training on. The guide follows the help article.",
     "Grammarly: it doesn't say how long text checked outside the Grammarly Editor is kept, or whether switching training off affects text already used.",
-    "Notion: its security page says customer data is never used to train AI models, its help pages say not by default, and a workspace owner can opt in to share data to improve Notion AI.",
+    "Grammarly: Superhuman's plans page also lists Superhuman Business, which bundles Grammarly with Superhuman's Mail, Docs and Go. The guide covers Grammarly's own plans only and hasn't checked Superhuman Business.",
+    "Notion: its security page says customer data is never used to train AI models, its help pages say not by default, and workspace owners and admins can opt in to share data to improve Notion AI.",
     "Notion: its AI terms say feedback (a thumbs up or down) may be used to improve its models; its AI FAQ says feedback isn't used to train Notion AI.",
-    "Perplexity Enterprise: its help pages say uploaded files are deleted after 7 days, its Enterprise page says \"automatic file deletion up to 1 day\", and neither says how long sessions are kept without a custom retention policy.",
+    "Perplexity Enterprise: its help pages say uploaded files are deleted after 7 days, while its Enterprise page says \"automatic file deletion up to 1 day\".",
     "Perplexity Free, Pro and Max: Perplexity doesn't say whether the AI providers it uses train on personal-plan data."
   ],
   "changelog": [
@@ -3174,7 +3179,7 @@
     {
       "id": "nt-personal-terms",
       "publisher": "Notion",
-      "title": "Personal Use Terms of Service",
+      "title": "Personal Use Terms of Service (effective 5 April 2024; page last updated 29 September 2025)",
       "url": "https://www.notion.so/notion/Personal-Use-Terms-of-Service-00e4e5d0f2b9411cbee6493f15779500",
       "page_date": "2025-09-29",
       "checked": "2026-12-01"

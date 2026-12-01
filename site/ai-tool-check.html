@@ -138,6 +138,7 @@
 .versus-list li { display: flex; gap: 10px; align-items: flex-start; color: var(--text-soft); line-height: 1.45; }
 .versus-list .pill-icon { margin-top: 1px; }
 .versus-bottom { font-weight: 700; color: #f0f0f0 !important; margin: 0 !important; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+.versus-except { display: block; margin-top: 4px; font-weight: 400; color: var(--text-soft); font-size: 0.92em; }
 .guide-alert { display: flex; gap: 10px; align-items: flex-start; padding: 10px 14px; border-radius: 10px; background: rgba(250, 178, 25, 0.06); border: 1px solid rgba(250, 178, 25, 0.25); color: var(--text-soft); font-size: 0.94em; margin: 0 0 8px !important; }
 .guide-alert .pill-icon { background: #fab219; color: #0b0b0b; margin-top: 2px; }
 
@@ -566,7 +567,7 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
     <span class="kit-label" id="l-training">Does it train on what you enter?</span>
     <span class="kit-hint">Content used for training can't be taken back out of a model.</span>
     <p class="tc-look"><strong>Where to look:</strong> The privacy policy (search the page for &quot;train&quot;, &quot;improve&quot; or &quot;model&quot;), the help article on data or AI settings, and for a work plan the business terms or trust page.</p>
-    <div class="kit-rows"><label class="kit-row"><input type="radio" name="q-training" value="no" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">No, not by default</span></label><label class="kit-row"><input type="radio" name="q-training" value="opt-out" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Yes, unless someone switches it off</span></label><label class="kit-row"><input type="radio" name="q-training" value="yes" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Yes, and it can't be switched off</span></label><label class="kit-row"><input type="radio" name="q-training" value="not-stated" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">The vendor's pages don't say</span></label></div>
+    <div class="kit-rows"><label class="kit-row"><input type="radio" name="q-training" value="no" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">No, not by default</span></label><label class="kit-row"><input type="radio" name="q-training" value="opt-out" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Yes, unless someone switches it <strong>off</strong></span></label><label class="kit-row"><input type="radio" name="q-training" value="yes" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Yes, and it can't be switched <strong>off</strong></span></label><label class="kit-row"><input type="radio" name="q-training" value="not-stated" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">The vendor's pages don't say</span></label></div>
     <p class="tc-reading" data-reading="training" hidden></p>
     <label class="kit-field"><span class="kit-hint">Where it says so (page or link)</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-where="training" placeholder="https://..." /></label>
   </div></div>
@@ -710,8 +711,8 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
 </ul></li>
 <li><h3>Does it train on what you enter?</h3><p>Content used for training can't be taken back out of a model.</p><p><strong>Where to look:</strong> The privacy policy (search the page for &quot;train&quot;, &quot;improve&quot; or &quot;model&quot;), the help article on data or AI settings, and for a work plan the business terms or trust page.</p><ul>
 <li><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No, not by default</span><span>Note where the vendor says so, and whether feedback people send (a thumbs up or down) is an exception.</span></li>
-<li><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Yes, unless someone switches it off</span><span>Only acceptable if the setting is off on every account before anything goes in. On personal accounts your firm can't check that.</span></li>
-<li><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes, and it can't be switched off</span><span>Anything entered may be used to train the vendor's models. Keep client data out.</span></li>
+<li><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Yes, unless someone switches it <strong>off</strong></span><span>Only acceptable if the setting is <strong>off</strong> on every account before anything goes in. On personal accounts your firm can't check that.</span></li>
+<li><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes, and it can't be switched <strong>off</strong></span><span>Anything entered may be used to train the vendor's models. Keep client data out.</span></li>
 <li><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>The vendor's pages don't say</span><span>Treat it as open until the vendor confirms in writing.</span></li>
 </ul></li>
 <li><h3>How long does it keep what you enter?</h3><p>Client data that stays with the vendor stays in your records of processing, and in any breach.</p><p><strong>Where to look:</strong> The privacy policy's section on retention or deletion, and the help article on deleting history.</p><ul>
@@ -751,7 +752,7 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
 </ul></li>
 <li><h3>What can it read beyond what someone types?</h3><p>Browser extensions, meeting note-takers and connected apps can see far more than what someone pastes in.</p><p><strong>Where to look:</strong> The permissions the app or extension asks for when it is installed, and the vendor's page on integrations or connectors.</p><ul>
 <li><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Only what someone types, pastes or uploads</span><span>The risk is limited to what people choose to enter.</span></li>
-<li><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Connected mail, files, calendars or meetings, and an admin decides which</span><span>Decide which connections are allowed, and switch the rest off.</span></li>
+<li><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Connected mail, files, calendars or meetings, and an admin decides which</span><span>Decide which connections are allowed, and switch the rest <strong>off</strong>.</span></li>
 <li><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Every page, screen or meeting it can reach, with no admin control</span><span>It can collect client data nobody chose to enter. Keep it off devices and calls that carry client data.</span></li>
 <li><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>The vendor's pages don't say</span><span>Look at the permissions it asks for when installed, and ask the vendor.</span></li>
 </ul></li>
@@ -979,6 +980,120 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
 })(this);
     </script>
     <script>
+// "on" and "off" in bold wherever the text describes a setting's state:
+// "training is on until an admin switches it off". Bold, not underline.
+// Dutch "aan" and "uit" the same way: "de instelling staat aan".
+//
+// One file for every place that shows guide or kit text: the guide and kit
+// renderers (Node), the Word records (docx-core.js, Node and browser) and
+// the kit pages in the browser, where it is inlined. Plain JavaScript with
+// no dependencies, loaded with require() or as a classic script.
+(function (root) {
+  "use strict";
+
+  var WORD = /(^|[^\wÀ-ɏ-])(on|off|aan|uit)(?![\wÀ-ɏ-])/gi;
+
+  // Is the word at text[i] a setting's state? before/after: the text around it.
+  function isState(word, before, after) {
+    var w = word.toLowerCase();
+    if (w === "off") {
+      // "whoever signs it off", "keep it off devices": not a setting.
+      if (/\bsign(?:s|ed|ing)?\s+(?:\w+\s+)?$/i.test(before)) return false;
+      if (/^\s+(?:devices?|calls?|the\s+record)\b/i.test(after)) return false;
+      return true;
+    }
+    if (w === "on") {
+      if (/^\s+(?:by\s+default|until|unless|or\s+off)\b/i.test(after)) return true;
+      // "switch on single sign-on", "turn on audit logs".
+      if (/\b(?:switch(?:es|ed|ing)?|turn(?:s|ed|ing)?)\s+$/i.test(before)) return true;
+      var end = /^(?:\s*$|\s*[,.;:!?)]|\s+(?:for|and|so|then|when|while|if|in|at)\b)/i.test(after);
+      if (!end) return false;
+      // "is on,", "switch it on.", "with training on:", or a label that is just "On".
+      if (/\b(?:is|was|are|were|be|been|stays?|stayed|starts?|started|left|leave|keep|kept|switch(?:es|ed|ing)?|turn(?:s|ed|ing)?|toggle[sd]?)\s+(?:(?:it|that|this|them|training|history|feedback)\s+)?$/i.test(before)) return true;
+      if (/\bwith\s+(?:the\s+)?(?:training|history|setting|it)\s+$/i.test(before)) return true;
+      // "was the training setting on at the time?"
+      if (/\b(?:setting|training|history)\s+$/i.test(before)) return true;
+      return /^\s*$/.test(before);
+    }
+    // Dutch: "staat aan", "stond de instelling ... aan", "zet die dan uit".
+    var end2 = /^(?:\s*$|\s*[,.;:!?)]|\s+(?:in|onder|op|voor|bij|en|dan|zodat|als|tot)\b)/i.test(after);
+    if (!end2) return false;
+    if (/\b(?:staat|stond|staan|stonden)\b[^.;:!?]{0,60}$/i.test(before)) return true;
+    if (/\b(?:zet|zetten|zette)\b[^.;:!?]{0,60}$/i.test(before)) return true;
+    return false;
+  }
+
+  // Wraps each state word in open + word + close. Plain text in, text out.
+  function mark(text, open, close) {
+    var s = String(text);
+    return s.replace(WORD, function (m, lead, word, offset) {
+      var at = offset + lead.length;
+      return isState(word, s.slice(0, at), s.slice(at + word.length)) ? lead + open + word + close : m;
+    });
+  }
+
+  // For **bold** text (Word records, Markdown): leaves existing bold alone.
+  function markText(text) {
+    return String(text)
+      .split(/(\*\*[^*]+\*\*)/)
+      .map(function (part) { return /^\*\*[^*]+\*\*$/.test(part) ? part : mark(part, "**", "**"); })
+      .join("");
+  }
+
+  // For HTML: only text between tags, never attributes, and not inside
+  // elements where it would be wrong (code, scripts, links, existing bold).
+  var SKIP = /^(?:head|script|style|title|textarea|strong|b|a|code|pre|option|template|q|blockquote)$/i;
+  function boldHtml(html) {
+    var depth = 0;
+    var stack = [];
+    return String(html)
+      .split(/(<!--[\s\S]*?-->|<[^>]+>)/)
+      .map(function (part) {
+        if (!part) return part;
+        if (part[0] === "<") {
+          var m = /^<(\/?)([a-zA-Z][\w-]*)/.exec(part);
+          if (m && SKIP.test(m[2])) {
+            if (!m[1] && !/\/>$/.test(part)) { stack.push(m[2].toLowerCase()); depth++; }
+            else if (m[1] && stack.length && stack[stack.length - 1] === m[2].toLowerCase()) { stack.pop(); depth--; }
+          }
+          return part;
+        }
+        return depth ? part : mark(part, "<strong>", "</strong>");
+      })
+      .join("");
+  }
+
+  // For the browser: the same on live text nodes under an element.
+  function paint(el) {
+    if (!el || !el.ownerDocument) return;
+    var doc = el.ownerDocument;
+    var walker = doc.createTreeWalker(el, 4, null);
+    var nodes = [];
+    for (var n = walker.nextNode(); n; n = walker.nextNode()) nodes.push(n);
+    nodes.forEach(function (node) {
+      for (var p = node.parentNode; p && p !== el.parentNode; p = p.parentNode) if (p.nodeType === 1 && SKIP.test(p.nodeName)) return;
+      var html = mark(node.nodeValue.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"), "<strong>", "</strong>");
+      if (html.indexOf("<strong>") === -1) return;
+      var span = doc.createElement("span");
+      span.innerHTML = html;
+      while (span.firstChild) node.parentNode.insertBefore(span.firstChild, node);
+      node.parentNode.removeChild(node);
+    });
+  }
+
+  // Keeps an element painted while scripts change it (kit previews).
+  function watch(el) {
+    if (!el || typeof MutationObserver === "undefined") return;
+    paint(el);
+    new MutationObserver(function () { paint(el); }).observe(el, { childList: true, subtree: true, characterData: true });
+  }
+
+  var api = { isState: isState, mark: mark, markText: markText, boldHtml: boldHtml, paint: paint, watch: watch };
+  if (typeof module === "object" && module.exports) module.exports = api;
+  else root.NoxStates = api;
+})(this);
+    </script>
+    <script>
 // Word (.docx) parts from simple blocks. Shared by the build (Node, which
 // compresses) and the record builder in the browser (which stores without
 // compression, so it needs no library). No network, no storage.
@@ -992,8 +1107,11 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
     return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
 
+  // "on" and "off" in bold where they describe a setting (guide/src/states.cjs:
+  // inlined as NoxStates in the browser, set through useStates in Node).
   function runs(text) {
-    return String(text)
+    var S = root.NoxStates || api.states;
+    return (S ? S.markText(text) : String(text))
       .split(/(\*\*[^*]+\*\*)/)
       .filter(Boolean)
       .map(function (part) {
@@ -1305,6 +1423,8 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
   });
 
   update();
+  // "on" and "off" in bold where they describe a setting, in live text too.
+  if (window.NoxStates) window.NoxStates.watch(document.querySelector("main"));
 })();
     </script>
   </body>

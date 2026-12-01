@@ -839,9 +839,9 @@
       "en": "DeepL decides: EU, US or Japan",
       "nl": "DeepL bepaalt: EU, VS of Japan"
     },
-    "In the terms; the firm has no control": {
-      "en": "In the terms; the firm has no control",
-      "nl": "In de voorwaarden; het bedrijf heeft geen controle"
+    "DPA on request; the firm has no control": {
+      "en": "DPA on request; the firm has no control",
+      "nl": "Verwerkersovereenkomst op aanvraag; het bedrijf heeft geen controle"
     },
     "EU, US or Japan by default": {
       "en": "EU, US or Japan by default",
@@ -883,9 +883,13 @@
       "en": "EU storage option, free",
       "nl": "Opslag in de EU mogelijk, gratis"
     },
-    "Chats: not stated; files 7 days": {
-      "en": "Chats: not stated; files 7 days",
-      "nl": "Chats: niet vermeld; bestanden 7 dagen"
+    "Until deleted; files 7 days": {
+      "en": "Until deleted; files 7 days",
+      "nl": "Tot verwijdering; bestanden 7 dagen"
+    },
+    "DPA on request": {
+      "en": "DPA on request",
+      "nl": "Verwerkersovereenkomst op aanvraag"
     }
   },
   "names": {
