@@ -2,6 +2,18 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 1 December 2026
+
+- **AI accounts guide** 2.0.0: DeepL, Grammarly, Notion AI and Perplexity added, 4 tools and 11 account types, every fact checked against the vendors' own pages on 1 December 2026 (75 new sources, 116 in all). The batch was picked from the question backlog (#22) and Google autocomplete on 1 Dec 2026. Points worth knowing:
+  - DeepL's free version trains on what you enter, and DeepL's own terms say it may not be used for confidential or personal data. DeepL Pro deletes texts after translation; Pro Individual is a single-user licence the firm can't manage. Paid content may be processed in the US or Japan by default.
+  - Grammarly (now Superhuman) trains on what you write unless switched off; team plans bought on the website start with training on until an admin switches it off. Its Enterprise page says the opposite; the guide follows the help article and lists the conflict as a known gap.
+  - Notion AI doesn't train on your data by default, but below Enterprise its AI providers keep data for up to 30 days, and Notion's processor agreement rules out sensitive personal data such as tax return data, health information and ID numbers.
+  - Perplexity's Free, Pro and Max train on what you type unless switched off, and switching it off doesn't remove what was collected. Enterprise doesn't train and includes a processor agreement; data is processed in the US.
+  - A tool added between full checks now carries its own `checked` date; pages, the open data, and the kits show it. The question "People reading chats" is now "People reading what you enter". The hub's work-account card says "Most don't train on your data by default", because Grammarly's team plan does until an admin switches it off. No facts about the first five tools changed.
+- **A colleague wants to use a new AI tool** 1.0.0 (kit 4, `new-tool-check`): ten questions to check an AI tool that isn't in the guide, on the vendor's own pages, with what each answer means, the firm's decision, and a record saved as Word, print or text. Runs in the browser; sends and stores nothing. A blank checklist in Word.
+- **Client data went into an AI tool** 1.3.0 and **A client asks how you use AI with their data** 1.1.0: the four new tools are in the record builder, the staff pages and the statement builder, each account with its own check date. The Dutch notes and statement wording for them were written with AI and still need a Dutch reader.
+- **All kit pages:** the summary column beside the builders stays in view while you scroll (the site's overflow rule had stopped it sticking), and bold text in the document preview is readable.
+
 ## 29 November 2026 (later)
 
 - **AI accounts guide** 1.3.0: full check. All 41 sources re-read on 29 Nov 2026, so every fact and source now carries that date and the "Corrected" note is gone. What changed:
