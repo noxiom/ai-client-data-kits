@@ -24,13 +24,14 @@
             <span class="report-eyebrow"><span class="brandname">Noxiom</span> &middot; Free guide</span>
             <h1>{{title}}</h1>
             <p class="guide-lead">
-              What happens to client data in ChatGPT, Copilot, Gemini, Claude
-              or DeepSeek depends less on the tool than on the account someone
-              is signed in to.
+              What happens to client data in ChatGPT, Copilot, DeepL, Notion AI
+              or any other AI tool depends less on the tool than on the account
+              someone is signed in to.
             </p>
             <p class="guide-meta">
               <span>Checked <strong><time datetime="{{checked_iso}}">{{checked_human}}</time></strong></span>
               {{corrected_note}}
+              {{added_note}}
               <span>{{tool_count}} tools, {{plan_count}} account types</span>
               <span><a href="#sources">A source on every fact</a></span>
               <span><a href="#reuse">Open data</a></span>
@@ -42,19 +43,19 @@
               <span class="tag tag-personal">Personal account</span>
               <h2 id="personal-title">Free or paid, signed up by the employee</h2>
               <ul class="versus-list">
-                <li><span class="pill-icon is-critical" aria-hidden="true">&#x2715;</span><span>No processor agreement with your firm</span></li>
-                <li><span class="pill-icon is-critical" aria-hidden="true">&#x2715;</span><span>Most train on what people type, unless it is switched off</span></li>
+                <li><span class="pill-icon is-critical" aria-hidden="true">&#x2715;</span><span>Most have no processor agreement with your firm</span></li>
+                <li><span class="pill-icon is-critical" aria-hidden="true">&#x2715;</span><span>Most train on what people type by default; switching it off, where possible, is up to each person</span></li>
                 <li><span class="pill-icon is-critical" aria-hidden="true">&#x2715;</span><span>Your firm can't see, manage or delete it</span></li>
               </ul>
-              <p class="versus-bottom">Keep client data out</p>
+              <p class="versus-bottom">Keep client data out{{personal_exception}}</p>
             </section>
             <section class="versus-card versus-work" aria-labelledby="work-title">
               <span class="tag tag-work">Work account</span>
               <h2 id="work-title">Bought and managed by the firm</h2>
               <ul class="versus-list">
                 <li><span class="pill-icon is-good" aria-hidden="true">&#x2713;</span><span>A processor agreement (DPA) with your firm</span></li>
-                <li><span class="pill-icon is-good" aria-hidden="true">&#x2713;</span><span>No training on your data by default</span></li>
-                <li><span class="pill-icon is-good" aria-hidden="true">&#x2713;</span><span>Your admins control access, retention and settings</span></li>
+                <li><span class="pill-icon is-good" aria-hidden="true">&#x2713;</span><span>Most don't train on your data by default</span></li>
+                <li><span class="pill-icon is-good" aria-hidden="true">&#x2713;</span><span>Your admins control access and settings, and on most plans how long data is kept</span></li>
               </ul>
               <p class="versus-bottom">Can carry client data, within your own rules</p>
             </section>
@@ -76,6 +77,7 @@
 {{matrix}}
           <p class="guide-note">Full comparison per tool:</p>
 {{tool_links}}
+          <p class="guide-note">A tool that isn't here? <a href="/ai-tool-check">Check it in ten questions</a>, on the vendor's own pages.</p>
 
           <h2 id="check">Check your own team in 20 minutes</h2>
           <p class="guide-measure">The step most firms skip: finding out which accounts people really use.</p>
@@ -86,7 +88,7 @@
               <p>Look for AI subscriptions on card statements and expense claims.</p>
               <details>
                 <summary>What to look for</summary>
-                <p>OpenAI, Anthropic, Google One or Google AI, Microsoft 365 Personal or Family. Each one is a personal account being used for work.</p>
+                <p>OpenAI, Anthropic, Google One or Google AI, Microsoft 365 Personal or Family, DeepL, Grammarly, Notion or Perplexity. Each one is a personal account being used for work.</p>
               </details>
             </div>
             <div class="step-card">

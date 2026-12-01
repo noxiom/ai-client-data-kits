@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- include: head-meta -->
+    <title>Perplexity Pro vs Enterprise Pro: what happens to your data | Noxiom</title>
+    <meta name="description" content="Perplexity's Free, Pro and Max plans train on what you type unless you switch it off. Enterprise Pro doesn't, and comes with a DPA. Sourced and dated." />
+    <link rel="canonical" href="https://noxiom.com/perplexity-personal-vs-enterprise" />
+    <meta property="og:title" content="Perplexity personal vs Enterprise: what happens to business data" />
+    <meta property="og:description" content="Perplexity's Free, Pro and Max plans train on what you type unless you switch it off. Enterprise Pro doesn't, and comes with a DPA. Sourced and dated." />
+    <meta property="og:url" content="https://noxiom.com/perplexity-personal-vs-enterprise" />
+    <meta property="article:modified_time" content="2026-12-01" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Perplexity personal vs Enterprise: what happens to business data",
+  "description": "Perplexity's Free, Pro and Max plans train on what you type unless you switch it off. Enterprise Pro doesn't, and comes with a DPA. Sourced and dated.",
+  "url": "https://noxiom.com/perplexity-personal-vs-enterprise",
+  "mainEntityOfPage": "https://noxiom.com/perplexity-personal-vs-enterprise",
+  "inLanguage": "en",
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-12-01",
+  "author": {
+    "@type": "Person",
+    "@id": "https://noxiom.com/about#founder",
+    "name": "Samuil Gnocchi",
+    "url": "https://noxiom.com/about"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Noxiom",
+    "url": "https://noxiom.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://noxiom.com/img/logo.png"
+    }
+  },
+  "isAccessibleForFree": true
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Perplexity GDPR compliant?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We don't label any tool compliant or not. What matters is the account. On Free, Pro and Max, your data trains Perplexity's AI unless you switch that off, and there is no contract with your firm. Enterprise Pro and Enterprise Max come with a processor agreement and no training, and data is processed in the US."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Perplexity Enterprise Pro vs a personal Pro account: what's the difference for business data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Perplexity says Enterprise data is never used for AI training, and Enterprise comes under its Enterprise terms, which include a processor agreement. A personal Pro account trains on your data by default and has neither. If someone who pays for a personal Pro account accepts the firm's invitation, Perplexity says their subscription changes to Enterprise."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do the AI models Perplexity uses train on what I type?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For Enterprise, Perplexity says its agreements with AI providers such as OpenAI and Anthropic prohibit training on your data and include zero data retention. For Free, Pro and Max, Perplexity doesn't say."
+      }
+    }
+  ]
+}
+</script>
+    <style>
+/* Guide pages: builds on the site's report-* classes in styles.css. Inlined in
+   each page so the site stylesheet stays untouched.
+   Status colours (good #0ca30c, warning #fab219, critical #d03b3b) are
+   reserved for status and always come with an icon and a text label. */
+.guide .report-doc { background-image: none; }
+.guide .report-doc h3 { color: #e5e5e5; font-size: 1.05em; margin: 0; }
+.guide .report-doc a { color: var(--accent); }
+.guide .report-doc a.cta-button { color: #fff; }
+.guide-wide { max-width: 1060px; }
+.guide-wide .report-doc > p:not(.guide-full), .guide-wide .guide-measure { max-width: 74ch; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.guide .report-head { margin-bottom: 18px; padding-bottom: 16px; }
+.guide .report-doc h1 { font-size: 1.85em; margin-bottom: 10px; }
+.guide-lead { font-size: 1.06em; color: #e5e5e5 !important; line-height: 1.55; margin-bottom: 10px !important; }
+.guide-meta { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 0.86em; color: var(--text-muted); margin: 0 !important; }
+.guide-meta strong { color: var(--text-soft); font-weight: 600; }
+.guide .report-doc h2 { margin: 30px 0 10px; }
+
+/* Tags: identity (personal / work), not status */
+.tag { display: inline-block; font-size: 0.66em; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.tag-personal { background: rgba(194, 91, 249, 0.14); color: #e3b1fd; }
+.tag-work { background: rgba(4, 196, 251, 0.12); color: var(--accent); }
+
+/* Status pills: icon carries the colour, the label stays in text ink */
+.pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 4px; border-radius: 14px; font-size: 0.86em; line-height: 1.3; color: #ececec; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); text-align: left; }
+.pill-neutral { padding-left: 10px; }
+.pill-icon { flex: 0 0 auto; width: 18px; height: 18px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 0.72em; font-weight: 800; color: #fff; }
+.pill-good { background: rgba(12, 163, 12, 0.1); border-color: rgba(12, 163, 12, 0.4); }
+.pill-good .pill-icon { background: #0ca30c; }
+.pill-warning { background: rgba(250, 178, 25, 0.08); border-color: rgba(250, 178, 25, 0.35); }
+.pill-warning .pill-icon { background: #fab219; color: #0b0b0b; }
+.pill-critical { background: rgba(208, 59, 59, 0.12); border-color: rgba(208, 59, 59, 0.45); }
+.pill-critical .pill-icon { background: #d03b3b; }
+.pill-unknown { border-style: dashed; }
+.pill-unknown .pill-icon { background: #5b6275; }
+.pill-icon.is-good { background: #0ca30c; }
+.pill-icon.is-critical { background: #d03b3b; }
+.guide-legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 6px; font-size: 0.85em; }
+.guide-legend .pill { font-size: 0.92em; }
+
+/* The answer: personal vs work */
+.guide-versus { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 4px 0 10px; }
+.versus-card { border-radius: 14px; padding: 14px 18px; border: 1px solid var(--field-border); background: rgba(255, 255, 255, 0.025); }
+.versus-personal { border-top: 3px solid #c25bf9; }
+.versus-work { border-top: 3px solid var(--accent); }
+.guide .versus-card h2 { font-size: 1.12em; color: #f0f0f0; margin: 8px 0 12px; }
+.versus-list { list-style: none; padding: 0; margin: 0 0 14px; display: flex; flex-direction: column; gap: 9px; }
+.versus-list li { display: flex; gap: 10px; align-items: flex-start; color: var(--text-soft); line-height: 1.45; }
+.versus-list .pill-icon { margin-top: 1px; }
+.versus-bottom { font-weight: 700; color: #f0f0f0 !important; margin: 0 !important; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+.versus-except { display: block; margin-top: 4px; font-weight: 400; color: var(--text-soft); font-size: 0.92em; }
+.guide-alert { display: flex; gap: 10px; align-items: flex-start; padding: 10px 14px; border-radius: 10px; background: rgba(250, 178, 25, 0.06); border: 1px solid rgba(250, 178, 25, 0.25); color: var(--text-soft); font-size: 0.94em; margin: 0 0 8px !important; }
+.guide-alert .pill-icon { background: #fab219; color: #0b0b0b; margin-top: 2px; }
+
+/* Comparison grid */
+.guide-controls { display: flex; flex-wrap: wrap; gap: 10px 20px; margin: 2px 0 10px; }
+.guide-controls[hidden] { display: none; }
+.guide-filter { display: flex; gap: 6px; flex-wrap: wrap; }
+.guide-filter button { background: var(--field-bg); border: 1px solid var(--field-border); color: var(--text-soft); border-radius: 999px; padding: 5px 13px; font: inherit; font-size: 0.86em; cursor: pointer; }
+.guide-filter button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: rgba(4, 196, 251, 0.07); }
+.guide button:focus-visible, .guide summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.guide tr[hidden] { display: none !important; }
+.guide-matrix { font-size: 0.92em; }
+.guide-matrix td { vertical-align: middle; padding: 10px 12px; }
+.guide-matrix th { vertical-align: bottom; }
+.guide-matrix th.sortable { padding: 0; }
+.guide-matrix button.sort { all: unset; box-sizing: border-box; display: flex; gap: 6px; align-items: flex-end; justify-content: space-between; width: 100%; padding: 11px 12px; cursor: pointer; color: var(--accent); font-weight: 700; font-size: 0.94em; line-height: 1.3; }
+.guide-matrix button.sort:hover { background: rgba(4, 196, 251, 0.06); }
+.sort-mark::after { content: "\2195"; opacity: 0.45; font-size: 0.9em; }
+th[aria-sort="ascending"] .sort-mark::after { content: "\25B2"; opacity: 1; font-size: 0.7em; }
+th[aria-sort="descending"] .sort-mark::after { content: "\25BC"; opacity: 1; font-size: 0.7em; }
+.matrix-account { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.matrix-account a { font-weight: 600; text-decoration: none; }
+.matrix-account a::after { content: "\00a0\2192"; }
+.matrix-account a:hover { text-decoration: underline; }
+.guide-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
+.guide-chips a { font-size: 0.88em; font-weight: 600; text-decoration: none; padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(4, 196, 251, 0.35); }
+.guide-chips a:hover { background: rgba(4, 196, 251, 0.08); }
+.guide-note { font-size: 0.86em; color: var(--text-muted) !important; }
+
+/* Steps for the self-check */
+.guide-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 6px 0 10px; }
+.step-card { border: 1px solid var(--field-border); border-radius: 12px; padding: 14px 16px; background: rgba(255, 255, 255, 0.02); display: flex; flex-direction: column; gap: 6px; }
+.step-num { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 0.85em; background: rgba(4, 196, 251, 0.14); color: var(--accent); }
+.step-card p { font-size: 0.92em; margin: 0 !important; }
+.step-card details summary { font-size: 0.86em; color: var(--accent); padding: 4px 0 0; }
+.step-card details[open] summary { margin-bottom: 6px; }
+.step-card ol, .step-card ul { margin: 0; padding-left: 18px; font-size: 0.88em; color: var(--text-soft); display: flex; flex-direction: column; gap: 6px; }
+.step-download { margin-top: auto; font-size: 0.88em; font-weight: 600; }
+
+/* Click-to-open sections */
+.guide summary { cursor: pointer; list-style: none; }
+.guide summary::-webkit-details-marker { display: none; }
+.guide-accordion { border-top: 1px solid var(--field-border); margin-bottom: 8px; }
+.guide-accordion details { border-bottom: 1px solid var(--field-border); }
+.guide-accordion summary, .guide-more > summary { display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 13px 2px; font-weight: 600; color: #e5e5e5; }
+.guide-accordion summary::after, .guide-more > summary::after { content: "+"; color: var(--accent); font-size: 1.25em; font-weight: 400; line-height: 1; }
+.guide-accordion details[open] > summary::after, .guide-more[open] > summary::after { content: "\2212"; }
+.guide-accordion details > :not(summary), .guide-more > :not(summary) { margin-bottom: 14px; }
+.guide-more { border: 1px solid var(--field-border); border-radius: 12px; padding: 0 16px; margin: 0 0 10px; background: rgba(255, 255, 255, 0.02); }
+.guide-more[open] { padding-bottom: 4px; }
+.guide-more > summary .summary-hint { font-weight: 400; color: var(--text-muted); font-size: 0.86em; margin-left: auto; }
+.guide-callout > summary { color: #f0f0f0; }
+.guide-callout { border-color: rgba(250, 178, 25, 0.3); background: rgba(250, 178, 25, 0.04); }
+
+/* Plan cards on tool pages */
+.guide-plans { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 6px 0 8px; }
+.plan-card { border: 1px solid var(--field-border); border-radius: 14px; padding: 14px 16px; background: rgba(255, 255, 255, 0.025); display: flex; flex-direction: column; scroll-margin-top: 100px; }
+.plan-personal { border-top: 3px solid #c25bf9; }
+.plan-work { border-top: 3px solid var(--accent); }
+.plan-head { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; margin-bottom: 10px; }
+.guide .plan-head h3 { font-size: 1.02em; color: #f0f0f0; }
+.plan-verdict { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0 0 6px !important; }
+.plan-verdict-label { font-size: 0.8em; color: var(--text-muted); }
+.plan-why { font-size: 0.86em; color: var(--text-muted) !important; margin: 0 0 8px !important; line-height: 1.45; }
+.plan-rows { margin: 0; }
+.plan-row { display: flex; flex-direction: column; gap: 4px; padding: 8px 0; border-top: 1px solid rgba(255, 255, 255, 0.06); }
+.plan-row dt { font-size: 0.76em; color: var(--text-muted); font-weight: 600; letter-spacing: 0.02em; }
+.plan-row dd { margin: 0; }
+.plan-price { margin: auto 0 0 !important; padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, 0.06); font-size: 0.86em; }
+.plan-price span { color: var(--text-muted); margin-right: 6px; }
+
+/* Full comparison table (inside a click-to-open section) */
+.guide-compare th[scope="row"] { color: #e5e5e5; font-weight: 600; white-space: nowrap; background: rgba(255, 255, 255, 0.02); vertical-align: top; }
+.guide-compare td { line-height: 1.5; font-size: 0.95em; }
+.guide-compare td .pill { display: flex; width: fit-content; margin-bottom: 6px; }
+.guide-cols-1 td { width: 75%; }
+
+sup.cite { font-size: 0.68em; margin-left: 2px; line-height: 0; }
+sup.cite a { text-decoration: none; }
+.guide-sources { font-size: 0.86em; padding-left: 22px; }
+.guide-sources li { margin-bottom: 6px; color: var(--text-muted); overflow-wrap: anywhere; }
+.guide-bridge { border: 1px solid rgba(4, 196, 251, 0.3); border-radius: 14px; padding: 18px 20px; background: rgba(4, 196, 251, 0.05); margin: 26px 0; }
+.guide .guide-bridge h2 { margin-top: 0; font-size: 1.2em; }
+.guide-cta-row { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+.guide-text-link { font-weight: 600; }
+.guide-downloads { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+
+@media (max-width: 700px) {
+  .guide-versus { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .guide .report-doc { padding: 24px 16px; }
+  .guide .report-doc h1 { font-size: 1.5em; }
+  .guide-matrix td { align-items: center; padding: 8px 0; }
+  .guide-matrix td::before { font-size: 0.86em; }
+  .guide-matrix td[data-label="Account"]::before { content: none; }
+  .guide-matrix td[data-label="Account"] { justify-content: flex-start; text-align: left; }
+  /* On a phone the label wraps and the answer keeps its width, so a long
+     answer stays one or two lines instead of one word per line. */
+  .guide .guide-matrix td::before { flex: 1 1 0; min-width: 0; padding-right: 4px; }
+  .guide .guide-matrix td .pill { flex: 0 1 auto; max-width: 62%; }
+  .guide-matrix thead { display: none; }
+  .guide-compare td { display: block; text-align: left; }
+  .guide-compare td::before { display: block; margin-bottom: 6px; color: #e5e5e5 !important; }
+  .guide-compare th[scope="row"] { display: block; white-space: normal; padding: 10px 0 2px; border: none; background: none; color: var(--accent); }
+}
+    </style>
+  </head>
+  <body>
+    <!-- include: header -->
+    <main class="guide">
+      <section class="report-wrap">
+        <!-- include: res-perplexity-personal-vs-enterprise-top -->
+        <article class="report-doc">
+          <div class="report-head">
+            <span class="report-eyebrow"><span class="brandname">Noxiom</span> &middot; Free guide &middot; Perplexity</span>
+            <h1>Perplexity personal vs Enterprise: what happens to business data</h1>
+            <p class="guide-lead">Perplexity's personal plans (Free, Pro and Max) use your data to train its AI unless you switch that <strong>off</strong>, and come with no contract for your firm. Enterprise Pro and Enterprise Max don't train on your data and include a processor agreement, but data is processed in the US. This page doesn't cover Perplexity's API for developers.</p>
+            <p class="guide-meta">
+              <span>Checked <strong><time datetime="2026-12-01">1 December 2026</time></strong></span>
+              
+              <span><a href="#sources">A source on every fact</a></span>
+              <span>Part of <a href="/ai-accounts">the AI accounts guide</a></span>
+            </p>
+          </div>
+
+<div class="guide-plans guide-plans-2">
+<article class="plan-card plan-personal" id="plan-perplexity-personal">
+  <div class="plan-head"><span class="tag tag-personal">Personal</span><h3>Perplexity Free, Pro and Max</h3></div>
+  <p class="plan-verdict"><span class="plan-verdict-label">Client data in it?</span> <span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Keep it out</span></p>
+  <p class="plan-why">What you type trains Perplexity's AI unless you switch that <strong>off</strong>, and switching it <strong>off</strong> doesn't remove what was already collected. There is no contract with your firm.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></p>
+  <dl class="plan-rows">
+    <div class="plan-row"><dt>Trains on what you type?</dt><dd><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes, unless switched <strong>off</strong></span></dd></div>
+    <div class="plan-row"><dt>Contract with your firm</dt><dd><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>None with your firm</span></dd></div>
+    <div class="plan-row"><dt>Can your firm manage it?</dt><dd><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>No</span></dd></div>
+    <div class="plan-row"><dt>Where it is stored</dt><dd><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>US</span></dd></div>
+    <div class="plan-row"><dt>How long it is kept</dt><dd><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>While the account exists</span></dd></div>
+    <div class="plan-row"><dt>People reading what you enter</dt><dd><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>Not stated</span></dd></div>
+  </dl>
+  <p class="plan-price"><span>Price</span> Free; Pro $20 a month</p>
+</article>
+<article class="plan-card plan-work" id="plan-perplexity-enterprise">
+  <div class="plan-head"><span class="tag tag-work">Work</span><h3>Perplexity Enterprise Pro and Enterprise Max</h3></div>
+  <p class="plan-verdict"><span class="plan-verdict-label">Client data in it?</span> <span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>With conditions</span></p>
+  <p class="plan-why">No training on your data, a processor agreement and admin control. Data is processed in the US, and below 50 seats admins can't set a retention period: chats are kept until someone deletes them.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-3" aria-label="Source 3">3</a></sup></p>
+  <dl class="plan-rows">
+    <div class="plan-row"><dt>Trains on what you type?</dt><dd><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No</span></dd></div>
+    <div class="plan-row"><dt>Contract with your firm</dt><dd><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>DPA included</span></dd></div>
+    <div class="plan-row"><dt>Can your firm manage it?</dt><dd><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Yes</span></dd></div>
+    <div class="plan-row"><dt>Where it is stored</dt><dd><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>US</span></dd></div>
+    <div class="plan-row"><dt>How long it is kept</dt><dd><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Until deleted; files 7 days</span></dd></div>
+    <div class="plan-row"><dt>People reading what you enter</dt><dd><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>Not stated</span></dd></div>
+  </dl>
+  <p class="plan-price"><span>Price</span> Enterprise Pro: $40 per seat a month</p>
+</article>
+</div>
+<p class="guide-legend">
+  <span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>In your favour</span>
+  <span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Has a catch</span>
+  <span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>A problem for client data</span>
+  <span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>The vendor doesn't say</span>
+</p>
+
+          <h2 id="tell">How to tell which one someone is using</h2>
+<ul class="report-list">
+<li>Perplexity's account page shows the plan name, such as Enterprise Pro, and the email address someone is signed in with. Free, Pro or Max means a personal account.</li>
+<li>One person can have a personal account and an Enterprise one. Someone who hasn't accepted the firm's invitation, or signs in with a personal email address, is working in their personal account.</li>
+</ul>
+
+          <details class="guide-more" id="compare">
+            <summary>Full comparison, in the vendor's words <span class="summary-hint">with sources</span></summary>
+            <p class="guide-note">What Perplexity itself states, in our words. Where the vendor doesn't say, we say "not stated" rather than guess.</p>
+<div class="report-table-wrap">
+<table class="report-table guide-compare guide-cols-2">
+<thead><tr><th scope="col"><span class="visually-hidden">Question</span></th><th scope="col"><span class="tag tag-personal">Personal</span> Free, Pro, Max</th><th scope="col"><span class="tag tag-work">Work</span> Enterprise</th></tr></thead>
+<tbody>
+<tr><th scope="row">Trains on what you type?</th><td data-label="Free, Pro, Max"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes, unless switched <strong>off</strong></span> Perplexity says &quot;AI data retention&quot;, which lets it use your data for AI training, is <strong>on</strong> by default for Free, Pro and Max. You can switch it <strong>off</strong> under Settings, Preferences, but that only covers data from then on: data already collected for training can't be removed.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></td><td data-label="Enterprise"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No</span> Perplexity says Enterprise data is never used for AI training, and its Enterprise terms bar it, and third parties it authorises, from training on customer content. It says its agreements with AI providers such as OpenAI and Anthropic include zero data retention and no training. If the firm moves back to a non-Enterprise plan, the consumer rules apply again.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-4" aria-label="Source 4">4</a></sup></td></tr>
+<tr><th scope="row">How long it is kept</th><td data-label="Free, Pro, Max"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>While the account exists</span> Kept as long as the account is active, and removed within 30 days of deleting the account. Uploaded files are kept for 30 days by default.<sup class="cite"><a href="#src-5" aria-label="Source 5">5</a>, <a href="#src-6" aria-label="Source 6">6</a></sup></td><td data-label="Enterprise"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Until deleted; files 7 days</span> Files uploaded to sessions are deleted after 7 days. Perplexity's DPA says personal data in what people type is stored until the firm deletes it, or until 30 days after Perplexity stops providing the service. Admins can set a retention period only with 50 or more seats or one Enterprise Max seat.<sup class="cite"><a href="#src-7" aria-label="Source 7">7</a>, <a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-3" aria-label="Source 3">3</a></sup></td></tr>
+<tr><th scope="row">People reading what you enter</th><td data-label="Free, Pro, Max"><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>Not stated</span> Perplexity's privacy notice and help pages don't say whether people review what users type.<sup class="cite"><a href="#src-8" aria-label="Source 8">8</a></sup></td><td data-label="Enterprise"><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>Not stated</span> Perplexity's Enterprise terms and help pages don't say whether its staff read content. A 2025 Perplexity blog post says no engineer has access to production data by default.<sup class="cite"><a href="#src-4" aria-label="Source 4">4</a>, <a href="#src-9" aria-label="Source 9">9</a></sup></td></tr>
+<tr><th scope="row">Where it is stored</th><td data-label="Free, Pro, Max"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>US</span> Perplexity: &quot;The Services are operated by us in the United States.&quot; Its privacy notice says users agree to the transfer of their data, and offers a copy of the standard contractual clauses it uses.<sup class="cite"><a href="#src-10" aria-label="Source 10">10</a>, <a href="#src-8" aria-label="Source 8">8</a></sup></td><td data-label="Enterprise"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>US</span> Perplexity's sub-processor list gives the United States as the location of every sub-processor, including its cloud hosts and AI providers. Its DPA uses the EU standard contractual clauses. We found no EU data residency option.<sup class="cite"><a href="#src-11" aria-label="Source 11">11</a>, <a href="#src-3" aria-label="Source 3">3</a></sup></td></tr>
+<tr><th scope="row">Contract with your firm</th><td data-label="Free, Pro, Max"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>None with your firm</span> Personal plans fall under Perplexity's consumer terms and privacy notice. Its processor agreement (DPA) applies to business customers whose agreement refers to it.<sup class="cite"><a href="#src-8" aria-label="Source 8">8</a>, <a href="#src-3" aria-label="Source 3">3</a></sup></td><td data-label="Enterprise"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>DPA included</span> Perplexity's Enterprise terms incorporate its Data Processing Addendum, which the firm accepts when it creates the organisation. The firm is controller and Perplexity processor. A sub-processor list is published. New sub-processors come with 10 business days' notice, but for a new AI model provider the DPA sets no notice period, and the firm's only recourse is to stop using that model.<sup class="cite"><a href="#src-4" aria-label="Source 4">4</a>, <a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-12" aria-label="Source 12">12</a></sup></td></tr>
+<tr><th scope="row">Can your firm manage it?</th><td data-label="Free, Pro, Max"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>No</span> There is no organisation or admin console. The training setting applies to individual users only.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-13" aria-label="Source 13">13</a></sup></td><td data-label="Enterprise"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Yes</span> Admins invite and remove members and manage the organisation. Automatic provisioning (SCIM), audit logs and custom retention need 50 or more seats or one Enterprise Max seat.<sup class="cite"><a href="#src-14" aria-label="Source 14">14</a></sup></td></tr>
+<tr><th scope="row">Price</th><td data-label="Free, Pro, Max"><span class="pill pill-neutral">Free; Pro $20 a month</span> Free costs nothing. Pro is $20 a month or $200 a year; Max is $200 a month or $2,000 a year. Perplexity says prices in most countries are shown before tax.<sup class="cite"><a href="#src-15" aria-label="Source 15">15</a>, <a href="#src-16" aria-label="Source 16">16</a>, <a href="#src-17" aria-label="Source 17">17</a></sup></td><td data-label="Enterprise"><span class="pill pill-neutral">Enterprise Pro: $40 per seat a month</span> Enterprise Pro is $40 per seat a month or $400 a year. Enterprise Max is $325 per seat a month or $3,250 a year. Perplexity's Enterprise FAQ doesn't say whether these include tax.<sup class="cite"><a href="#src-18" aria-label="Source 18">18</a></sup></td></tr>
+</tbody>
+</table>
+</div>
+          </details>
+          <details class="guide-more" id="admin">
+            <summary>What an admin should check</summary>
+<ul class="report-list">
+<li>Set up single sign-on with your verified domains, so nobody joins the organisation with a personal email address.</li>
+<li>Decide on public sharing: anyone with the link can open a shared session or page. Switch it <strong>off</strong> unless you need it.</li>
+<li>With 50 or more seats, or one Enterprise Max seat: set a data retention period and turn <strong>on</strong> audit logs. Below that, sessions are kept until someone deletes them.</li>
+<li>Add removing people from the organisation to your leavers checklist. Their sessions aren't deleted when they leave; they just lose access.</li>
+</ul>
+          </details>
+          <details class="guide-more guide-callout" id="already-happened">
+            <summary>Client data already went into a personal account?</summary>
+            <p>Delete the session in the Library; that also deletes its uploaded files. Then switch <strong>off</strong> &quot;AI data retention&quot; under Settings, Preferences. Perplexity says the switch only covers data from then on, and data already collected for training can't be removed. Deleting the account removes personal data within 30 days. Record what you did and when.<sup class="cite"><a href="#src-6" aria-label="Source 6">6</a>, <a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-19" aria-label="Source 19">19</a></sup></p>
+            <p>Then write down what happened, assess the risk to the people concerned, and decide on notification within 72 hours. Step by step, with a record you can fill in: <a href="/ai-data-incident">the first 72 hours</a>.</p>
+          </details>
+
+          <h2 id="faq">Questions</h2>
+<div class="guide-accordion">
+<details class="guide-faq"><summary>Is Perplexity GDPR compliant?</summary><p>We don't label any tool compliant or not. What matters is the account. On Free, Pro and Max, your data trains Perplexity's AI unless you switch that <strong>off</strong>, and there is no contract with your firm. Enterprise Pro and Enterprise Max come with a processor agreement and no training, and data is processed in the US.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-11" aria-label="Source 11">11</a></sup></p></details>
+<details class="guide-faq"><summary>Perplexity Enterprise Pro vs a personal Pro account: what's the difference for business data?</summary><p>Perplexity says Enterprise data is never used for AI training, and Enterprise comes under its Enterprise terms, which include a processor agreement. A personal Pro account trains on your data by default and has neither. If someone who pays for a personal Pro account accepts the firm's invitation, Perplexity says their subscription changes to Enterprise.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-4" aria-label="Source 4">4</a>, <a href="#src-20" aria-label="Source 20">20</a></sup></p></details>
+<details class="guide-faq"><summary>Do the AI models Perplexity uses train on what I type?</summary><p>For Enterprise, Perplexity says its agreements with AI providers such as OpenAI and Anthropic prohibit training on your data and include zero data retention. For Free, Pro and Max, Perplexity doesn't say.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-21" aria-label="Source 21">21</a></sup></p></details>
+</div>
+
+          <div class="guide-bridge" id="help">
+            <h2>Which account is your team really using?</h2>
+            <p>
+              This page shows what each Perplexity account promises, not
+              which one your colleagues use.
+              <a href="/ai-accounts#check">The 20-minute check</a> gives you a
+              first picture for free. Noxiom's fixed-price AI usage review
+              finds out properly and turns it into rules that fit how your
+              team works.
+            </p>
+            <div class="guide-cta-row">
+              <a data-cta="guide-sample" href="/sample-report" class="cta-button">Read a sample report</a>
+              <a data-cta="guide-intake" href="/contact" class="guide-text-link">Or book a 30-minute call &rarr;</a>
+            </div>
+          </div>
+
+          <h2 id="other-tools">Other tools</h2>
+<nav class="guide-chips" aria-label="Tool pages">
+<a href="/chatgpt-personal-vs-business">ChatGPT personal vs Business &rarr;</a>
+<a href="/copilot-personal-vs-work">Copilot personal vs work account &rarr;</a>
+<a href="/gemini-personal-vs-workspace">Gemini personal vs Workspace &rarr;</a>
+<a href="/claude-personal-vs-team">Claude personal vs Team &rarr;</a>
+<a href="/deepseek-business-data">DeepSeek and business data &rarr;</a>
+<a href="/deepl-free-vs-pro">DeepL free vs DeepL Pro &rarr;</a>
+<a href="/grammarly-personal-vs-work">Grammarly at work &rarr;</a>
+<a href="/notion-ai-personal-vs-business">Notion AI and business data &rarr;</a>
+</nav>
+          <p class="guide-note">Not listed? <a href="/ai-tool-check">Check any AI tool in ten questions</a>, on the vendor's own pages.</p>
+
+          <details class="guide-more" id="sources">
+            <summary>Sources and changes</summary>
+            <p class="guide-note">
+              The vendor's own page unless marked otherwise. "Checked" is the
+              date we last read it. Changes are recorded in the
+              <a href="/ai-accounts#changes">change log</a>; corrections to
+              <a href="mailto:contact@noxiom.com">contact@noxiom.com</a>.
+            </p>
+            <ol class="guide-sources">
+<li id="src-1"><a href="https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity" rel="noopener">Perplexity: Data collection at Perplexity</a>. Checked 1 December 2026.</li>
+<li id="src-2"><a href="https://www.perplexity.ai/help-center/en/articles/11652701-data-retention-for-enterprise" rel="noopener">Perplexity: Data retention for Enterprise</a>. Checked 1 December 2026.</li>
+<li id="src-3"><a href="https://www.perplexity.ai/hub/legal/dpa" rel="noopener">Perplexity: Data Processing Addendum</a>. Page dated 13 August 2026. Checked 1 December 2026.</li>
+<li id="src-4"><a href="https://www.perplexity.ai/hub/legal/enterprise-terms-of-service" rel="noopener">Perplexity: Perplexity Enterprise Terms of Service</a>. Page dated 3 August 2026. Checked 1 December 2026.</li>
+<li id="src-5"><a href="https://www.perplexity.ai/help-center/en/articles/10354873-how-long-does-perplexity-retain-my-search-history-profile-data-and-personal-information" rel="noopener">Perplexity: How long does Perplexity retain my search history, profile data and personal information?</a>. Checked 1 December 2026.</li>
+<li id="src-6"><a href="https://www.perplexity.ai/help-center/en/articles/11564562-self-serve-data-deletion" rel="noopener">Perplexity: Self-serve data deletion</a>. Checked 1 December 2026.</li>
+<li id="src-7"><a href="https://www.perplexity.ai/help-center/en/articles/12009761-enterprise-file-limits" rel="noopener">Perplexity: Enterprise file limits</a>. Checked 1 December 2026.</li>
+<li id="src-8"><a href="https://www.perplexity.ai/hub/legal/privacy-notice" rel="noopener">Perplexity: Privacy Notice</a>. Page dated 23 October 2026. Checked 1 December 2026.</li>
+<li id="src-9"><a href="https://www.perplexity.ai/hub/blog/how-perplexity-enterprise-pro-keeps-your-data-secure" rel="noopener">Perplexity: How Perplexity Enterprise Pro keeps your data secure</a>. Page dated 17 April 2025. Checked 1 December 2026.</li>
+<li id="src-10"><a href="https://www.perplexity.ai/hub/legal/terms-of-service-prior-2026-01-23" rel="noopener">Perplexity: Terms of Service (the version in force until 1 January 2027)</a>. Page dated 23 January 2026. Checked 1 December 2026.</li>
+<li id="src-11"><a href="https://trust.perplexity.ai/subprocessors" rel="noopener">Perplexity: Subprocessors (Trust Center)</a>. Checked 1 December 2026.</li>
+<li id="src-12"><a href="https://www.perplexity.ai/help-center/en/articles/10352988-creating-an-enterprise-organization" rel="noopener">Perplexity: Creating an Enterprise organization</a>. Checked 1 December 2026.</li>
+<li id="src-13"><a href="https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you" rel="noopener">Perplexity: Which Perplexity subscription plan is right for you?</a>. Checked 1 December 2026.</li>
+<li id="src-14"><a href="https://www.perplexity.ai/help-center/en/articles/12067853-introduction-to-organization-admins" rel="noopener">Perplexity: Introduction to organization admins</a>. Checked 1 December 2026.</li>
+<li id="src-15"><a href="https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack" rel="noopener">Perplexity: Using the connector for Slack (lists the Pro and Max prices)</a>. Checked 1 December 2026.</li>
+<li id="src-16"><a href="https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max" rel="noopener">Perplexity: Perplexity Max</a>. Checked 1 December 2026.</li>
+<li id="src-17"><a href="https://www.perplexity.ai/help-center/en/articles/10353002-billing-faq-for-pro-plan-subscribers" rel="noopener">Perplexity: Billing FAQ for Pro plan subscribers</a>. Checked 1 December 2026.</li>
+<li id="src-18"><a href="https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions" rel="noopener">Perplexity: Enterprise pricing and billing frequently asked questions</a>. Checked 1 December 2026.</li>
+<li id="src-19"><a href="https://www.perplexity.ai/help-center/en/articles/10354879-account-deletion" rel="noopener">Perplexity: Account deletion</a>. Checked 1 December 2026.</li>
+<li id="src-20"><a href="https://www.perplexity.ai/help-center/en/articles/10352978-user-management-for-enterprise-organizations" rel="noopener">Perplexity: User management for Enterprise organizations</a>. Checked 1 December 2026.</li>
+<li id="src-21"><a href="https://www.perplexity.ai/help-center/en/articles/11187708-data-retention-and-privacy-for-enterprise-organizations-and-users" rel="noopener">Perplexity: Data retention and privacy for Enterprise organizations and users</a>. Checked 1 December 2026.</li>
+</ol>
+          </details>
+
+<!-- include: res-perplexity-personal-vs-enterprise-more -->
+          <p class="report-footnote">
+            Written and maintained by <a href="/about">Samuil Gnocchi</a>, founder of <span class="brandname">Noxiom</span>.
+            Checked 1 December 2026, next check by 29 December 2026. This
+            page describes vendors' published terms; it does not verify them
+            and is not legal advice.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <!-- include: footer -->
+    <script src="scripts.js"></script>
+    <script>
+// Guide pages: open the collapsed section a link points into, and make the
+// comparison grid filterable and sortable. Reads and stores nothing; without
+// JavaScript the grid is a plain table and the sections still open on click.
+(function () {
+  function openTo(id) {
+    var el = id && document.getElementById(id);
+    for (var d = el; d; d = d.parentElement) if (d.tagName === "DETAILS") d.open = true;
+  }
+  openTo(decodeURIComponent(location.hash.slice(1)));
+  window.addEventListener("hashchange", function () {
+    openTo(decodeURIComponent(location.hash.slice(1)));
+  });
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest('a[href^="#"]');
+    if (link) openTo(link.getAttribute("href").slice(1));
+  });
+
+  var table = document.getElementById("matrix");
+  var controls = document.getElementById("matrixControls");
+  if (!table || !controls) return;
+  var body = table.tBodies[0];
+  var rows = Array.prototype.slice.call(body.rows);
+  var state = { account: "all", tool: "all" };
+  controls.hidden = false;
+
+  controls.addEventListener("click", function (event) {
+    var button = event.target.closest("button");
+    if (!button) return;
+    var key = button.hasAttribute("data-account") ? "account" : "tool";
+    state[key] = button.getAttribute("data-" + key);
+    button.parentElement.querySelectorAll("button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b === button));
+    });
+    rows.forEach(function (row) {
+      row.hidden =
+        (state.account !== "all" && row.getAttribute("data-account") !== state.account) ||
+        (state.tool !== "all" && row.getAttribute("data-tool") !== state.tool);
+    });
+  });
+
+  table.querySelectorAll("button.sort").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var col = Number(button.getAttribute("data-col"));
+      var th = button.parentElement;
+      var dir = th.getAttribute("aria-sort") === "ascending" ? "descending" : "ascending";
+      table.querySelectorAll("th[aria-sort]").forEach(function (h) {
+        h.setAttribute("aria-sort", "none");
+      });
+      th.setAttribute("aria-sort", dir);
+      var sign = dir === "ascending" ? 1 : -1;
+      rows
+        .slice()
+        .sort(function (a, b) {
+          var diff = Number(a.cells[col].getAttribute("data-sort")) - Number(b.cells[col].getAttribute("data-sort"));
+          return diff !== 0 ? sign * diff : Number(a.getAttribute("data-order")) - Number(b.getAttribute("data-order"));
+        })
+        .forEach(function (row) {
+          body.appendChild(row);
+        });
+    });
+  });
+})();
+    </script>
+  </body>
+</html>

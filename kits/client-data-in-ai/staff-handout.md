@@ -14,7 +14,7 @@ Describe what happened. Don't paste the information again anywhere, not even int
 - When, roughly.
 - What kind of information, and whose: for example "a client's payroll file with about 40 names and salaries".
 - Pasted text, an uploaded file, or a connected mailbox or drive.
-- Whether you shared the chat with a link, and whether the tool's training setting was on.
+- Whether you shared the chat with a link, and whether the tool's training setting was **on**.
 
 ## 2. Tell your firm (today)
 
@@ -24,7 +24,7 @@ Hi [name], I need to report something. On [date] at about [time] I put [describe
 
 ## 3. Delete it (after you've noted it)
 
-Delete the conversation and remove any share link. If the training setting was on, switch it off. Wait first if your firm asks you to: it may want to see the chat for its record.
+Delete the conversation and remove any share link. If the training setting was **on**, switch it **off**. Wait first if your firm asks you to: it may want to see the chat for its record.
 
 ### Why today?
 

@@ -113,6 +113,50 @@
             "title": "DeepSeek app and website (personal account)"
           },
           {
+            "const": "deepl-free",
+            "title": "DeepL free version (personal account)"
+          },
+          {
+            "const": "deepl-individual",
+            "title": "DeepL Pro Individual (personal account)"
+          },
+          {
+            "const": "deepl-team",
+            "title": "DeepL Pro Team, Business and Enterprise (work account)"
+          },
+          {
+            "const": "grammarly-personal",
+            "title": "Grammarly Free, Premium and single-user Pro (personal account)"
+          },
+          {
+            "const": "grammarly-team",
+            "title": "Grammarly Pro for teams, bought online (work account)"
+          },
+          {
+            "const": "grammarly-enterprise",
+            "title": "Grammarly Enterprise, bought through sales (work account)"
+          },
+          {
+            "const": "notion-personal",
+            "title": "Notion workspace of your own (Free, Plus or one-person plans) (personal account)"
+          },
+          {
+            "const": "notion-business",
+            "title": "Notion Business, the firm's workspace (work account)"
+          },
+          {
+            "const": "notion-enterprise",
+            "title": "Notion Enterprise, the firm's workspace (work account)"
+          },
+          {
+            "const": "perplexity-personal",
+            "title": "Perplexity Free, Pro and Max (personal account)"
+          },
+          {
+            "const": "perplexity-enterprise",
+            "title": "Perplexity Enterprise Pro and Enterprise Max (work account)"
+          },
+          {
             "const": "other-work",
             "title": "Another AI tool, with a work account"
           },
@@ -909,6 +953,609 @@
                 {
                   "const": "on",
                   "title": "On"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "deepl-free": {
+          "type": "object",
+          "properties": {
+            "training": {
+              "title": "Training on your data",
+              "oneOf": [
+                {
+                  "const": "off_checked",
+                  "title": "Off: we checked the setting"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default, not checked"
+                },
+                {
+                  "const": "on",
+                  "title": "On"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "deepl-individual": {
+          "type": "object",
+          "properties": {
+            "training": {
+              "title": "Training on your data",
+              "oneOf": [
+                {
+                  "const": "off_checked",
+                  "title": "Off: we checked the setting"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default, not checked"
+                },
+                {
+                  "const": "on",
+                  "title": "On"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "deepl-team": {
+          "type": "object",
+          "properties": {
+            "dpa": {
+              "title": "Processing agreement with the vendor",
+              "oneOf": [
+                {
+                  "const": "signed",
+                  "title": "Signed or accepted"
+                },
+                {
+                  "const": "no",
+                  "title": "Not yet"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "training": {
+              "title": "Training on your data",
+              "oneOf": [
+                {
+                  "const": "off_checked",
+                  "title": "Off: we checked the setting"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default, not checked"
+                },
+                {
+                  "const": "on",
+                  "title": "On"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "region": {
+              "title": "Where it stores your data",
+              "oneOf": [
+                {
+                  "const": "eu",
+                  "title": "EU or EEA"
+                },
+                {
+                  "const": "outside",
+                  "title": "Outside the EU"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "retention": {
+              "title": "How long chats are kept",
+              "oneOf": [
+                {
+                  "const": "set",
+                  "title": "We set it"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "grammarly-personal": {
+          "type": "object",
+          "properties": {
+            "training": {
+              "title": "Training on your data",
+              "oneOf": [
+                {
+                  "const": "off_checked",
+                  "title": "Off: we checked the setting"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default, not checked"
+                },
+                {
+                  "const": "on",
+                  "title": "On"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "grammarly-team": {
+          "type": "object",
+          "properties": {
+            "dpa": {
+              "title": "Processing agreement with the vendor",
+              "oneOf": [
+                {
+                  "const": "signed",
+                  "title": "Signed or accepted"
+                },
+                {
+                  "const": "no",
+                  "title": "Not yet"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "training": {
+              "title": "Training on your data",
+              "oneOf": [
+                {
+                  "const": "off_checked",
+                  "title": "Off: we checked the setting"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default, not checked"
+                },
+                {
+                  "const": "on",
+                  "title": "On"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "region": {
+              "title": "Where it stores your data",
+              "oneOf": [
+                {
+                  "const": "eu",
+                  "title": "EU or EEA"
+                },
+                {
+                  "const": "outside",
+                  "title": "Outside the EU"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "retention": {
+              "title": "How long chats are kept",
+              "oneOf": [
+                {
+                  "const": "set",
+                  "title": "We set it"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "grammarly-enterprise": {
+          "type": "object",
+          "properties": {
+            "dpa": {
+              "title": "Processing agreement with the vendor",
+              "oneOf": [
+                {
+                  "const": "signed",
+                  "title": "Signed or accepted"
+                },
+                {
+                  "const": "no",
+                  "title": "Not yet"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "training": {
+              "title": "Training on your data",
+              "oneOf": [
+                {
+                  "const": "off_checked",
+                  "title": "Off: we checked the setting"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default, not checked"
+                },
+                {
+                  "const": "on",
+                  "title": "On"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "region": {
+              "title": "Where it stores your data",
+              "oneOf": [
+                {
+                  "const": "eu",
+                  "title": "EU or EEA"
+                },
+                {
+                  "const": "outside",
+                  "title": "Outside the EU"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "retention": {
+              "title": "How long chats are kept",
+              "oneOf": [
+                {
+                  "const": "set",
+                  "title": "We set it"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "notion-personal": {
+          "type": "object",
+          "properties": {
+            "training": {
+              "title": "Training on your data",
+              "oneOf": [
+                {
+                  "const": "off_checked",
+                  "title": "Off: we checked the setting"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default, not checked"
+                },
+                {
+                  "const": "on",
+                  "title": "On"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "notion-business": {
+          "type": "object",
+          "properties": {
+            "dpa": {
+              "title": "Processing agreement with the vendor",
+              "oneOf": [
+                {
+                  "const": "signed",
+                  "title": "Signed or accepted"
+                },
+                {
+                  "const": "no",
+                  "title": "Not yet"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "training": {
+              "title": "Training on your data",
+              "oneOf": [
+                {
+                  "const": "off_checked",
+                  "title": "Off: we checked the setting"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default, not checked"
+                },
+                {
+                  "const": "on",
+                  "title": "On"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "region": {
+              "title": "Where it stores your data",
+              "oneOf": [
+                {
+                  "const": "eu",
+                  "title": "EU or EEA"
+                },
+                {
+                  "const": "outside",
+                  "title": "Outside the EU"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "retention": {
+              "title": "How long chats are kept",
+              "oneOf": [
+                {
+                  "const": "set",
+                  "title": "We set it"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "notion-enterprise": {
+          "type": "object",
+          "properties": {
+            "dpa": {
+              "title": "Processing agreement with the vendor",
+              "oneOf": [
+                {
+                  "const": "signed",
+                  "title": "Signed or accepted"
+                },
+                {
+                  "const": "no",
+                  "title": "Not yet"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "training": {
+              "title": "Training on your data",
+              "oneOf": [
+                {
+                  "const": "off_checked",
+                  "title": "Off: we checked the setting"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default, not checked"
+                },
+                {
+                  "const": "on",
+                  "title": "On"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "region": {
+              "title": "Where it stores your data",
+              "oneOf": [
+                {
+                  "const": "eu",
+                  "title": "EU or EEA"
+                },
+                {
+                  "const": "outside",
+                  "title": "Outside the EU"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "retention": {
+              "title": "How long chats are kept",
+              "oneOf": [
+                {
+                  "const": "set",
+                  "title": "We set it"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "perplexity-personal": {
+          "type": "object",
+          "properties": {
+            "training": {
+              "title": "Training on your data",
+              "oneOf": [
+                {
+                  "const": "off_checked",
+                  "title": "Off: we checked the setting"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default, not checked"
+                },
+                {
+                  "const": "on",
+                  "title": "On"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        "perplexity-enterprise": {
+          "type": "object",
+          "properties": {
+            "dpa": {
+              "title": "Processing agreement with the vendor",
+              "oneOf": [
+                {
+                  "const": "signed",
+                  "title": "Signed or accepted"
+                },
+                {
+                  "const": "no",
+                  "title": "Not yet"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "training": {
+              "title": "Training on your data",
+              "oneOf": [
+                {
+                  "const": "off_checked",
+                  "title": "Off: we checked the setting"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default, not checked"
+                },
+                {
+                  "const": "on",
+                  "title": "On"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "region": {
+              "title": "Where it stores your data",
+              "oneOf": [
+                {
+                  "const": "eu",
+                  "title": "EU or EEA"
+                },
+                {
+                  "const": "outside",
+                  "title": "Outside the EU"
+                },
+                {
+                  "const": "unsure",
+                  "title": "Not sure"
+                }
+              ]
+            },
+            "retention": {
+              "title": "How long chats are kept",
+              "oneOf": [
+                {
+                  "const": "set",
+                  "title": "We set it"
+                },
+                {
+                  "const": "default",
+                  "title": "Vendor default"
                 },
                 {
                   "const": "unsure",

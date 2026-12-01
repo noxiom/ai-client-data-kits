@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- include: head-meta -->
+    <title>Is DeepL safe for work? Free vs Pro and your business data | Noxiom</title>
+    <meta name="description" content="DeepL's free version trains on what you enter, and its own terms rule out personal data. DeepL Pro deletes texts after translation. Sourced and dated." />
+    <link rel="canonical" href="https://noxiom.com/deepl-free-vs-pro" />
+    <meta property="og:title" content="DeepL free vs DeepL Pro: what happens to business data" />
+    <meta property="og:description" content="DeepL's free version trains on what you enter, and its own terms rule out personal data. DeepL Pro deletes texts after translation. Sourced and dated." />
+    <meta property="og:url" content="https://noxiom.com/deepl-free-vs-pro" />
+    <meta property="article:modified_time" content="2026-12-01" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "DeepL free vs DeepL Pro: what happens to business data",
+  "description": "DeepL's free version trains on what you enter, and its own terms rule out personal data. DeepL Pro deletes texts after translation. Sourced and dated.",
+  "url": "https://noxiom.com/deepl-free-vs-pro",
+  "mainEntityOfPage": "https://noxiom.com/deepl-free-vs-pro",
+  "inLanguage": "en",
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-12-01",
+  "author": {
+    "@type": "Person",
+    "@id": "https://noxiom.com/about#founder",
+    "name": "Samuil Gnocchi",
+    "url": "https://noxiom.com/about"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Noxiom",
+    "url": "https://noxiom.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://noxiom.com/img/logo.png"
+    }
+  },
+  "isAccessibleForFree": true
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is DeepL GDPR compliant?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We don't label any tool compliant or not. What matters is the version. DeepL's own terms say the free version may not be used for confidential or personal data, and it trains on what you enter. DeepL Pro doesn't train on your texts, deletes them after translation and offers a processor agreement, which DeepL's privacy policy says to conclude by emailing privacy@deepl.com."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I translate confidential documents with DeepL Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "DeepL says Pro texts aren't used for training and are deleted once translated, and that only selected staff can access content, to fix technical faults. By default, business customers' content may be processed in the US or Japan as well as the EU; keeping it in one region is an add-on."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does DeepL Pro cover DeepL Write?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not automatically. DeepL says the paid version of DeepL Write isn't included in a DeepL Pro plan. On Individual and Team it is the Write Pro add-on; Business includes it."
+      }
+    }
+  ]
+}
+</script>
+    <style>
+/* Guide pages: builds on the site's report-* classes in styles.css. Inlined in
+   each page so the site stylesheet stays untouched.
+   Status colours (good #0ca30c, warning #fab219, critical #d03b3b) are
+   reserved for status and always come with an icon and a text label. */
+.guide .report-doc { background-image: none; }
+.guide .report-doc h3 { color: #e5e5e5; font-size: 1.05em; margin: 0; }
+.guide .report-doc a { color: var(--accent); }
+.guide .report-doc a.cta-button { color: #fff; }
+.guide-wide { max-width: 1060px; }
+.guide-wide .report-doc > p:not(.guide-full), .guide-wide .guide-measure { max-width: 74ch; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.guide .report-head { margin-bottom: 18px; padding-bottom: 16px; }
+.guide .report-doc h1 { font-size: 1.85em; margin-bottom: 10px; }
+.guide-lead { font-size: 1.06em; color: #e5e5e5 !important; line-height: 1.55; margin-bottom: 10px !important; }
+.guide-meta { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 0.86em; color: var(--text-muted); margin: 0 !important; }
+.guide-meta strong { color: var(--text-soft); font-weight: 600; }
+.guide .report-doc h2 { margin: 30px 0 10px; }
+
+/* Tags: identity (personal / work), not status */
+.tag { display: inline-block; font-size: 0.66em; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.tag-personal { background: rgba(194, 91, 249, 0.14); color: #e3b1fd; }
+.tag-work { background: rgba(4, 196, 251, 0.12); color: var(--accent); }
+
+/* Status pills: icon carries the colour, the label stays in text ink */
+.pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 4px; border-radius: 14px; font-size: 0.86em; line-height: 1.3; color: #ececec; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); text-align: left; }
+.pill-neutral { padding-left: 10px; }
+.pill-icon { flex: 0 0 auto; width: 18px; height: 18px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 0.72em; font-weight: 800; color: #fff; }
+.pill-good { background: rgba(12, 163, 12, 0.1); border-color: rgba(12, 163, 12, 0.4); }
+.pill-good .pill-icon { background: #0ca30c; }
+.pill-warning { background: rgba(250, 178, 25, 0.08); border-color: rgba(250, 178, 25, 0.35); }
+.pill-warning .pill-icon { background: #fab219; color: #0b0b0b; }
+.pill-critical { background: rgba(208, 59, 59, 0.12); border-color: rgba(208, 59, 59, 0.45); }
+.pill-critical .pill-icon { background: #d03b3b; }
+.pill-unknown { border-style: dashed; }
+.pill-unknown .pill-icon { background: #5b6275; }
+.pill-icon.is-good { background: #0ca30c; }
+.pill-icon.is-critical { background: #d03b3b; }
+.guide-legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 6px; font-size: 0.85em; }
+.guide-legend .pill { font-size: 0.92em; }
+
+/* The answer: personal vs work */
+.guide-versus { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 4px 0 10px; }
+.versus-card { border-radius: 14px; padding: 14px 18px; border: 1px solid var(--field-border); background: rgba(255, 255, 255, 0.025); }
+.versus-personal { border-top: 3px solid #c25bf9; }
+.versus-work { border-top: 3px solid var(--accent); }
+.guide .versus-card h2 { font-size: 1.12em; color: #f0f0f0; margin: 8px 0 12px; }
+.versus-list { list-style: none; padding: 0; margin: 0 0 14px; display: flex; flex-direction: column; gap: 9px; }
+.versus-list li { display: flex; gap: 10px; align-items: flex-start; color: var(--text-soft); line-height: 1.45; }
+.versus-list .pill-icon { margin-top: 1px; }
+.versus-bottom { font-weight: 700; color: #f0f0f0 !important; margin: 0 !important; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+.versus-except { display: block; margin-top: 4px; font-weight: 400; color: var(--text-soft); font-size: 0.92em; }
+.guide-alert { display: flex; gap: 10px; align-items: flex-start; padding: 10px 14px; border-radius: 10px; background: rgba(250, 178, 25, 0.06); border: 1px solid rgba(250, 178, 25, 0.25); color: var(--text-soft); font-size: 0.94em; margin: 0 0 8px !important; }
+.guide-alert .pill-icon { background: #fab219; color: #0b0b0b; margin-top: 2px; }
+
+/* Comparison grid */
+.guide-controls { display: flex; flex-wrap: wrap; gap: 10px 20px; margin: 2px 0 10px; }
+.guide-controls[hidden] { display: none; }
+.guide-filter { display: flex; gap: 6px; flex-wrap: wrap; }
+.guide-filter button { background: var(--field-bg); border: 1px solid var(--field-border); color: var(--text-soft); border-radius: 999px; padding: 5px 13px; font: inherit; font-size: 0.86em; cursor: pointer; }
+.guide-filter button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: rgba(4, 196, 251, 0.07); }
+.guide button:focus-visible, .guide summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.guide tr[hidden] { display: none !important; }
+.guide-matrix { font-size: 0.92em; }
+.guide-matrix td { vertical-align: middle; padding: 10px 12px; }
+.guide-matrix th { vertical-align: bottom; }
+.guide-matrix th.sortable { padding: 0; }
+.guide-matrix button.sort { all: unset; box-sizing: border-box; display: flex; gap: 6px; align-items: flex-end; justify-content: space-between; width: 100%; padding: 11px 12px; cursor: pointer; color: var(--accent); font-weight: 700; font-size: 0.94em; line-height: 1.3; }
+.guide-matrix button.sort:hover { background: rgba(4, 196, 251, 0.06); }
+.sort-mark::after { content: "\2195"; opacity: 0.45; font-size: 0.9em; }
+th[aria-sort="ascending"] .sort-mark::after { content: "\25B2"; opacity: 1; font-size: 0.7em; }
+th[aria-sort="descending"] .sort-mark::after { content: "\25BC"; opacity: 1; font-size: 0.7em; }
+.matrix-account { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.matrix-account a { font-weight: 600; text-decoration: none; }
+.matrix-account a::after { content: "\00a0\2192"; }
+.matrix-account a:hover { text-decoration: underline; }
+.guide-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
+.guide-chips a { font-size: 0.88em; font-weight: 600; text-decoration: none; padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(4, 196, 251, 0.35); }
+.guide-chips a:hover { background: rgba(4, 196, 251, 0.08); }
+.guide-note { font-size: 0.86em; color: var(--text-muted) !important; }
+
+/* Steps for the self-check */
+.guide-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 6px 0 10px; }
+.step-card { border: 1px solid var(--field-border); border-radius: 12px; padding: 14px 16px; background: rgba(255, 255, 255, 0.02); display: flex; flex-direction: column; gap: 6px; }
+.step-num { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 0.85em; background: rgba(4, 196, 251, 0.14); color: var(--accent); }
+.step-card p { font-size: 0.92em; margin: 0 !important; }
+.step-card details summary { font-size: 0.86em; color: var(--accent); padding: 4px 0 0; }
+.step-card details[open] summary { margin-bottom: 6px; }
+.step-card ol, .step-card ul { margin: 0; padding-left: 18px; font-size: 0.88em; color: var(--text-soft); display: flex; flex-direction: column; gap: 6px; }
+.step-download { margin-top: auto; font-size: 0.88em; font-weight: 600; }
+
+/* Click-to-open sections */
+.guide summary { cursor: pointer; list-style: none; }
+.guide summary::-webkit-details-marker { display: none; }
+.guide-accordion { border-top: 1px solid var(--field-border); margin-bottom: 8px; }
+.guide-accordion details { border-bottom: 1px solid var(--field-border); }
+.guide-accordion summary, .guide-more > summary { display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 13px 2px; font-weight: 600; color: #e5e5e5; }
+.guide-accordion summary::after, .guide-more > summary::after { content: "+"; color: var(--accent); font-size: 1.25em; font-weight: 400; line-height: 1; }
+.guide-accordion details[open] > summary::after, .guide-more[open] > summary::after { content: "\2212"; }
+.guide-accordion details > :not(summary), .guide-more > :not(summary) { margin-bottom: 14px; }
+.guide-more { border: 1px solid var(--field-border); border-radius: 12px; padding: 0 16px; margin: 0 0 10px; background: rgba(255, 255, 255, 0.02); }
+.guide-more[open] { padding-bottom: 4px; }
+.guide-more > summary .summary-hint { font-weight: 400; color: var(--text-muted); font-size: 0.86em; margin-left: auto; }
+.guide-callout > summary { color: #f0f0f0; }
+.guide-callout { border-color: rgba(250, 178, 25, 0.3); background: rgba(250, 178, 25, 0.04); }
+
+/* Plan cards on tool pages */
+.guide-plans { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 6px 0 8px; }
+.plan-card { border: 1px solid var(--field-border); border-radius: 14px; padding: 14px 16px; background: rgba(255, 255, 255, 0.025); display: flex; flex-direction: column; scroll-margin-top: 100px; }
+.plan-personal { border-top: 3px solid #c25bf9; }
+.plan-work { border-top: 3px solid var(--accent); }
+.plan-head { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; margin-bottom: 10px; }
+.guide .plan-head h3 { font-size: 1.02em; color: #f0f0f0; }
+.plan-verdict { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0 0 6px !important; }
+.plan-verdict-label { font-size: 0.8em; color: var(--text-muted); }
+.plan-why { font-size: 0.86em; color: var(--text-muted) !important; margin: 0 0 8px !important; line-height: 1.45; }
+.plan-rows { margin: 0; }
+.plan-row { display: flex; flex-direction: column; gap: 4px; padding: 8px 0; border-top: 1px solid rgba(255, 255, 255, 0.06); }
+.plan-row dt { font-size: 0.76em; color: var(--text-muted); font-weight: 600; letter-spacing: 0.02em; }
+.plan-row dd { margin: 0; }
+.plan-price { margin: auto 0 0 !important; padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, 0.06); font-size: 0.86em; }
+.plan-price span { color: var(--text-muted); margin-right: 6px; }
+
+/* Full comparison table (inside a click-to-open section) */
+.guide-compare th[scope="row"] { color: #e5e5e5; font-weight: 600; white-space: nowrap; background: rgba(255, 255, 255, 0.02); vertical-align: top; }
+.guide-compare td { line-height: 1.5; font-size: 0.95em; }
+.guide-compare td .pill { display: flex; width: fit-content; margin-bottom: 6px; }
+.guide-cols-1 td { width: 75%; }
+
+sup.cite { font-size: 0.68em; margin-left: 2px; line-height: 0; }
+sup.cite a { text-decoration: none; }
+.guide-sources { font-size: 0.86em; padding-left: 22px; }
+.guide-sources li { margin-bottom: 6px; color: var(--text-muted); overflow-wrap: anywhere; }
+.guide-bridge { border: 1px solid rgba(4, 196, 251, 0.3); border-radius: 14px; padding: 18px 20px; background: rgba(4, 196, 251, 0.05); margin: 26px 0; }
+.guide .guide-bridge h2 { margin-top: 0; font-size: 1.2em; }
+.guide-cta-row { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+.guide-text-link { font-weight: 600; }
+.guide-downloads { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+
+@media (max-width: 700px) {
+  .guide-versus { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .guide .report-doc { padding: 24px 16px; }
+  .guide .report-doc h1 { font-size: 1.5em; }
+  .guide-matrix td { align-items: center; padding: 8px 0; }
+  .guide-matrix td::before { font-size: 0.86em; }
+  .guide-matrix td[data-label="Account"]::before { content: none; }
+  .guide-matrix td[data-label="Account"] { justify-content: flex-start; text-align: left; }
+  /* On a phone the label wraps and the answer keeps its width, so a long
+     answer stays one or two lines instead of one word per line. */
+  .guide .guide-matrix td::before { flex: 1 1 0; min-width: 0; padding-right: 4px; }
+  .guide .guide-matrix td .pill { flex: 0 1 auto; max-width: 62%; }
+  .guide-matrix thead { display: none; }
+  .guide-compare td { display: block; text-align: left; }
+  .guide-compare td::before { display: block; margin-bottom: 6px; color: #e5e5e5 !important; }
+  .guide-compare th[scope="row"] { display: block; white-space: normal; padding: 10px 0 2px; border: none; background: none; color: var(--accent); }
+}
+    </style>
+  </head>
+  <body>
+    <!-- include: header -->
+    <main class="guide">
+      <section class="report-wrap">
+        <!-- include: res-deepl-free-vs-pro-top -->
+        <article class="report-doc">
+          <div class="report-head">
+            <span class="report-eyebrow"><span class="brandname">Noxiom</span> &middot; Free guide &middot; DeepL</span>
+            <h1>DeepL free vs DeepL Pro: what happens to business data</h1>
+            <p class="guide-lead">DeepL's free version trains on what you enter, and DeepL's own terms say it may not be used for confidential or personal data. DeepL Pro doesn't train on your texts, deletes them once translated and offers a processor agreement, which DeepL's privacy policy says to conclude by emailing privacy@deepl.com. Pro Individual is a single-user licence your firm can't manage; Team, Business and Enterprise are managed by the firm.</p>
+            <p class="guide-meta">
+              <span>Checked <strong><time datetime="2026-12-01">1 December 2026</time></strong></span>
+              
+              <span><a href="#sources">A source on every fact</a></span>
+              <span>Part of <a href="/ai-accounts">the AI accounts guide</a></span>
+            </p>
+          </div>
+
+<div class="guide-plans guide-plans-3">
+<article class="plan-card plan-personal" id="plan-deepl-free">
+  <div class="plan-head"><span class="tag tag-personal">Personal</span><h3>DeepL free version</h3></div>
+  <p class="plan-verdict"><span class="plan-verdict-label">Client data in it?</span> <span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Keep it out</span></p>
+  <p class="plan-why">DeepL's own terms say the free version may not be used for confidential or personal data, and what you enter trains its models.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-2" aria-label="Source 2">2</a></sup></p>
+  <dl class="plan-rows">
+    <div class="plan-row"><dt>Trains on what you type?</dt><dd><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes</span></dd></div>
+    <div class="plan-row"><dt>Contract with your firm</dt><dd><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>None; personal data not allowed</span></dd></div>
+    <div class="plan-row"><dt>Can your firm manage it?</dt><dd><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>No</span></dd></div>
+    <div class="plan-row"><dt>Where it is stored</dt><dd><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>DeepL's data centres in the EEA</span></dd></div>
+    <div class="plan-row"><dt>How long it is kept</dt><dd><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>&quot;A limited period&quot;</span></dd></div>
+    <div class="plan-row"><dt>People reading what you enter</dt><dd><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>Not stated</span></dd></div>
+  </dl>
+  <p class="plan-price"><span>Price</span> Free</p>
+</article>
+<article class="plan-card plan-personal" id="plan-deepl-individual">
+  <div class="plan-head"><span class="tag tag-personal">Personal</span><h3>DeepL Pro Individual</h3></div>
+  <p class="plan-verdict"><span class="plan-verdict-label">Client data in it?</span> <span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>With conditions</span></p>
+  <p class="plan-why">No training, texts deleted after translation, and a processor agreement DeepL concludes on request. But it is one person's licence that your firm can't manage: it only fits if the firm orders it in its own name and keeps control of the login.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-4" aria-label="Source 4">4</a></sup></p>
+  <dl class="plan-rows">
+    <div class="plan-row"><dt>Trains on what you type?</dt><dd><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No</span></dd></div>
+    <div class="plan-row"><dt>Contract with your firm</dt><dd><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>DPA on request; the firm has no control</span></dd></div>
+    <div class="plan-row"><dt>Can your firm manage it?</dt><dd><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>No</span></dd></div>
+    <div class="plan-row"><dt>Where it is stored</dt><dd><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>DeepL decides: EU, US or Japan</span></dd></div>
+    <div class="plan-row"><dt>How long it is kept</dt><dd><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Deleted after translation</span></dd></div>
+    <div class="plan-row"><dt>People reading what you enter</dt><dd><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Only to fix technical faults</span></dd></div>
+  </dl>
+  <p class="plan-price"><span>Price</span> €7.49 a month, billed annually</p>
+</article>
+<article class="plan-card plan-work" id="plan-deepl-team">
+  <div class="plan-head"><span class="tag tag-work">Work</span><h3>DeepL Pro Team, Business and Enterprise</h3></div>
+  <p class="plan-verdict"><span class="plan-verdict-label">Client data in it?</span> <span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>With conditions</span></p>
+  <p class="plan-why">No training, texts deleted after translation, and a processor agreement DeepL concludes on request. By default data may be processed in the US or Japan, and team members without a licence fall back to the free version unless an admin turns that <strong>off</strong>.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-5" aria-label="Source 5">5</a>, <a href="#src-6" aria-label="Source 6">6</a></sup></p>
+  <dl class="plan-rows">
+    <div class="plan-row"><dt>Trains on what you type?</dt><dd><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No</span></dd></div>
+    <div class="plan-row"><dt>Contract with your firm</dt><dd><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>DPA on request</span></dd></div>
+    <div class="plan-row"><dt>Can your firm manage it?</dt><dd><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Yes</span></dd></div>
+    <div class="plan-row"><dt>Where it is stored</dt><dd><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>EU, US or Japan by default</span></dd></div>
+    <div class="plan-row"><dt>How long it is kept</dt><dd><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Deleted after translation</span></dd></div>
+    <div class="plan-row"><dt>People reading what you enter</dt><dd><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Only to fix technical faults</span></dd></div>
+  </dl>
+  <p class="plan-price"><span>Price</span> Team €24.99 per user a month</p>
+</article>
+</div>
+<p class="guide-legend">
+  <span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>In your favour</span>
+  <span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Has a catch</span>
+  <span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>A problem for client data</span>
+  <span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>The vendor doesn't say</span>
+</p>
+
+          <h2 id="tell">How to tell which one someone is using</h2>
+<ul class="report-list">
+<li>The free version works without signing in. DeepL Pro's terms apply only while someone is signed in to a Pro account; in the apps, the settings show that account's email address.</li>
+<li>A firm's account can show the company's logo instead of DeepL's, a company web address or a team banner. In the admin's Users tab, the Licenses column shows who has a licence.</li>
+</ul>
+
+          <details class="guide-more" id="compare">
+            <summary>Full comparison, in the vendor's words <span class="summary-hint">with sources</span></summary>
+            <p class="guide-note">What DeepL itself states, in our words. Where the vendor doesn't say, we say "not stated" rather than guess.</p>
+<div class="report-table-wrap">
+<table class="report-table guide-compare guide-cols-3">
+<thead><tr><th scope="col"><span class="visually-hidden">Question</span></th><th scope="col"><span class="tag tag-personal">Personal</span> Free</th><th scope="col"><span class="tag tag-personal">Personal</span> Pro Individual</th><th scope="col"><span class="tag tag-work">Work</span> Team, Business, Enterprise</th></tr></thead>
+<tbody>
+<tr><th scope="row">Trains on what you type?</th><td data-label="Free"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes</span> DeepL says it processes what you upload, and its translations or improvements, for a limited period to train and improve its neural networks, including corrections you make. We found no setting to switch this <strong>off</strong>.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-1" aria-label="Source 1">1</a></sup></td><td data-label="Pro Individual"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No</span> DeepL says texts translated with DeepL Pro are not used to improve its services, and its pricing page lists no data training for Individual. DeepL Write is covered only with the Write Pro add-on.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-7" aria-label="Source 7">7</a>, <a href="#src-8" aria-label="Source 8">8</a></sup></td><td data-label="Team, Business, Enterprise"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No</span> DeepL says content on a paid subscription is processed only to provide the service and isn't used for training models outside your account. Team members without a licence can fall back to the free version, which does train, unless an admin switches free access <strong>off</strong>.<sup class="cite"><a href="#src-9" aria-label="Source 9">9</a>, <a href="#src-6" aria-label="Source 6">6</a></sup></td></tr>
+<tr><th scope="row">How long it is kept</th><td data-label="Free"><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>&quot;A limited period&quot;</span> DeepL keeps free-version texts for &quot;a limited period&quot; for training, without saying how long. The web translator keeps no history; the apps keep one on the device.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-10" aria-label="Source 10">10</a></sup></td><td data-label="Pro Individual"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Deleted after translation</span> DeepL says Pro texts are kept only as long as needed to translate them, then deleted. In some error cases it keeps an encrypted copy for up to 72 hours. Translations someone chooses to save are kept until deleted.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-3" aria-label="Source 3">3</a></sup></td><td data-label="Team, Business, Enterprise"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Deleted after translation</span> Texts are kept only as long as needed to translate them, with an encrypted copy for up to 72 hours in some error cases. Content you choose to save, such as glossaries, is deleted 90 days after the contract ends.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-11" aria-label="Source 11">11</a></sup></td></tr>
+<tr><th scope="row">People reading what you enter</th><td data-label="Free"><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>Not stated</span> DeepL's privacy policy doesn't say whether people read free-version texts, apart from its section for users in South Korea.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a></sup></td><td data-label="Pro Individual"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Only to fix technical faults</span> DeepL's Pro terms allow access to content only to diagnose and solve technical issues, by selected staff, in a logged process approved by DeepL's management.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a></sup></td><td data-label="Team, Business, Enterprise"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Only to fix technical faults</span> DeepL's Pro terms allow access to content only to diagnose and solve technical issues, by selected staff, in a logged process approved by DeepL's management.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a></sup></td></tr>
+<tr><th scope="row">Where it is stored</th><td data-label="Free"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>DeepL's data centres in the EEA</span> DeepL's trust centre says its own data centres in Iceland and Sweden serve free-tier users. Its free terms reserve the right to transfer content to third parties' servers to provide the service.<sup class="cite"><a href="#src-5" aria-label="Source 5">5</a>, <a href="#src-1" aria-label="Source 1">1</a></sup></td><td data-label="Pro Individual"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>DeepL decides: EU, US or Japan</span> DeepL's Pro terms let it determine where data is processed, and its help pages say customer content may be processed in different regions by default. Keeping data in one region is an add-on for sales-assisted plans, not Individual.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-9" aria-label="Source 9">9</a></sup></td><td data-label="Team, Business, Enterprise"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>EU, US or Japan by default</span> DeepL says business customers' content may be processed and stored in any of its AWS regions (currently the EU, the US and Japan), with standard contractual clauses for transfers outside the EEA. Keeping data in one region is an add-on for sales-assisted Team and Business customers, and standard in Enterprise.<sup class="cite"><a href="#src-5" aria-label="Source 5">5</a>, <a href="#src-9" aria-label="Source 9">9</a></sup></td></tr>
+<tr><th scope="row">Contract with your firm</th><td data-label="Free"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>None; personal data not allowed</span> DeepL's terms say the free services may not be used for content containing confidential or personal data of any kind. Personal data is only permitted with a DeepL Pro subscription and a processor agreement.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-12" aria-label="Source 12">12</a></sup></td><td data-label="Pro Individual"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>DPA on request; the firm has no control</span> DeepL's Pro terms say its processor agreement forms an integral part of the contract and becomes binding once concluded; its privacy policy asks customers to email privacy@deepl.com to conclude one. If someone orders in a business capacity, the terms make their employer the customer, but the person holding the single-user licence controls all its settings.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-4" aria-label="Source 4">4</a></sup></td><td data-label="Team, Business, Enterprise"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>DPA on request</span> DeepL's Pro terms say its processor agreement forms an integral part of the contract and becomes binding once concluded. Its privacy policy asks customers to email privacy@deepl.com to conclude one.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-2" aria-label="Source 2">2</a></sup></td></tr>
+<tr><th scope="row">Can your firm manage it?</th><td data-label="Free"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>No</span> There is nothing for the firm to manage. On Business and Enterprise, domain capture finds free accounts that use the company's email domain.<sup class="cite"><a href="#src-13" aria-label="Source 13">13</a></sup></td><td data-label="Pro Individual"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>No</span> Individual is a single-user licence without team administration. Its user has full control over all settings and changes.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-4" aria-label="Source 4">4</a></sup></td><td data-label="Team, Business, Enterprise"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Yes</span> Team admins add and remove users, assign roles and change settings. Single sign-on needs 50 or more licences; user provisioning (SCIM) and domain capture come with Business and Enterprise.<sup class="cite"><a href="#src-4" aria-label="Source 4">4</a>, <a href="#src-14" aria-label="Source 14">14</a>, <a href="#src-15" aria-label="Source 15">15</a>, <a href="#src-7" aria-label="Source 7">7</a></sup></td></tr>
+<tr><th scope="row">Price</th><td data-label="Free"><span class="pill pill-neutral">Free</span> The free version costs nothing, with or without a free DeepL account.<sup class="cite"><a href="#src-7" aria-label="Source 7">7</a></sup></td><td data-label="Pro Individual"><span class="pill pill-neutral">€7.49 a month, billed annually</span> €7.49 a month billed annually, as DeepL's pricing page showed it for Germany, VAT included. Write Pro costs €6.99 per user a month extra, billed annually.<sup class="cite"><a href="#src-7" aria-label="Source 7">7</a></sup></td><td data-label="Team, Business, Enterprise"><span class="pill pill-neutral">Team €24.99 per user a month</span> Team is €24.99 and Business €49.99 per user a month, billed annually, as DeepL's pricing page showed them for Germany, VAT included. Enterprise is priced on request.<sup class="cite"><a href="#src-7" aria-label="Source 7">7</a></sup></td></tr>
+</tbody>
+</table>
+</div>
+          </details>
+          <details class="guide-more" id="admin">
+            <summary>What an admin should check</summary>
+<ul class="report-list">
+<li>Switch <strong>off</strong> free access for team members without a licence (Settings, Security). DeepL has it <strong>on</strong> by default, and says free access doesn't have DeepL Pro's data protection.</li>
+<li>Give everyone who uses DeepL a licence, including Write Pro for anyone using DeepL Write: on Team it is a separate add-on.</li>
+<li>Make people sign in: enforce login on the company network or through the browser extension, and on Business or Enterprise use domain capture to find free accounts on your email domain.</li>
+<li>Check the Account access setting, which lets DeepL's staff into your account data. DeepL has it <strong>on</strong> by default.</li>
+</ul>
+          </details>
+          <details class="guide-more guide-callout" id="already-happened">
+            <summary>Client data already went into a personal account?</summary>
+            <p>The web translator keeps no history; in the desktop and mobile apps, clear it under History. DeepL says free-version texts are processed for a limited period to train its models, and doesn't say whether a text can be taken back out. To ask, email privacy@deepl.com. Record what you asked and when.<sup class="cite"><a href="#src-10" aria-label="Source 10">10</a>, <a href="#src-2" aria-label="Source 2">2</a></sup></p>
+            <p>Then write down what happened, assess the risk to the people concerned, and decide on notification within 72 hours. Step by step, with a record you can fill in: <a href="/ai-data-incident">the first 72 hours</a>.</p>
+          </details>
+
+          <h2 id="faq">Questions</h2>
+<div class="guide-accordion">
+<details class="guide-faq"><summary>Is DeepL GDPR compliant?</summary><p>We don't label any tool compliant or not. What matters is the version. DeepL's own terms say the free version may not be used for confidential or personal data, and it trains on what you enter. DeepL Pro doesn't train on your texts, deletes them after translation and offers a processor agreement, which DeepL's privacy policy says to conclude by emailing privacy@deepl.com.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-3" aria-label="Source 3">3</a></sup></p></details>
+<details class="guide-faq"><summary>Can I translate confidential documents with DeepL Pro?</summary><p>DeepL says Pro texts aren't used for training and are deleted once translated, and that only selected staff can access content, to fix technical faults. By default, business customers' content may be processed in the US or Japan as well as the EU; keeping it in one region is an add-on.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-5" aria-label="Source 5">5</a></sup></p></details>
+<details class="guide-faq"><summary>Does DeepL Pro cover DeepL Write?</summary><p>Not automatically. DeepL says the paid version of DeepL Write isn't included in a DeepL Pro plan. On Individual and Team it is the Write Pro add-on; Business includes it.<sup class="cite"><a href="#src-8" aria-label="Source 8">8</a>, <a href="#src-7" aria-label="Source 7">7</a></sup></p></details>
+</div>
+
+          <div class="guide-bridge" id="help">
+            <h2>Which account is your team really using?</h2>
+            <p>
+              This page shows what each DeepL account promises, not
+              which one your colleagues use.
+              <a href="/ai-accounts#check">The 20-minute check</a> gives you a
+              first picture for free. Noxiom's fixed-price AI usage review
+              finds out properly and turns it into rules that fit how your
+              team works.
+            </p>
+            <div class="guide-cta-row">
+              <a data-cta="guide-sample" href="/sample-report" class="cta-button">Read a sample report</a>
+              <a data-cta="guide-intake" href="/contact" class="guide-text-link">Or book a 30-minute call &rarr;</a>
+            </div>
+          </div>
+
+          <h2 id="other-tools">Other tools</h2>
+<nav class="guide-chips" aria-label="Tool pages">
+<a href="/chatgpt-personal-vs-business">ChatGPT personal vs Business &rarr;</a>
+<a href="/copilot-personal-vs-work">Copilot personal vs work account &rarr;</a>
+<a href="/gemini-personal-vs-workspace">Gemini personal vs Workspace &rarr;</a>
+<a href="/claude-personal-vs-team">Claude personal vs Team &rarr;</a>
+<a href="/deepseek-business-data">DeepSeek and business data &rarr;</a>
+<a href="/grammarly-personal-vs-work">Grammarly at work &rarr;</a>
+<a href="/notion-ai-personal-vs-business">Notion AI and business data &rarr;</a>
+<a href="/perplexity-personal-vs-enterprise">Perplexity personal vs Enterprise &rarr;</a>
+</nav>
+          <p class="guide-note">Not listed? <a href="/ai-tool-check">Check any AI tool in ten questions</a>, on the vendor's own pages.</p>
+
+          <details class="guide-more" id="sources">
+            <summary>Sources and changes</summary>
+            <p class="guide-note">
+              The vendor's own page unless marked otherwise. "Checked" is the
+              date we last read it. Changes are recorded in the
+              <a href="/ai-accounts#changes">change log</a>; corrections to
+              <a href="mailto:contact@noxiom.com">contact@noxiom.com</a>.
+            </p>
+            <ol class="guide-sources">
+<li id="src-1"><a href="https://www.deepl.com/en/terms-of-use" rel="noopener">DeepL: Terms of Use for the free services (last updated November 2024)</a>. Checked 1 December 2026.</li>
+<li id="src-2"><a href="https://www.deepl.com/en/privacy" rel="noopener">DeepL: Privacy Policy (last updated October 2026)</a>. Checked 1 December 2026.</li>
+<li id="src-3"><a href="https://www.deepl.com/en/pro-license" rel="noopener">DeepL: DeepL Pro Terms and Conditions (last updated August 2026)</a>. Checked 1 December 2026.</li>
+<li id="src-4"><a href="https://support.deepl.com/hc/en-us/articles/360019893160-Single-user-vs-team-member-license" rel="noopener">DeepL: Single-user vs. team member license</a>. Checked 1 December 2026.</li>
+<li id="src-5"><a href="https://trust.deepl.com/" rel="noopener">DeepL: DeepL Trust Center</a>. Checked 1 December 2026.</li>
+<li id="src-6"><a href="https://support.deepl.com/hc/en-us/articles/18829544756636" rel="noopener">DeepL: Enable or disable free access for team members</a>. Checked 1 December 2026.</li>
+<li id="src-7"><a href="https://www.deepl.com/en/pro" rel="noopener">DeepL: Plans and pricing</a>. Checked 1 December 2026.</li>
+<li id="src-8"><a href="https://support.deepl.com/hc/en-us/articles/6318834492700-About-DeepL-Write" rel="noopener">DeepL: About DeepL Write</a>. Checked 1 December 2026.</li>
+<li id="src-9"><a href="https://support.deepl.com/hc/en-us/articles/26380849099932-DeepL-infrastructure-and-data-protection" rel="noopener">DeepL: DeepL infrastructure and data protection</a>. Checked 1 December 2026.</li>
+<li id="src-10"><a href="https://support.deepl.com/hc/en-us/articles/5873890995100-About-the-translation-history-feature" rel="noopener">DeepL: About the translation history feature</a>. Checked 1 December 2026.</li>
+<li id="src-11"><a href="https://support.deepl.com/hc/en-us/articles/21211267297564-About-the-deletion-of-customer-content" rel="noopener">DeepL: About the deletion of customer content</a>. Checked 1 December 2026.</li>
+<li id="src-12"><a href="https://www.deepl.com/en/deepl-accounts-license" rel="noopener">DeepL: Terms and conditions for DeepL accounts (last modified November 2025)</a>. Checked 1 December 2026.</li>
+<li id="src-13"><a href="https://support.deepl.com/hc/en-us/articles/19750198746140-About-domain-capture" rel="noopener">DeepL: About domain capture</a>. Checked 1 December 2026.</li>
+<li id="src-14"><a href="https://support.deepl.com/hc/en-us/articles/19708578068380-Manage-team-members" rel="noopener">DeepL: Manage team members</a>. Checked 1 December 2026.</li>
+<li id="src-15"><a href="https://support.deepl.com/hc/en-us/articles/4402035491730-About-DeepL-SSO" rel="noopener">DeepL: About DeepL SSO</a>. Checked 1 December 2026.</li>
+</ol>
+          </details>
+
+<!-- include: res-deepl-free-vs-pro-more -->
+          <p class="report-footnote">
+            Written and maintained by <a href="/about">Samuil Gnocchi</a>, founder of <span class="brandname">Noxiom</span>.
+            Checked 1 December 2026, next check by 29 December 2026. This
+            page describes vendors' published terms; it does not verify them
+            and is not legal advice.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <!-- include: footer -->
+    <script src="scripts.js"></script>
+    <script>
+// Guide pages: open the collapsed section a link points into, and make the
+// comparison grid filterable and sortable. Reads and stores nothing; without
+// JavaScript the grid is a plain table and the sections still open on click.
+(function () {
+  function openTo(id) {
+    var el = id && document.getElementById(id);
+    for (var d = el; d; d = d.parentElement) if (d.tagName === "DETAILS") d.open = true;
+  }
+  openTo(decodeURIComponent(location.hash.slice(1)));
+  window.addEventListener("hashchange", function () {
+    openTo(decodeURIComponent(location.hash.slice(1)));
+  });
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest('a[href^="#"]');
+    if (link) openTo(link.getAttribute("href").slice(1));
+  });
+
+  var table = document.getElementById("matrix");
+  var controls = document.getElementById("matrixControls");
+  if (!table || !controls) return;
+  var body = table.tBodies[0];
+  var rows = Array.prototype.slice.call(body.rows);
+  var state = { account: "all", tool: "all" };
+  controls.hidden = false;
+
+  controls.addEventListener("click", function (event) {
+    var button = event.target.closest("button");
+    if (!button) return;
+    var key = button.hasAttribute("data-account") ? "account" : "tool";
+    state[key] = button.getAttribute("data-" + key);
+    button.parentElement.querySelectorAll("button").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(b === button));
+    });
+    rows.forEach(function (row) {
+      row.hidden =
+        (state.account !== "all" && row.getAttribute("data-account") !== state.account) ||
+        (state.tool !== "all" && row.getAttribute("data-tool") !== state.tool);
+    });
+  });
+
+  table.querySelectorAll("button.sort").forEach(function (button) {
+    button.addEventListener("click", function () {
+      var col = Number(button.getAttribute("data-col"));
+      var th = button.parentElement;
+      var dir = th.getAttribute("aria-sort") === "ascending" ? "descending" : "ascending";
+      table.querySelectorAll("th[aria-sort]").forEach(function (h) {
+        h.setAttribute("aria-sort", "none");
+      });
+      th.setAttribute("aria-sort", dir);
+      var sign = dir === "ascending" ? 1 : -1;
+      rows
+        .slice()
+        .sort(function (a, b) {
+          var diff = Number(a.cells[col].getAttribute("data-sort")) - Number(b.cells[col].getAttribute("data-sort"));
+          return diff !== 0 ? sign * diff : Number(a.getAttribute("data-order")) - Number(b.getAttribute("data-order"));
+        })
+        .forEach(function (row) {
+          body.appendChild(row);
+        });
+    });
+  });
+})();
+    </script>
+  </body>
+</html>

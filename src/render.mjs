@@ -13,12 +13,14 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { docx, markdown } from "./docx.mjs";
+import { docx, markdown, useStates } from "./docx.mjs";
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const GUIDE_DIR = resolve(process.env.GUIDE_DIR || join(ROOT, "guide"));
 const guide = await import(pathToFileURL(join(GUIDE_DIR, "src", "render.mjs")).href);
-const { esc, pill, humanDate, fill, resolveCitations, jsonLd, faqLd, faqHtml, cite, publisher, founder, TONES, SITE_ORIGIN, HUB_SLUG, resKey } = guide;
+const { esc, pill, humanDate, fill, resolveCitations, jsonLd, faqLd, faqHtml, cite, publisher, founder, TONES, SITE_ORIGIN, HUB_SLUG, resKey, checkedPhrase, toolChecked, lastChanged, boldStates, statesJs } = guide;
+useStates(guide.states);
+export { boldStates, statesJs };
 export { resKey };
 
 export const KIT_DIR = join(ROOT, "kits", "client-data-in-ai");
@@ -69,7 +71,7 @@ function common(kit, data) {
     checked_human: humanDate(kit.checked),
     next_review_human: humanDate(kit.next_review),
     guide_url: `/${HUB_SLUG}`,
-    guide_checked_human: humanDate(data.checked),
+    guide_checked_human: checkedPhrase(data),
     owner_url: `/${kit.owner.slug}`,
     employee_url: `/${kit.employee.slug}`,
     record_url: DOWNLOADS.record,
@@ -107,6 +109,9 @@ export function planFacts(data) {
       slug: tool.slug,
       name: plan.name,
       account: plan.account,
+      // The day this account's facts were checked: the guide's last full
+      // check, or the tool's own date if it was added after it.
+      checkedHuman: humanDate(toolChecked(data, tool) || lastChanged(data)),
       facts: ["training", "retention", "contract"].map((id) => ({
         id,
         label: label[id],
@@ -130,8 +135,13 @@ function toolNotes(data, e) {
     .map((t) => {
       const note = nl ? e.tool_notes[t.id] : t.incident_note;
       if (!note) throw new Error(`no ${e.lang} tool note for ${t.id}`);
-      const href = nl ? `${e.guide_url}#${t.id}` : `/${t.slug}`;
-      return `<li><strong>${esc(t.name)}:</strong> ${esc(note)}${cite(t.incident_sources)} <a href="${href}">${esc(e.ui.more_on)} ${esc(t.name)}</a></li>`;
+      // The Dutch article has a section for the first five tools; for the
+      // rest, the Dutch page links to the English tool page and says so.
+      const inArticle = !nl || (e.article_sections || []).includes(t.id);
+      const href = nl && inArticle ? `${e.guide_url}#${t.id}` : `/${t.slug}`;
+      const lang = nl && !inArticle ? ` hreflang="en"` : "";
+      const suffix = nl && !inArticle ? ` ${e.english_suffix}` : "";
+      return `<li><strong>${esc(t.name)}:</strong> ${esc(note)}${cite(t.incident_sources)} <a href="${href}"${lang}>${esc(e.ui.more_on)} ${esc(t.name)}${esc(suffix)}</a></li>`;
     })
     .join("\n");
 }
@@ -181,7 +191,7 @@ ${toolNotes(data, { ...e, lang })}
   };
   const base = common(kit, data);
   const guideUrl = nl ? e.guide_url : base.guide_url;
-  const guideChecked = humanDate(data.checked, lang);
+  const guideChecked = checkedPhrase(data, lang);
   const uiSlots = Object.fromEntries(
     Object.entries(ui).map(([k, v]) => [`ui_${k}`, k.endsWith("_html") ? v.replaceAll("{guide_url}", guideUrl).replaceAll("{guide_checked}", guideChecked) : esc(v)]),
   );
@@ -215,7 +225,7 @@ ${toolNotes(data, { ...e, lang })}
     faq: faqHtml(e.faq),
     kit_js: tpl("kit.js").trim(),
   });
-  return resolveCitations(html, { sources: allSources(kit, data) }, lang);
+  return boldStates(resolveCitations(html, { sources: allSources(kit, data) }, lang));
 }
 
 // ---------------------------------------------------------------- owner page
@@ -335,7 +345,7 @@ export function kitData(kit, data) {
     id: kit.id,
     schemaUrl: `${SITE_ORIGIN}${SCHEMA_PATH}`,
     pageUrl: `noxiom.com/${kit.owner.slug}`,
-    guideCheckedHuman: humanDate(data.checked),
+    guideCheckedHuman: checkedPhrase(data),
     plans: planFacts(data),
     other_accounts: kit.other_accounts,
     factors: kit.factors,
@@ -471,10 +481,11 @@ export function renderOwner(kit, data) {
     faq: faqHtml(o.faq),
     kit_data: JSON.stringify(kitData(kit, data)).replaceAll("</", "<\\/"),
     logic_js: tpl("incident-logic.js").trim(),
+    states_js: statesJs(),
     docx_js: tpl("docx-core.js").trim(),
     incident_js: tpl("incident.js").trim(),
   });
-  return resolveCitations(html, { sources: allSources(kit, data) });
+  return boldStates(resolveCitations(html, { sources: allSources(kit, data) }));
 }
 
 // ---------------------------------------------------------------- templates as Word and Markdown
@@ -600,4 +611,6 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   // as its own process because it imports this module.
   const { execFileSync } = await import("node:child_process");
   execFileSync(process.execPath, [join(ROOT, "src", "statement.mjs"), out], { stdio: "inherit" });
+  // Kit 4 (the new-tool check), the same way.
+  execFileSync(process.execPath, [join(ROOT, "src", "toolcheck.mjs"), out], { stdio: "inherit" });
 }

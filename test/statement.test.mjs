@@ -331,7 +331,13 @@ test("page: the browser data parses and matches the guide", () => {
   // The guide's check date, written out in Dutch (follows every re-check).
   const NL_MONTHS = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
   const [y, m, d] = data.checked.split("-").map(Number);
-  assert.equal(parsed.guideChecked.nl, `${d} ${NL_MONTHS[m - 1]} ${y}`);
+  assert.ok(parsed.guideChecked.nl.startsWith(`${d} ${NL_MONTHS[m - 1]} ${y}`), "starts with the last full check");
+  // Tools added after the full check carry their own date, named in both languages.
+  for (const t of data.tools.filter((t) => t.checked && t.checked > data.checked)) {
+    const [ty, tm, td] = t.checked.split("-").map(Number);
+    assert.ok(parsed.guideChecked.nl.includes(t.name) && parsed.guideChecked.nl.includes(`${td} ${NL_MONTHS[tm - 1]} ${ty}`), `${t.id}: its own check date (nl)`);
+    assert.ok(parsed.guideChecked.en.includes(t.name), `${t.id}: its own check date (en)`);
+  }
 });
 
 // ---------------------------------------------------------------- files

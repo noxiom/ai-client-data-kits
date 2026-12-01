@@ -2,7 +2,7 @@
   "id": "client-asks-about-ai",
   "title": "A client asks how you use AI with their data",
   "description": "A one-page AI statement and a short answer letter, in English and Dutch, built in the browser from what the firm has confirmed about its AI tools. Unconfirmed points become open points, never claims.",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "status": "release",
   "checked": "2026-11-29",
   "next_review": "2026-12-29",
@@ -13,6 +13,10 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "changelog": [
+    {
+      "date": "2026-12-01",
+      "change": "The statement builder lists the four tools added to the AI accounts guide on 1 December 2026: DeepL, Grammarly, Notion AI and Perplexity, with their Dutch names and statement wording (written with AI). The statement's footer says which tools were checked on which date. No change to the questions, sentences or letter."
+    },
     {
       "date": "2026-11-29",
       "change": "Full check: every source re-read on 29 November 2026: the AI Act, the KvK page, the ACC and Purdue questionnaires and the EU model clauses. The vendor facts in the statement come from the AI accounts guide, fully checked the same day (guide 1.3.0). No change to the questions, sentences or letter."

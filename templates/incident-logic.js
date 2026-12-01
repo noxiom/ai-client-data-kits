@@ -140,7 +140,7 @@
         if (field.type === "plan") {
           var p = planById(kit, v);
           if (p) {
-            b.push({ type: "h2", text: "What the vendor states about this account (from the AI accounts guide, checked " + kit.guideCheckedHuman + ")" });
+            b.push({ type: "h2", text: "What the vendor states about this account (from the AI accounts guide, checked " + (p.checkedHuman || kit.guideCheckedHuman) + ")" });
             b.push({
               type: "bullets",
               items: p.facts.map(function (fact) {

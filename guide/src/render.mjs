@@ -17,7 +17,14 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync, copyFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
+import { createRequire } from "node:module";
 import { xlsx, parseCsv } from "./xlsx.mjs";
+
+// "on" and "off" in bold where text describes a setting's state. The kits
+// use the same file for their pages, Word records and live previews.
+export const states = createRequire(import.meta.url)("./states.cjs");
+export const boldStates = (html) => states.boldHtml(html);
+export const statesJs = () => readFileSync(new URL("./states.cjs", import.meta.url), "utf8").trim();
 
 export const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const SITE_ORIGIN = "https://noxiom.com";
@@ -27,7 +34,7 @@ export const SITE_ORIGIN = "https://noxiom.com";
 export const CTA_TAGS = ["guide-sample", "guide-intake", "guide-register", "guide-data"];
 
 // Pages that already exist on noxiom.com, which these pages may link to.
-export const EXISTING_PAGES = ["/", "/about", "/services", "/pricing", "/sample-report", "/contact", "/privacy", "/nl/", "/nl/ai-gebruiksmeting", "/nl/ai-tools-bedrijfsgegevens", "/ai-data-incident", "/pasted-company-data-into-ai"];
+export const EXISTING_PAGES = ["/", "/about", "/services", "/pricing", "/sample-report", "/contact", "/privacy", "/nl/", "/nl/ai-gebruiksmeting", "/nl/ai-tools-bedrijfsgegevens", "/ai-data-incident", "/pasted-company-data-into-ai", "/ai-tool-check"];
 
 export const HUB_SLUG = "ai-accounts";
 // The Dutch counterpart is the site's own article under /nl/ (same research,
@@ -60,6 +67,35 @@ export function loadData(path = join(ROOT, "data", "ai-accounts.json")) {
 // The last day any fact changed: the last full check, or a correction made
 // between checks (data.corrected), whichever is later.
 export const lastChanged = (data) => [data.checked, data.corrected].filter(Boolean).sort().pop();
+
+// A tool added after the last full check carries its own check date
+// (tool.checked) until the next full check covers it. These say which date
+// applies where.
+export const toolChecked = (data, tool) => (tool.checked && tool.checked > lastChanged(data) ? tool.checked : null);
+export const latestCheck = (data) => [lastChanged(data), ...data.tools.map((t) => toolChecked(data, t))].filter(Boolean).sort().pop();
+
+// Tools checked later than the rest, grouped by date: [{ date, names }].
+export function laterChecks(data) {
+  const by = new Map();
+  for (const t of data.tools) {
+    const d = toolChecked(data, t);
+    if (d) by.set(d, [...(by.get(d) || []), t.name]);
+  }
+  return [...by.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([date, names]) => ({ date, names }));
+}
+
+export function listJoin(items, lang = "en") {
+  if (items.length < 2) return items.join("");
+  return `${items.slice(0, -1).join(", ")} ${lang === "nl" ? "en" : "and"} ${items.at(-1)}`;
+}
+
+// "29 November 2026", or "29 November 2026; DeepL and Grammarly on
+// 1 December 2026" when some tools were checked later. For sentences that
+// say when the guide's facts were checked.
+export function checkedPhrase(data, lang = "en") {
+  const later = laterChecks(data).map((c) => `${listJoin(c.names, lang)} ${lang === "nl" ? "op" : "on"} ${humanDate(c.date, lang)}`);
+  return [humanDate(lastChanged(data), lang), ...later].join("; ");
+}
 
 // ---------------------------------------------------------------- helpers
 
@@ -179,7 +215,7 @@ function articleLd(data, { headline, description, url, lang = "en" }) {
     mainEntityOfPage: url,
     inLanguage: lang,
     datePublished: data.changelog[data.changelog.length - 1].date,
-    dateModified: [lastChanged(data), data.changelog[0].date].sort().pop(),
+    dateModified: [latestCheck(data), data.changelog[0].date].sort().pop(),
     author: founder(data),
     publisher: publisher(data),
     isAccessibleForFree: true,
@@ -331,6 +367,10 @@ function common(data) {
         ? `<span>Corrected <strong><time datetime="${data.corrected}">${humanDate(data.corrected)}</time></strong></span>`
         : "",
     next_review_human: humanDate(data.next_review),
+    // Tools added after the last full check, with the day they were checked.
+    added_note: laterChecks(data)
+      .map((c) => `<span>${esc(listJoin(c.names))} added <strong><time datetime="${c.date}">${humanDate(c.date)}</time></strong></span>`)
+      .join("\n              "),
     tool_count: String(data.tools.length),
     plan_count: String(plans.length),
     hub_url: `/${HUB_SLUG}`,
@@ -338,10 +378,23 @@ function common(data) {
   };
 }
 
+// The personal-account card says to keep client data out. A personal plan
+// whose verdict says otherwise is named under it, so the card never
+// contradicts the comparison.
+function personalException(data) {
+  const out = data.tools.flatMap((t) =>
+    t.plans
+      .filter((p) => p.account === "personal" && p.verdict.status !== "not-for-client-data")
+      .map((p) => `<a href="/${t.slug}#plan-${p.id}">${esc(p.name)}</a> (${verdictLabel(p.verdict.status).toLowerCase()})`),
+  );
+  if (!out.length) return "";
+  return `<span class="versus-except">${out.length === 1 ? "The exception" : "Exceptions"}: ${listJoin(out)}</span>`;
+}
+
 function renderHub(data) {
   const url = `${SITE_ORIGIN}/${HUB_SLUG}`;
   const description =
-    "ChatGPT, Copilot, Gemini, Claude and DeepSeek handle business data differently per account. A sourced, dated guide for small firms, with a free check.";
+    "ChatGPT, Copilot, DeepL, Grammarly, Notion AI and more handle business data differently per account. A sourced, dated guide for small firms.";
   const ld = [
     articleLd(data, { headline: data.title, description, url }),
     {
@@ -353,9 +406,9 @@ function renderHub(data) {
       license: data.license.url,
       isAccessibleForFree: true,
       creator: publisher(data),
-      dateModified: lastChanged(data),
+      dateModified: latestCheck(data),
       version: data.version,
-      keywords: ["ChatGPT", "Microsoft Copilot", "Gemini", "Claude", "DeepSeek", "GDPR", "data processing agreement", "model training", "data retention"],
+      keywords: ["ChatGPT", "Microsoft Copilot", "Gemini", "Claude", "DeepSeek", "DeepL", "Grammarly", "Notion AI", "Perplexity", "GDPR", "data processing agreement", "model training", "data retention"],
       distribution: [{ "@type": "DataDownload", encodingFormat: "application/json", contentUrl: data.urls.data }],
     },
     faqLd(data.hub_faq),
@@ -370,13 +423,14 @@ function renderHub(data) {
     jsonld: jsonLd(ld),
     matrix: matrix(data),
     tool_links: toolLinks(data),
+    personal_exception: personalException(data),
     faq: faqHtml(data.hub_faq),
     known_gaps: list(data.known_gaps),
     changelog: changelogHtml(data),
     data_url: "/data/ai-accounts.json",
     register_url: "/downloads/ai-accounts-register.xlsx",
   });
-  return resolveCitations(html, data);
+  return boldStates(resolveCitations(html, data));
 }
 
 function renderTool(data, tool) {
@@ -388,9 +442,12 @@ function renderTool(data, tool) {
     // free-resources index, through the res-<page>-top include.
   ];
   const work = tool.plans.some((p) => p.account === "work");
+  const own = toolChecked(data, tool);
   const html = fill(readFileSync(join(ROOT, "templates", "tool.html"), "utf8"), {
     res_key: resKey(tool.slug),
     ...common(data),
+    // A tool added after the last full check shows its own check date.
+    ...(own ? { checked_human: humanDate(own), checked_iso: own, corrected_note: "" } : {}),
     seo_title: esc(tool.seo_title),
     meta_description: esc(tool.meta_description),
     canonical: url,
@@ -408,7 +465,7 @@ function renderTool(data, tool) {
     faq: faqHtml(tool.faq),
     other_tools: toolLinks(data, tool),
   });
-  return resolveCitations(html, data);
+  return boldStates(resolveCitations(html, data));
 }
 
 // The accounts register as a spreadsheet, from the CSV template (the source).

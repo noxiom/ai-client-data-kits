@@ -7,7 +7,7 @@ import assert from "node:assert/strict";
 import { readFileSync, mkdtempSync, rmSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { render, loadData, CTA_TAGS, EXISTING_PAGES } from "../src/render.mjs";
+import { render, loadData, latestCheck, CTA_TAGS, EXISTING_PAGES, states } from "../src/render.mjs";
 
 const data = loadData();
 const DASHES = new RegExp(`[${String.fromCharCode(0x2013)}${String.fromCharCode(0x2014)}]`);
@@ -67,7 +67,7 @@ test("JSON-LD blocks parse and carry the right types", () => {
     const types = blocks.map((b) => b["@type"]);
     assert.ok(types.includes("Article"), `${p.file}: no Article`);
     for (const b of blocks.filter((b) => b["@type"] === "Article")) {
-      assert.equal(b.dateModified, [data.checked, data.changelog[0].date].sort().pop());
+      assert.equal(b.dateModified, [latestCheck(data), data.changelog[0].date].sort().pop());
       assert.equal(b.author["@id"], "https://noxiom.com/about#founder", "author is the founder entity");
       assert.equal(b.url, `https://noxiom.com${p.path}`);
     }
@@ -135,4 +135,34 @@ test("inline scripts only toggle rows and touch no storage or network", () => {
   for (const s of scripts) {
     assert.ok(!/localStorage|sessionStorage|document\.cookie|indexedDB|navigator\.|fetch\(|XMLHttpRequest/.test(s), "an inline script reads or writes something it shouldn't");
   }
+});
+
+test("on and off are bold where they describe a setting, and nowhere else", () => {
+  const S = states;
+  const b = (t) => S.mark(t, "[", "]");
+  assert.equal(b("training is on until an admin switches it off."), "training is [on] until an admin switches it [off].");
+  assert.equal(b("Training on or off"), "Training [on] or [off]");
+  assert.equal(b("Was the training setting on at the time?"), "Was the training setting [on] at the time?");
+  assert.equal(b("If the setting was on, switch it off."), "If the setting was [on], switch it [off].");
+  assert.equal(b("Stond de instelling aan, zet die dan uit."), "Stond de instelling [aan], zet die dan [uit].");
+  for (const t of ["It trains on what you type.", "On Business, admins decide.", "whoever signs it off", "Keep it off devices", "Maakt het dan uit?", "het staat aan het eind", "add-on", "from then on, and"]) assert.equal(b(t), t);
+  assert.equal(S.markText("**Answer:** Yes, unless someone switches it off."), "**Answer:** Yes, unless someone switches it **off**.");
+  assert.equal(
+    S.boldHtml('<p data-x="off">It is off. <a href="/x">Turn off AI</a></p><script>var s = "is off";</script>'),
+    '<p data-x="off">It is <strong>off</strong>. <a href="/x">Turn off AI</a></p><script>var s = "is off";</script>',
+  );
+  const hub = pages[0].html;
+  assert.ok(hub.includes("if training was <strong>on</strong>, switch it <strong>off</strong>"));
+  for (const p of pages) {
+    for (const m of p.html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>|<title>([\s\S]*?)<\/title>|<ol class="guide-sources">([\s\S]*?)<\/ol>/g)) {
+      assert.ok(!(m[1] || m[2] || m[3] || "").includes("<strong>o"), `${p.file}: bold inside a script, the title or the sources`);
+    }
+  }
+});
+
+test("the hub's personal-account card names any personal plan whose verdict isn't 'keep it out'", () => {
+  const card = pages[0].html.match(/<section class="versus-card versus-personal"[\s\S]*?<\/section>/)[0];
+  const exceptions = data.tools.flatMap((t) => t.plans.filter((p) => p.account === "personal" && p.verdict.status !== "not-for-client-data").map((p) => ({ t, p })));
+  for (const { t, p } of exceptions) assert.ok(card.includes(`href="/${t.slug}#plan-${p.id}"`), `the card doesn't name ${p.name}`);
+  if (exceptions.length) assert.ok(!/<span>No processor agreement/.test(card), "the card says no personal plan has a processor agreement");
 });

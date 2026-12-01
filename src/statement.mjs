@@ -19,7 +19,7 @@ import { docx, markdown } from "./docx.mjs";
 import { ROOT, GUIDE_DIR, writeIfChanged, tpl, guideTpl, loadGuide, articleLd, fieldHtml, choiceList, resKey } from "./render.mjs";
 
 const guide = await import(pathToFileURL(join(GUIDE_DIR, "src", "render.mjs")).href);
-const { esc, pill, humanDate, fill, resolveCitations, jsonLd, faqLd, faqHtml, cite, SITE_ORIGIN, HUB_SLUG } = guide;
+const { esc, pill, humanDate, fill, resolveCitations, jsonLd, faqLd, faqHtml, cite, SITE_ORIGIN, HUB_SLUG, checkedPhrase, boldStates, statesJs } = guide;
 
 export const KIT2_DIR = join(ROOT, "kits", "client-asks-about-ai");
 export const FACTS_SCHEMA_PATH = "/data/firm-ai-facts.schema.json";
@@ -58,7 +58,7 @@ export function statementData(kit, facts, data) {
     id: kit.id,
     schemaUrl: `${SITE_ORIGIN}${FACTS_SCHEMA_PATH}`,
     pageUrl: `noxiom.com/${kit.page.slug}`,
-    guideChecked: { en: humanDate(data.checked), nl: humanDate(data.checked, "nl") },
+    guideChecked: { en: checkedPhrase(data), nl: checkedPhrase(data, "nl") },
     plans,
     facts: factModel,
     letter_fields: kit.builder.letter_fields,
@@ -275,16 +275,17 @@ export function renderStatementPage(kit, facts, data) {
     gap_text: esc(p.gap_text),
     faq: faqHtml(p.faq),
     guide_url: `/${HUB_SLUG}`,
-    guide_checked_human: humanDate(data.checked),
+    guide_checked_human: checkedPhrase(data),
     example_url: EXAMPLE_PATH,
     open_pill: pill("Open point", "unknown"),
     changelog: changelog(kit),
     kit_data: JSON.stringify(statementData(kit, facts, data)).replaceAll("</", "<\\/"),
     logic_js: tpl("statement-logic.js").trim(),
+    states_js: statesJs(),
     docx_js: tpl("docx-core.js").trim(),
     statement_js: tpl("statement.js").trim(),
   });
-  return resolveCitations(html, { sources: allSources2(kit, data) });
+  return boldStates(resolveCitations(html, { sources: allSources2(kit, data) }));
 }
 
 // ---------------------------------------------------------------- example documents

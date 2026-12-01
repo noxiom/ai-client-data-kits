@@ -261,7 +261,7 @@
       '<dl class="plan-rows">' + rows + "</dl>" +
       '<details class="kit-plan-more"><summary>In the vendor\'s words, with sources</summary>' + words + "</details>" +
       (plan.incident_note ? '<p class="kit-plan-todo"><strong>In this account:</strong> ' + esc(plan.incident_note) + "</p>" : "") +
-      '<p class="kit-src">From the <a href="/' + esc(plan.slug) + '">' + esc(plan.tool) + " page</a> of the AI accounts guide, checked " + esc(kit.guideCheckedHuman) + ".</p>";
+      '<p class="kit-src">From the <a href="/' + esc(plan.slug) + '">' + esc(plan.tool) + " page</a> of the AI accounts guide, checked " + esc(plan.checkedHuman || kit.guideCheckedHuman) + ".</p>";
   }
 
   function showFactors() {
@@ -474,4 +474,6 @@
   });
 
   update();
+  // "on" and "off" in bold where they describe a setting, in live text too.
+  if (window.NoxStates) window.NoxStates.watch(document.querySelector("main"));
 })();

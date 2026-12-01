@@ -1,13 +1,13 @@
 # AI accounts guide: data, pages and tests
 
-**What it is.** A free, sourced reference on what ChatGPT, Microsoft Copilot, Gemini, Claude and DeepSeek do with business data, organised around the question small firms actually face: is a colleague using a **personal account** or the company's **work account**? One data file drives seven web pages, an open dataset and a one-page register.
+**What it is.** A free, sourced reference on what nine AI tools (ChatGPT, Microsoft Copilot, Gemini, Claude, DeepSeek, DeepL, Grammarly, Notion AI and Perplexity) do with business data, organised around the question small firms actually face: is a colleague using a **personal account** or the company's **work account**? One data file drives eleven web pages, an open dataset and a one-page register.
 
-**Status:** version 1.3.0, every fact checked against the vendors' own pages on 29 November 2026 (41 sources). First published 23 November 2026 (noxiom.com/website PR #9). To publish an update, re-render and copy `site/` into the website repo (steps in Noxiom's research notes, `first-public-asset/publishing-checklist.md`). This folder moved here, into the kits repository, on 23 Nov 2026.
+**Status:** version 2.0.0. The first five tools were fully checked against the vendors' own pages on 29 November 2026; DeepL, Grammarly, Notion AI and Perplexity were added and checked on 1 December 2026 (116 sources in all). First published 23 November 2026 (noxiom.com/website PR #9). To publish an update, re-render and copy `site/` into the website repo (steps in Noxiom's research notes, `first-public-asset/publishing-checklist.md`). This folder moved here, into the kits repository, on 23 Nov 2026.
 
 ## What's here
 
 ```
-data/ai-accounts.json          the dataset: 5 tools, 11 account types, 40 sources (CC BY 4.0)
+data/ai-accounts.json          the dataset: 9 tools, 22 account types, 116 sources (CC BY 4.0)
 downloads/ai-accounts-register.csv   one-page accounts register with 4 example rows (the source;
                                rendered to an Excel file, which is what the pages link)
 templates/                     hub.html, tool.html, nl.html, guide.css (page copy lives here)
@@ -30,9 +30,13 @@ screenshots/                   desktop and phone screenshots of the preview
 | `/gemini-personal-vs-workspace` | Personal Google account vs Workspace | gemini personal vs workspace; gemini pro personal vs workspace |
 | `/claude-personal-vs-team` | Free/Pro/Max vs Team/Enterprise | claude personal vs team plan / account / pricing; claude data retention team plan / 5 years |
 | `/deepseek-business-data` | The DeepSeek app (no work version) | deepseek gdpr compliance |
+| `/deepl-free-vs-pro` | Free vs Pro Individual vs Team, Business and Enterprise | is deepl safe; deepl gdpr compliant; deepl pro data protection; deepl veilig |
+| `/grammarly-personal-vs-work` | Free, Premium and single-user Pro vs Pro for teams vs Enterprise | is grammarly safe for confidential information; is grammarly safe to use for work; grammarly gdpr compliant |
+| `/notion-ai-personal-vs-business` | An employee's own workspace vs Business vs Enterprise | notion ai data privacy; notion ai data retention; is notion ai gdpr compliant |
+| `/perplexity-personal-vs-enterprise` | Free, Pro and Max vs Enterprise Pro and Enterprise Max | perplexity enterprise pro vs personal pro; is perplexity safe for data; perplexity gdpr compliance |
 | `/nl/ai-tools-bedrijfsgegevens` | Not rendered here: the website's own Dutch article on the same research is the Dutch counterpart; the hub links to it and it links back | datalek chatgpt; persoonsgegevens in chatgpt; chatgpt business avg |
 
-The search phrases come from Google autocomplete captured on 22 Nov 2026 (`../research/autocomplete-2026-11-22.txt`). They show that people search this way; they say nothing about volume.
+The search phrases come from Google autocomplete captured on 22 Nov 2026 (`../research/autocomplete-2026-11-22.txt`) and, for the four tools added on 1 Dec 2026, on that day. They show that people search this way; they say nothing about volume.
 
 ## Commands
 
@@ -48,13 +52,15 @@ node src/stale.mjs             # is the monthly check due?
 
 ## The rules the tests enforce
 
-- Every fact (7 fields x 11 account types) has a short value, a sentence, at least one source and a check date.
+- Every fact (7 fields x 22 account types) has a short value, a sentence, at least one source and a check date.
+- A tool added between full checks carries its own `checked` date (later than the last full check, no later than `next_review`); its facts may be dated up to that day, its page shows it, and its change log line starts with "Added". Remove the tool's `checked` at the next full check.
 - No fact or source is dated after the dataset's last full check (`checked`) or a later correction (`corrected`), and no fact more than 45 days before the last full check. A correction between checks sets `corrected`, and its change log line starts with "Correction"; the pages then show it next to the check date.
 - Every listed source is cited somewhere, every cited source is listed, and every URL is https.
 - No tool is called safe, compliant, certified or guaranteed in the facts, summaries or verdicts.
 - A tool without a work plan says so.
 - No en or em dashes anywhere (the website's house rule).
 - Rendered pages: no unfilled slots or unresolved citations, exactly one h1, the right canonical URL, a title and description of sensible length, JSON-LD that parses, internal links that resolve, citations numbered 1..n with nothing cited but unlisted or listed but uncited, only the four known `data-cta` tags, and inline scripts that touch no storage or network.
+- "on" and "off" are bold where they describe a setting's state, and nowhere else (not in scripts, titles, links or the sources list). The hub's personal-account card names every personal plan whose verdict isn't "Keep it out".
 
 ## How to update it (the monthly check)
 
@@ -68,7 +74,9 @@ About 60 to 90 minutes a month: 40 sources at roughly two minutes each, plus wri
 6. Run the tests, render, preview, then publish (see the checklist).
 7. If a change is newsworthy (a vendor starts or stops training on business data, a new EU storage option), it's a LinkedIn post. See `../distribution-plan.md`.
 
-**Adding a tool:** add an object to `tools` with the same shape (including `faq`, `how_to_tell`, `admin_checks`, `incident_note`), add its sources, and run the tests. They will tell you what is missing. The renderer creates its page automatically; the publishing checklist lists the website files to update for a new page.
+**Adding a tool:** add an object to `tools` with the same shape (including `faq`, `how_to_tell`, `admin_checks`, `incident_note`), add its sources, and run the tests. Between full checks, give the tool its own `checked` date (see the rules above). The kits read every tool too: kit 1 needs a Dutch tool note in `data/client-data-in-ai.json`, and kit 2 a client-facing name and statement wording in `data/firm-ai-facts.json`; their tests say what is missing. The renderer creates its page automatically; the publishing checklist lists the website files to update for a new page.
+
+**Writing "on" and "off":** write them plainly. `src/states.cjs` bolds them where they describe a setting ("training is on until an admin switches it off"), on the pages, in the kits' Word records and live previews, and Dutch "aan" and "uit" the same way. If a new sentence uses one in another sense and it comes out bold, add that case to the exceptions in `states.cjs` and to its test.
 
 ## Not built (deliberately)
 

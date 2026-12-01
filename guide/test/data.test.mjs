@@ -6,7 +6,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
-import { loadData, lastChanged, ROOT } from "../src/render.mjs";
+import { loadData, lastChanged, latestCheck, toolChecked, ROOT } from "../src/render.mjs";
 
 const data = loadData();
 const FIELD_IDS = data.fields.map((f) => f.id);
@@ -34,6 +34,14 @@ test("top-level metadata is complete", () => {
     assert.match(data.corrected, ISO);
     assert.ok(days(data.corrected, data.checked) > 0, "corrected must come after the last full check");
     assert.ok(days(data.next_review, data.corrected) >= 0, "a correction after the review date means the full check is overdue");
+  }
+  // A tool added after the last full check carries its own check date until
+  // the next full check covers it; that check is still due on next_review.
+  for (const t of data.tools) {
+    if (t.checked == null) continue;
+    assert.match(t.checked, ISO, `${t.id}: checked must be YYYY-MM-DD`);
+    assert.ok(days(t.checked, data.checked) > 0, `${t.id}: a tool's own check date only makes sense after the last full check; remove it at the next full check`);
+    assert.ok(days(data.next_review, t.checked) >= 0, `${t.id}: checked after the next full check was due`);
   }
 });
 
@@ -77,7 +85,7 @@ test("every plan has every field, each with a short value, text, sources and a c
         assert.ok(Array.isArray(f.sources) && f.sources.length > 0, `${p.id}.${id}: a fact without a source`);
         for (const s of f.sources) assert.ok(sourceIds.has(s), `${p.id}.${id}: unknown source ${s}`);
         assert.match(f.checked, ISO, `${p.id}.${id}: checked must be YYYY-MM-DD`);
-        assert.ok(days(f.checked, lastChanged(data)) <= 0, `${p.id}.${id}: checked after the dataset's own check or correction date`);
+        assert.ok(days(f.checked, toolChecked(data, t) || lastChanged(data)) <= 0, `${p.id}.${id}: checked after the dataset's (or this tool's own) check date`);
         assert.ok(days(data.checked, f.checked) <= MAX_FACT_AGE_DAYS, `${p.id}.${id}: last checked ${f.checked}, more than ${MAX_FACT_AGE_DAYS} days before the last full check`);
       }
       for (const extra of Object.keys(p.fields)) assert.ok(FIELD_IDS.includes(extra), `${p.id}: unexpected field ${extra}`);
@@ -131,7 +139,7 @@ test("sources are well formed, dated and all used", () => {
     assert.match(s.url, /^https:\/\//, `${s.id}: url must be https`);
     assert.ok(s.title && s.publisher, `${s.id}: needs title and publisher`);
     assert.match(s.checked, ISO, `${s.id}: checked date`);
-    assert.ok(days(s.checked, lastChanged(data)) <= 0, `${s.id}: checked after the dataset's own check or correction date`);
+    assert.ok(days(s.checked, latestCheck(data)) <= 0, `${s.id}: checked after the dataset's own check or correction date`);
     if (s.page_date !== null) assert.match(s.page_date, ISO, `${s.id}: page_date must be YYYY-MM-DD or null`);
     assert.ok(used.has(s.id), `${s.id}: listed but never cited`);
   }
@@ -147,7 +155,10 @@ test("change log and known gaps are present and dated", () => {
     // checks; they must say so, so nobody reads them as a re-check of facts.
     // Corrections between checks must say so too, and match data.corrected.
     const correction = data.corrected != null && /^Correction/.test(c.change) && days(c.date, data.corrected) <= 0;
-    assert.ok(days(c.date, data.checked) <= 0 || /No vendor facts changed/.test(c.change) || correction, "a change log entry is dated after the last check");
+    // Tools added between checks: the entry starts with "Added" and is dated
+    // the day those tools were checked.
+    const added = /^Added/.test(c.change) && data.tools.some((t) => t.checked === c.date);
+    assert.ok(days(c.date, data.checked) <= 0 || /No vendor facts changed/.test(c.change) || correction || added, "a change log entry is dated after the last check");
   }
   const dates = data.changelog.map((c) => c.date);
   assert.deepEqual(dates, [...dates].sort().reverse(), "change log must be newest first");

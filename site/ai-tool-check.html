@@ -1,0 +1,1431 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- include: head-meta -->
+    <title>Is an AI tool safe to use for work? A ten-question check | Noxiom</title>
+    <meta name="description" content="A colleague wants to use an AI tool your firm hasn't checked? Ten things to look up on the vendor's own pages, how to read each answer, and a record to keep." />
+    <link rel="canonical" href="https://noxiom.com/ai-tool-check" />
+    <meta property="og:title" content="A colleague wants to use a new AI tool. Ten questions to check it" />
+    <meta property="og:description" content="A colleague wants to use an AI tool your firm hasn't checked? Ten things to look up on the vendor's own pages, how to read each answer, and a record to keep." />
+    <meta property="og:url" content="https://noxiom.com/ai-tool-check" />
+    <meta property="article:modified_time" content="2026-12-01" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "A colleague wants to use a new AI tool. Ten questions to check it",
+  "description": "A colleague wants to use an AI tool your firm hasn't checked? Ten things to look up on the vendor's own pages, how to read each answer, and a record to keep.",
+  "url": "https://noxiom.com/ai-tool-check",
+  "mainEntityOfPage": "https://noxiom.com/ai-tool-check",
+  "inLanguage": "en",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": {
+    "@type": "Person",
+    "@id": "https://noxiom.com/about#founder",
+    "name": "Samuil Gnocchi",
+    "url": "https://noxiom.com/about"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Noxiom",
+    "url": "https://noxiom.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://noxiom.com/img/logo.png"
+    }
+  },
+  "isAccessibleForFree": true,
+  "license": "https://creativecommons.org/licenses/by/4.0/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Grammarly, DeepL or Notion AI safe for confidential information?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That depends less on the tool than on the account and the plan. A personal account has no contract with your firm; a work plan usually comes with a processor agreement and admin control. Our AI accounts guide covers DeepL, Grammarly, Notion AI and Perplexity per account, with sources. For other tools, the ten questions show what to look for."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use an AI tool at work if the firm hasn't approved it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask first. In the Netherlands, personal data put into an AI chatbot against your employer's agreements counts as a data breach, according to the Dutch data protection authority. Checking a tool before anyone uses it is how a firm avoids that."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if the vendor's pages don't answer a question?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Write to the vendor and keep the answer with the record. Until then, treat the question as open, not as a yes. A sales call or a support chat is not the vendor's terms; ask for the page or the clause."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why ten questions and no score?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Because one answer can decide it. Without a processor agreement, client data stays out however well the tool does on everything else. A total would hide that, so the check shows each answer and what it means."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the check store or send what I fill in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It runs in your browser and sends nothing, not even to Noxiom. Nothing is saved on your device either: close the tab and it is gone, so save the record first."
+      }
+    }
+  ]
+}
+</script>
+    <style>
+/* Guide pages: builds on the site's report-* classes in styles.css. Inlined in
+   each page so the site stylesheet stays untouched.
+   Status colours (good #0ca30c, warning #fab219, critical #d03b3b) are
+   reserved for status and always come with an icon and a text label. */
+.guide .report-doc { background-image: none; }
+.guide .report-doc h3 { color: #e5e5e5; font-size: 1.05em; margin: 0; }
+.guide .report-doc a { color: var(--accent); }
+.guide .report-doc a.cta-button { color: #fff; }
+.guide-wide { max-width: 1060px; }
+.guide-wide .report-doc > p:not(.guide-full), .guide-wide .guide-measure { max-width: 74ch; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.guide .report-head { margin-bottom: 18px; padding-bottom: 16px; }
+.guide .report-doc h1 { font-size: 1.85em; margin-bottom: 10px; }
+.guide-lead { font-size: 1.06em; color: #e5e5e5 !important; line-height: 1.55; margin-bottom: 10px !important; }
+.guide-meta { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 0.86em; color: var(--text-muted); margin: 0 !important; }
+.guide-meta strong { color: var(--text-soft); font-weight: 600; }
+.guide .report-doc h2 { margin: 30px 0 10px; }
+
+/* Tags: identity (personal / work), not status */
+.tag { display: inline-block; font-size: 0.66em; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.tag-personal { background: rgba(194, 91, 249, 0.14); color: #e3b1fd; }
+.tag-work { background: rgba(4, 196, 251, 0.12); color: var(--accent); }
+
+/* Status pills: icon carries the colour, the label stays in text ink */
+.pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 4px; border-radius: 14px; font-size: 0.86em; line-height: 1.3; color: #ececec; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); text-align: left; }
+.pill-neutral { padding-left: 10px; }
+.pill-icon { flex: 0 0 auto; width: 18px; height: 18px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 0.72em; font-weight: 800; color: #fff; }
+.pill-good { background: rgba(12, 163, 12, 0.1); border-color: rgba(12, 163, 12, 0.4); }
+.pill-good .pill-icon { background: #0ca30c; }
+.pill-warning { background: rgba(250, 178, 25, 0.08); border-color: rgba(250, 178, 25, 0.35); }
+.pill-warning .pill-icon { background: #fab219; color: #0b0b0b; }
+.pill-critical { background: rgba(208, 59, 59, 0.12); border-color: rgba(208, 59, 59, 0.45); }
+.pill-critical .pill-icon { background: #d03b3b; }
+.pill-unknown { border-style: dashed; }
+.pill-unknown .pill-icon { background: #5b6275; }
+.pill-icon.is-good { background: #0ca30c; }
+.pill-icon.is-critical { background: #d03b3b; }
+.guide-legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 6px; font-size: 0.85em; }
+.guide-legend .pill { font-size: 0.92em; }
+
+/* The answer: personal vs work */
+.guide-versus { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 4px 0 10px; }
+.versus-card { border-radius: 14px; padding: 14px 18px; border: 1px solid var(--field-border); background: rgba(255, 255, 255, 0.025); }
+.versus-personal { border-top: 3px solid #c25bf9; }
+.versus-work { border-top: 3px solid var(--accent); }
+.guide .versus-card h2 { font-size: 1.12em; color: #f0f0f0; margin: 8px 0 12px; }
+.versus-list { list-style: none; padding: 0; margin: 0 0 14px; display: flex; flex-direction: column; gap: 9px; }
+.versus-list li { display: flex; gap: 10px; align-items: flex-start; color: var(--text-soft); line-height: 1.45; }
+.versus-list .pill-icon { margin-top: 1px; }
+.versus-bottom { font-weight: 700; color: #f0f0f0 !important; margin: 0 !important; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+.versus-except { display: block; margin-top: 4px; font-weight: 400; color: var(--text-soft); font-size: 0.92em; }
+.guide-alert { display: flex; gap: 10px; align-items: flex-start; padding: 10px 14px; border-radius: 10px; background: rgba(250, 178, 25, 0.06); border: 1px solid rgba(250, 178, 25, 0.25); color: var(--text-soft); font-size: 0.94em; margin: 0 0 8px !important; }
+.guide-alert .pill-icon { background: #fab219; color: #0b0b0b; margin-top: 2px; }
+
+/* Comparison grid */
+.guide-controls { display: flex; flex-wrap: wrap; gap: 10px 20px; margin: 2px 0 10px; }
+.guide-controls[hidden] { display: none; }
+.guide-filter { display: flex; gap: 6px; flex-wrap: wrap; }
+.guide-filter button { background: var(--field-bg); border: 1px solid var(--field-border); color: var(--text-soft); border-radius: 999px; padding: 5px 13px; font: inherit; font-size: 0.86em; cursor: pointer; }
+.guide-filter button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: rgba(4, 196, 251, 0.07); }
+.guide button:focus-visible, .guide summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.guide tr[hidden] { display: none !important; }
+.guide-matrix { font-size: 0.92em; }
+.guide-matrix td { vertical-align: middle; padding: 10px 12px; }
+.guide-matrix th { vertical-align: bottom; }
+.guide-matrix th.sortable { padding: 0; }
+.guide-matrix button.sort { all: unset; box-sizing: border-box; display: flex; gap: 6px; align-items: flex-end; justify-content: space-between; width: 100%; padding: 11px 12px; cursor: pointer; color: var(--accent); font-weight: 700; font-size: 0.94em; line-height: 1.3; }
+.guide-matrix button.sort:hover { background: rgba(4, 196, 251, 0.06); }
+.sort-mark::after { content: "\2195"; opacity: 0.45; font-size: 0.9em; }
+th[aria-sort="ascending"] .sort-mark::after { content: "\25B2"; opacity: 1; font-size: 0.7em; }
+th[aria-sort="descending"] .sort-mark::after { content: "\25BC"; opacity: 1; font-size: 0.7em; }
+.matrix-account { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.matrix-account a { font-weight: 600; text-decoration: none; }
+.matrix-account a::after { content: "\00a0\2192"; }
+.matrix-account a:hover { text-decoration: underline; }
+.guide-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
+.guide-chips a { font-size: 0.88em; font-weight: 600; text-decoration: none; padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(4, 196, 251, 0.35); }
+.guide-chips a:hover { background: rgba(4, 196, 251, 0.08); }
+.guide-note { font-size: 0.86em; color: var(--text-muted) !important; }
+
+/* Steps for the self-check */
+.guide-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 6px 0 10px; }
+.step-card { border: 1px solid var(--field-border); border-radius: 12px; padding: 14px 16px; background: rgba(255, 255, 255, 0.02); display: flex; flex-direction: column; gap: 6px; }
+.step-num { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 0.85em; background: rgba(4, 196, 251, 0.14); color: var(--accent); }
+.step-card p { font-size: 0.92em; margin: 0 !important; }
+.step-card details summary { font-size: 0.86em; color: var(--accent); padding: 4px 0 0; }
+.step-card details[open] summary { margin-bottom: 6px; }
+.step-card ol, .step-card ul { margin: 0; padding-left: 18px; font-size: 0.88em; color: var(--text-soft); display: flex; flex-direction: column; gap: 6px; }
+.step-download { margin-top: auto; font-size: 0.88em; font-weight: 600; }
+
+/* Click-to-open sections */
+.guide summary { cursor: pointer; list-style: none; }
+.guide summary::-webkit-details-marker { display: none; }
+.guide-accordion { border-top: 1px solid var(--field-border); margin-bottom: 8px; }
+.guide-accordion details { border-bottom: 1px solid var(--field-border); }
+.guide-accordion summary, .guide-more > summary { display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 13px 2px; font-weight: 600; color: #e5e5e5; }
+.guide-accordion summary::after, .guide-more > summary::after { content: "+"; color: var(--accent); font-size: 1.25em; font-weight: 400; line-height: 1; }
+.guide-accordion details[open] > summary::after, .guide-more[open] > summary::after { content: "\2212"; }
+.guide-accordion details > :not(summary), .guide-more > :not(summary) { margin-bottom: 14px; }
+.guide-more { border: 1px solid var(--field-border); border-radius: 12px; padding: 0 16px; margin: 0 0 10px; background: rgba(255, 255, 255, 0.02); }
+.guide-more[open] { padding-bottom: 4px; }
+.guide-more > summary .summary-hint { font-weight: 400; color: var(--text-muted); font-size: 0.86em; margin-left: auto; }
+.guide-callout > summary { color: #f0f0f0; }
+.guide-callout { border-color: rgba(250, 178, 25, 0.3); background: rgba(250, 178, 25, 0.04); }
+
+/* Plan cards on tool pages */
+.guide-plans { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 6px 0 8px; }
+.plan-card { border: 1px solid var(--field-border); border-radius: 14px; padding: 14px 16px; background: rgba(255, 255, 255, 0.025); display: flex; flex-direction: column; scroll-margin-top: 100px; }
+.plan-personal { border-top: 3px solid #c25bf9; }
+.plan-work { border-top: 3px solid var(--accent); }
+.plan-head { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; margin-bottom: 10px; }
+.guide .plan-head h3 { font-size: 1.02em; color: #f0f0f0; }
+.plan-verdict { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0 0 6px !important; }
+.plan-verdict-label { font-size: 0.8em; color: var(--text-muted); }
+.plan-why { font-size: 0.86em; color: var(--text-muted) !important; margin: 0 0 8px !important; line-height: 1.45; }
+.plan-rows { margin: 0; }
+.plan-row { display: flex; flex-direction: column; gap: 4px; padding: 8px 0; border-top: 1px solid rgba(255, 255, 255, 0.06); }
+.plan-row dt { font-size: 0.76em; color: var(--text-muted); font-weight: 600; letter-spacing: 0.02em; }
+.plan-row dd { margin: 0; }
+.plan-price { margin: auto 0 0 !important; padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, 0.06); font-size: 0.86em; }
+.plan-price span { color: var(--text-muted); margin-right: 6px; }
+
+/* Full comparison table (inside a click-to-open section) */
+.guide-compare th[scope="row"] { color: #e5e5e5; font-weight: 600; white-space: nowrap; background: rgba(255, 255, 255, 0.02); vertical-align: top; }
+.guide-compare td { line-height: 1.5; font-size: 0.95em; }
+.guide-compare td .pill { display: flex; width: fit-content; margin-bottom: 6px; }
+.guide-cols-1 td { width: 75%; }
+
+sup.cite { font-size: 0.68em; margin-left: 2px; line-height: 0; }
+sup.cite a { text-decoration: none; }
+.guide-sources { font-size: 0.86em; padding-left: 22px; }
+.guide-sources li { margin-bottom: 6px; color: var(--text-muted); overflow-wrap: anywhere; }
+.guide-bridge { border: 1px solid rgba(4, 196, 251, 0.3); border-radius: 14px; padding: 18px 20px; background: rgba(4, 196, 251, 0.05); margin: 26px 0; }
+.guide .guide-bridge h2 { margin-top: 0; font-size: 1.2em; }
+.guide-cta-row { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+.guide-text-link { font-weight: 600; }
+.guide-downloads { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+
+@media (max-width: 700px) {
+  .guide-versus { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .guide .report-doc { padding: 24px 16px; }
+  .guide .report-doc h1 { font-size: 1.5em; }
+  .guide-matrix td { align-items: center; padding: 8px 0; }
+  .guide-matrix td::before { font-size: 0.86em; }
+  .guide-matrix td[data-label="Account"]::before { content: none; }
+  .guide-matrix td[data-label="Account"] { justify-content: flex-start; text-align: left; }
+  /* On a phone the label wraps and the answer keeps its width, so a long
+     answer stays one or two lines instead of one word per line. */
+  .guide .guide-matrix td::before { flex: 1 1 0; min-width: 0; padding-right: 4px; }
+  .guide .guide-matrix td .pill { flex: 0 1 auto; max-width: 62%; }
+  .guide-matrix thead { display: none; }
+  .guide-compare td { display: block; text-align: left; }
+  .guide-compare td::before { display: block; margin-bottom: 6px; color: #e5e5e5 !important; }
+  .guide-compare th[scope="row"] { display: block; white-space: normal; padding: 10px 0 2px; border: none; background: none; color: var(--accent); }
+}
+/* Situation kits: additions to the guide's stylesheet (guide.css is inlined
+   first). Same rules: status colours only with an icon and a label. */
+.kit-answer { border: 1px solid rgba(4, 196, 251, 0.3); border-left: 4px solid var(--accent); border-radius: 12px; padding: 14px 18px; background: rgba(4, 196, 251, 0.05); margin: 4px 0 12px; }
+.kit-answer-label { font-size: 0.74em; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent) !important; margin: 0 0 6px !important; }
+.kit-answer p { color: #ececec !important; margin: 0 !important; line-height: 1.55; }
+.kit-answer ol { margin: 0; padding-left: 20px; color: #ececec; display: flex; flex-direction: column; gap: 6px; line-height: 1.5; }
+.kit-when { font-size: 0.74em; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--text-muted); }
+.kit-steps .step-card h3 { margin: 0; }
+.kit-steps { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.kit-steps-3 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.kit-message { border: 1px dashed var(--field-border); border-radius: 10px; padding: 12px 14px; background: rgba(255, 255, 255, 0.03); color: var(--text-soft); font-size: 0.9em; line-height: 1.55; margin: 4px 0 0; white-space: pre-wrap; }
+.kit-copy { font: inherit; font-size: 0.84em; font-weight: 600; color: var(--accent); background: none; border: 1px solid rgba(4, 196, 251, 0.35); border-radius: 999px; padding: 4px 12px; cursor: pointer; align-self: flex-start; }
+.kit-copy[hidden] { display: none; }
+.kit-tools { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 8px; font-size: 0.88em; color: var(--text-soft); }
+.kit-tools strong { color: #e5e5e5; }
+.kit-work { border: 1px solid rgba(4, 196, 251, 0.25); border-top: 3px solid var(--accent); border-radius: 12px; padding: 12px 16px; background: rgba(255, 255, 255, 0.02); margin: 10px 0 12px; }
+.kit-work p { margin: 6px 0 0 !important; color: var(--text-soft); }
+
+/* The site pins overflow-x: hidden on html and body (styles.css, NOX-36),
+   which makes body a scroll container, so the summary column's
+   position: sticky never sticks. clip stops sideways scrolling the same way
+   without making body a scroll container. Browsers without clip ignore this
+   and keep the site's rule. Kit pages only. */
+body { overflow-x: clip; }
+
+/* ------------------------------------------------------------ record builder */
+.kit-privacy { display: flex; gap: 10px; align-items: flex-start; padding: 12px 16px; border-radius: 14px; background: rgba(255, 255, 255, 0.035); font-size: 0.9em; color: var(--text-soft); margin: 0 0 18px; }
+.kit-privacy .pill-icon { background: #0ca30c; margin-top: 2px; }
+.kit-layout { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+.kit-layout[hidden] { display: none; }
+.kit-form { display: flex; flex-direction: column; gap: 22px; }
+
+/* Sections: a quiet heading above a rounded card, like a grouped settings list */
+.kit-section { border: none; padding: 0; margin: 0; min-width: 0; }
+.kit-section legend { float: left; width: 100%; padding: 0 4px; margin: 0 0 8px; font-size: 0.74em; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
+.kit-section legend + * { clear: both; }
+.kit-group { background: rgba(255, 255, 255, 0.035); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 16px; overflow: hidden; }
+.kit-group > .kit-field { padding: 16px 18px; margin: 0; }
+.kit-group > .kit-field + .kit-field { border-top: 1px solid rgba(255, 255, 255, 0.06); }
+.kit-field { display: flex; flex-direction: column; gap: 10px; }
+.kit-label { font-size: 0.95em; font-weight: 600; color: #f2f2f2; letter-spacing: -0.005em; }
+.kit-optional { font-weight: 400; font-size: 0.86em; color: var(--text-muted); margin-left: 6px; }
+.kit-hint { font-size: 0.82em; color: var(--text-muted); line-height: 1.45; margin-top: -4px; }
+
+/* Text fields */
+.kit-input { font: inherit; font-size: 0.95em; color: #f2f2f2; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 10px 12px; width: 100%; box-sizing: border-box; color-scheme: dark; transition: border-color 0.15s, box-shadow 0.15s, background 0.15s; }
+.kit-input:hover { background: rgba(255, 255, 255, 0.07); }
+.kit-input:focus { outline: none; border-color: rgba(4, 196, 251, 0.7); box-shadow: 0 0 0 3px rgba(4, 196, 251, 0.16); }
+textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
+.kit-input::placeholder { color: var(--text-muted); }
+
+/* Chips: single or multiple choice with short labels */
+.kit-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.kit-chip { position: relative; cursor: pointer; }
+.kit-chip input, .kit-row input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none; }
+.kit-chip span { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; font-size: 0.88em; line-height: 1.2; color: #e8e8e8; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.1); transition: background 0.15s, border-color 0.15s, color 0.15s; user-select: none; }
+.kit-chip:hover span { background: rgba(255, 255, 255, 0.1); }
+.kit-chip input:checked + span { color: #ffffff; background: rgba(4, 196, 251, 0.16); border-color: rgba(4, 196, 251, 0.75); }
+.kit-chip input:checked + span::before { content: "\2713"; font-weight: 700; color: var(--accent); font-size: 0.9em; }
+.kit-chip input:focus-visible + span { box-shadow: 0 0 0 3px rgba(4, 196, 251, 0.3); }
+
+/* Grouped list: options with long labels, and the containment steps */
+.kit-rows { border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden; background: rgba(0, 0, 0, 0.12); }
+.kit-row { position: relative; display: flex; align-items: center; gap: 12px; padding: 11px 14px; cursor: pointer; font-size: 0.9em; line-height: 1.4; color: #e2e2e2; transition: background 0.15s; }
+.kit-row + .kit-row { border-top: 1px solid rgba(255, 255, 255, 0.06); }
+.kit-row:hover { background: rgba(255, 255, 255, 0.04); }
+.kit-row-text { flex: 1 1 auto; min-width: 0; }
+.kit-row .tag { flex: 0 0 auto; }
+.kit-ind { flex: 0 0 auto; width: 20px; height: 20px; box-sizing: border-box; border: 1.5px solid rgba(255, 255, 255, 0.3); display: grid; place-items: center; transition: background 0.15s, border-color 0.15s; }
+.kit-row input[type="radio"] ~ .kit-ind { border-radius: 50%; }
+.kit-row input[type="checkbox"] ~ .kit-ind { border-radius: 6px; }
+.kit-row input:checked ~ .kit-ind { background: var(--accent); border-color: var(--accent); }
+.kit-row input[type="checkbox"]:checked ~ .kit-ind::after { content: "\2713"; color: #00212a; font-size: 0.75em; font-weight: 800; }
+.kit-row input[type="radio"]:checked ~ .kit-ind::after { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #00212a; }
+.kit-row input:checked ~ .kit-row-text { color: #ffffff; }
+.kit-row input:focus-visible ~ .kit-ind { box-shadow: 0 0 0 3px rgba(4, 196, 251, 0.3); }
+.kit-stamp { flex: 0 0 auto; font-size: 0.85em; color: var(--accent); font-variant-numeric: tabular-nums; }
+.kit-accounts { margin-top: 2px; }
+.kit-accounts[hidden] { display: none; }
+
+/* Day and time */
+.kit-clock { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.kit-clock .kit-date { width: auto; min-width: 170px; }
+.kit-clock .kit-date[hidden] { display: none; }
+.kit-clock .kit-time { width: 112px; font-variant-numeric: tabular-nums; text-align: center; }
+.kit-time::-webkit-calendar-picker-indicator { display: none; }
+.kit-date::-webkit-calendar-picker-indicator { filter: invert(0.85); opacity: 0.6; cursor: pointer; }
+.kit-now { font: inherit; font-size: 0.86em; font-weight: 600; color: var(--accent); background: none; border: none; padding: 8px 6px; cursor: pointer; border-radius: 8px; }
+.kit-now:hover { background: rgba(4, 196, 251, 0.08); }
+.kit-now:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+/* Summary column */
+.kit-summary { position: sticky; top: 96px; max-height: calc(100vh - 112px); overflow-y: auto; overscroll-behavior: contain; display: flex; flex-direction: column; gap: 12px; padding: 22px 2px 2px 0; }
+.kit-card { border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 16px; padding: 14px 18px; background: rgba(255, 255, 255, 0.035); }
+.kit-card[hidden] { display: none; }
+.kit-card-title { font-size: 0.74em; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted) !important; margin: 0 0 8px !important; }
+.kit-deadline-label { font-size: 0.86em; color: var(--text-muted) !important; margin: 0 !important; }
+.kit-deadline-time { font-size: 1.45em; font-weight: 700; letter-spacing: -0.01em; color: #f5f5f5 !important; margin: 2px 0 8px !important; font-variant-numeric: tabular-nums; }
+.kit-deadline-left { font-size: 0.86em; margin: 0 !important; color: var(--text-soft); }
+.kit-deadline-empty { font-size: 0.86em; color: var(--text-muted) !important; margin: 0 !important; }
+.kit-role { border-color: rgba(250, 178, 25, 0.35); background: rgba(250, 178, 25, 0.05); font-size: 0.9em; color: var(--text-soft); }
+.kit-role p { margin: 0 !important; }
+.kit-plan .plan-row { flex-direction: row; justify-content: space-between; align-items: center; gap: 10px; }
+.kit-plan-title { font-weight: 700; color: #f0f0f0 !important; margin: 0 !important; }
+.kit-fact { font-size: 0.86em; margin: 6px 0 2px !important; color: var(--text-soft); line-height: 1.45; }
+.kit-src { font-size: 0.76em; color: var(--text-muted) !important; margin: 0 !important; overflow-wrap: anywhere; }
+.kit-plan-more summary { font-size: 0.84em; color: var(--accent); padding: 6px 0 2px; }
+.kit-plan-more[open] summary { margin-bottom: 4px; }
+.kit-plan-todo { font-size: 0.88em; margin: 10px 0 6px !important; color: var(--text-soft); }
+.kit-factor-group + .kit-factor-group { margin-top: 12px; }
+.kit-factor-head { margin: 0 0 6px !important; }
+.kit-factor-list { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 7px; font-size: 0.87em; color: var(--text-soft); line-height: 1.45; }
+.kit-factor-list strong { color: #e5e5e5; }
+.kit-high { display: block; font-size: 0.92em; color: #f3c35b; margin-top: 2px; }
+.kit-factor-list .kit-src { display: block; margin-top: 2px !important; }
+.kit-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.kit-actions-quiet { margin-top: 10px; }
+.kit-save-why { font-size: 0.78em; color: var(--text-muted) !important; margin: 8px 0 0 !important; line-height: 1.45; }
+
+/* Buttons */
+.kit-btn { display: inline-flex; align-items: center; justify-content: center; font: inherit; font-size: 0.88em; font-weight: 600; border-radius: 999px; padding: 8px 15px; min-height: 38px; box-sizing: border-box; cursor: pointer; border: 1px solid rgba(4, 196, 251, 0.4); color: var(--accent); background: rgba(4, 196, 251, 0.06); transition: background 0.15s, filter 0.15s; text-decoration: none; }
+.kit-btn:hover { background: rgba(4, 196, 251, 0.12); }
+.kit-btn-primary { background: var(--accent); color: #00212a; border-color: var(--accent); }
+.kit-btn-primary:hover { background: var(--accent); filter: brightness(1.06); }
+.kit-btn-quiet { border-color: rgba(255, 255, 255, 0.12); color: var(--text-muted); background: none; }
+.kit-btn-quiet:hover { background: rgba(255, 255, 255, 0.05); }
+.kit-btn[hidden] { display: none; }
+.kit-btn:focus-visible, .visually-hidden:focus-visible + .kit-btn { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Fill it in with an assistant */
+.kit-assist { border: 1px solid rgba(4, 196, 251, 0.22); border-radius: 16px; padding: 16px 18px; background: linear-gradient(180deg, rgba(4, 196, 251, 0.06), rgba(4, 196, 251, 0.02)); display: flex; flex-direction: column; gap: 10px; }
+.kit-assist-title { font-weight: 700; color: #f2f2f2 !important; margin: 0 !important; }
+.kit-assist-text { font-size: 0.9em; color: var(--text-soft); margin: 0 !important; line-height: 1.5; }
+.kit-assist-caution { font-size: 0.84em; color: #f3c35b !important; margin: 0 !important; line-height: 1.45; }
+.kit-assist-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.kit-paste { display: flex; flex-direction: column; gap: 8px; }
+.kit-paste[hidden] { display: none; }
+.kit-paste textarea { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85em; }
+.kit-load-result { font-size: 0.86em; margin: 0 !important; padding: 10px 12px; border-radius: 10px; line-height: 1.45; }
+.kit-load-result[hidden] { display: none; }
+.kit-load-result.is-ok { background: rgba(12, 163, 12, 0.1); color: #cfeccf !important; }
+.kit-load-result.is-warn { background: rgba(250, 178, 25, 0.08); color: #f3d79b !important; }
+.kit-assist-fields { font-size: 0.86em; color: var(--text-soft); display: flex; flex-direction: column; gap: 6px; padding-left: 18px; }
+.kit-assist-fields code, .kit-code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.92em; color: #d1f5ff; }
+.kit-code { display: block; white-space: pre-wrap; overflow-wrap: anywhere; padding: 12px 14px; border-radius: 10px; background: rgba(0, 0, 0, 0.25); border: 1px solid rgba(255, 255, 255, 0.06); }
+
+/* Statement builder (kit 2): tools with their short questions, the preview */
+.kit-tool-head { font-size: 0.78em; font-weight: 700; letter-spacing: 0.04em; color: var(--text-muted) !important; margin: 6px 0 -2px !important; }
+.kit-toolq { display: flex; flex-direction: column; gap: 10px; padding: 12px 14px 14px 46px; border-top: 1px dashed rgba(255, 255, 255, 0.08); background: rgba(4, 196, 251, 0.03); }
+.kit-toolq[hidden] { display: none; }
+.kit-toolq .kit-field { gap: 6px; }
+.kit-toolq-label { margin-top: 0; color: var(--text-soft); }
+.kit-toolq .kit-chip span { padding: 6px 12px; font-size: 0.84em; }
+.kit-open-list { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 0.86em; color: var(--text-soft); line-height: 1.45; }
+.kit-open-count { font-size: 1.3em; font-weight: 700; color: #f5f5f5 !important; margin: 0 0 6px !important; }
+.kit-doc-tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+.kit-chip-btn { font: inherit; font-size: 0.84em; font-weight: 600; padding: 6px 14px; border-radius: 999px; cursor: pointer; color: var(--text-soft); background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); }
+.kit-chip-btn[aria-selected="true"] { color: #00212a; background: var(--accent); border-color: var(--accent); }
+.kit-doc { background: #fbfbf9; color: #1b1b1b; border-radius: 10px; padding: 18px 20px; font-size: 0.82em; line-height: 1.5; max-height: 70vh; overflow-y: auto; }
+.kit-doc h3, .kit-doc h4, .kit-doc h5 { color: #111 !important; margin: 12px 0 4px !important; letter-spacing: 0; }
+.kit-doc h3 { font-size: 1.35em; margin-top: 0 !important; }
+.kit-doc h4 { font-size: 1.05em; border-bottom: 1px solid #ddd; padding-bottom: 2px; }
+.kit-doc h5 { font-size: 0.98em; }
+.kit-doc p, .kit-doc li { color: #1b1b1b !important; margin: 0 0 6px !important; }
+.kit-doc strong { color: #111 !important; }
+.kit-doc ul, .kit-doc ol { padding-left: 18px; margin: 0 0 6px; }
+.kit-doc .small { font-size: 0.86em; color: #555 !important; }
+.kit-doc .is-open { background: #fff4d6; border-radius: 4px; padding: 0 3px; }
+.kit-doc a { color: #00495f; }
+.kit-asks { list-style: none; padding: 0; margin: 0 0 12px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
+.kit-asks li { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; background: rgba(255, 255, 255, 0.03); }
+.kit-asks-q { color: #ececec; font-weight: 600; line-height: 1.4; }
+.kit-asks-a { font-size: 0.84em; color: var(--text-muted); }
+
+/* The bar at the bottom of the screen on phones and tablets */
+.kit-bar { display: none; }
+.kit-static-factors { columns: 2 260px; column-gap: 24px; font-size: 0.9em; }
+.kit-static-factors li { break-inside: avoid; margin-bottom: 6px; color: var(--text-soft); }
+#print-record { display: none; }
+
+@media (max-width: 960px) {
+  .kit-layout { grid-template-columns: 1fr; }
+  .kit-summary { position: static; max-height: none; overflow: visible; padding-top: 0; }
+  .kit-bar { display: flex; position: sticky; bottom: 10px; z-index: 5; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 10px 10px 16px; border-radius: 16px; background: rgba(22, 26, 40, 0.92); border: 1px solid rgba(255, 255, 255, 0.12); box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+  .kit-bar-text { display: flex; flex-direction: column; font-size: 0.82em; color: var(--text-muted); line-height: 1.3; min-width: 0; }
+  .kit-bar-text strong { color: #f5f5f5; font-size: 1.08em; font-variant-numeric: tabular-nums; }
+  .kit-bar-text span { font-variant-numeric: tabular-nums; }
+}
+@media (max-width: 600px) {
+  .kit-group > .kit-field { padding: 14px 14px; }
+  .kit-assist { padding: 14px; }
+}
+/* Touch screens: targets of at least 44 px, and 16 px text in fields so
+   iPhones don't zoom in when a field is tapped */
+@media (pointer: coarse) {
+  .kit-chip span { padding: 11px 16px; min-height: 44px; box-sizing: border-box; font-size: 0.92em; }
+  .kit-row { min-height: 48px; padding: 12px 14px; }
+  .kit-ind { width: 22px; height: 22px; }
+  .kit-input { font-size: 16px; padding: 12px; }
+  .kit-btn { min-height: 44px; padding: 10px 18px; }
+  .kit-now { min-height: 44px; padding: 10px 12px; }
+  .kit-clock .kit-time { width: 120px; }
+}
+
+/* Print: only the record, as a plain document */
+@media print {
+  body > *:not(main), .guide .report-doc > *:not(#builder-wrap) { display: none !important; }
+  #builder-wrap > *:not(#print-record) { display: none !important; }
+  body, main, .report-doc, .report-wrap { background: #fff !important; color: #000 !important; border: none !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; }
+  #print-record { display: block !important; color: #111; font: 10.5pt/1.45 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  #print-record h1 { font-size: 18pt; margin: 0 0 8pt; color: #111; }
+  #print-record h2 { font-size: 12.5pt; margin: 14pt 0 6pt; padding-bottom: 3pt; border-bottom: 1px solid #ccc; color: #111; }
+  #print-record h3 { font-size: 11pt; margin: 10pt 0 4pt; color: #111; }
+  #print-record p, #print-record li { color: #111; margin: 0 0 6pt; }
+  #print-record .small { font-size: 8.5pt; color: #555; }
+  #print-record .kv strong { color: #111; }
+  #print-record h4 { font-size: 12.5pt; margin: 14pt 0 6pt; color: #111; }
+  #print-record h5 { font-size: 11pt; margin: 10pt 0 4pt; color: #111; }
+}
+/* AI tool check (kit 4): additions to guide.css and kit.css. */
+.tc-look { font-size: 0.82em; color: var(--text-muted); line-height: 1.45; margin-top: -4px; }
+.tc-look strong { color: var(--text-soft); font-weight: 600; }
+.tc-reading { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: flex-start; font-size: 0.86em; color: var(--text-soft); line-height: 1.45; padding: 10px 12px; border-radius: 10px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06); }
+.tc-reading[hidden], .tc-guide-match[hidden] { display: none; }
+.tc-reading .pill { flex: 0 0 auto; }
+.tc-reading span:last-child { flex: 1 1 220px; }
+.tc-guide-match { display: block; font-size: 0.86em; color: var(--text-soft); line-height: 1.45; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(4, 196, 251, 0.3); background: rgba(4, 196, 251, 0.06); }
+.tc-progress { float: right; text-transform: none; letter-spacing: 0; font-weight: 600; color: var(--accent); }
+.tc-static { list-style: none; padding: 0; margin: 0 0 14px; display: flex; flex-direction: column; gap: 14px; counter-reset: tcq; }
+.tc-static > li { counter-increment: tcq; padding: 12px 14px; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; background: rgba(255, 255, 255, 0.02); }
+.tc-static h3::before { content: counter(tcq) ". "; color: var(--accent); }
+.tc-static p { font-size: 0.9em; margin: 6px 0 !important; color: var(--text-soft); }
+.tc-static ul { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.88em; color: var(--text-soft); }
+.tc-static ul li { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+    </style>
+  </head>
+  <body>
+    <!-- include: header -->
+    <main class="guide">
+      <section class="report-wrap guide-wide">
+        <!-- include: res-ai-tool-check-top -->
+        <article class="report-doc">
+          <div class="report-head">
+            <span class="report-eyebrow"><span class="brandname">Noxiom</span> &middot; Free kit</span>
+            <h1>A colleague wants to use a new AI tool. Ten questions to check it</h1>
+            <p class="guide-lead">For any AI tool that isn't in our guide yet. Look up ten things on the vendor's own pages. The check says how to read each answer and writes a short record your firm can keep. It runs in your browser.</p>
+            <p class="guide-meta">
+              <span>Checked <strong><time datetime="2026-12-01">1 December 2026</time></strong></span>
+              <span><a href="#check">The check: runs in your browser</a></span>
+              <span>Part of the <a href="/ai-accounts">AI accounts guide</a></span>
+            </p>
+          </div>
+
+          <div class="kit-answer">
+            <p class="kit-answer-label">In short</p>
+            <p>Start with three questions: which account would they use, does the vendor sign a processor agreement with your firm, and does the tool train on what you enter. On a personal account, or without a processor agreement, keep client data out. The other questions decide how the tool can be used, and with which data.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></p>
+          </div>
+
+          <h2 id="guide-tools">Already in the guide</h2>
+          <p class="guide-measure">These tools have their own page, with every answer sourced and dated. Start there if the tool is one of them.</p>
+<nav class="guide-chips" aria-label="Tools in the AI accounts guide">
+<a href="/chatgpt-personal-vs-business">ChatGPT &rarr;</a>
+<a href="/copilot-personal-vs-work">Microsoft Copilot &rarr;</a>
+<a href="/gemini-personal-vs-workspace">Gemini &rarr;</a>
+<a href="/claude-personal-vs-team">Claude &rarr;</a>
+<a href="/deepseek-business-data">DeepSeek &rarr;</a>
+<a href="/deepl-free-vs-pro">DeepL &rarr;</a>
+<a href="/grammarly-personal-vs-work">Grammarly &rarr;</a>
+<a href="/notion-ai-personal-vs-business">Notion AI &rarr;</a>
+<a href="/perplexity-personal-vs-enterprise">Perplexity &rarr;</a>
+</nav>
+
+          <h2 id="how">How it works</h2>
+          <div class="guide-steps kit-steps-3">
+<div class="step-card"><span class="step-num" aria-hidden="true">1</span><h3>Is it in the guide?</h3><p>Type the tool's name below. If our AI accounts guide covers it, the guide's page has the answers, sourced and dated.</p></div>
+<div class="step-card"><span class="step-num" aria-hidden="true">2</span><h3>Look it up</h3><p>For each question, open the vendor's own page and pick the answer it gives. Where it isn't stated, say so: that is an answer too.</p></div>
+<div class="step-card"><span class="step-num" aria-hidden="true">3</span><h3>Decide and keep</h3><p>The check shows what each answer means. The decision is yours. Save the record (Word) and add the tool to your register.</p></div>
+          </div>
+
+          <h2 id="check">Check a tool</h2>
+          <div id="builder-wrap">
+            <p class="kit-privacy">
+              <span class="pill-icon" aria-hidden="true">&#x2713;</span>
+              <span>
+                <strong>Runs in your browser.</strong> Nothing you type is sent
+                anywhere or stored, not even on this device. Close the tab and
+                it's gone, so save the record first.
+              </span>
+            </p>
+            <p class="guide-note" id="check-fallback">
+              The check needs JavaScript. Without it, use the
+              <a href="/downloads/ai-tool-check.docx" download>blank checklist (Word)</a>, or
+              read <a href="#questions">the ten questions</a> below.
+            </p>
+            <div class="kit-layout" id="tool-check" hidden>
+              <div class="kit-form">
+                <fieldset class="kit-section" id="sec-tool">
+                  <legend>The tool</legend>
+                  <div class="kit-group">
+<label class="kit-field"><span class="kit-label">Tool</span><span class="kit-hint">The product name, for example the app or extension someone wants to install.</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-record-field="tool" placeholder="For example: a meeting note-taker" /><span class="tc-guide-match" id="guide-match" role="status" hidden></span></label>
+<label class="kit-field"><span class="kit-label">Vendor and plan <span class="kit-optional">optional</span></span><span class="kit-hint">Who makes it, and which plan you checked. Check the plan your firm would actually use.</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-record-field="vendor" placeholder="For example: Acme Inc., Team plan" /></label>
+<label class="kit-field"><span class="kit-label">What it would be used for <span class="kit-optional">optional</span></span><span class="kit-hint">One line, so the record says what was decided for which use.</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-record-field="use" placeholder="For example: summaries of internal meetings" /></label>
+<label class="kit-field"><span class="kit-label">Checked by <span class="kit-optional">optional</span></span><span class="kit-hint">Name or role.</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-record-field="by" placeholder="For example: office manager" /></label>
+                  </div>
+                </fieldset>
+<fieldset class="kit-section" id="q-account">
+  <legend>Question 1 of 10</legend>
+  <div class="kit-group"><div class="kit-field" role="radiogroup" aria-labelledby="l-account">
+    <span class="kit-label" id="l-account">Which account would they use?</span>
+    <span class="kit-hint">A vendor's promises depend on the plan, and only cover the account someone actually signs in to.</span>
+    <p class="tc-look"><strong>Where to look:</strong> Ask the colleague. Then open the vendor's pricing page: is there a business, team or enterprise plan, and is that the one your firm would buy?</p>
+    <div class="kit-rows"><label class="kit-row"><input type="radio" name="q-account" value="work" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">A work plan the firm buys and manages</span></label><label class="kit-row"><input type="radio" name="q-account" value="personal" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">A personal account, free or paid by the employee</span></label><label class="kit-row"><input type="radio" name="q-account" value="none" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">No account: they use it without signing in</span></label><label class="kit-row"><input type="radio" name="q-account" value="no-work-plan" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">The vendor has no work plan</span></label></div>
+    <p class="tc-reading" data-reading="account" hidden></p>
+    <label class="kit-field"><span class="kit-hint">Where it says so (page or link)</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-where="account" placeholder="https://..." /></label>
+  </div></div>
+</fieldset>
+<fieldset class="kit-section" id="q-training">
+  <legend>Question 2 of 10</legend>
+  <div class="kit-group"><div class="kit-field" role="radiogroup" aria-labelledby="l-training">
+    <span class="kit-label" id="l-training">Does it train on what you enter?</span>
+    <span class="kit-hint">Content used for training can't be taken back out of a model.</span>
+    <p class="tc-look"><strong>Where to look:</strong> The privacy policy (search the page for &quot;train&quot;, &quot;improve&quot; or &quot;model&quot;), the help article on data or AI settings, and for a work plan the business terms or trust page.</p>
+    <div class="kit-rows"><label class="kit-row"><input type="radio" name="q-training" value="no" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">No, not by default</span></label><label class="kit-row"><input type="radio" name="q-training" value="opt-out" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Yes, unless someone switches it <strong>off</strong></span></label><label class="kit-row"><input type="radio" name="q-training" value="yes" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Yes, and it can't be switched <strong>off</strong></span></label><label class="kit-row"><input type="radio" name="q-training" value="not-stated" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">The vendor's pages don't say</span></label></div>
+    <p class="tc-reading" data-reading="training" hidden></p>
+    <label class="kit-field"><span class="kit-hint">Where it says so (page or link)</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-where="training" placeholder="https://..." /></label>
+  </div></div>
+</fieldset>
+<fieldset class="kit-section" id="q-retention">
+  <legend>Question 3 of 10</legend>
+  <div class="kit-group"><div class="kit-field" role="radiogroup" aria-labelledby="l-retention">
+    <span class="kit-label" id="l-retention">How long does it keep what you enter?</span>
+    <span class="kit-hint">Client data that stays with the vendor stays in your records of processing, and in any breach.</span>
+    <p class="tc-look"><strong>Where to look:</strong> The privacy policy's section on retention or deletion, and the help article on deleting history.</p>
+    <div class="kit-rows"><label class="kit-row"><input type="radio" name="q-retention" value="short" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Deleted soon after use, or your admin sets the period</span></label><label class="kit-row"><input type="radio" name="q-retention" value="until-deleted" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Kept until someone deletes it, or for a long fixed period</span></label><label class="kit-row"><input type="radio" name="q-retention" value="cannot-delete" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">It can't be deleted</span></label><label class="kit-row"><input type="radio" name="q-retention" value="not-stated" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">The vendor's pages don't say</span></label></div>
+    <p class="tc-reading" data-reading="retention" hidden></p>
+    <label class="kit-field"><span class="kit-hint">Where it says so (page or link)</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-where="retention" placeholder="https://..." /></label>
+  </div></div>
+</fieldset>
+<fieldset class="kit-section" id="q-human_review">
+  <legend>Question 4 of 10</legend>
+  <div class="kit-group"><div class="kit-field" role="radiogroup" aria-labelledby="l-human_review">
+    <span class="kit-label" id="l-human_review">Can people at the vendor read it?</span>
+    <span class="kit-hint">Some vendors have staff or contractors read samples to improve quality.</span>
+    <p class="tc-look"><strong>Where to look:</strong> The privacy policy or the AI terms: search for &quot;review&quot;, &quot;human&quot;, &quot;quality&quot; or &quot;abuse&quot;.</p>
+    <div class="kit-rows"><label class="kit-row"><input type="radio" name="q-human_review" value="no" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">No, or only to investigate abuse or answer a legal request</span></label><label class="kit-row"><input type="radio" name="q-human_review" value="feedback" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Only what someone sends as feedback</span></label><label class="kit-row"><input type="radio" name="q-human_review" value="yes" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Yes, people review samples</span></label><label class="kit-row"><input type="radio" name="q-human_review" value="not-stated" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">The vendor's pages don't say</span></label></div>
+    <p class="tc-reading" data-reading="human_review" hidden></p>
+    <label class="kit-field"><span class="kit-hint">Where it says so (page or link)</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-where="human_review" placeholder="https://..." /></label>
+  </div></div>
+</fieldset>
+<fieldset class="kit-section" id="q-location">
+  <legend>Question 5 of 10</legend>
+  <div class="kit-group"><div class="kit-field" role="radiogroup" aria-labelledby="l-location">
+    <span class="kit-label" id="l-location">Where is it stored and processed?</span>
+    <span class="kit-hint">Personal data that leaves the EU needs a legal basis for the transfer, such as an adequacy decision or standard contractual clauses.</span>
+    <p class="tc-look"><strong>Where to look:</strong> The privacy policy (search for &quot;transfer&quot;, &quot;country&quot; or &quot;United States&quot;), the trust page, or the processor agreement.</p>
+    <div class="kit-rows"><label class="kit-row"><input type="radio" name="q-location" value="eu" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">In the EU or EEA, or your firm can choose the EU</span></label><label class="kit-row"><input type="radio" name="q-location" value="outside-safeguards" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Outside the EU, and the vendor names how transfers are covered</span></label><label class="kit-row"><input type="radio" name="q-location" value="outside-none" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Outside the EU, and no basis for the transfer is named</span></label><label class="kit-row"><input type="radio" name="q-location" value="not-stated" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">The vendor's pages don't say</span></label></div>
+    <p class="tc-reading" data-reading="location" hidden></p>
+    <label class="kit-field"><span class="kit-hint">Where it says so (page or link)</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-where="location" placeholder="https://..." /></label>
+  </div></div>
+</fieldset>
+<fieldset class="kit-section" id="q-contract">
+  <legend>Question 6 of 10</legend>
+  <div class="kit-group"><div class="kit-field" role="radiogroup" aria-labelledby="l-contract">
+    <span class="kit-label" id="l-contract">Does the vendor sign a processor agreement (DPA) with your firm?</span>
+    <span class="kit-hint">When a tool processes personal data for your firm, the GDPR requires a contract that sets out how (Article 28).</span>
+    <p class="tc-look"><strong>Where to look:</strong> Search the vendor's site for &quot;DPA&quot; or &quot;data processing agreement&quot;. It is often part of the business terms, a page to sign, or available on request.</p>
+    <div class="kit-rows"><label class="kit-row"><input type="radio" name="q-contract" value="yes" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Yes, for the plan your firm would use</span></label><label class="kit-row"><input type="radio" name="q-contract" value="higher-plan" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Only on a higher plan</span></label><label class="kit-row"><input type="radio" name="q-contract" value="no" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">No, only consumer terms</span></label><label class="kit-row"><input type="radio" name="q-contract" value="not-stated" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">The vendor's pages don't say</span></label></div>
+    <p class="tc-reading" data-reading="contract" hidden></p>
+    <label class="kit-field"><span class="kit-hint">Where it says so (page or link)</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-where="contract" placeholder="https://..." /></label>
+  </div></div>
+</fieldset>
+<fieldset class="kit-section" id="q-admin">
+  <legend>Question 7 of 10</legend>
+  <div class="kit-group"><div class="kit-field" role="radiogroup" aria-labelledby="l-admin">
+    <span class="kit-label" id="l-admin">Can your firm manage the accounts?</span>
+    <span class="kit-hint">When someone leaves, a firm-managed account stays with the firm; a personal one leaves with them.</span>
+    <p class="tc-look"><strong>Where to look:</strong> The vendor's admin or team documentation: adding and removing people, single sign-on, settings for the whole team.</p>
+    <div class="kit-rows"><label class="kit-row"><input type="radio" name="q-admin" value="yes" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Yes: an admin adds and removes people and sets the settings</span></label><label class="kit-row"><input type="radio" name="q-admin" value="partly" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Partly: shared billing, but little control over settings or data</span></label><label class="kit-row"><input type="radio" name="q-admin" value="no" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">No</span></label><label class="kit-row"><input type="radio" name="q-admin" value="not-stated" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">The vendor's pages don't say</span></label></div>
+    <p class="tc-reading" data-reading="admin" hidden></p>
+    <label class="kit-field"><span class="kit-hint">Where it says so (page or link)</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-where="admin" placeholder="https://..." /></label>
+  </div></div>
+</fieldset>
+<fieldset class="kit-section" id="q-subprocessors">
+  <legend>Question 8 of 10</legend>
+  <div class="kit-group"><div class="kit-field" role="radiogroup" aria-labelledby="l-subprocessors">
+    <span class="kit-label" id="l-subprocessors">Which other companies receive what you enter?</span>
+    <span class="kit-hint">Many AI features run on another company's model, such as OpenAI's or Anthropic's. That company then receives what you enter.</span>
+    <p class="tc-look"><strong>Where to look:</strong> The sub-processor list (often linked from the processor agreement or the trust page) and the vendor's AI terms.</p>
+    <div class="kit-rows"><label class="kit-row"><input type="radio" name="q-subprocessors" value="listed-terms" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">A published list, and the vendor says what the AI providers may do with the data</span></label><label class="kit-row"><input type="radio" name="q-subprocessors" value="listed-only" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">A published list, but nothing on what the AI providers may do</span></label><label class="kit-row"><input type="radio" name="q-subprocessors" value="not-stated" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">No list found</span></label></div>
+    <p class="tc-reading" data-reading="subprocessors" hidden></p>
+    <label class="kit-field"><span class="kit-hint">Where it says so (page or link)</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-where="subprocessors" placeholder="https://..." /></label>
+  </div></div>
+</fieldset>
+<fieldset class="kit-section" id="q-access">
+  <legend>Question 9 of 10</legend>
+  <div class="kit-group"><div class="kit-field" role="radiogroup" aria-labelledby="l-access">
+    <span class="kit-label" id="l-access">What can it read beyond what someone types?</span>
+    <span class="kit-hint">Browser extensions, meeting note-takers and connected apps can see far more than what someone pastes in.</span>
+    <p class="tc-look"><strong>Where to look:</strong> The permissions the app or extension asks for when it is installed, and the vendor's page on integrations or connectors.</p>
+    <div class="kit-rows"><label class="kit-row"><input type="radio" name="q-access" value="typed" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Only what someone types, pastes or uploads</span></label><label class="kit-row"><input type="radio" name="q-access" value="connected-admin" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Connected mail, files, calendars or meetings, and an admin decides which</span></label><label class="kit-row"><input type="radio" name="q-access" value="everything" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Every page, screen or meeting it can reach, with no admin control</span></label><label class="kit-row"><input type="radio" name="q-access" value="not-stated" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">The vendor's pages don't say</span></label></div>
+    <p class="tc-reading" data-reading="access" hidden></p>
+    <label class="kit-field"><span class="kit-hint">Where it says so (page or link)</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-where="access" placeholder="https://..." /></label>
+  </div></div>
+</fieldset>
+<fieldset class="kit-section" id="q-deletion">
+  <legend>Question 10 of 10</legend>
+  <div class="kit-group"><div class="kit-field" role="radiogroup" aria-labelledby="l-deletion">
+    <span class="kit-label" id="l-deletion">Can you get it deleted, and how do you reach the vendor?</span>
+    <span class="kit-hint">If client data goes in by mistake, you need to remove it and record what you did.</span>
+    <p class="tc-look"><strong>Where to look:</strong> The help article on deleting history or the account, and the privacy policy's contact for privacy requests.</p>
+    <div class="kit-rows"><label class="kit-row"><input type="radio" name="q-deletion" value="self" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Yes: you delete it yourself, and the vendor says when it is gone for good</span></label><label class="kit-row"><input type="radio" name="q-deletion" value="request" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Only by asking the vendor (an address or a form)</span></label><label class="kit-row"><input type="radio" name="q-deletion" value="not-stated" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">The vendor's pages don't say</span></label></div>
+    <p class="tc-reading" data-reading="deletion" hidden></p>
+    <label class="kit-field"><span class="kit-hint">Where it says so (page or link)</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-where="deletion" placeholder="https://..." /></label>
+  </div></div>
+</fieldset>
+                <fieldset class="kit-section" id="sec-decision">
+                  <legend>Decision</legend>
+                  <div class="kit-group">
+<div class="kit-field" role="radiogroup" aria-labelledby="l-decision"><span class="kit-label" id="l-decision">Your decision</span><span class="kit-hint">The check doesn't decide. Write down what your firm decided, so the record says it.</span><div class="kit-rows"><label class="kit-row"><input type="radio" name="f-decision" value="allowed" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Allowed, on the account checked, with the data below</span></label><label class="kit-row"><input type="radio" name="f-decision" value="no-client-data" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Allowed, but no client or other personal data</span></label><label class="kit-row"><input type="radio" name="f-decision" value="not-allowed" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Not allowed</span></label><label class="kit-row"><input type="radio" name="f-decision" value="waiting" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Not decided yet: waiting for the vendor</span></label></div></div>
+<label class="kit-field"><span class="kit-label">Which data may go in, and any conditions <span class="kit-optional">optional</span></span><textarea class="kit-input" id="f-note" rows="3" autocomplete="off" spellcheck="false" maxlength="600" placeholder="For example: no client names; training switched off on every account; review again in March"></textarea></label>
+                  </div>
+                </fieldset>
+                <div class="kit-bar" id="kit-bar">
+                  <div class="kit-bar-text" id="kit-bar-text">Answer what the vendor's pages say</div>
+                  <button type="button" class="kit-btn kit-btn-primary" id="kit-bar-save">See the record</button>
+                </div>
+              </div>
+              <aside class="kit-summary" aria-label="What the answers mean" aria-live="polite">
+                <div class="kit-card">
+                  <p class="kit-card-title">What the answers mean <span class="tc-progress" id="progress"></span></p>
+                  <div id="meaning"></div>
+                </div>
+                <div class="kit-card" id="save-card" tabindex="-1">
+                  <p class="kit-card-title">Save the record</p>
+                  <div class="kit-actions">
+                    <button type="button" id="tc-download" class="kit-btn kit-btn-primary">Record (Word)</button>
+                    <button type="button" id="tc-print" class="kit-btn">Print or PDF</button>
+                    <button type="button" id="tc-copy" class="kit-btn">Copy as text</button>
+                  </div>
+                  <p class="kit-save-why">Keep it with your AI accounts register, so the next person can see what was checked, where, and what was decided.</p>
+                  <div class="kit-actions kit-actions-quiet">
+                    <button type="button" id="tc-clear" class="kit-btn kit-btn-quiet">Clear</button>
+                  </div>
+                </div>
+                <div class="kit-card kit-doc-card">
+                  <p class="kit-card-title">The record</p>
+                  <div class="kit-doc" id="preview"></div>
+                </div>
+              </aside>
+            </div>
+            <div id="print-record"></div>
+          </div>
+
+          <h2 id="questions">The ten questions</h2>
+          <p class="guide-measure">The same questions as a list, with where to look and how to read each answer. For anyone who prefers paper: the <a data-cta="toolcheck-blank" href="/downloads/ai-tool-check.docx" download>blank checklist (Word)</a>.</p>
+          <details class="guide-more">
+            <summary>All ten, with how to read the answers <span class="summary-hint">for reading or printing</span></summary>
+<ol class="tc-static">
+<li><h3>Which account would they use?</h3><p>A vendor's promises depend on the plan, and only cover the account someone actually signs in to.</p><p><strong>Where to look:</strong> Ask the colleague. Then open the vendor's pricing page: is there a business, team or enterprise plan, and is that the one your firm would buy?</p><ul>
+<li><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>A work plan the firm buys and manages</span><span>The vendor's business terms apply. Answer the other questions from that plan's pages, not the consumer ones.</span></li>
+<li><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>A personal account, free or paid by the employee</span><span>Your firm has no contract with the vendor and can't see, manage or delete the account. The consumer terms apply.</span></li>
+<li><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>No account: they use it without signing in</span><span>The consumer terms apply, and there is no account your firm can manage or clean up.</span></li>
+<li><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>The vendor has no work plan</span><span>Everyone uses the consumer terms. Decide whether the tool is allowed at all, and with which data.</span></li>
+</ul></li>
+<li><h3>Does it train on what you enter?</h3><p>Content used for training can't be taken back out of a model.</p><p><strong>Where to look:</strong> The privacy policy (search the page for &quot;train&quot;, &quot;improve&quot; or &quot;model&quot;), the help article on data or AI settings, and for a work plan the business terms or trust page.</p><ul>
+<li><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No, not by default</span><span>Note where the vendor says so, and whether feedback people send (a thumbs up or down) is an exception.</span></li>
+<li><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Yes, unless someone switches it <strong>off</strong></span><span>Only acceptable if the setting is <strong>off</strong> on every account before anything goes in. On personal accounts your firm can't check that.</span></li>
+<li><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes, and it can't be switched <strong>off</strong></span><span>Anything entered may be used to train the vendor's models. Keep client data out.</span></li>
+<li><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>The vendor's pages don't say</span><span>Treat it as open until the vendor confirms in writing.</span></li>
+</ul></li>
+<li><h3>How long does it keep what you enter?</h3><p>Client data that stays with the vendor stays in your records of processing, and in any breach.</p><p><strong>Where to look:</strong> The privacy policy's section on retention or deletion, and the help article on deleting history.</p><ul>
+<li><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Deleted soon after use, or your admin sets the period</span><span>Note the period and who controls it.</span></li>
+<li><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Kept until someone deletes it, or for a long fixed period</span><span>It stays with the vendor until someone acts. Decide who deletes what, and when.</span></li>
+<li><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>It can't be deleted</span><span>Whatever goes in stays. Keep client data out.</span></li>
+<li><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>The vendor's pages don't say</span><span>Ask the vendor, and assume it is kept until you know.</span></li>
+</ul></li>
+<li><h3>Can people at the vendor read it?</h3><p>Some vendors have staff or contractors read samples to improve quality.</p><p><strong>Where to look:</strong> The privacy policy or the AI terms: search for &quot;review&quot;, &quot;human&quot;, &quot;quality&quot; or &quot;abuse&quot;.</p><ul>
+<li><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No, or only to investigate abuse or answer a legal request</span><span>Note the exceptions the vendor names.</span></li>
+<li><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Only what someone sends as feedback</span><span>Tell staff not to send feedback on anything with client data in it.</span></li>
+<li><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes, people review samples</span><span>Assume a person at the vendor could read anything entered. Keep client data out.</span></li>
+<li><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>The vendor's pages don't say</span><span>Ask the vendor in writing.</span></li>
+</ul></li>
+<li><h3>Where is it stored and processed?</h3><p>Personal data that leaves the EU needs a legal basis for the transfer, such as an adequacy decision or standard contractual clauses.</p><p><strong>Where to look:</strong> The privacy policy (search for &quot;transfer&quot;, &quot;country&quot; or &quot;United States&quot;), the trust page, or the processor agreement.</p><ul>
+<li><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>In the EU or EEA, or your firm can choose the EU</span><span>Check that it covers processing as well as storage, and every feature: web search and AI features are often exceptions.</span></li>
+<li><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Outside the EU, and the vendor names how transfers are covered</span><span>Common for US vendors. Note which basis the vendor names, so you can answer a client who asks.</span></li>
+<li><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Outside the EU, and no basis for the transfer is named</span><span>Ask the vendor how transfers are covered before any personal data goes in.</span></li>
+<li><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>The vendor's pages don't say</span><span>Ask the vendor in writing.</span></li>
+</ul></li>
+<li><h3>Does the vendor sign a processor agreement (DPA) with your firm?</h3><p>When a tool processes personal data for your firm, the GDPR requires a contract that sets out how (Article 28).</p><p><strong>Where to look:</strong> Search the vendor's site for &quot;DPA&quot; or &quot;data processing agreement&quot;. It is often part of the business terms, a page to sign, or available on request.</p><ul>
+<li><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Yes, for the plan your firm would use</span><span>Note how it is agreed (part of the terms, or signed) and keep a copy with this record.</span></li>
+<li><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Only on a higher plan</span><span>The plan in question doesn't come with one. Move to that plan, or keep personal data out.</span></li>
+<li><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>No, only consumer terms</span><span>Keep client data and other personal data out.</span></li>
+<li><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>The vendor's pages don't say</span><span>Ask the vendor. Until you have one, keep personal data out.</span></li>
+</ul></li>
+<li><h3>Can your firm manage the accounts?</h3><p>When someone leaves, a firm-managed account stays with the firm; a personal one leaves with them.</p><p><strong>Where to look:</strong> The vendor's admin or team documentation: adding and removing people, single sign-on, settings for the whole team.</p><ul>
+<li><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Yes: an admin adds and removes people and sets the settings</span><span>Decide who the admin is, and add removal to your leavers checklist.</span></li>
+<li><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Partly: shared billing, but little control over settings or data</span><span>Note what the admin can't control, and cover it in your rules.</span></li>
+<li><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>No</span><span>Your firm can't remove people or their data. Keep client data out.</span></li>
+<li><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>The vendor's pages don't say</span><span>Ask the vendor what an admin can do.</span></li>
+</ul></li>
+<li><h3>Which other companies receive what you enter?</h3><p>Many AI features run on another company's model, such as OpenAI's or Anthropic's. That company then receives what you enter.</p><p><strong>Where to look:</strong> The sub-processor list (often linked from the processor agreement or the trust page) and the vendor's AI terms.</p><ul>
+<li><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>A published list, and the vendor says what the AI providers may do with the data</span><span>Note the AI providers and what the vendor says they may do, for example no training and a set retention period.</span></li>
+<li><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>A published list, but nothing on what the AI providers may do</span><span>Ask the vendor whether the AI providers keep or train on what you enter.</span></li>
+<li><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>No list found</span><span>Ask the vendor for its sub-processor list.</span></li>
+</ul></li>
+<li><h3>What can it read beyond what someone types?</h3><p>Browser extensions, meeting note-takers and connected apps can see far more than what someone pastes in.</p><p><strong>Where to look:</strong> The permissions the app or extension asks for when it is installed, and the vendor's page on integrations or connectors.</p><ul>
+<li><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Only what someone types, pastes or uploads</span><span>The risk is limited to what people choose to enter.</span></li>
+<li><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Connected mail, files, calendars or meetings, and an admin decides which</span><span>Decide which connections are allowed, and switch the rest <strong>off</strong>.</span></li>
+<li><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Every page, screen or meeting it can reach, with no admin control</span><span>It can collect client data nobody chose to enter. Keep it off devices and calls that carry client data.</span></li>
+<li><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>The vendor's pages don't say</span><span>Look at the permissions it asks for when installed, and ask the vendor.</span></li>
+</ul></li>
+<li><h3>Can you get it deleted, and how do you reach the vendor?</h3><p>If client data goes in by mistake, you need to remove it and record what you did.</p><p><strong>Where to look:</strong> The help article on deleting history or the account, and the privacy policy's contact for privacy requests.</p><ul>
+<li><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Yes: you delete it yourself, and the vendor says when it is gone for good</span><span>Note the steps and the period, for the day it is needed.</span></li>
+<li><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>Only by asking the vendor (an address or a form)</span><span>Note the address or form, and how long the vendor says it takes.</span></li>
+<li><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>The vendor's pages don't say</span><span>Find the vendor's privacy contact before anyone starts using the tool.</span></li>
+</ul></li>
+</ol>
+          </details>
+
+          <div class="guide-bridge" id="help">
+            <h2>Which tools is your team really using?</h2>
+            <p class="guide-measure">This check covers one tool at a time, and only what the vendor promises. It can't tell you which AI tools your colleagues already use, on which accounts, or with which client data. Noxiom's fixed-price AI usage review finds out from an anonymous staff survey, your admin screens and your billing, and turns it into rules that fit how your team works.</p>
+            <div class="guide-cta-row">
+              <a data-cta="toolcheck-sample" href="/sample-report" class="cta-button">Read a sample report</a>
+              <a data-cta="toolcheck-intake" href="/contact" class="guide-text-link">Book a 30-minute call &rarr;</a>
+            </div>
+          </div>
+
+          <h2 id="faq">Questions</h2>
+<div class="guide-accordion">
+<details class="guide-faq"><summary>Is Grammarly, DeepL or Notion AI safe for confidential information?</summary><p>That depends less on the tool than on the account and the plan. A personal account has no contract with your firm; a work plan usually comes with a processor agreement and admin control. Our AI accounts guide covers DeepL, Grammarly, Notion AI and Perplexity per account, with sources. For other tools, the ten questions show what to look for.</p></details>
+<details class="guide-faq"><summary>Can I use an AI tool at work if the firm hasn't approved it?</summary><p>Ask first. In the Netherlands, personal data put into an AI chatbot against your employer's agreements counts as a data breach, according to the Dutch data protection authority. Checking a tool before anyone uses it is how a firm avoids that.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a></sup></p></details>
+<details class="guide-faq"><summary>What if the vendor's pages don't answer a question?</summary><p>Write to the vendor and keep the answer with the record. Until then, treat the question as open, not as a yes. A sales call or a support chat is not the vendor's terms; ask for the page or the clause.</p></details>
+<details class="guide-faq"><summary>Why ten questions and no score?</summary><p>Because one answer can decide it. Without a processor agreement, client data stays out however well the tool does on everything else. A total would hide that, so the check shows each answer and what it means.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></p></details>
+<details class="guide-faq"><summary>Does the check store or send what I fill in?</summary><p>No. It runs in your browser and sends nothing, not even to Noxiom. Nothing is saved on your device either: close the tab and it is gone, so save the record first.</p></details>
+</div>
+
+          <h2 id="about">About this kit</h2>
+          <details class="guide-more">
+            <summary>What it does and doesn't do</summary>
+            <p><strong>It gives you</strong> the ten things to look up before an AI tool gets near client data, where vendors usually say them, and what each answer means for a small firm. The record says what was found, where, and what the firm decided.</p>
+            <p><strong>It doesn't</strong> check the vendor for you, verify that a vendor keeps its promises, or decide whether your use is lawful. The answers are only as good as the pages they came from, so note the page and the date. It is not legal advice.</p>
+          </details>
+          <details class="guide-more" id="reuse">
+            <summary>Reuse it <span class="summary-hint">CC BY 4.0</span></summary>
+            <p>The questions and readings are published under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>. Use them in your own client materials; credit Noxiom and link to this page. The record you make is yours.</p>
+            <p>The source is public on GitHub: <a href="https://github.com/noxiom/ai-client-data-kits" rel="noopener">noxiom/ai-client-data-kits</a>.</p>
+          </details>
+          <details class="guide-more" id="changes">
+            <summary>Change log and corrections <span class="summary-hint">version 1.0.0, next check by 29 December 2026</span></summary>
+<ul class="report-list">
+<li><strong>1 December 2026:</strong> First version: ten questions to check an AI tool that isn't in the AI accounts guide, how to read each answer, and a record you fill in and save in your browser. A blank checklist in Word for anyone who prefers paper.</li>
+</ul>
+            <p>Spot something wrong or missing? Email <a href="mailto:contact@noxiom.com">contact@noxiom.com</a>. We check it, correct it and log the change here.</p>
+          </details>
+          <details class="guide-more" id="sources">
+            <summary>Sources</summary>
+            <p class="guide-note">"Checked" is the date we last read the page.</p>
+            <ol class="guide-sources">
+<li id="src-1"><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" rel="noopener">EUR-Lex: Regulation (EU) 2016/679 (General Data Protection Regulation)</a>. Page dated 27 April 2016. Checked 29 November 2026.</li>
+<li id="src-2"><a href="https://www.autoriteitpersoonsgegevens.nl/en/current/caution-use-of-ai-chatbot-may-lead-to-data-breaches" rel="noopener">Autoriteit Persoonsgegevens (Dutch data protection authority): Caution: use of AI chatbot may lead to data breaches</a>. Page dated 6 August 2024. Checked 29 November 2026.</li>
+</ol>
+          </details>
+
+<!-- include: res-ai-tool-check-more -->
+          <p class="report-footnote">
+            Written by <a href="/about">Samuil Gnocchi</a>, founder of <span class="brandname">Noxiom</span>, which reviews how small firms use AI tools with client data. Version 1.0.0, checked 1 December 2026. Not legal advice.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <!-- include: footer -->
+    <script src="scripts.js"></script>
+    <script type="application/json" id="kit-data">{"id":"new-tool-check","version":"1.0.0","guideTools":[{"id":"chatgpt","name":"ChatGPT","slug":"chatgpt-personal-vs-business","names":["ChatGPT"]},{"id":"copilot","name":"Microsoft Copilot","slug":"copilot-personal-vs-work","names":["Microsoft Copilot","Copilot"]},{"id":"gemini","name":"Gemini","slug":"gemini-personal-vs-workspace","names":["Gemini"]},{"id":"claude","name":"Claude","slug":"claude-personal-vs-team","names":["Claude"]},{"id":"deepseek","name":"DeepSeek","slug":"deepseek-business-data","names":["DeepSeek"]},{"id":"deepl","name":"DeepL","slug":"deepl-free-vs-pro","names":["DeepL"]},{"id":"grammarly","name":"Grammarly","slug":"grammarly-personal-vs-work","names":["Grammarly"]},{"id":"notion","name":"Notion AI","slug":"notion-ai-personal-vs-business","names":["Notion AI","Notion"]},{"id":"perplexity","name":"Perplexity","slug":"perplexity-personal-vs-enterprise","names":["Perplexity"]}],"fields":[{"id":"tool","label":"Tool"},{"id":"vendor","label":"Vendor and plan"},{"id":"use","label":"What it would be used for"},{"id":"by","label":"Checked by"}],"questions":[{"id":"account","q":"Which account would they use?","options":[{"id":"work","label":"A work plan the firm buys and manages","tone":"good","reading":"The vendor's business terms apply. Answer the other questions from that plan's pages, not the consumer ones."},{"id":"personal","label":"A personal account, free or paid by the employee","tone":"critical","reading":"Your firm has no contract with the vendor and can't see, manage or delete the account. The consumer terms apply."},{"id":"none","label":"No account: they use it without signing in","tone":"critical","reading":"The consumer terms apply, and there is no account your firm can manage or clean up."},{"id":"no-work-plan","label":"The vendor has no work plan","tone":"critical","reading":"Everyone uses the consumer terms. Decide whether the tool is allowed at all, and with which data."}]},{"id":"training","q":"Does it train on what you enter?","options":[{"id":"no","label":"No, not by default","tone":"good","reading":"Note where the vendor says so, and whether feedback people send (a thumbs up or down) is an exception."},{"id":"opt-out","label":"Yes, unless someone switches it off","tone":"warning","reading":"Only acceptable if the setting is off on every account before anything goes in. On personal accounts your firm can't check that."},{"id":"yes","label":"Yes, and it can't be switched off","tone":"critical","reading":"Anything entered may be used to train the vendor's models. Keep client data out."},{"id":"not-stated","label":"The vendor's pages don't say","tone":"unknown","reading":"Treat it as open until the vendor confirms in writing."}]},{"id":"retention","q":"How long does it keep what you enter?","options":[{"id":"short","label":"Deleted soon after use, or your admin sets the period","tone":"good","reading":"Note the period and who controls it."},{"id":"until-deleted","label":"Kept until someone deletes it, or for a long fixed period","tone":"warning","reading":"It stays with the vendor until someone acts. Decide who deletes what, and when."},{"id":"cannot-delete","label":"It can't be deleted","tone":"critical","reading":"Whatever goes in stays. Keep client data out."},{"id":"not-stated","label":"The vendor's pages don't say","tone":"unknown","reading":"Ask the vendor, and assume it is kept until you know."}]},{"id":"human_review","q":"Can people at the vendor read it?","options":[{"id":"no","label":"No, or only to investigate abuse or answer a legal request","tone":"good","reading":"Note the exceptions the vendor names."},{"id":"feedback","label":"Only what someone sends as feedback","tone":"warning","reading":"Tell staff not to send feedback on anything with client data in it."},{"id":"yes","label":"Yes, people review samples","tone":"critical","reading":"Assume a person at the vendor could read anything entered. Keep client data out."},{"id":"not-stated","label":"The vendor's pages don't say","tone":"unknown","reading":"Ask the vendor in writing."}]},{"id":"location","q":"Where is it stored and processed?","options":[{"id":"eu","label":"In the EU or EEA, or your firm can choose the EU","tone":"good","reading":"Check that it covers processing as well as storage, and every feature: web search and AI features are often exceptions."},{"id":"outside-safeguards","label":"Outside the EU, and the vendor names how transfers are covered","tone":"warning","reading":"Common for US vendors. Note which basis the vendor names, so you can answer a client who asks."},{"id":"outside-none","label":"Outside the EU, and no basis for the transfer is named","tone":"critical","reading":"Ask the vendor how transfers are covered before any personal data goes in."},{"id":"not-stated","label":"The vendor's pages don't say","tone":"unknown","reading":"Ask the vendor in writing."}]},{"id":"contract","q":"Does the vendor sign a processor agreement (DPA) with your firm?","options":[{"id":"yes","label":"Yes, for the plan your firm would use","tone":"good","reading":"Note how it is agreed (part of the terms, or signed) and keep a copy with this record."},{"id":"higher-plan","label":"Only on a higher plan","tone":"warning","reading":"The plan in question doesn't come with one. Move to that plan, or keep personal data out."},{"id":"no","label":"No, only consumer terms","tone":"critical","reading":"Keep client data and other personal data out."},{"id":"not-stated","label":"The vendor's pages don't say","tone":"unknown","reading":"Ask the vendor. Until you have one, keep personal data out."}]},{"id":"admin","q":"Can your firm manage the accounts?","options":[{"id":"yes","label":"Yes: an admin adds and removes people and sets the settings","tone":"good","reading":"Decide who the admin is, and add removal to your leavers checklist."},{"id":"partly","label":"Partly: shared billing, but little control over settings or data","tone":"warning","reading":"Note what the admin can't control, and cover it in your rules."},{"id":"no","label":"No","tone":"critical","reading":"Your firm can't remove people or their data. Keep client data out."},{"id":"not-stated","label":"The vendor's pages don't say","tone":"unknown","reading":"Ask the vendor what an admin can do."}]},{"id":"subprocessors","q":"Which other companies receive what you enter?","options":[{"id":"listed-terms","label":"A published list, and the vendor says what the AI providers may do with the data","tone":"good","reading":"Note the AI providers and what the vendor says they may do, for example no training and a set retention period."},{"id":"listed-only","label":"A published list, but nothing on what the AI providers may do","tone":"warning","reading":"Ask the vendor whether the AI providers keep or train on what you enter."},{"id":"not-stated","label":"No list found","tone":"unknown","reading":"Ask the vendor for its sub-processor list."}]},{"id":"access","q":"What can it read beyond what someone types?","options":[{"id":"typed","label":"Only what someone types, pastes or uploads","tone":"good","reading":"The risk is limited to what people choose to enter."},{"id":"connected-admin","label":"Connected mail, files, calendars or meetings, and an admin decides which","tone":"warning","reading":"Decide which connections are allowed, and switch the rest off."},{"id":"everything","label":"Every page, screen or meeting it can reach, with no admin control","tone":"critical","reading":"It can collect client data nobody chose to enter. Keep it off devices and calls that carry client data."},{"id":"not-stated","label":"The vendor's pages don't say","tone":"unknown","reading":"Look at the permissions it asks for when installed, and ask the vendor."}]},{"id":"deletion","q":"Can you get it deleted, and how do you reach the vendor?","options":[{"id":"self","label":"Yes: you delete it yourself, and the vendor says when it is gone for good","tone":"good","reading":"Note the steps and the period, for the day it is needed."},{"id":"request","label":"Only by asking the vendor (an address or a form)","tone":"warning","reading":"Note the address or form, and how long the vendor says it takes."},{"id":"not-stated","label":"The vendor's pages don't say","tone":"unknown","reading":"Find the vendor's privacy contact before anyone starts using the tool."}]}],"decision":{"label":"Your decision","hint":"The check doesn't decide. Write down what your firm decided, so the record says it.","options":[["allowed","Allowed, on the account checked, with the data below"],["no-client-data","Allowed, but no client or other personal data"],["not-allowed","Not allowed"],["waiting","Not decided yet: waiting for the vendor"]],"note_label":"Which data may go in, and any conditions","note_placeholder":"For example: no client names; training switched off on every account; review again in March"},"summary":{"critical":"A problem for client data","critical_note":"Keep client data out of this account, unless the vendor's work plan answers these differently.","warning":"Has a catch","warning_note":"Decide what each catch means for your firm, and write it into your rules.","unknown":"The vendor's pages don't say","unknown_note":"Ask the vendor in writing, and keep the answers with this record.","good":"In your favour","open":"Not looked up yet","clear":"Nothing in these answers rules out client data on this account. Decide which data may go in, add the tool to your register, and check again when the vendor changes its terms.","empty":"Pick an answer for each question. What it means appears here."},"record":{"title":"AI tool check","intro":"Checked against the vendor's own pages. The answers are what the person checking found; the decision is the firm's.","answers":"Answers","answer":"Answer","where":"Where it says so","not_noted":"not noted","not_answered":"Not looked up yet","meaning":"What the answers mean","decision":"Decision","no_decision":"Not recorded","footer":"Made with the free AI tool check at noxiom.com/ai-tool-check (version {version}). Noxiom has not checked these answers. Not legal advice."},"tones":{"good":{"icon":"✓","sr":"In your favour"},"warning":{"icon":"!","sr":"Has a catch"},"critical":{"icon":"✕","sr":"A problem for client data"},"unknown":{"icon":"?","sr":"The vendor doesn't say"},"neutral":{"icon":"","sr":""}},"toneLabels":{"good":"In your favour","warning":"Has a catch","critical":"A problem for client data","unknown":"The vendor doesn't say"}}</script>
+    <script>
+// AI tool check (kit 4): the logic, with no access to the page.
+// Shared by the browser (inlined into /ai-tool-check) and the tests (loaded
+// with require). It reads nothing from the network or the device.
+//
+// The rule: the check shows what each answer means and never adds them up.
+// One answer can decide it, so there is no score; the decision is the
+// firm's, and the record says so.
+(function (root) {
+  "use strict";
+
+  var MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+
+  function pad(n) {
+    return (n < 10 ? "0" : "") + n;
+  }
+
+  function humanDate(date) {
+    return date.getDate() + " " + MONTHS[date.getMonth()] + " " + date.getFullYear();
+  }
+
+  function isoDay(date) {
+    return date.getFullYear() + "-" + pad(date.getMonth() + 1) + "-" + pad(date.getDate());
+  }
+
+  function clean(text) {
+    return String(text == null ? "" : text).replace(/\s+/g, " ").trim();
+  }
+
+  // Letters and digits only, lower case: "Notion AI" and "notion-ai" match.
+  function norm(text) {
+    return clean(text).toLowerCase().replace(/[^a-z0-9]/g, "");
+  }
+
+  // The guide's tool whose name or id the typed name contains, if any.
+  function guideMatch(K, typed) {
+    var t = norm(typed);
+    if (t.length < 3) return null;
+    for (var i = 0; i < K.guideTools.length; i++) {
+      var tool = K.guideTools[i];
+      var keys = [tool.id].concat(tool.names);
+      for (var j = 0; j < keys.length; j++) {
+        var k = norm(keys[j]);
+        if (k && (t.indexOf(k) !== -1 || (t.length >= 4 && k.indexOf(t) === 0))) return tool;
+      }
+    }
+    return null;
+  }
+
+  function option(q, id) {
+    for (var i = 0; i < q.options.length; i++) if (q.options[i].id === id) return q.options[i];
+    return null;
+  }
+
+  // Answers grouped by what they mean, in question order. Never a total.
+  function summarize(K, state) {
+    var out = { critical: [], warning: [], unknown: [], good: [], open: [] };
+    K.questions.forEach(function (q, i) {
+      var o = option(q, (state.answers || {})[q.id]);
+      if (!o) out.open.push(i + 1);
+      else out[o.tone].push({ n: i + 1, q: q.q, label: o.label, reading: o.reading });
+    });
+    out.answered = K.questions.length - out.open.length;
+    return out;
+  }
+
+  // Short lines for the record and the summary card, worst first.
+  function meaning(K, state) {
+    var s = summarize(K, state);
+    var S = K.summary;
+    var lines = [];
+    var item = function (a) { return a.n + ". " + a.q + " " + a.label + "."; };
+    if (s.critical.length) lines.push({ tone: "critical", head: S.critical, note: S.critical_note, items: s.critical.map(item) });
+    if (s.unknown.length) lines.push({ tone: "unknown", head: S.unknown, note: S.unknown_note, items: s.unknown.map(item) });
+    if (s.warning.length) lines.push({ tone: "warning", head: S.warning, note: S.warning_note, items: s.warning.map(item) });
+    if (s.open.length && s.answered) lines.push({ tone: "open", head: S.open, note: "", items: [(s.open.length === 1 ? "Question " : "Questions ") + s.open.join(", ") + "."] });
+    if (!s.critical.length && !s.unknown.length && !s.open.length) lines.push({ tone: "good", head: S.good, note: S.clear, items: [] });
+    return { summary: s, lines: lines };
+  }
+
+  function fill(text, vars) {
+    return String(text).replace(/\{(\w+)\}/g, function (m, k) { return vars[k] != null ? vars[k] : m; });
+  }
+
+  // The record: Word, print and plain text all come from these blocks.
+  function recordBlocks(K, state, date) {
+    var R = K.record;
+    var f = state.fields || {};
+    var tool = clean(f.tool) || "an AI tool";
+    var b = [{ type: "title", text: R.title + ": " + tool }];
+    var meta = [];
+    K.fields.forEach(function (field) {
+      var v = clean(f[field.id]);
+      if (v) meta.push("**" + field.label + ":** " + v);
+    });
+    meta.push("**Date:** " + humanDate(date));
+    b.push({ type: "p", text: meta.join(". ") + "." });
+    b.push({ type: "p", text: R.intro });
+
+    b.push({ type: "h1", text: R.answers });
+    K.questions.forEach(function (q, i) {
+      b.push({ type: "h2", text: i + 1 + ". " + q.q });
+      var o = option(q, (state.answers || {})[q.id]);
+      if (!o) {
+        b.push({ type: "p", text: "**" + R.answer + ":** " + R.not_answered + "." });
+        return;
+      }
+      b.push({ type: "p", text: "**" + R.answer + ":** " + o.label + ". " + o.reading });
+      b.push({ type: "p", text: R.where + ": " + (clean((state.where || {})[q.id]) || R.not_noted) + "." });
+    });
+
+    b.push({ type: "h1", text: R.meaning });
+    meaning(K, state).lines.forEach(function (l) {
+      b.push({ type: "p", text: "**" + l.head + ".** " + l.note });
+      if (l.items.length) b.push({ type: "bullets", items: l.items });
+    });
+
+    b.push({ type: "h1", text: R.decision });
+    var d = null;
+    K.decision.options.forEach(function (o) { if (o[0] === state.decision) d = o[1]; });
+    b.push({ type: "p", text: d ? d + "." : R.no_decision + "." });
+    if (clean(state.note)) b.push({ type: "p", text: clean(state.note) });
+    b.push({ type: "small", text: fill(R.footer, { version: K.version }) });
+    return b.filter(function (x) { return x.type !== "p" || x.text; });
+  }
+
+  function blocksToText(blocks) {
+    var plain = function (t) { return String(t).replace(/\*\*/g, "").replace(/\t/g, " "); };
+    var out = [];
+    blocks.forEach(function (b) {
+      if (b.type === "title") out.push(plain(b.text).toUpperCase(), "");
+      else if (b.type === "h1") out.push("", plain(b.text).toUpperCase());
+      else if (b.type === "h2") out.push("", plain(b.text));
+      else if (b.type === "bullets") b.items.forEach(function (i) { out.push("- " + plain(i)); });
+      else out.push(plain(b.text), "");
+    });
+    return out.join("\n").replace(/\n{3,}/g, "\n\n").trim() + "\n";
+  }
+
+  function hasAnswers(state) {
+    var f = state.fields || {};
+    var any = function (o) { return Object.keys(o || {}).some(function (k) { return clean(o[k]); }); };
+    return any(f) || any(state.answers) || any(state.where) || !!state.decision || !!clean(state.note);
+  }
+
+  var api = {
+    humanDate: humanDate,
+    isoDay: isoDay,
+    guideMatch: guideMatch,
+    summarize: summarize,
+    meaning: meaning,
+    recordBlocks: recordBlocks,
+    blocksToText: blocksToText,
+    hasAnswers: hasAnswers
+  };
+  if (typeof module === "object" && module.exports) module.exports = api;
+  else root.ToolCheckLogic = api;
+})(this);
+    </script>
+    <script>
+// "on" and "off" in bold wherever the text describes a setting's state:
+// "training is on until an admin switches it off". Bold, not underline.
+// Dutch "aan" and "uit" the same way: "de instelling staat aan".
+//
+// One file for every place that shows guide or kit text: the guide and kit
+// renderers (Node), the Word records (docx-core.js, Node and browser) and
+// the kit pages in the browser, where it is inlined. Plain JavaScript with
+// no dependencies, loaded with require() or as a classic script.
+(function (root) {
+  "use strict";
+
+  var WORD = /(^|[^\wÀ-ɏ-])(on|off|aan|uit)(?![\wÀ-ɏ-])/gi;
+
+  // Is the word at text[i] a setting's state? before/after: the text around it.
+  function isState(word, before, after) {
+    var w = word.toLowerCase();
+    if (w === "off") {
+      // "whoever signs it off", "keep it off devices": not a setting.
+      if (/\bsign(?:s|ed|ing)?\s+(?:\w+\s+)?$/i.test(before)) return false;
+      if (/^\s+(?:devices?|calls?|the\s+record)\b/i.test(after)) return false;
+      return true;
+    }
+    if (w === "on") {
+      if (/^\s+(?:by\s+default|until|unless|or\s+off)\b/i.test(after)) return true;
+      // "switch on single sign-on", "turn on audit logs".
+      if (/\b(?:switch(?:es|ed|ing)?|turn(?:s|ed|ing)?)\s+$/i.test(before)) return true;
+      var end = /^(?:\s*$|\s*[,.;:!?)]|\s+(?:for|and|so|then|when|while|if|in|at)\b)/i.test(after);
+      if (!end) return false;
+      // "is on,", "switch it on.", "with training on:", or a label that is just "On".
+      if (/\b(?:is|was|are|were|be|been|stays?|stayed|starts?|started|left|leave|keep|kept|switch(?:es|ed|ing)?|turn(?:s|ed|ing)?|toggle[sd]?)\s+(?:(?:it|that|this|them|training|history|feedback)\s+)?$/i.test(before)) return true;
+      if (/\bwith\s+(?:the\s+)?(?:training|history|setting|it)\s+$/i.test(before)) return true;
+      // "was the training setting on at the time?"
+      if (/\b(?:setting|training|history)\s+$/i.test(before)) return true;
+      return /^\s*$/.test(before);
+    }
+    // Dutch: "staat aan", "stond de instelling ... aan", "zet die dan uit".
+    var end2 = /^(?:\s*$|\s*[,.;:!?)]|\s+(?:in|onder|op|voor|bij|en|dan|zodat|als|tot)\b)/i.test(after);
+    if (!end2) return false;
+    if (/\b(?:staat|stond|staan|stonden)\b[^.;:!?]{0,60}$/i.test(before)) return true;
+    if (/\b(?:zet|zetten|zette)\b[^.;:!?]{0,60}$/i.test(before)) return true;
+    return false;
+  }
+
+  // Wraps each state word in open + word + close. Plain text in, text out.
+  function mark(text, open, close) {
+    var s = String(text);
+    return s.replace(WORD, function (m, lead, word, offset) {
+      var at = offset + lead.length;
+      return isState(word, s.slice(0, at), s.slice(at + word.length)) ? lead + open + word + close : m;
+    });
+  }
+
+  // For **bold** text (Word records, Markdown): leaves existing bold alone.
+  function markText(text) {
+    return String(text)
+      .split(/(\*\*[^*]+\*\*)/)
+      .map(function (part) { return /^\*\*[^*]+\*\*$/.test(part) ? part : mark(part, "**", "**"); })
+      .join("");
+  }
+
+  // For HTML: only text between tags, never attributes, and not inside
+  // elements where it would be wrong (code, scripts, links, existing bold).
+  var SKIP = /^(?:head|script|style|title|textarea|strong|b|a|code|pre|option|template|q|blockquote)$/i;
+  function boldHtml(html) {
+    var depth = 0;
+    var stack = [];
+    return String(html)
+      .split(/(<!--[\s\S]*?-->|<[^>]+>)/)
+      .map(function (part) {
+        if (!part) return part;
+        if (part[0] === "<") {
+          var m = /^<(\/?)([a-zA-Z][\w-]*)/.exec(part);
+          if (m && SKIP.test(m[2])) {
+            if (!m[1] && !/\/>$/.test(part)) { stack.push(m[2].toLowerCase()); depth++; }
+            else if (m[1] && stack.length && stack[stack.length - 1] === m[2].toLowerCase()) { stack.pop(); depth--; }
+          }
+          return part;
+        }
+        return depth ? part : mark(part, "<strong>", "</strong>");
+      })
+      .join("");
+  }
+
+  // For the browser: the same on live text nodes under an element.
+  function paint(el) {
+    if (!el || !el.ownerDocument) return;
+    var doc = el.ownerDocument;
+    var walker = doc.createTreeWalker(el, 4, null);
+    var nodes = [];
+    for (var n = walker.nextNode(); n; n = walker.nextNode()) nodes.push(n);
+    nodes.forEach(function (node) {
+      for (var p = node.parentNode; p && p !== el.parentNode; p = p.parentNode) if (p.nodeType === 1 && SKIP.test(p.nodeName)) return;
+      var html = mark(node.nodeValue.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"), "<strong>", "</strong>");
+      if (html.indexOf("<strong>") === -1) return;
+      var span = doc.createElement("span");
+      span.innerHTML = html;
+      while (span.firstChild) node.parentNode.insertBefore(span.firstChild, node);
+      node.parentNode.removeChild(node);
+    });
+  }
+
+  // Keeps an element painted while scripts change it (kit previews).
+  function watch(el) {
+    if (!el || typeof MutationObserver === "undefined") return;
+    paint(el);
+    new MutationObserver(function () { paint(el); }).observe(el, { childList: true, subtree: true, characterData: true });
+  }
+
+  var api = { isState: isState, mark: mark, markText: markText, boldHtml: boldHtml, paint: paint, watch: watch };
+  if (typeof module === "object" && module.exports) module.exports = api;
+  else root.NoxStates = api;
+})(this);
+    </script>
+    <script>
+// Word (.docx) parts from simple blocks. Shared by the build (Node, which
+// compresses) and the record builder in the browser (which stores without
+// compression, so it needs no library). No network, no storage.
+//
+// Blocks: title, h1, h2, p, small, bullets, numbers, checks, field, kv.
+// Text may contain **bold** runs and tab characters.
+(function (root) {
+  "use strict";
+
+  function xmlEsc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  // "on" and "off" in bold where they describe a setting (guide/src/states.cjs:
+  // inlined as NoxStates in the browser, set through useStates in Node).
+  function runs(text) {
+    var S = root.NoxStates || api.states;
+    return (S ? S.markText(text) : String(text))
+      .split(/(\*\*[^*]+\*\*)/)
+      .filter(Boolean)
+      .map(function (part) {
+        var bold = part.slice(0, 2) === "**" && part.slice(-2) === "**";
+        var t = bold ? part.slice(2, -2) : part;
+        var inner = t
+          .split("\t")
+          .map(function (p, i) { return (i ? "<w:tab/>" : "") + '<w:t xml:space="preserve">' + xmlEsc(p) + "</w:t>"; })
+          .join("");
+        return "<w:r>" + (bold ? "<w:rPr><w:b/></w:rPr>" : "") + inner + "</w:r>";
+      })
+      .join("");
+  }
+
+  function para(text, o) {
+    o = o || {};
+    var props = (o.style ? '<w:pStyle w:val="' + o.style + '"/>' : "") +
+      (o.keepNext ? "<w:keepNext/>" : "") +
+      (o.indent ? '<w:ind w:left="' + o.indent + '" w:hanging="300"/>' : "");
+    return "<w:p>" + (props ? "<w:pPr>" + props + "</w:pPr>" : "") + runs(text) + "</w:p>";
+  }
+
+  function line(n) {
+    var out = "";
+    for (var i = 0; i < n; i++) out += para(new Array(61).join("_"));
+    return out;
+  }
+
+  function blockXml(b) {
+    switch (b.type) {
+      case "title": return para(b.text, { style: "Title" });
+      case "h1": return para(b.text, { style: "Heading1", keepNext: true });
+      case "h2": return para(b.text, { style: "Heading2", keepNext: true });
+      case "p": return para(b.text);
+      case "small": return para(b.text, { style: "Small" });
+      case "bullets": return b.items.map(function (i) { return para("•\t" + i, { indent: 300 }); }).join("");
+      case "numbers": return b.items.map(function (i, n) { return para((n + 1) + ".\t" + i, { indent: 300 }); }).join("");
+      case "checks": return b.items.map(function (i) { return para("☐\t" + i, { indent: 300 }); }).join("");
+      case "field":
+        return para("**" + b.label + "**", { keepNext: true }) + (b.hint ? para(b.hint, { style: "Small" }) : "") + line(b.lines == null ? 1 : b.lines);
+      case "kv":
+        return para("**" + b.label + "**", { keepNext: true }) + para(b.value);
+      default: throw new Error("unknown docx block type: " + b.type);
+    }
+  }
+
+  var STYLES = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+    '<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">' +
+    '<w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:eastAsia="Calibri" w:cs="Calibri"/><w:sz w:val="22"/><w:szCs w:val="22"/><w:lang w:val="%LANG%"/></w:rPr></w:rPrDefault>' +
+    '<w:pPrDefault><w:pPr><w:spacing w:after="120" w:line="276" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults>' +
+    '<w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/><w:qFormat/></w:style>' +
+    '<w:style w:type="paragraph" w:styleId="Title"><w:name w:val="Title"/><w:basedOn w:val="Normal"/><w:next w:val="Normal"/><w:qFormat/><w:pPr><w:spacing w:after="240"/></w:pPr><w:rPr><w:b/><w:sz w:val="40"/><w:szCs w:val="40"/><w:color w:val="1F2937"/></w:rPr></w:style>' +
+    '<w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1"/><w:basedOn w:val="Normal"/><w:next w:val="Normal"/><w:qFormat/><w:pPr><w:keepNext/><w:spacing w:before="240" w:after="80"/><w:outlineLvl w:val="0"/></w:pPr><w:rPr><w:b/><w:sz w:val="28"/><w:szCs w:val="28"/><w:color w:val="1F2937"/></w:rPr></w:style>' +
+    '<w:style w:type="paragraph" w:styleId="Heading2"><w:name w:val="heading 2"/><w:basedOn w:val="Normal"/><w:next w:val="Normal"/><w:qFormat/><w:pPr><w:keepNext/><w:spacing w:before="160" w:after="60"/><w:outlineLvl w:val="1"/></w:pPr><w:rPr><w:b/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr></w:style>' +
+    '<w:style w:type="paragraph" w:styleId="Small"><w:name w:val="Small"/><w:basedOn w:val="Normal"/><w:qFormat/><w:rPr><w:sz w:val="18"/><w:szCs w:val="18"/><w:color w:val="555555"/></w:rPr></w:style>' +
+    "</w:styles>";
+
+  // The six parts of a minimal Word document, as text.
+  function parts(blocks, meta) {
+    var body = blocks.map(blockXml).join("");
+    var date = meta.date;
+    return [
+      { name: "[Content_Types].xml", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/><Override PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/></Types>' },
+      { name: "_rels/.rels", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/></Relationships>' },
+      { name: "docProps/core.xml", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>' + xmlEsc(meta.title) + '</dc:title><dc:creator>Noxiom</dc:creator><dcterms:created xsi:type="dcterms:W3CDTF">' + date + 'T12:00:00Z</dcterms:created><dcterms:modified xsi:type="dcterms:W3CDTF">' + date + "T12:00:00Z</dcterms:modified></cp:coreProperties>" },
+      { name: "word/_rels/document.xml.rels", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>' },
+      { name: "word/document.xml", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>' + body + '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="567" w:footer="567" w:gutter="0"/></w:sectPr></w:body></w:document>' },
+      { name: "word/styles.xml", data: STYLES.replace("%LANG%", meta.lang || "en-GB") }
+    ];
+  }
+
+  var CRC_TABLE = (function () {
+    var t = [];
+    for (var n = 0; n < 256; n++) {
+      var c = n;
+      for (var k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1;
+      t[n] = c >>> 0;
+    }
+    return t;
+  })();
+
+  function crc32(bytes) {
+    var c = 0xffffffff;
+    for (var i = 0; i < bytes.length; i++) c = CRC_TABLE[(c ^ bytes[i]) & 0xff] ^ (c >>> 8);
+    return (c ^ 0xffffffff) >>> 0;
+  }
+
+  function utf8(s) {
+    if (typeof TextEncoder !== "undefined") return new TextEncoder().encode(s);
+    return Uint8Array.from(Buffer.from(s, "utf8"));
+  }
+
+  // A zip with stored (uncompressed) entries: valid for Word, no library needed.
+  function zipStored(files, isoDate) {
+    var ymd = isoDate.split("-").map(Number);
+    var time = 12 << 11;
+    var date = ((ymd[0] - 1980) << 9) | (ymd[1] << 5) | ymd[2];
+    var entries = files.map(function (f) {
+      var data = typeof f.data === "string" ? utf8(f.data) : f.data;
+      return { name: utf8(f.name), data: data, crc: crc32(data) };
+    });
+    var size = 22;
+    entries.forEach(function (e) { size += 30 + e.name.length + e.data.length + 46 + e.name.length; });
+    var out = new Uint8Array(size);
+    var view = new DataView(out.buffer);
+    var p = 0;
+    var central = [];
+    entries.forEach(function (e) {
+      var offset = p;
+      view.setUint32(p, 0x04034b50, true); view.setUint16(p + 4, 20, true); view.setUint16(p + 6, 0x0800, true);
+      view.setUint16(p + 8, 0, true); view.setUint16(p + 10, time, true); view.setUint16(p + 12, date, true);
+      view.setUint32(p + 14, e.crc, true); view.setUint32(p + 18, e.data.length, true); view.setUint32(p + 22, e.data.length, true);
+      view.setUint16(p + 26, e.name.length, true); view.setUint16(p + 28, 0, true);
+      out.set(e.name, p + 30); out.set(e.data, p + 30 + e.name.length);
+      p += 30 + e.name.length + e.data.length;
+      central.push({ e: e, offset: offset });
+    });
+    var cdStart = p;
+    central.forEach(function (c) {
+      var e = c.e;
+      view.setUint32(p, 0x02014b50, true); view.setUint16(p + 4, 20, true); view.setUint16(p + 6, 20, true);
+      view.setUint16(p + 8, 0x0800, true); view.setUint16(p + 10, 0, true); view.setUint16(p + 12, time, true);
+      view.setUint16(p + 14, date, true); view.setUint32(p + 16, e.crc, true); view.setUint32(p + 20, e.data.length, true);
+      view.setUint32(p + 24, e.data.length, true); view.setUint16(p + 28, e.name.length, true);
+      view.setUint32(p + 42, c.offset, true);
+      out.set(e.name, p + 46);
+      p += 46 + e.name.length;
+    });
+    view.setUint32(p, 0x06054b50, true); view.setUint16(p + 8, entries.length, true); view.setUint16(p + 10, entries.length, true);
+    view.setUint32(p + 12, p - cdStart, true); view.setUint32(p + 16, cdStart, true);
+    return out;
+  }
+
+  var api = { parts: parts, blockXml: blockXml, crc32: crc32, zipStored: zipStored };
+  if (typeof module === "object" && module.exports) module.exports = api;
+  else root.DocxCore = api;
+})(this);
+    </script>
+    <script>
+// AI tool check (kit 4): the page. Reads the answers from the controls,
+// shows what each means, and makes the record (Word, print, text).
+// Nothing is sent and nothing is stored: no network, no cookies, no storage.
+(function () {
+  "use strict";
+  var K = JSON.parse(document.getElementById("kit-data").textContent);
+  var L = window.ToolCheckLogic;
+  var D = window.DocxCore;
+  var app = document.getElementById("tool-check");
+  if (!app || !L || !D) return;
+  var $ = function (id) { return document.getElementById(id); };
+  app.hidden = false;
+  var fallback = $("check-fallback");
+  if (fallback) fallback.hidden = true;
+
+  function esc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+  function inline(s) {
+    return esc(s).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/\t/g, " ");
+  }
+  function pill(text, tone) {
+    var t = K.tones[tone] || K.tones.unknown;
+    // The hidden label says what the colour means, unless the text already does.
+    var sr = t.sr && t.sr !== text ? '<span class="visually-hidden">' + esc(t.sr) + ": </span>" : "";
+    return '<span class="pill pill-' + tone + '"><span class="pill-icon" aria-hidden="true">' + t.icon + "</span>" + sr + esc(text) + "</span>";
+  }
+
+  var state = {};
+  function read() {
+    state = { fields: {}, answers: {}, where: {}, decision: "", note: "" };
+    app.querySelectorAll("[data-record-field]").forEach(function (el) { state.fields[el.getAttribute("data-record-field")] = el.value; });
+    app.querySelectorAll("[data-where]").forEach(function (el) { state.where[el.getAttribute("data-where")] = el.value; });
+    K.questions.forEach(function (q) {
+      var c = app.querySelector('input[name="q-' + q.id + '"]:checked');
+      if (c) state.answers[q.id] = c.value;
+    });
+    var d = app.querySelector('input[name="f-decision"]:checked');
+    state.decision = d ? d.value : "";
+    state.note = $("f-note").value;
+    return state;
+  }
+
+  function blocksHtml(blocks) {
+    return blocks
+      .map(function (b) {
+        if (b.type === "title") return "<h3>" + inline(b.text) + "</h3>";
+        if (b.type === "h1") return "<h4>" + inline(b.text) + "</h4>";
+        if (b.type === "h2") return "<h5>" + inline(b.text) + "</h5>";
+        if (b.type === "bullets") return "<ul>" + b.items.map(function (i) { return "<li>" + inline(i) + "</li>"; }).join("") + "</ul>";
+        if (b.type === "small") return '<p class="small">' + inline(b.text) + "</p>";
+        return "<p>" + inline(b.text) + "</p>";
+      })
+      .join("");
+  }
+
+  function readings() {
+    K.questions.forEach(function (q) {
+      var box = app.querySelector('[data-reading="' + q.id + '"]');
+      var id = state.answers[q.id];
+      var o = null;
+      q.options.forEach(function (x) { if (x.id === id) o = x; });
+      if (!o) {
+        box.hidden = true;
+        box.innerHTML = "";
+        return;
+      }
+      box.hidden = false;
+      box.innerHTML = pill(K.toneLabels[o.tone], o.tone) + " <span>" + esc(o.reading) + "</span>";
+    });
+  }
+
+  function guideNote() {
+    var box = $("guide-match");
+    var tool = L.guideMatch(K, state.fields.tool);
+    if (!tool) {
+      box.hidden = true;
+      box.innerHTML = "";
+      return;
+    }
+    box.hidden = false;
+    box.innerHTML = "Our AI accounts guide covers <strong>" + esc(tool.name) + '</strong>, per account and with sources: <a href="/' + esc(tool.slug) + '">read the ' + esc(tool.name) + " page</a>. Checking it here as well is fine; compare your answers with the guide's.";
+  }
+
+  function summaryCard() {
+    var m = L.meaning(K, state);
+    var box = $("meaning");
+    if (!m.summary.answered) {
+      box.innerHTML = '<p class="kit-deadline-empty">' + esc(K.summary.empty) + "</p>";
+    } else {
+      box.innerHTML = m.lines
+        .map(function (l) {
+          var head = l.tone === "open" ? "<strong>" + esc(l.head) + "</strong>" : pill(l.head, l.tone);
+          var items = l.items.length ? '<ul class="kit-open-list">' + l.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ul>" : "";
+          return '<div class="kit-factor-group"><p class="kit-factor-head">' + head + "</p>" + (l.note ? '<p class="kit-fact">' + esc(l.note) + "</p>" : "") + items + "</div>";
+        })
+        .join("");
+    }
+    var progress = m.summary.answered + " of " + K.questions.length + " answered";
+    $("progress").textContent = progress;
+    $("kit-bar-text").innerHTML = "<strong>" + esc(progress) + "</strong><span>" + (m.summary.critical.length ? esc(K.summary.critical) : "&nbsp;") + "</span>";
+  }
+
+  function update() {
+    read();
+    readings();
+    guideNote();
+    summaryCard();
+    $("preview").innerHTML = blocksHtml(L.recordBlocks(K, state, new Date()));
+  }
+
+  app.addEventListener("input", update);
+  app.addEventListener("change", update);
+
+  var DOCX = "application/vnd.openxmlformats-officedocument.wordprocessingml.document";
+  function save(bytes, type, filename) {
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([bytes], { type: type }));
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () {
+      URL.revokeObjectURL(a.href);
+      a.remove();
+    }, 0);
+  }
+
+  $("tc-download").addEventListener("click", function () {
+    read();
+    var now = new Date();
+    var day = L.isoDay(now);
+    var blocks = L.recordBlocks(K, state, now);
+    save(D.zipStored(D.parts(blocks, { title: K.record.title, date: day, lang: "en-GB" }), day), DOCX, "ai-tool-check-" + day + ".docx");
+  });
+
+  $("tc-print").addEventListener("click", function () {
+    read();
+    $("print-record").innerHTML = blocksHtml(L.recordBlocks(K, state, new Date()));
+    window.print();
+  });
+
+  $("tc-copy").addEventListener("click", function (event) {
+    var button = event.currentTarget;
+    if (!navigator.clipboard) return;
+    read();
+    navigator.clipboard.writeText(L.blocksToText(L.recordBlocks(K, state, new Date()))).then(function () {
+      button.textContent = "Copied";
+      setTimeout(function () { button.textContent = "Copy as text"; }, 2000);
+    });
+  });
+
+  $("tc-clear").addEventListener("click", function () {
+    if (!window.confirm("Clear everything you filled in? Nothing is saved anywhere, so this can't be undone.")) return;
+    app.querySelectorAll("input[type=text], textarea").forEach(function (el) { el.value = ""; });
+    app.querySelectorAll("input[type=radio]").forEach(function (el) { el.checked = false; });
+    update();
+  });
+
+  $("kit-bar-save").addEventListener("click", function () {
+    var card = $("save-card");
+    card.scrollIntoView({ behavior: "smooth", block: "start" });
+    card.focus({ preventScroll: true });
+  });
+
+  window.addEventListener("beforeunload", function (event) {
+    if (L.hasAnswers(read())) {
+      event.preventDefault();
+      event.returnValue = "";
+    }
+  });
+
+  update();
+  // "on" and "off" in bold where they describe a setting, in live text too.
+  if (window.NoxStates) window.NoxStates.watch(document.querySelector("main"));
+})();
+    </script>
+  </body>
+</html>

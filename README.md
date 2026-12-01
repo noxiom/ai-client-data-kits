@@ -7,7 +7,8 @@ Free, maintained templates and checklists for the moments a 10-50 person firm ac
 | Situation | Web page | Status |
 |---|---|---|
 | Someone put client data into an AI tool | [For the firm](https://noxiom.com/ai-data-incident) and [for staff](https://noxiom.com/pasted-company-data-into-ai) | Live (1.0.0, 23 Nov 2026) |
-| What AI tools do with business data, per account | [noxiom.com/ai-accounts](https://noxiom.com/ai-accounts) (source in [`guide/`](guide/)) | Live, checked monthly |
+| What AI tools do with business data, per account (9 tools) | [noxiom.com/ai-accounts](https://noxiom.com/ai-accounts) (source in [`guide/`](guide/)) | Live, checked monthly |
+| A colleague wants to use a new AI tool | [noxiom.com/ai-tool-check](https://noxiom.com/ai-tool-check) (ten questions, browser only) | Released, 1.0.0 (live once the website PR merges) |
 
 More are planned: see [`kits/README.md`](kits/README.md).
 
@@ -19,9 +20,9 @@ More are planned: see [`kits/README.md`](kits/README.md).
 ## How it's built
 
 ```
-guide/           the AI accounts guide: its dataset (data/ai-accounts.json, 40 vendor sources,
+guide/           the AI accounts guide: its dataset (data/ai-accounts.json, 116 vendor sources,
                  every fact dated), renderer, templates, register and tests
-data/            one JSON file per kit (text, steps, factors, sources), and firm-ai-facts.json, the fact model kits 2 and 3 share
+data/            one JSON file per kit (text, steps, factors, questions, sources), and firm-ai-facts.json, the fact model kits 2 and 3 share
 kits/<kit>/      the templates as Markdown (generated from data/; edit the data)
 templates/       kit page templates, styles and the browser-only scripts
 src/             kit renderer (pages, Word files, Markdown, JSON Schema), a local preview

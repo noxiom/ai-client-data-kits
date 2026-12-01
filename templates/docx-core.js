@@ -11,8 +11,11 @@
     return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
 
+  // "on" and "off" in bold where they describe a setting (guide/src/states.cjs:
+  // inlined as NoxStates in the browser, set through useStates in Node).
   function runs(text) {
-    return String(text)
+    var S = root.NoxStates || api.states;
+    return (S ? S.markText(text) : String(text))
       .split(/(\*\*[^*]+\*\*)/)
       .filter(Boolean)
       .map(function (part) {

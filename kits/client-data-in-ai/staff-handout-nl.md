@@ -24,7 +24,7 @@ Hoi [naam], ik moet iets melden. Op [datum] rond [tijd] heb ik [beschrijf het so
 
 ## 3. Verwijder het (nadat je het hebt opgeschreven)
 
-Verwijder het gesprek en haal een eventuele deellink weg. Stond de trainingsinstelling aan, zet die dan uit. Wacht eerst als je bedrijf daarom vraagt: het wil de chat misschien zien voor het eigen verslag.
+Verwijder het gesprek en haal een eventuele deellink weg. Stond de trainingsinstelling **aan**, zet die dan **uit**. Wacht eerst als je bedrijf daarom vraagt: het wil de chat misschien zien voor het eigen verslag.
 
 ### Waarom vandaag?
 

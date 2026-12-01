@@ -2,7 +2,7 @@
 
 # AI data incident record
 
-_One record per incident. Keep it with your firm's breach register, also when you decide not to report. Template version 1.2.2, 29 November 2026, from noxiom.com/ai-data-incident (CC BY 4.0). Not legal advice._
+_One record per incident. Keep it with your firm's breach register, also when you decide not to report. Template version 1.3.0, 29 November 2026, from noxiom.com/ai-data-incident (CC BY 4.0). Not legal advice._
 
 Describe the data by type. Don't enter the data itself, or the names of the people or the client: add those in your own copy.
 
@@ -53,8 +53,8 @@ _Tool, and account: personal, work, or not sure. Not sure? Each tool page in the
 
 **Was the tool's training setting on at the time?**
 
-- [ ] On
-- [ ] Off, or a temporary chat
+- [ ] **On**
+- [ ] **Off**, or a temporary chat
 - [ ] Not sure
 - [ ] Not applicable: work account
 
@@ -115,7 +115,7 @@ _By type only. For example: "payroll export with names, salaries and bank accoun
 
 - [ ] Conversation deleted: ____________
 - [ ] Share link removed: ____________
-- [ ] Training setting switched off: ____________
+- [ ] Training setting switched **off**: ____________
 - [ ] Passwords or keys that went in changed: ____________
 - [ ] Vendor asked to delete the data, where it offers that: ____________
 - [ ] Client informed: ____________
@@ -157,7 +157,7 @@ Tick what applies. These are the criteria the European data protection authoriti
 ### Point towards reporting
 
 - [ ] Who received it: A personal account has no processor agreement with your firm, so the vendor isn't bound by your instructions about this data.
-- [ ] Can it be undone: Training was on, or may have been. The vendor may use the data to train its models, and deleting the chat may not undo that.
+- [ ] Can it be undone: Training was **on**, or may have been. The vendor may use the data to train its models, and deleting the chat may not undo that.
 - [ ] Is it a breach: The Dutch authority says personal data entered into a chatbot against the employer's agreements is a data breach.
 - [ ] Sensitivity of the data: Health, other special categories or criminal data: the harm to the people concerned can be especially severe.
 - [ ] Sensitivity of the data: Identity numbers or financial details can cause harm on their own, and together they can be used for identity theft.
@@ -174,7 +174,7 @@ Tick what applies. These are the criteria the European data protection authoriti
 - [ ] Is it a breach: Within your own rules, the Dutch authority doesn't treat chatbot use as a data breach, though it says such use is often not permitted by law. Record it and check the basis for the use.
 - [ ] Sensitivity of the data: Only names and contact details of a few people. In ordinary circumstances that is unlikely to cause substantial damage, though context can change that.
 - [ ] Is it a breach: No personal data: this is not a personal data breach under the GDPR. Check your client contract's confidentiality clause all the same.
-- [ ] Can it be undone: Deleted, with training off: this lowers the chance of further use. It doesn't undo what the vendor has already received.
+- [ ] Can it be undone: Deleted, with training **off**: this lowers the chance of further use. It doesn't undo what the vendor has already received.
 
 ## Sources
 
