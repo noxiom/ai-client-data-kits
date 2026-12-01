@@ -5,7 +5,7 @@
   <subtitle>Changes to Noxiom's guide to what AI tools do with business data, per account: training, retention, people reading it, storage, contracts and admin control. Checked monthly against the vendors' own pages.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://noxiom.com/ai-accounts-changes.xml"/>
   <link rel="alternate" type="text/html" href="https://noxiom.com/ai-accounts-changes"/>
-  <updated>2026-12-01T12:01:00Z</updated>
+  <updated>2026-12-01T12:02:00Z</updated>
   <author>
     <name>Samuil Gnocchi</name>
     <uri>https://noxiom.com/about</uri>
@@ -13,6 +13,28 @@
   <rights>CC BY 4.0, Noxiom</rights>
   <icon>https://noxiom.com/favicon.png</icon>
   <logo>https://noxiom.com/img/logo.png</logo>
+  <entry>
+    <id>tag:noxiom.com,2026:ai-accounts-changes/2.1.0</id>
+    <title>Full check: all nine tools checked on 1 December</title>
+    <link rel="alternate" type="text/html" href="https://noxiom.com/ai-accounts-changes#v2-1-0"/>
+    <published>2026-12-01T12:02:00Z</published>
+    <updated>2026-12-01T12:02:00Z</updated>
+    <category term="check" label="Full check"/>
+    <content type="html">&lt;p&gt;Full check. Version 2.1.0 of the AI accounts guide.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business&quot;&gt;ChatGPT&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/copilot-personal-vs-work&quot;&gt;Copilot&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/gemini-personal-vs-workspace&quot;&gt;Gemini&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/claude-personal-vs-team&quot;&gt;Claude&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/deepseek-business-data&quot;&gt;DeepSeek&lt;/a&gt;: Every source for ChatGPT, Microsoft Copilot, Gemini, Claude and DeepSeek re-read on the vendors' own pages, so all nine tools in the guide are now checked on 1 December 2026.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business&quot;&gt;ChatGPT&lt;/a&gt;: In ChatGPT Business and Enterprise, rating a response with a thumbs up or down doesn't allow OpenAI to train on that conversation, and admins can switch rating &lt;strong&gt;off&lt;/strong&gt;; the guide had said shared feedback could be used for training.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business#plan-chatgpt-enterprise&quot;&gt;ChatGPT&lt;/a&gt;: ChatGPT Enterprise with European inference residency runs the AI model in Europe, but OpenAI says other processing, such as routing and sign-in, can still happen outside the region.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business#plan-chatgpt-business&quot;&gt;ChatGPT&lt;/a&gt;: ChatGPT Business removes deleted conversations within 30 days unless the law requires longer or OpenAI needs them to protect its services or others from harm.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business#plan-chatgpt-personal&quot;&gt;ChatGPT&lt;/a&gt;: Deleting a ChatGPT chat leaves files saved in Library unless you tick &amp;quot;Also delete files uploaded or created in this chat&amp;quot;, so the steps for when client data went in now say so.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/copilot-personal-vs-work#plan-copilot-chat-work&quot;&gt;Copilot&lt;/a&gt;: Microsoft Copilot Chat can also use content a person has open, such as a file in the Word, Excel or PowerPoint agents, or an intranet page in Edge when page access is allowed.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/copilot-personal-vs-work#plan-copilot-chat-work&quot;&gt;Copilot&lt;/a&gt;: Copilot Chat's prompts and responses are kept in your Microsoft 365 tenant, and admins can apply the retention policies they use for Microsoft Copilot to them.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/gemini-personal-vs-workspace#plan-gemini-personal&quot;&gt;Gemini&lt;/a&gt;: Gemini's training setting for personal accounts is now under Settings &amp;gt; Gemini History.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business&quot;&gt;ChatGPT&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/claude-personal-vs-team&quot;&gt;Claude&lt;/a&gt;: Known gaps updated: OpenAI's plan comparison marks ChatGPT Go content as used for training with an opt-out, and Anthropic now lists Claude Ultra with its consumer plans, but their help pages on training still name only the older plans.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business&quot;&gt;ChatGPT&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/copilot-personal-vs-work&quot;&gt;Copilot&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/gemini-personal-vs-workspace&quot;&gt;Gemini&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/deepseek-business-data&quot;&gt;DeepSeek&lt;/a&gt;: Eight source links now go to the pages' current addresses, and some facts now also cite the vendor page that states them.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://noxiom.com/ai-accounts-changes#v2-1-0&quot;&gt;All changes&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:noxiom.com,2026:ai-accounts-changes/2.0.1</id>
     <title>A page and a feed for these changes</title>
