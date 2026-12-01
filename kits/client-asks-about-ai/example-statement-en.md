@@ -2,7 +2,7 @@
 
 # How we use AI tools with client data
 
-_Example Payroll BV (an invented firm). Statement of 29 November 2026._
+_Example Payroll BV (an invented firm). Statement of 1 December 2026._
 
 ## In short
 

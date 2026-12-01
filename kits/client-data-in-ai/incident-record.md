@@ -2,7 +2,7 @@
 
 # AI data incident record
 
-_One record per incident. Keep it with your firm's breach register, also when you decide not to report. Template version 1.3.1, 29 November 2026, from noxiom.com/ai-data-incident (CC BY 4.0). Not legal advice._
+_One record per incident. Keep it with your firm's breach register, also when you decide not to report. Template version 1.3.2, 1 December 2026, from noxiom.com/ai-data-incident (CC BY 4.0). Not legal advice._
 
 Describe the data by type. Don't enter the data itself, or the names of the people or the client: add those in your own copy.
 
@@ -180,4 +180,4 @@ Tick what applies. These are the criteria the European data protection authoriti
 
 - Autoriteit Persoonsgegevens (Dutch data protection authority): Caution: use of AI chatbot may lead to data breaches. https://www.autoriteitpersoonsgegevens.nl/en/current/caution-use-of-ai-chatbot-may-lead-to-data-breaches
 - EUR-Lex: Regulation (EU) 2016/679 (General Data Protection Regulation). https://eur-lex.europa.eu/eli/reg/2016/679/oj
-- European Data Protection Board: Guidelines 9/2022 on personal data breach notification under GDPR, version 2.0. https://www.edpb.europa.eu/system/files/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf
+- European Data Protection Board: Guidelines 9/2022 on personal data breach notification under GDPR, version 2.0. https://www.edpb.europa.eu/system/files/documents/2023-04/edpb_guidelines_202209_personal_data_breach_notification_v2.0_en.pdf

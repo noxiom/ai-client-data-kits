@@ -2,10 +2,10 @@
   "id": "client-asks-about-ai",
   "title": "A client asks how you use AI with their data",
   "description": "A one-page AI statement and a short answer letter, in English and Dutch, built in the browser from what the firm has confirmed about its AI tools. Unconfirmed points become open points, never claims.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "status": "release",
-  "checked": "2026-11-29",
-  "next_review": "2026-12-29",
+  "checked": "2026-12-01",
+  "next_review": "2027-01-01",
   "uses_dataset": "ai-accounts",
   "uses_facts": "firm-ai-facts",
   "license": {
@@ -13,6 +13,10 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "changelog": [
+    {
+      "date": "2026-12-01",
+      "change": "Full check: every source re-read on 1 December 2026: the AI Act (EUR-Lex and both Official Journal texts; nothing has amended it since Regulation (EU) 2026/1744), the KvK page, the ACC and Purdue questionnaires and the EU model clauses, this time in the clause file itself. Two corrections from the clauses: they ask suppliers to build the AI so people can oversee it and stay alert to over-relying on its output (the page said \"keep a person watching\"), and \"Can we ask you not to use AI on our work?\" is no longer listed as a question clients ask, because none of the sources asks it. The source now links the page with the clauses instead of the news post. The vendor facts come from the AI accounts guide, fully checked the same day (guide 2.2.0), which now lists ChatGPT Go and Claude Ultra with the personal plans."
+    },
     {
       "date": "2026-12-01",
       "change": "The statement builder lists the four tools added to the AI accounts guide on 1 December 2026: DeepL, Grammarly, Notion AI and Perplexity, with their Dutch names and statement wording (written with AI). The statement's footer says which tools were checked on which date. No change to the questions, sentences or letter."
@@ -41,8 +45,8 @@
       "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), Articles 4, 50 and 113, as amended by Regulation (EU) 2026/1744",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
       "page_date": "2024-07-12",
-      "checked": "2026-11-29",
-      "note": "EUR-Lex refused automated reading on 23 and 29 Nov 2026. On 29 Nov 2026 both acts were read in the Official Journal PDFs from the Publications Office: 2024/1689 at https://publications.europa.eu/resource/cellar/dc8116a1-3fe6-11ef-865a-01aa75ed71a1.0006.01/DOC_1 (OJ L, 12.7.2024) and 2026/1744 at https://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1 (OJ L, 24.7.2026). 2026/1744 leaves Article 50(1) to (4) as they were, replaces 50(7) (codes of practice), adds Article 111(4) (providers of generative systems on the market before 2 August 2026 meet 50(2) by 2 December 2026), leaves the 2 August 2026 date in Article 113 for Chapter IV, and replaces Article 4: providers and deployers take measures to support the development of their staff's AI literacy, with no specific level required of any individual."
+      "checked": "2026-12-01",
+      "note": "Re-read on 1 Dec 2026: EUR-Lex in headless Edge (it shows only two versions, 12/07/2024 and the consolidated text of 27/07/2026, so nothing has amended the act since 2026/1744), and both Official Journal PDFs from the Publications Office: 2024/1689 at https://publications.europa.eu/resource/cellar/dc8116a1-3fe6-11ef-865a-01aa75ed71a1.0006.01/DOC_1 (OJ L, 12.7.2024) and 2026/1744 at https://publications.europa.eu/resource/cellar/b459c07f-86fb-11f1-bf5e-01aa75ed71a1.0006.01/DOC_1 (OJ L, 24.7.2026). 2026/1744 leaves Article 50(1) to (4) as they were, replaces 50(7) (codes of practice), adds Article 111(4) (providers of generative systems on the market before 2 August 2026 meet 50(2) by 2 December 2026), leaves the 2 August 2026 date in Article 113 for Chapter IV, and replaces Article 4: providers and deployers take measures to support the development of their staff's AI literacy, with no specific level required of any individual."
     },
     {
       "id": "kvk-ai",
@@ -50,7 +54,7 @@
       "title": "Moet je laten weten dat je AI gebruikt in je bedrijf?",
       "url": "https://www.kvk.nl/wetten-en-regels/moet-je-laten-weten-dat-je-ai-gebruikt-in-je-bedrijf/",
       "page_date": "2026-10-12",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "acc-dd",
@@ -58,7 +62,7 @@
       "title": "AI Vendor Due Diligence Checklist and Questionnaire",
       "url": "https://acc.com/sites/default/files/2024-08/AI---Vendor-Due-Diligence-Checklist-525861.1-.docx",
       "page_date": "2024-08-01",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "purdue-ai",
@@ -66,15 +70,16 @@
       "title": "AI Use Case Vendor Questionnaire",
       "url": "https://www.purdue.edu/ai/wp-content/uploads/2026/07/AI_Use_Case_Vendor_Questionnaire-DEC.docx",
       "page_date": "2026-07-01",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "mcc-ai",
       "publisher": "European Commission, Public Buyers Community",
       "title": "EU model contractual clauses for the procurement of AI (MCC-AI-Light), updated version",
-      "url": "https://public-buyers-community.ec.europa.eu/communities/procurement-ai/news/updated-eu-ai-model-contractual-clauses-now-available",
+      "url": "https://public-buyers-community.ec.europa.eu/communities/procurement-ai/resources/updated-eu-ai-model-contractual-clauses",
       "page_date": "2025-03-05",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01",
+      "note": "The clause wording quoted on the page is in the MCC-AI-Light Word file on this resource page (Version February 2025): https://public-buyers-community.ec.europa.eu/system/files/2025-05/Model%20Clauses%20Light%20Version%20%281%29.docx, read in full on 1 Dec 2026. Until then the kit linked the news post announcing the update, which doesn't contain the clauses."
     }
   ],
   "page": {
@@ -137,13 +142,6 @@
         "sources": [
           "gdpr"
         ]
-      },
-      {
-        "q": "Can we ask you not to use AI on our work?",
-        "where": "Your choices",
-        "sources": [
-          "mcc-ai"
-        ]
       }
     ],
     "why": [
@@ -156,7 +154,7 @@
       },
       {
         "title": "Their contracts",
-        "text": "Model contract clauses for AI, published for public buyers by the European Commission's procurement community, ask suppliers not to use client data for anything but the agreed work, to delete it on request, to keep a person watching for over-reliance on AI output, and to give information on request. A client's own contract may use similar wording.",
+        "text": "Model contract clauses for AI, published for public buyers by the European Commission's procurement community, ask suppliers not to use client data for anything but the agreed work, to delete it on request, to build the AI so people can oversee it and stay alert to over-relying on its output, and to give information on request. A client's own contract may use similar wording.",
         "sources": [
           "mcc-ai"
         ]

@@ -1,7 +1,7 @@
 {
   "title": "Personal or work account? What AI tools do with your business data",
   "description": "What nine AI tools do with business data, per account type: ChatGPT, Microsoft Copilot, Gemini, Claude, DeepSeek, DeepL, Grammarly, Notion AI and Perplexity. Training, retention, human review, storage location, contract and admin control, every fact sourced to the vendor's own page and dated.",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "checked": "2026-12-01",
   "next_review": "2027-01-01",
   "publisher": {
@@ -64,7 +64,7 @@
       "page_title": "ChatGPT personal vs Business: what happens to your business data",
       "seo_title": "ChatGPT personal vs Business: training, retention",
       "meta_description": "ChatGPT Free and Plus train on what you type by default; Business does not. Training, retention, admin access and contracts compared, sourced and dated.",
-      "summary": "ChatGPT's personal plans (Free, Plus, Pro) can train on what you type unless each person switches it off, and they give your firm no contract and no control. Business and Enterprise don't train on your data by default, come with a processor agreement and are managed by your admins. What matters most is which account someone is signed in to when they paste client data, not which plan the company pays for.",
+      "summary": "ChatGPT's personal plans (Free, Go, Plus, Pro) can train on what you type unless each person switches it off, and they give your firm no contract and no control. Business and Enterprise don't train on your data by default, come with a processor agreement and are managed by your admins. What matters most is which account someone is signed in to when they paste client data, not which plan the company pays for.",
       "how_to_tell": [
         "A work account belongs to your company's Business or Enterprise workspace and shows up in the workspace's member list. If a colleague isn't on that list, any ChatGPT they use is a personal account.",
         "Being on the member list doesn't settle it: one person can have a personal account and a work account at the same time. Ask which one was used for the work in question.",
@@ -85,7 +85,7 @@
       "faq": [
         {
           "q": "Is it safe to put company data into ChatGPT?",
-          "a": "It depends on the account, not on ChatGPT as such. In a personal account (Free, Plus or Pro), OpenAI may use what you type to train its models unless the person switches it off, and there is no contract between OpenAI and your firm. In ChatGPT Business or Enterprise, OpenAI says it doesn't train on your data by default, and it offers a Data Processing Addendum. Which company data may go in is then your firm's decision. No tool can honestly be called safe in general; this page shows what each account promises.",
+          "a": "It depends on the account, not on ChatGPT as such. In a personal account (Free, Go, Plus or Pro), OpenAI may use what you type to train its models unless the person switches it off, and there is no contract between OpenAI and your firm. In ChatGPT Business or Enterprise, OpenAI says it doesn't train on your data by default, and it offers a Data Processing Addendum. Which company data may go in is then your firm's decision. No tool can honestly be called safe in general; this page shows what each account promises.",
           "sources": [
             "oai-train",
             "oai-dpa"
@@ -109,10 +109,11 @@
         },
         {
           "q": "Does ChatGPT Plus train on my data?",
-          "a": "By default, yes. OpenAI may use content from Free, Plus and Pro to train its models unless you switch off \"Improve the model for everyone\" under Settings > Data controls. Temporary Chats are not used for training. If you rate a response, OpenAI may use that whole conversation even if you opted out.",
+          "a": "By default, yes. OpenAI may use content from Free, Go, Plus and Pro to train its models unless you switch off \"Improve the model for everyone\" under Settings > Data controls. Temporary Chats are not used for training. If you rate a response, OpenAI may use that whole conversation even if you opted out.",
           "sources": [
             "oai-train",
-            "oai-controls"
+            "oai-controls",
+            "oai-go"
           ]
         },
         {
@@ -143,17 +144,19 @@
       "plans": [
         {
           "id": "chatgpt-personal",
-          "name": "ChatGPT Free, Plus or Pro",
-          "short_name": "Free, Plus, Pro",
+          "name": "ChatGPT Free, Go, Plus or Pro",
+          "short_name": "Free, Go, Plus, Pro",
           "account": "personal",
           "fields": {
             "training": {
               "short": "Yes, by default",
               "tone": "critical",
-              "text": "OpenAI may use what you type to train its models. Each person can switch this off under Settings > Data controls > \"Improve the model for everyone\". Temporary Chats are not used for training. Rating a response can send that whole conversation to training even after opting out.",
+              "text": "OpenAI may use what you type to train its models. Each person can switch this off under Settings > Data controls > \"Improve the model for everyone\". Temporary Chats are not used for training. Rating a response can send that whole conversation to training even after opting out. OpenAI's training help pages name only Free, Plus and Pro; its plan comparison and its Go article say Go content is used for training too, with the same opt-out.",
               "sources": [
                 "oai-train",
-                "oai-controls"
+                "oai-controls",
+                "oai-pricing",
+                "oai-go"
               ],
               "checked": "2026-12-01"
             },
@@ -208,10 +211,11 @@
             "price": {
               "short": "Plus: $20 a month",
               "tone": "neutral",
-              "text": "Free costs nothing. Plus is $20 a month, billed monthly.",
+              "text": "Free costs nothing. Plus is $20 a month, billed monthly. Go's price isn't stated on the OpenAI pages we could read.",
               "sources": [
                 "oai-pricing",
-                "oai-plus"
+                "oai-plus",
+                "oai-go"
               ],
               "checked": "2026-12-01"
             }
@@ -906,11 +910,11 @@
       "slug": "claude-personal-vs-team",
       "page_title": "Claude personal vs Team: what happens to your business data",
       "seo_title": "Claude personal vs Team: training, retention, DPA",
-      "meta_description": "Claude Free, Pro and Max versus Team and Enterprise: training on chats, 30-day or 5-year retention, the DPA, US storage and admin controls, sourced.",
-      "summary": "Claude's personal plans (Free, Pro, Max) use chats for training unless each person switches it off, and keep that data for up to five years if they don't. Team and Enterprise don't train on customer content and include Anthropic's Data Processing Addendum. Data on the work plans is stored in the US, and only Enterprise can set a retention limit.",
+      "meta_description": "Claude Free, Pro, Max and Ultra versus Team and Enterprise: training on chats, 30-day or 5-year retention, the DPA, US storage and admin controls, sourced.",
+      "summary": "Claude's personal plans (Free, Pro, Max, Ultra) use chats for training unless each person switches it off, and keep that data for up to five years if they don't. Team and Enterprise don't train on customer content and include Anthropic's Data Processing Addendum. Data on the work plans is stored in the US, and only Enterprise can set a retention limit.",
       "how_to_tell": [
         "Team and Enterprise members belong to your organisation and appear in its member list.",
-        "Anyone can buy Pro or Max for themselves, even with a work email address, and that is still a personal plan. Enterprise's domain capture can bring such accounts into the organisation."
+        "Anyone can buy Pro, Max or Ultra for themselves, even with a work email address, and that is still a personal plan. Enterprise's domain capture can bring such accounts into the organisation."
       ],
       "admin_checks": [
         "Leave the Development Partner Program off unless you mean to share your data with Anthropic for training.",
@@ -928,7 +932,7 @@
       "faq": [
         {
           "q": "What's the difference between Claude's personal plans and Team?",
-          "a": "Personal plans (Free, Pro, Max) run on consumer terms: training unless each person switches it off, no DPA, no admin controls. Team runs on Anthropic's Commercial Terms: no training on your content by default, a DPA included, single sign-on and central billing.",
+          "a": "Personal plans (Free, Pro, Max, Ultra) run on consumer terms: training unless each person switches it off, no DPA, no admin controls. Team runs on Anthropic's Commercial Terms: no training on your content by default, a DPA included, single sign-on and central billing.",
           "sources": [
             "a-consumer-training",
             "a-commercial-terms",
@@ -963,18 +967,19 @@
       "plans": [
         {
           "id": "claude-personal",
-          "name": "Claude Free, Pro or Max",
-          "short_name": "Free, Pro, Max",
+          "name": "Claude Free, Pro, Max or Ultra",
+          "short_name": "Free, Pro, Max, Ultra",
           "account": "personal",
           "fields": {
             "training": {
               "short": "Yes, unless switched off",
               "tone": "critical",
-              "text": "Each user chooses through the Model Improvement privacy setting, and Anthropic's pricing page lists training for these plans as opt-out. Incognito chats are never used. Chats flagged for safety review, and chats you give feedback on, can be used either way.",
+              "text": "Each user chooses through the Model Improvement privacy setting, and Anthropic's pricing page lists training for these plans as opt-out. Incognito chats are never used. Chats flagged for safety review, and chats you give feedback on, can be used either way. The pricing page lists Ultra with the same opt-out; Anthropic's training and retention articles name only Free, Pro and Max.",
               "sources": [
                 "a-consumer-terms",
                 "a-consumer-training",
-                "a-pricing"
+                "a-pricing",
+                "a-processor"
               ],
               "checked": "2026-12-01"
             },
@@ -1029,7 +1034,7 @@
             "price": {
               "short": "Pro: $20 a month",
               "tone": "neutral",
-              "text": "Free costs nothing. Pro is $20 a month, or $17 a month billed annually. Max is $100 a month. All excluding tax.",
+              "text": "Free costs nothing. Pro is $20 a month, or $17 a month billed annually. Max is $100 a month and Ultra $200 a month, both billed monthly. All excluding tax.",
               "sources": [
                 "a-pricing"
               ],
@@ -2481,8 +2486,6 @@
     "Claude Team and Enterprise: we found no EU data residency option.",
     "DeepSeek: an in-app training opt-out is described by third parties only; the policy describes opting out by email.",
     "Microsoft Copilot: only the Copilot Business price was checked, from a March 2026 Microsoft post; Microsoft's pricing page did not load.",
-    "ChatGPT Go: OpenAI's pricing page marks content from Free, Go, Plus and Pro as used to train its models, with an opt-out, but its help pages on training and on rated conversations name only Free, Plus and Pro, so Go isn't listed with the personal plans here yet.",
-    "Claude Ultra: Anthropic's pricing page lists a fourth personal plan, Ultra, at $200 a month, with the same training opt-out as Free, Pro and Max, and two of its privacy pages now list Ultra among its consumer plans. Its pages on training and retention still name only Free, Pro and Max, so the personal-plan facts here don't yet cover Ultra.",
     "DeepL: its privacy policy says documents are processed on its infrastructure in the EEA, while its trust centre and help pages say paid customers' content may be processed in its AWS regions in the EU, the US and Japan by default.",
     "DeepL: its terms say the processor agreement is part of the contract, while its privacy policy asks customers to email privacy@deepl.com to conclude one. We haven't seen the agreement or its sub-processor list, which sit in DeepL's trust centre.",
     "DeepL free version: DeepL doesn't say how long texts are kept for training.",
@@ -2496,6 +2499,45 @@
     "Perplexity Free, Pro and Max: Perplexity doesn't say whether the AI providers it uses train on personal-plan data."
   ],
   "changelog": [
+    {
+      "date": "2026-12-01",
+      "version": "2.2.0",
+      "kind": "correction",
+      "title": "ChatGPT Go and Claude Ultra join the personal plans",
+      "change": "Correction: ChatGPT Go and Claude Ultra are now listed with the personal plans, and their two known gaps are gone. OpenAI's plan comparison and its Go article say Go content is used for training, with the same opt-out as Free, Plus and Pro; Anthropic's pricing page gives Ultra the same opt-out as Free, Pro and Max, and two of its privacy pages list Ultra as a consumer plan. Both vendors' main training help pages don't name them yet, and the tool pages say so. Ultra is $200 a month, billed monthly; we couldn't read Go's price on OpenAI's pages.",
+      "items": [
+        {
+          "tools": [
+            "chatgpt"
+          ],
+          "fields": [
+            "training"
+          ],
+          "plan": "chatgpt-personal",
+          "text": "ChatGPT Go is now listed with Free, Plus and Pro: OpenAI says Go content is used for training too, with the same opt-out."
+        },
+        {
+          "tools": [
+            "claude"
+          ],
+          "fields": [
+            "training"
+          ],
+          "plan": "claude-personal",
+          "text": "Claude Ultra is now listed with Free, Pro and Max: Anthropic lists it with the same training opt-out."
+        },
+        {
+          "tools": [
+            "chatgpt",
+            "claude"
+          ],
+          "fields": [
+            "price"
+          ],
+          "text": "Claude Ultra is $200 a month, billed monthly; Go's price isn't stated on the OpenAI pages we could read."
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "version": "2.1.0",
@@ -3035,6 +3077,14 @@
       "publisher": "OpenAI",
       "title": "What is ChatGPT Plus?",
       "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "oai-go",
+      "publisher": "OpenAI",
+      "title": "What is ChatGPT Go?",
+      "url": "https://help.openai.com/en/articles/11989085-what-is-chatgpt-go",
       "page_date": null,
       "checked": "2026-12-01"
     },

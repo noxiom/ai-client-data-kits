@@ -70,7 +70,7 @@
         "oneOf": [
           {
             "const": "chatgpt-personal",
-            "title": "ChatGPT Free, Plus or Pro (personal account)"
+            "title": "ChatGPT Free, Go, Plus or Pro (personal account)"
           },
           {
             "const": "chatgpt-business",
@@ -102,7 +102,7 @@
           },
           {
             "const": "claude-personal",
-            "title": "Claude Free, Pro or Max (personal account)"
+            "title": "Claude Free, Pro, Max or Ultra (personal account)"
           },
           {
             "const": "claude-work",

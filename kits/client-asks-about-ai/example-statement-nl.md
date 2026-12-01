@@ -2,7 +2,7 @@
 
 # Hoe wij AI-tools gebruiken met klantgegevens
 
-_Voorbeeld Salarisadministratie BV (een verzonnen bedrijf). Verklaring van 29 november 2026._
+_Voorbeeld Salarisadministratie BV (een verzonnen bedrijf). Verklaring van 1 december 2026._
 
 ## In het kort
 

@@ -1,6 +1,6 @@
 <!-- Generated from data/firm-ai-facts.json and data/client-asks-about-ai.json by src/statement.mjs, with an invented firm. Edit the data, not this file. -->
 
-[Plaats], 29 november 2026
+[Plaats], 1 december 2026
 
 **Hoe wij AI-tools gebruiken met uw gegevens**
 
@@ -10,7 +10,7 @@ Dank voor uw vraag hoe wij AI-tools gebruiken met uw gegevens. Een terechte vraa
 
 Ja, wij gebruiken AI-tools in ons werk: ChatGPT Business (werkaccount) en Microsoft Copilot Chat (werkaccount).
 
-Bijgevoegd is onze AI-verklaring van 29 november 2026. De belangrijkste punten:
+Bijgevoegd is onze AI-verklaring van 1 december 2026. De belangrijkste punten:
 
 - Met elke AI-leverancier die we gebruiken, hebben we een verwerkersovereenkomst.
 - Klantmateriaal gaat er alleen in als namen en andere herleidbare gegevens eruit zijn gehaald.
