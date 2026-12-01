@@ -8,6 +8,7 @@ import { readFileSync, mkdtempSync, rmSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { render, loadData, latestCheck, CTA_TAGS, EXISTING_PAGES, states } from "../src/render.mjs";
+import { changes, CHANGES_SLUG, FEED_FILE } from "../src/changes.mjs";
 
 const data = loadData();
 const DASHES = new RegExp(`[${String.fromCharCode(0x2013)}${String.fromCharCode(0x2014)}]`);
@@ -20,8 +21,9 @@ before(() => {
 });
 after(() => rmSync(out, { recursive: true, force: true }));
 
-test("renders the hub, one page per tool and the downloads", () => {
-  assert.equal(pages.length, data.tools.length + 1);
+test("renders the hub, one page per tool, the changes page, the feed and the downloads", () => {
+  assert.equal(pages.length, data.tools.length + 2);
+  assert.ok(existsSync(join(out, FEED_FILE)));
   assert.ok(existsSync(join(out, "data", "ai-accounts.json")));
   assert.ok(existsSync(join(out, "downloads", "ai-accounts-register.csv")));
   assert.ok(existsSync(join(out, "downloads", "ai-accounts-register.xlsx")));
@@ -51,7 +53,7 @@ test("each page uses the site's partials and has one h1, a canonical URL and a t
 });
 
 test("every citation points at a listed source, and every listed source is cited", () => {
-  for (const p of pages) {
+  for (const p of pages.filter((p) => p.cites !== false)) {
     const listed = [...p.html.matchAll(/<li id="src-(\d+)">/g)].map((m) => Number(m[1]));
     const cited = new Set([...p.html.matchAll(/href="#src-(\d+)"/g)].map((m) => Number(m[1])));
     assert.ok(listed.length > 0, `${p.file}: no sources listed`);
@@ -67,7 +69,8 @@ test("JSON-LD blocks parse and carry the right types", () => {
     const types = blocks.map((b) => b["@type"]);
     assert.ok(types.includes("Article"), `${p.file}: no Article`);
     for (const b of blocks.filter((b) => b["@type"] === "Article")) {
-      assert.equal(b.dateModified, [latestCheck(data), data.changelog[0].date].sort().pop());
+      const modified = p.path === `/${CHANGES_SLUG}` ? changes(data)[0].date : [latestCheck(data), data.changelog[0].date].sort().pop();
+      assert.equal(b.dateModified, modified);
       assert.equal(b.author["@id"], "https://noxiom.com/about#founder", "author is the founder entity");
       assert.equal(b.url, `https://noxiom.com${p.path}`);
     }
@@ -78,7 +81,7 @@ test("JSON-LD blocks parse and carry the right types", () => {
 });
 
 test("internal links point at these pages, existing site pages, anchors or the downloads", () => {
-  const allowed = new Set([...pages.map((p) => p.path), ...EXISTING_PAGES, "/data/ai-accounts.json", "/downloads/ai-accounts-register.xlsx", "/downloads/ai-accounts-register.csv"]);
+  const allowed = new Set([...pages.map((p) => p.path), ...EXISTING_PAGES, "/data/ai-accounts.json", "/downloads/ai-accounts-register.xlsx", "/downloads/ai-accounts-register.csv", `/${FEED_FILE}`]);
   for (const p of pages) {
     for (const m of p.html.matchAll(/href="(\/[^"#]*)(#[^"]*)?"/g)) {
       const path = m[1];

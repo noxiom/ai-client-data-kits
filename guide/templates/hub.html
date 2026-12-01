@@ -5,6 +5,7 @@
     <title>{{seo_title}} | Noxiom</title>
     <meta name="description" content="{{meta_description}}" />
     <link rel="canonical" href="{{canonical}}" />
+    <link rel="alternate" type="application/atom+xml" title="{{feed_title}}" href="{{feed_url}}" />
     <meta property="og:title" content="{{title}}" />
     <meta property="og:description" content="{{meta_description}}" />
     <meta property="og:url" content="{{canonical}}" />
@@ -16,7 +17,7 @@
   </head>
   <body>
     <!-- include: header -->
-    <main class="guide">
+    <main id="main" class="guide">
       <section class="report-wrap guide-wide">
         <!-- include: res-{{res_key}}-top -->
         <article class="report-doc">
@@ -35,6 +36,7 @@
               <span>{{tool_count}} tools, {{plan_count}} account types</span>
               <span><a href="#sources">A source on every fact</a></span>
               <span><a href="#reuse">Open data</a></span>
+              <span><a href="{{changes_url}}">What changed</a></span>
             </p>
           </div>
 
@@ -203,6 +205,7 @@
           </details>
           <details class="guide-more" id="changes">
             <summary>Change log and corrections <span class="summary-hint">next check by {{next_review_human}}</span></summary>
+            <p>Each change by date, linked to the tool it is about, with a feed to follow: <a href="{{changes_url}}">what changed</a>.</p>
 {{changelog}}
             <p>Spot something wrong or out of date? Email <a href="mailto:contact@noxiom.com">contact@noxiom.com</a> with the page and the source. We check it against the vendor's page, correct it, and log the change here.</p>
           </details>

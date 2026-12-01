@@ -1,7 +1,7 @@
 {
   "title": "Personal or work account? What AI tools do with your business data",
   "description": "What nine AI tools do with business data, per account type: ChatGPT, Microsoft Copilot, Gemini, Claude, DeepSeek, DeepL, Grammarly, Notion AI and Perplexity. Training, retention, human review, storage location, contract and admin control, every fact sourced to the vendor's own page and dated.",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "checked": "2026-11-29",
   "next_review": "2026-12-29",
   "publisher": {
@@ -21,7 +21,9 @@
   "urls": {
     "hub": "https://noxiom.com/ai-accounts",
     "data": "https://noxiom.com/data/ai-accounts.json",
-    "register": "https://noxiom.com/downloads/ai-accounts-register.xlsx"
+    "register": "https://noxiom.com/downloads/ai-accounts-register.xlsx",
+    "changes": "https://noxiom.com/ai-accounts-changes",
+    "feed": "https://noxiom.com/ai-accounts-changes.xml"
   },
   "fields": [
     {
@@ -2492,23 +2494,334 @@
   "changelog": [
     {
       "date": "2026-12-01",
-      "change": "Added DeepL, Grammarly, Notion AI and Perplexity: 4 tools and 11 account types, every fact checked against the vendors' own pages on 1 December 2026. They show that date until the next full check, due by 29 December 2026. Guide 2.0.0. The question \"People reading chats\" is now \"People reading what you enter\", because not every tool is a chat. No facts about the first five tools changed."
+      "version": "2.0.1",
+      "kind": "editorial",
+      "title": "A page and a feed for these changes",
+      "change": "Added a page that lists every change by date, with each change linked to its tool, and an Atom feed of the same changes (noxiom.com/ai-accounts-changes). No vendor facts changed.",
+      "items": [
+        {
+          "tools": [],
+          "fields": [],
+          "text": "Every change to this guide is now on one page, by date, with each change linked to the tool it is about."
+        },
+        {
+          "tools": [],
+          "fields": [],
+          "text": "The same changes are in an Atom feed, so a feed reader can tell you when the guide changes."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "version": "2.0.0",
+      "kind": "added",
+      "title": "DeepL, Grammarly, Notion AI and Perplexity added",
+      "change": "Added DeepL, Grammarly, Notion AI and Perplexity: 4 tools and 11 account types, every fact checked against the vendors' own pages on 1 December 2026. They show that date until the next full check, due by 29 December 2026. Guide 2.0.0. The question \"People reading chats\" is now \"People reading what you enter\", because not every tool is a chat. No facts about the first five tools changed.",
+      "items": [
+        {
+          "tools": [
+            "deepl",
+            "grammarly",
+            "notion",
+            "perplexity"
+          ],
+          "fields": [],
+          "text": "Added DeepL, Grammarly, Notion AI and Perplexity: 4 tools and 11 account types, every fact checked against the vendors' own pages on 1 December 2026."
+        },
+        {
+          "tools": [
+            "deepl"
+          ],
+          "fields": [
+            "training",
+            "contract"
+          ],
+          "plan": "deepl-free",
+          "text": "DeepL's free version trains on what you enter, and DeepL's own terms say it may not be used for confidential or personal data.",
+          "highlight": true
+        },
+        {
+          "tools": [
+            "deepl"
+          ],
+          "fields": [
+            "training",
+            "retention",
+            "contract"
+          ],
+          "text": "DeepL Pro doesn't train on your texts, deletes them once translated and offers a processor agreement."
+        },
+        {
+          "tools": [
+            "grammarly"
+          ],
+          "fields": [
+            "training"
+          ],
+          "text": "Grammarly, now part of Superhuman, trains its models on what you write unless the setting is off, and team plans bought on its website start with training on until an admin switches it off.",
+          "highlight": true
+        },
+        {
+          "tools": [
+            "notion"
+          ],
+          "fields": [
+            "training",
+            "retention",
+            "contract"
+          ],
+          "text": "Notion says neither it nor its AI providers train on your data by default; below Enterprise its AI providers keep data for up to 30 days, and its processor agreement rules out sensitive personal data."
+        },
+        {
+          "tools": [
+            "perplexity"
+          ],
+          "fields": [
+            "training"
+          ],
+          "plan": "perplexity-personal",
+          "text": "Perplexity's Free, Pro and Max use your data to train its AI unless you switch that off, and switching it off doesn't remove what was already collected.",
+          "highlight": true
+        },
+        {
+          "tools": [
+            "perplexity"
+          ],
+          "fields": [
+            "training",
+            "contract",
+            "location"
+          ],
+          "plan": "perplexity-enterprise",
+          "text": "Perplexity Enterprise Pro and Enterprise Max don't train on your data and include a processor agreement, but data is processed in the US."
+        },
+        {
+          "tools": [],
+          "fields": [
+            "human_review"
+          ],
+          "text": "The question \"People reading chats\" is now \"People reading what you enter\", because not every tool is a chat."
+        },
+        {
+          "tools": [
+            "chatgpt",
+            "copilot",
+            "gemini",
+            "claude",
+            "deepseek"
+          ],
+          "fields": [],
+          "text": "No facts about ChatGPT, Copilot, Gemini, Claude or DeepSeek changed."
+        }
+      ]
     },
     {
       "date": "2026-11-29",
-      "change": "Full check: all 41 sources re-read on the vendors' own pages. What changed: ChatGPT Business with a storage region outside the US also keeps a copy of every prompt and response in the US for a limited time, and the region doesn't decide where requests are processed. ChatGPT Enterprise keeps data in Europe at no additional cost, but OpenAI doesn't say whether processing in Europe costs extra. Copilot Chat can also use organisational content through a pay-as-you-go agent, and its price now cites the pages that state it. Microsoft 365 Copilot Business is now Microsoft Copilot Business, and three Microsoft pages moved. Google Workspace prices are for a one-year commitment, and Business Starter also includes Gemini in Vids and basic Gemini Notebook. Claude Enterprise is billed annually, and Anthropic's pricing page says Team doesn't train on your content by default. The Dutch data protection authority's DeepSeek warning now follows the article's wording: think twice before entering personal or sensitive information. New known gaps: ChatGPT Go and Claude Ultra, which the vendors' training pages don't name yet."
+      "version": "1.3.0",
+      "kind": "check",
+      "title": "Full check: all 41 sources re-read",
+      "change": "Full check: all 41 sources re-read on the vendors' own pages. What changed: ChatGPT Business with a storage region outside the US also keeps a copy of every prompt and response in the US for a limited time, and the region doesn't decide where requests are processed. ChatGPT Enterprise keeps data in Europe at no additional cost, but OpenAI doesn't say whether processing in Europe costs extra. Copilot Chat can also use organisational content through a pay-as-you-go agent, and its price now cites the pages that state it. Microsoft 365 Copilot Business is now Microsoft Copilot Business, and three Microsoft pages moved. Google Workspace prices are for a one-year commitment, and Business Starter also includes Gemini in Vids and basic Gemini Notebook. Claude Enterprise is billed annually, and Anthropic's pricing page says Team doesn't train on your content by default. The Dutch data protection authority's DeepSeek warning now follows the article's wording: think twice before entering personal or sensitive information. New known gaps: ChatGPT Go and Claude Ultra, which the vendors' training pages don't name yet.",
+      "items": [
+        {
+          "tools": [
+            "chatgpt"
+          ],
+          "fields": [
+            "location"
+          ],
+          "plan": "chatgpt-business",
+          "text": "ChatGPT Business: with a storage region outside the US, a copy of every prompt and response is also kept in the US for a limited time, and the region doesn't decide where requests are processed.",
+          "highlight": true
+        },
+        {
+          "tools": [
+            "chatgpt"
+          ],
+          "fields": [
+            "location",
+            "price"
+          ],
+          "plan": "chatgpt-enterprise",
+          "text": "ChatGPT Enterprise keeps data in Europe at no additional cost, but OpenAI doesn't say whether processing in Europe costs extra."
+        },
+        {
+          "tools": [
+            "copilot"
+          ],
+          "fields": [
+            "admin"
+          ],
+          "plan": "copilot-chat-work",
+          "text": "Microsoft Copilot Chat on the web can also use organisational content through an agent that has access to it."
+        },
+        {
+          "tools": [
+            "copilot"
+          ],
+          "fields": [
+            "price"
+          ],
+          "plan": "copilot-chat-work",
+          "text": "Microsoft Copilot Chat's price now cites the pages that state it."
+        },
+        {
+          "tools": [
+            "copilot"
+          ],
+          "fields": [],
+          "plan": "m365-copilot",
+          "text": "Microsoft 365 Copilot Business is now Microsoft Copilot Business, and three Microsoft pages moved."
+        },
+        {
+          "tools": [
+            "gemini"
+          ],
+          "fields": [
+            "price"
+          ],
+          "plan": "gemini-workspace",
+          "text": "Google Workspace prices are for a one-year commitment, and Business Starter also includes Gemini in Vids and basic Gemini Notebook."
+        },
+        {
+          "tools": [
+            "claude"
+          ],
+          "fields": [
+            "price"
+          ],
+          "plan": "claude-work",
+          "text": "Claude Enterprise is billed annually."
+        },
+        {
+          "tools": [
+            "claude"
+          ],
+          "fields": [
+            "training"
+          ],
+          "plan": "claude-work",
+          "text": "The Claude page now says Team doesn't train on your content \"by default\", in Anthropic's own words."
+        },
+        {
+          "tools": [
+            "deepseek"
+          ],
+          "fields": [],
+          "text": "The Dutch data protection authority's DeepSeek warning now follows the article's wording: think twice before entering personal or sensitive information."
+        },
+        {
+          "tools": [
+            "chatgpt",
+            "claude"
+          ],
+          "fields": [
+            "training"
+          ],
+          "text": "New known gaps: ChatGPT Go and Claude Ultra, personal plans that the vendors' training pages don't name yet."
+        }
+      ]
     },
     {
       "date": "2026-11-29",
-      "change": "Corrections after re-reading 22 vendor pages. Gemini personal accounts now have a separate training setting, \"Chat content including text & uploads\". Microsoft has renamed Microsoft 365 Copilot to Microsoft Copilot and Microsoft 365 Copilot Chat to Microsoft Copilot Chat. Copilot Chat in Outlook can read the user's own mail and some files. On Claude Team and Enterprise, chats sent as feedback can be used for training. On ChatGPT Business and Enterprise, feedback people choose to share can be used for training. Sources we did not re-read keep their 22 November date; the next full check is still due by 22 December 2026."
+      "version": "1.2.0",
+      "kind": "correction",
+      "title": "Corrections after re-reading 22 vendor pages",
+      "change": "Corrections after re-reading 22 vendor pages. Gemini personal accounts now have a separate training setting, \"Chat content including text & uploads\". Microsoft has renamed Microsoft 365 Copilot to Microsoft Copilot and Microsoft 365 Copilot Chat to Microsoft Copilot Chat. Copilot Chat in Outlook can read the user's own mail and some files. On Claude Team and Enterprise, chats sent as feedback can be used for training. On ChatGPT Business and Enterprise, feedback people choose to share can be used for training. Sources we did not re-read keep their 22 November date; the next full check is still due by 22 December 2026.",
+      "items": [
+        {
+          "tools": [
+            "gemini"
+          ],
+          "fields": [
+            "training"
+          ],
+          "plan": "gemini-personal",
+          "text": "Gemini personal accounts now have a separate training setting, \"Chat content including text & uploads\", on by default if you are over 18.",
+          "highlight": true
+        },
+        {
+          "tools": [
+            "copilot"
+          ],
+          "fields": [],
+          "text": "Microsoft has renamed Microsoft 365 Copilot to Microsoft Copilot, and Microsoft 365 Copilot Chat to Microsoft Copilot Chat."
+        },
+        {
+          "tools": [
+            "copilot"
+          ],
+          "fields": [
+            "admin"
+          ],
+          "plan": "copilot-chat-work",
+          "text": "Microsoft Copilot Chat in Outlook can read the user's own mail and some files, and Microsoft's pages disagree on this."
+        },
+        {
+          "tools": [
+            "claude"
+          ],
+          "fields": [
+            "training"
+          ],
+          "plan": "claude-work",
+          "text": "On Claude Team and Enterprise, chats sent as feedback can be used for training.",
+          "highlight": true
+        },
+        {
+          "tools": [
+            "chatgpt"
+          ],
+          "fields": [
+            "training"
+          ],
+          "text": "On ChatGPT Business and Enterprise, feedback people choose to share can be used for training.",
+          "highlight": true
+        }
+      ]
     },
     {
       "date": "2026-11-23",
-      "change": "Added the questions people ask in their own words (company data in ChatGPT, confidential information, whether an employer can see chats). The register is now an Excel file, which opens correctly in Dutch Excel too. Linked to the new incident kit. No vendor facts changed."
+      "version": "1.1.0",
+      "kind": "editorial",
+      "title": "The questions people ask, and the register in Excel",
+      "change": "Added the questions people ask in their own words (company data in ChatGPT, confidential information, whether an employer can see chats). The register is now an Excel file, which opens correctly in Dutch Excel too. Linked to the new incident kit. No vendor facts changed.",
+      "items": [
+        {
+          "tools": [],
+          "fields": [],
+          "text": "Added the questions people ask in their own words: company data in ChatGPT, confidential information, and whether an employer can see chats."
+        },
+        {
+          "tools": [],
+          "fields": [],
+          "text": "The accounts register is now an Excel file, which opens correctly in Dutch Excel too."
+        },
+        {
+          "tools": [],
+          "fields": [],
+          "text": "Linked to the new kit for when client data went into an AI tool."
+        }
+      ]
     },
     {
       "date": "2026-11-22",
-      "change": "First version: 5 tools and 11 account types, every fact checked against the vendors' own pages on 22 November 2026."
+      "version": "1.0.0",
+      "kind": "first",
+      "title": "First version: ChatGPT, Copilot, Gemini, Claude and DeepSeek",
+      "change": "First version: 5 tools and 11 account types, every fact checked against the vendors' own pages on 22 November 2026.",
+      "items": [
+        {
+          "tools": [
+            "chatgpt",
+            "copilot",
+            "gemini",
+            "claude",
+            "deepseek"
+          ],
+          "fields": [],
+          "text": "First version: 5 tools and 11 account types, every fact checked against the vendors' own pages on 22 November 2026."
+        }
+      ]
     }
   ],
   "sources": [

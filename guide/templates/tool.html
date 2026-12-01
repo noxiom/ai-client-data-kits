@@ -5,6 +5,7 @@
     <title>{{seo_title}} | Noxiom</title>
     <meta name="description" content="{{meta_description}}" />
     <link rel="canonical" href="{{canonical}}" />
+    <link rel="alternate" type="application/atom+xml" title="{{feed_title}}" href="{{feed_url}}" />
     <meta property="og:title" content="{{title}}" />
     <meta property="og:description" content="{{meta_description}}" />
     <meta property="og:url" content="{{canonical}}" />
@@ -16,7 +17,7 @@
   </head>
   <body>
     <!-- include: header -->
-    <main class="guide">
+    <main id="main" class="guide">
       <section class="report-wrap">
         <!-- include: res-{{res_key}}-top -->
         <article class="report-doc">
@@ -79,8 +80,8 @@
             <summary>Sources and changes</summary>
             <p class="guide-note">
               The vendor's own page unless marked otherwise. "Checked" is the
-              date we last read it. Changes are recorded in the
-              <a href="{{hub_url}}#changes">change log</a>; corrections to
+              date we last read it. Every change is listed by date on
+              <a href="{{changes_url}}">what changed</a>; corrections to
               <a href="mailto:contact@noxiom.com">contact@noxiom.com</a>.
             </p>
             <!-- sources-list -->

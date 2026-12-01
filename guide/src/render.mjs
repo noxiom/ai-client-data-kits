@@ -19,6 +19,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { createRequire } from "node:module";
 import { xlsx, parseCsv } from "./xlsx.mjs";
+import { CHANGES_SLUG, FEED_FILE, FEED_TITLE, renderChangesPage, renderFeed } from "./changes.mjs";
 
 // "on" and "off" in bold where text describes a setting's state. The kits
 // use the same file for their pages, Word records and live previews.
@@ -375,6 +376,9 @@ function common(data) {
     plan_count: String(plans.length),
     hub_url: `/${HUB_SLUG}`,
     nl_url: NL_ARTICLE,
+    changes_url: `/${CHANGES_SLUG}`,
+    feed_url: `/${FEED_FILE}`,
+    feed_title: esc(FEED_TITLE),
   };
 }
 
@@ -480,11 +484,13 @@ export function registerXlsx(data) {
   });
 }
 
-// Every page this renderer produces, as { file, path } pairs.
+// Every page this renderer produces, as { file, path } pairs. The changes
+// page cites no sources itself: each change links to its tool page.
 export function pageList(data) {
   return [
     { file: `${HUB_SLUG}.html`, path: `/${HUB_SLUG}` },
     ...data.tools.map((t) => ({ file: `${t.slug}.html`, path: `/${t.slug}` })),
+    { file: `${CHANGES_SLUG}.html`, path: `/${CHANGES_SLUG}`, cites: false },
   ];
 }
 
@@ -495,6 +501,8 @@ export function render(outDir = join(ROOT, "site"), data = loadData()) {
 
   writeFileSync(join(outDir, `${HUB_SLUG}.html`), renderHub(data));
   for (const tool of data.tools) writeFileSync(join(outDir, `${tool.slug}.html`), renderTool(data, tool));
+  writeFileSync(join(outDir, `${CHANGES_SLUG}.html`), renderChangesPage(data));
+  writeFileSync(join(outDir, FEED_FILE), renderFeed(data));
 
   copyFileSync(join(ROOT, "data", "ai-accounts.json"), join(outDir, "data", "ai-accounts.json"));
   // The CSV stays at its old address for anyone who saved the link; pages link the Excel file.

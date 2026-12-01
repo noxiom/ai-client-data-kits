@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- include: head-meta -->
+    <title>AI tools' privacy terms: what changed for business data | Noxiom</title>
+    <meta name="description" content="What changed in what ChatGPT, Copilot, Gemini, Claude, DeepL and other AI tools do with business data, month by month, from the vendors' own pages." />
+    <link rel="canonical" href="https://noxiom.com/ai-accounts-changes" />
+    <link rel="alternate" type="application/atom+xml" title="What changed: AI tools and your business data" href="/ai-accounts-changes.xml" />
+    <meta property="og:title" content="What changed: AI tools and your business data" />
+    <meta property="og:description" content="What changed in what ChatGPT, Copilot, Gemini, Claude, DeepL and other AI tools do with business data, month by month, from the vendors' own pages." />
+    <meta property="og:url" content="https://noxiom.com/ai-accounts-changes" />
+    <meta property="article:modified_time" content="2026-12-01" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What changed: AI tools and your business data",
+  "description": "What changed in what ChatGPT, Copilot, Gemini, Claude, DeepL and other AI tools do with business data, month by month, from the vendors' own pages.",
+  "url": "https://noxiom.com/ai-accounts-changes",
+  "mainEntityOfPage": "https://noxiom.com/ai-accounts-changes",
+  "inLanguage": "en",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": {
+    "@type": "Person",
+    "@id": "https://noxiom.com/about#founder",
+    "name": "Samuil Gnocchi",
+    "url": "https://noxiom.com/about"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Noxiom",
+    "url": "https://noxiom.com",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://noxiom.com/img/logo.png"
+    }
+  },
+  "isAccessibleForFree": true,
+  "isPartOf": {
+    "@type": "WebPage",
+    "url": "https://noxiom.com/ai-accounts"
+  }
+}
+</script>
+    <style>
+/* Guide pages: builds on the site's report-* classes in styles.css. Inlined in
+   each page so the site stylesheet stays untouched.
+   Status colours (good #0ca30c, warning #fab219, critical #d03b3b) are
+   reserved for status and always come with an icon and a text label. */
+.guide .report-doc { background-image: none; }
+.guide .report-doc h3 { color: #e5e5e5; font-size: 1.05em; margin: 0; }
+.guide .report-doc a { color: var(--accent); }
+.guide .report-doc a.cta-button { color: #fff; }
+.guide-wide { max-width: 1060px; }
+.guide-wide .report-doc > p:not(.guide-full), .guide-wide .guide-measure { max-width: 74ch; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.guide .report-head { margin-bottom: 18px; padding-bottom: 16px; }
+.guide .report-doc h1 { font-size: 1.85em; margin-bottom: 10px; }
+.guide-lead { font-size: 1.06em; color: #e5e5e5 !important; line-height: 1.55; margin-bottom: 10px !important; }
+.guide-meta { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 0.86em; color: var(--text-muted); margin: 0 !important; }
+.guide-meta strong { color: var(--text-soft); font-weight: 600; }
+.guide .report-doc h2 { margin: 30px 0 10px; }
+
+/* Tags: identity (personal / work), not status */
+.tag { display: inline-block; font-size: 0.66em; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap; }
+.tag-personal { background: rgba(194, 91, 249, 0.14); color: #e3b1fd; }
+.tag-work { background: rgba(4, 196, 251, 0.12); color: var(--accent); }
+
+/* Status pills: icon carries the colour, the label stays in text ink */
+.pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 4px; border-radius: 14px; font-size: 0.86em; line-height: 1.3; color: #ececec; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); text-align: left; }
+.pill-neutral { padding-left: 10px; }
+.pill-icon { flex: 0 0 auto; width: 18px; height: 18px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 0.72em; font-weight: 800; color: #fff; }
+.pill-good { background: rgba(12, 163, 12, 0.1); border-color: rgba(12, 163, 12, 0.4); }
+.pill-good .pill-icon { background: #0ca30c; }
+.pill-warning { background: rgba(250, 178, 25, 0.08); border-color: rgba(250, 178, 25, 0.35); }
+.pill-warning .pill-icon { background: #fab219; color: #0b0b0b; }
+.pill-critical { background: rgba(208, 59, 59, 0.12); border-color: rgba(208, 59, 59, 0.45); }
+.pill-critical .pill-icon { background: #d03b3b; }
+.pill-unknown { border-style: dashed; }
+.pill-unknown .pill-icon { background: #5b6275; }
+.pill-icon.is-good { background: #0ca30c; }
+.pill-icon.is-critical { background: #d03b3b; }
+.guide-legend { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 6px; font-size: 0.85em; }
+.guide-legend .pill { font-size: 0.92em; }
+
+/* The answer: personal vs work */
+.guide-versus { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 4px 0 10px; }
+.versus-card { border-radius: 14px; padding: 14px 18px; border: 1px solid var(--field-border); background: rgba(255, 255, 255, 0.025); }
+.versus-personal { border-top: 3px solid #c25bf9; }
+.versus-work { border-top: 3px solid var(--accent); }
+.guide .versus-card h2 { font-size: 1.12em; color: #f0f0f0; margin: 8px 0 12px; }
+.versus-list { list-style: none; padding: 0; margin: 0 0 14px; display: flex; flex-direction: column; gap: 9px; }
+.versus-list li { display: flex; gap: 10px; align-items: flex-start; color: var(--text-soft); line-height: 1.45; }
+.versus-list .pill-icon { margin-top: 1px; }
+.versus-bottom { font-weight: 700; color: #f0f0f0 !important; margin: 0 !important; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+.versus-except { display: block; margin-top: 4px; font-weight: 400; color: var(--text-soft); font-size: 0.92em; }
+.guide-alert { display: flex; gap: 10px; align-items: flex-start; padding: 10px 14px; border-radius: 10px; background: rgba(250, 178, 25, 0.06); border: 1px solid rgba(250, 178, 25, 0.25); color: var(--text-soft); font-size: 0.94em; margin: 0 0 8px !important; }
+.guide-alert .pill-icon { background: #fab219; color: #0b0b0b; margin-top: 2px; }
+
+/* Comparison grid */
+.guide-controls { display: flex; flex-wrap: wrap; gap: 10px 20px; margin: 2px 0 10px; }
+.guide-controls[hidden] { display: none; }
+.guide-filter { display: flex; gap: 6px; flex-wrap: wrap; }
+.guide-filter button { background: var(--field-bg); border: 1px solid var(--field-border); color: var(--text-soft); border-radius: 999px; padding: 5px 13px; font: inherit; font-size: 0.86em; cursor: pointer; }
+.guide-filter button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: rgba(4, 196, 251, 0.07); }
+.guide button:focus-visible, .guide summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.guide tr[hidden] { display: none !important; }
+.guide-matrix { font-size: 0.92em; }
+.guide-matrix td { vertical-align: middle; padding: 10px 12px; }
+.guide-matrix th { vertical-align: bottom; }
+.guide-matrix th.sortable { padding: 0; }
+.guide-matrix button.sort { all: unset; box-sizing: border-box; display: flex; gap: 6px; align-items: flex-end; justify-content: space-between; width: 100%; padding: 11px 12px; cursor: pointer; color: var(--accent); font-weight: 700; font-size: 0.94em; line-height: 1.3; }
+.guide-matrix button.sort:hover { background: rgba(4, 196, 251, 0.06); }
+.sort-mark::after { content: "\2195"; opacity: 0.45; font-size: 0.9em; }
+th[aria-sort="ascending"] .sort-mark::after { content: "\25B2"; opacity: 1; font-size: 0.7em; }
+th[aria-sort="descending"] .sort-mark::after { content: "\25BC"; opacity: 1; font-size: 0.7em; }
+.matrix-account { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.matrix-account a { font-weight: 600; text-decoration: none; }
+.matrix-account a::after { content: "\00a0\2192"; }
+.matrix-account a:hover { text-decoration: underline; }
+.guide-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
+.guide-chips a { font-size: 0.88em; font-weight: 600; text-decoration: none; padding: 5px 12px; border-radius: 999px; border: 1px solid rgba(4, 196, 251, 0.35); }
+.guide-chips a:hover { background: rgba(4, 196, 251, 0.08); }
+.guide-note { font-size: 0.86em; color: var(--text-muted) !important; }
+
+/* Steps for the self-check */
+.guide-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 6px 0 10px; }
+.step-card { border: 1px solid var(--field-border); border-radius: 12px; padding: 14px 16px; background: rgba(255, 255, 255, 0.02); display: flex; flex-direction: column; gap: 6px; }
+.step-num { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; font-size: 0.85em; background: rgba(4, 196, 251, 0.14); color: var(--accent); }
+.step-card p { font-size: 0.92em; margin: 0 !important; }
+.step-card details summary { font-size: 0.86em; color: var(--accent); padding: 4px 0 0; }
+.step-card details[open] summary { margin-bottom: 6px; }
+.step-card ol, .step-card ul { margin: 0; padding-left: 18px; font-size: 0.88em; color: var(--text-soft); display: flex; flex-direction: column; gap: 6px; }
+.step-download { margin-top: auto; font-size: 0.88em; font-weight: 600; }
+
+/* Click-to-open sections */
+.guide summary { cursor: pointer; list-style: none; }
+.guide summary::-webkit-details-marker { display: none; }
+.guide-accordion { border-top: 1px solid var(--field-border); margin-bottom: 8px; }
+.guide-accordion details { border-bottom: 1px solid var(--field-border); }
+.guide-accordion summary, .guide-more > summary { display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 13px 2px; font-weight: 600; color: #e5e5e5; }
+.guide-accordion summary::after, .guide-more > summary::after { content: "+"; color: var(--accent); font-size: 1.25em; font-weight: 400; line-height: 1; }
+.guide-accordion details[open] > summary::after, .guide-more[open] > summary::after { content: "\2212"; }
+.guide-accordion details > :not(summary), .guide-more > :not(summary) { margin-bottom: 14px; }
+.guide-more { border: 1px solid var(--field-border); border-radius: 12px; padding: 0 16px; margin: 0 0 10px; background: rgba(255, 255, 255, 0.02); }
+.guide-more[open] { padding-bottom: 4px; }
+.guide-more > summary .summary-hint { font-weight: 400; color: var(--text-muted); font-size: 0.86em; margin-left: auto; }
+.guide-callout > summary { color: #f0f0f0; }
+.guide-callout { border-color: rgba(250, 178, 25, 0.3); background: rgba(250, 178, 25, 0.04); }
+
+/* Plan cards on tool pages */
+.guide-plans { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 6px 0 8px; }
+.plan-card { border: 1px solid var(--field-border); border-radius: 14px; padding: 14px 16px; background: rgba(255, 255, 255, 0.025); display: flex; flex-direction: column; scroll-margin-top: 100px; }
+.plan-personal { border-top: 3px solid #c25bf9; }
+.plan-work { border-top: 3px solid var(--accent); }
+.plan-head { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; margin-bottom: 10px; }
+.guide .plan-head h3 { font-size: 1.02em; color: #f0f0f0; }
+.plan-verdict { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin: 0 0 6px !important; }
+.plan-verdict-label { font-size: 0.8em; color: var(--text-muted); }
+.plan-why { font-size: 0.86em; color: var(--text-muted) !important; margin: 0 0 8px !important; line-height: 1.45; }
+.plan-rows { margin: 0; }
+.plan-row { display: flex; flex-direction: column; gap: 4px; padding: 8px 0; border-top: 1px solid rgba(255, 255, 255, 0.06); }
+.plan-row dt { font-size: 0.76em; color: var(--text-muted); font-weight: 600; letter-spacing: 0.02em; }
+.plan-row dd { margin: 0; }
+.plan-price { margin: auto 0 0 !important; padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, 0.06); font-size: 0.86em; }
+.plan-price span { color: var(--text-muted); margin-right: 6px; }
+
+/* Full comparison table (inside a click-to-open section) */
+.guide-compare th[scope="row"] { color: #e5e5e5; font-weight: 600; white-space: nowrap; background: rgba(255, 255, 255, 0.02); vertical-align: top; }
+.guide-compare td { line-height: 1.5; font-size: 0.95em; }
+.guide-compare td .pill { display: flex; width: fit-content; margin-bottom: 6px; }
+.guide-cols-1 td { width: 75%; }
+
+sup.cite { font-size: 0.68em; margin-left: 2px; line-height: 0; }
+sup.cite a { text-decoration: none; }
+.guide-sources { font-size: 0.86em; padding-left: 22px; }
+.guide-sources li { margin-bottom: 6px; color: var(--text-muted); overflow-wrap: anywhere; }
+.guide-bridge { border: 1px solid rgba(4, 196, 251, 0.3); border-radius: 14px; padding: 18px 20px; background: rgba(4, 196, 251, 0.05); margin: 26px 0; }
+.guide .guide-bridge h2 { margin-top: 0; font-size: 1.2em; }
+.guide-cta-row { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; margin-top: 12px; }
+.guide-text-link { font-weight: 600; }
+.guide-downloads { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; }
+
+@media (max-width: 700px) {
+  .guide-versus { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .guide .report-doc { padding: 24px 16px; }
+  .guide .report-doc h1 { font-size: 1.5em; }
+  .guide-matrix td { align-items: center; padding: 8px 0; }
+  .guide-matrix td::before { font-size: 0.86em; }
+  .guide-matrix td[data-label="Account"]::before { content: none; }
+  .guide-matrix td[data-label="Account"] { justify-content: flex-start; text-align: left; }
+  /* On a phone the label wraps and the answer keeps its width, so a long
+     answer stays one or two lines instead of one word per line. */
+  .guide .guide-matrix td::before { flex: 1 1 0; min-width: 0; padding-right: 4px; }
+  .guide .guide-matrix td .pill { flex: 0 1 auto; max-width: 62%; }
+  .guide-matrix thead { display: none; }
+  .guide-compare td { display: block; text-align: left; }
+  .guide-compare td::before { display: block; margin-bottom: 6px; color: #e5e5e5 !important; }
+  .guide-compare th[scope="row"] { display: block; white-space: normal; padding: 10px 0 2px; border: none; background: none; color: var(--accent); }
+}
+/* The "What changed" page, on top of guide.css. Inlined in that page only. */
+.changes-follow { border: 1px solid var(--field-border); border-radius: 12px; padding: 4px 16px 6px; margin: 0 0 8px; background: rgba(255, 255, 255, 0.02); }
+.guide .changes-follow h2 { font-size: 1.05em; margin: 12px 0 6px; }
+.changes-follow p { margin: 0 0 8px !important; }
+.changes-feed code { font-size: 0.92em; overflow-wrap: anywhere; color: inherit; }
+.changes-list { list-style: none; padding: 0; margin: 18px 0 0; }
+.change-entry { position: relative; padding: 0 0 18px 20px; border-left: 2px solid rgba(4, 196, 251, 0.25); scroll-margin-top: 100px; }
+.change-entry::before { content: ""; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+.change-date { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 0.84em; color: var(--text-muted); margin: 0 !important; }
+.change-date time { color: var(--text-soft); font-weight: 600; }
+.change-kind { font-size: 0.86em; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 1px 8px; border-radius: 999px; background: rgba(255, 255, 255, 0.06); color: var(--text-soft); }
+.change-kind-check, .change-kind-added { background: rgba(4, 196, 251, 0.12); color: var(--accent); }
+.change-kind-correction { background: rgba(194, 91, 249, 0.14); color: #e3b1fd; }
+.guide .change-entry h2 { font-size: 1.15em; margin: 6px 0 8px; }
+.change-items { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.change-items li { line-height: 1.5; color: var(--text-soft); }
+.change-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 3px; }
+.change-tool { font-size: 0.8em; font-weight: 700; text-decoration: none; padding: 1px 9px; border-radius: 999px; border: 1px solid rgba(4, 196, 251, 0.35); }
+.change-tool:hover { background: rgba(4, 196, 251, 0.08); }
+.change-field { font-size: 0.78em; color: var(--text-muted); padding: 1px 8px; border-radius: 999px; border: 1px solid var(--field-border); }
+    </style>
+  </head>
+  <body>
+    <!-- include: header -->
+    <main id="main" class="guide">
+      <section class="report-wrap">
+        <!-- include: res-ai-accounts-changes-top -->
+        <article class="report-doc">
+          <div class="report-head">
+            <span class="report-eyebrow"><span class="brandname">Noxiom</span> &middot; Free guide &middot; Change log</span>
+            <h1>What changed: AI tools and your business data</h1>
+            <p class="guide-lead">
+              Every month the <a href="/ai-accounts">AI accounts guide</a> is
+              checked against the vendors' own pages. This page lists what
+              changed in it, newest first: changes on the vendors' pages, and
+              corrections to our own reading. Each change links to the tool it
+              is about, where the sources are.
+            </p>
+            <p class="guide-meta">
+              <span>Last full check <strong><time datetime="2026-11-29">29 November 2026</time></strong></span>
+              <span>DeepL, Grammarly, Notion AI and Perplexity added <strong><time datetime="2026-12-01">1 December 2026</time></strong></span>
+              <span>Next check by <strong><time datetime="2026-12-29">29 December 2026</time></strong></span>
+              <span>6 updates since <time datetime="2026-11-22">22 November 2026</time></span>
+            </p>
+          </div>
+
+          <div class="changes-follow">
+            <h2 id="follow">Follow the changes</h2>
+            <p>Add this address to any feed reader, and it shows each new check as it is published:</p>
+            <p class="changes-feed"><a href="/ai-accounts-changes.xml" type="application/atom+xml"><code>https://noxiom.com/ai-accounts-changes.xml</code></a></p>
+            <p class="guide-note">No sign-up and no email address needed.</p>
+          </div>
+
+<ol class="changes-list">
+<li class="change-entry" id="v2-0-1">
+  <p class="change-date"><time datetime="2026-12-01">1 December 2026</time><span class="change-kind change-kind-editorial">No vendor facts changed</span><span class="change-version">Version 2.0.1</span></p>
+  <h2>A page and a feed for these changes</h2>
+  <ul class="change-items">
+    <li><span class="change-text">Every change to this guide is now on one page, by date, with each change linked to the tool it is about.</span></li>
+    <li><span class="change-text">The same changes are in an Atom feed, so a feed reader can tell you when the guide changes.</span></li>
+  </ul>
+</li>
+<li class="change-entry" id="v2-0-0">
+  <p class="change-date"><time datetime="2026-12-01">1 December 2026</time><span class="change-kind change-kind-added">Tools added</span><span class="change-version">Version 2.0.0</span></p>
+  <h2>DeepL, Grammarly, Notion AI and Perplexity added</h2>
+  <ul class="change-items">
+    <li><span class="change-tags"><a class="change-tool" href="/deepl-free-vs-pro">DeepL</a><a class="change-tool" href="/grammarly-personal-vs-work">Grammarly</a><a class="change-tool" href="/notion-ai-personal-vs-business">Notion AI</a><a class="change-tool" href="/perplexity-personal-vs-enterprise">Perplexity</a></span><span class="change-text">Added DeepL, Grammarly, Notion AI and Perplexity: 4 tools and 11 account types, every fact checked against the vendors' own pages on 1 December 2026.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/deepl-free-vs-pro#plan-deepl-free">DeepL</a><span class="change-field">Training</span><span class="change-field">Contract</span></span><span class="change-text">DeepL's free version trains on what you enter, and DeepL's own terms say it may not be used for confidential or personal data.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/deepl-free-vs-pro">DeepL</a><span class="change-field">Training</span><span class="change-field">Retention</span><span class="change-field">Contract</span></span><span class="change-text">DeepL Pro doesn't train on your texts, deletes them once translated and offers a processor agreement.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/grammarly-personal-vs-work">Grammarly</a><span class="change-field">Training</span></span><span class="change-text">Grammarly, now part of Superhuman, trains its models on what you write unless the setting is <strong>off</strong>, and team plans bought on its website start with training <strong>on</strong> until an admin switches it <strong>off</strong>.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/notion-ai-personal-vs-business">Notion AI</a><span class="change-field">Training</span><span class="change-field">Retention</span><span class="change-field">Contract</span></span><span class="change-text">Notion says neither it nor its AI providers train on your data by default; below Enterprise its AI providers keep data for up to 30 days, and its processor agreement rules out sensitive personal data.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/perplexity-personal-vs-enterprise#plan-perplexity-personal">Perplexity</a><span class="change-field">Training</span></span><span class="change-text">Perplexity's Free, Pro and Max use your data to train its AI unless you switch that <strong>off</strong>, and switching it <strong>off</strong> doesn't remove what was already collected.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/perplexity-personal-vs-enterprise#plan-perplexity-enterprise">Perplexity</a><span class="change-field">Training</span><span class="change-field">Contract</span><span class="change-field">Storage</span></span><span class="change-text">Perplexity Enterprise Pro and Enterprise Max don't train on your data and include a processor agreement, but data is processed in the US.</span></li>
+    <li><span class="change-tags"><span class="change-field">People reading it</span></span><span class="change-text">The question &quot;People reading chats&quot; is now &quot;People reading what you enter&quot;, because not every tool is a chat.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/chatgpt-personal-vs-business">ChatGPT</a><a class="change-tool" href="/copilot-personal-vs-work">Copilot</a><a class="change-tool" href="/gemini-personal-vs-workspace">Gemini</a><a class="change-tool" href="/claude-personal-vs-team">Claude</a><a class="change-tool" href="/deepseek-business-data">DeepSeek</a></span><span class="change-text">No facts about ChatGPT, Copilot, Gemini, Claude or DeepSeek changed.</span></li>
+  </ul>
+</li>
+<li class="change-entry" id="v1-3-0">
+  <p class="change-date"><time datetime="2026-11-29">29 November 2026</time><span class="change-kind change-kind-check">Full check</span><span class="change-version">Version 1.3.0</span></p>
+  <h2>Full check: all 41 sources re-read</h2>
+  <ul class="change-items">
+    <li><span class="change-tags"><a class="change-tool" href="/chatgpt-personal-vs-business#plan-chatgpt-business">ChatGPT</a><span class="change-field">Storage</span></span><span class="change-text">ChatGPT Business: with a storage region outside the US, a copy of every prompt and response is also kept in the US for a limited time, and the region doesn't decide where requests are processed.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/copilot-personal-vs-work#plan-copilot-chat-work">Copilot</a><span class="change-field">Admin control</span></span><span class="change-text">Microsoft Copilot Chat on the web can also use organisational content through an agent that has access to it.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/copilot-personal-vs-work#plan-m365-copilot">Copilot</a></span><span class="change-text">Microsoft 365 Copilot Business is now Microsoft Copilot Business, and three Microsoft pages moved.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/claude-personal-vs-team#plan-claude-work">Claude</a><span class="change-field">Training</span></span><span class="change-text">The Claude page now says Team doesn't train on your content &quot;by default&quot;, in Anthropic's own words.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/deepseek-business-data">DeepSeek</a></span><span class="change-text">The Dutch data protection authority's DeepSeek warning now follows the article's wording: think twice before entering personal or sensitive information.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/chatgpt-personal-vs-business">ChatGPT</a><a class="change-tool" href="/claude-personal-vs-team">Claude</a><span class="change-field">Training</span></span><span class="change-text">New known gaps: ChatGPT Go and Claude Ultra, personal plans that the vendors' training pages don't name yet.</span></li>
+  </ul>
+</li>
+<li class="change-entry" id="v1-2-0">
+  <p class="change-date"><time datetime="2026-11-29">29 November 2026</time><span class="change-kind change-kind-correction">Corrections</span><span class="change-version">Version 1.2.0</span></p>
+  <h2>Corrections after re-reading 22 vendor pages</h2>
+  <ul class="change-items">
+    <li><span class="change-tags"><a class="change-tool" href="/gemini-personal-vs-workspace#plan-gemini-personal">Gemini</a><span class="change-field">Training</span></span><span class="change-text">Gemini personal accounts now have a separate training setting, &quot;Chat content including text &amp; uploads&quot;, <strong>on</strong> by default if you are over 18.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/copilot-personal-vs-work">Copilot</a></span><span class="change-text">Microsoft has renamed Microsoft 365 Copilot to Microsoft Copilot, and Microsoft 365 Copilot Chat to Microsoft Copilot Chat.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/copilot-personal-vs-work#plan-copilot-chat-work">Copilot</a><span class="change-field">Admin control</span></span><span class="change-text">Microsoft Copilot Chat in Outlook can read the user's own mail and some files, and Microsoft's pages disagree on this.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/claude-personal-vs-team#plan-claude-work">Claude</a><span class="change-field">Training</span></span><span class="change-text">On Claude Team and Enterprise, chats sent as feedback can be used for training.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/chatgpt-personal-vs-business">ChatGPT</a><span class="change-field">Training</span></span><span class="change-text">On ChatGPT Business and Enterprise, feedback people choose to share can be used for training.</span></li>
+  </ul>
+</li>
+<li class="change-entry" id="v1-1-0">
+  <p class="change-date"><time datetime="2026-11-23">23 November 2026</time><span class="change-kind change-kind-editorial">No vendor facts changed</span><span class="change-version">Version 1.1.0</span></p>
+  <h2>The questions people ask, and the register in Excel</h2>
+  <ul class="change-items">
+    <li><span class="change-text">Added the questions people ask in their own words: company data in ChatGPT, confidential information, and whether an employer can see chats.</span></li>
+    <li><span class="change-text">The accounts register is now an Excel file, which opens correctly in Dutch Excel too.</span></li>
+    <li><span class="change-text">Linked to the new kit for when client data went into an AI tool.</span></li>
+  </ul>
+</li>
+<li class="change-entry" id="v1-0-0">
+  <p class="change-date"><time datetime="2026-11-22">22 November 2026</time><span class="change-kind change-kind-first">First version</span><span class="change-version">Version 1.0.0</span></p>
+  <h2>First version: ChatGPT, Copilot, Gemini, Claude and DeepSeek</h2>
+  <ul class="change-items">
+    <li><span class="change-tags"><a class="change-tool" href="/chatgpt-personal-vs-business">ChatGPT</a><a class="change-tool" href="/copilot-personal-vs-work">Copilot</a><a class="change-tool" href="/gemini-personal-vs-workspace">Gemini</a><a class="change-tool" href="/claude-personal-vs-team">Claude</a><a class="change-tool" href="/deepseek-business-data">DeepSeek</a></span><span class="change-text">First version: 5 tools and 11 account types, every fact checked against the vendors' own pages on 22 November 2026.</span></li>
+  </ul>
+</li>
+</ol>
+
+          <div class="guide-bridge" id="help">
+            <h2>Does a change affect your team?</h2>
+            <p class="guide-measure">
+              Only if someone uses that account. The guide's
+              <a href="/ai-accounts#check">20-minute check</a> shows which AI
+              tools and accounts your team uses. Noxiom's fixed-price AI usage
+              review finds out properly, from an anonymous staff survey, your
+              admin screens and your billing, and turns it into rules that fit
+              how your team works.
+            </p>
+            <div class="guide-cta-row">
+              <a data-cta="guide-sample" href="/sample-report" class="cta-button">Read a sample report</a>
+              <a data-cta="guide-intake" href="/contact" class="guide-text-link">Or book a 30-minute call &rarr;</a>
+            </div>
+          </div>
+
+          <details class="guide-more" id="about-changes">
+            <summary>What this page covers</summary>
+            <p>
+              Changes to what the guide says about each account: training,
+              retention, people reading what you enter, where data is stored,
+              the contract with your firm and what an admin controls. Also new
+              tools, renamed plans, new known gaps and corrections to our own
+              reading. Price changes aren't listed; each tool page shows its plans' current list prices with their sources.
+            </p>
+            <p>
+              We read the vendors' published pages; we don't audit them. A
+              vendor can change a page between our checks, so a change shows
+              here from the check that found it. The guide's own
+              <a href="/ai-accounts#changes">change log</a> keeps the full
+              wording of every entry, and the
+              <a href="https://github.com/noxiom/ai-client-data-kits" rel="noopener">public repository</a>
+              shows every edit.
+            </p>
+            <p>
+              Spot something wrong or out of date? Email
+              <a href="mailto:contact@noxiom.com">contact@noxiom.com</a> with
+              the page and the source.
+            </p>
+          </details>
+
+<!-- include: res-ai-accounts-changes-more -->
+          <p class="report-footnote">
+            Written and maintained by <a href="/about">Samuil Gnocchi</a>, founder of <span class="brandname">Noxiom</span>.
+            Last updated 1 December 2026. This page describes changes to
+            vendors' published terms; it does not verify them and is not legal
+            advice.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <!-- include: footer -->
+    <script src="scripts.js"></script>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+/* The "What changed" page, on top of guide.css. Inlined in that page only. */
+.changes-follow { border: 1px solid var(--field-border); border-radius: 12px; padding: 4px 16px 6px; margin: 0 0 8px; background: rgba(255, 255, 255, 0.02); }
+.guide .changes-follow h2 { font-size: 1.05em; margin: 12px 0 6px; }
+.changes-follow p { margin: 0 0 8px !important; }
+.changes-feed code { font-size: 0.92em; overflow-wrap: anywhere; color: inherit; }
+.changes-list { list-style: none; padding: 0; margin: 18px 0 0; }
+.change-entry { position: relative; padding: 0 0 18px 20px; border-left: 2px solid rgba(4, 196, 251, 0.25); scroll-margin-top: 100px; }
+.change-entry::before { content: ""; position: absolute; left: -6px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+.change-date { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 0.84em; color: var(--text-muted); margin: 0 !important; }
+.change-date time { color: var(--text-soft); font-weight: 600; }
+.change-kind { font-size: 0.86em; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 1px 8px; border-radius: 999px; background: rgba(255, 255, 255, 0.06); color: var(--text-soft); }
+.change-kind-check, .change-kind-added { background: rgba(4, 196, 251, 0.12); color: var(--accent); }
+.change-kind-correction { background: rgba(194, 91, 249, 0.14); color: #e3b1fd; }
+.guide .change-entry h2 { font-size: 1.15em; margin: 6px 0 8px; }
+.change-items { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.change-items li { line-height: 1.5; color: var(--text-soft); }
+.change-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 3px; }
+.change-tool { font-size: 0.8em; font-weight: 700; text-decoration: none; padding: 1px 9px; border-radius: 999px; border: 1px solid rgba(4, 196, 251, 0.35); }
+.change-tool:hover { background: rgba(4, 196, 251, 0.08); }
+.change-field { font-size: 0.78em; color: var(--text-muted); padding: 1px 8px; border-radius: 999px; border: 1px solid var(--field-border); }
