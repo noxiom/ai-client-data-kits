@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <id>tag:noxiom.com,2026:ai-accounts-changes</id>
+  <title>What changed: AI tools and your business data</title>
+  <subtitle>Changes to Noxiom's guide to what AI tools do with business data, per account: training, retention, people reading it, storage, contracts and admin control. Checked monthly against the vendors' own pages.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://noxiom.com/ai-accounts-changes.xml"/>
+  <link rel="alternate" type="text/html" href="https://noxiom.com/ai-accounts-changes"/>
+  <updated>2026-12-01T12:01:00Z</updated>
+  <author>
+    <name>Samuil Gnocchi</name>
+    <uri>https://noxiom.com/about</uri>
+  </author>
+  <rights>CC BY 4.0, Noxiom</rights>
+  <icon>https://noxiom.com/favicon.png</icon>
+  <logo>https://noxiom.com/img/logo.png</logo>
+  <entry>
+    <id>tag:noxiom.com,2026:ai-accounts-changes/2.0.1</id>
+    <title>A page and a feed for these changes</title>
+    <link rel="alternate" type="text/html" href="https://noxiom.com/ai-accounts-changes#v2-0-1"/>
+    <published>2026-12-01T12:01:00Z</published>
+    <updated>2026-12-01T12:01:00Z</updated>
+    <category term="editorial" label="No vendor facts changed"/>
+    <content type="html">&lt;p&gt;No vendor facts changed. Version 2.0.1 of the AI accounts guide.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Every change to this guide is now on one page, by date, with each change linked to the tool it is about.&lt;/li&gt;
+&lt;li&gt;The same changes are in an Atom feed, so a feed reader can tell you when the guide changes.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://noxiom.com/ai-accounts-changes#v2-0-1&quot;&gt;All changes&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noxiom.com,2026:ai-accounts-changes/2.0.0</id>
+    <title>DeepL, Grammarly, Notion AI and Perplexity added</title>
+    <link rel="alternate" type="text/html" href="https://noxiom.com/ai-accounts-changes#v2-0-0"/>
+    <published>2026-12-01T12:00:00Z</published>
+    <updated>2026-12-01T12:00:00Z</updated>
+    <category term="added" label="Tools added"/>
+    <content type="html">&lt;p&gt;Tools added. Version 2.0.0 of the AI accounts guide.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/deepl-free-vs-pro&quot;&gt;DeepL&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/grammarly-personal-vs-work&quot;&gt;Grammarly&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/notion-ai-personal-vs-business&quot;&gt;Notion AI&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/perplexity-personal-vs-enterprise&quot;&gt;Perplexity&lt;/a&gt;: Added DeepL, Grammarly, Notion AI and Perplexity: 4 tools and 11 account types, every fact checked against the vendors' own pages on 1 December 2026.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/deepl-free-vs-pro#plan-deepl-free&quot;&gt;DeepL&lt;/a&gt;: DeepL's free version trains on what you enter, and DeepL's own terms say it may not be used for confidential or personal data.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/deepl-free-vs-pro&quot;&gt;DeepL&lt;/a&gt;: DeepL Pro doesn't train on your texts, deletes them once translated and offers a processor agreement.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/grammarly-personal-vs-work&quot;&gt;Grammarly&lt;/a&gt;: Grammarly, now part of Superhuman, trains its models on what you write unless the setting is &lt;strong&gt;off&lt;/strong&gt;, and team plans bought on its website start with training &lt;strong&gt;on&lt;/strong&gt; until an admin switches it &lt;strong&gt;off&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/notion-ai-personal-vs-business&quot;&gt;Notion AI&lt;/a&gt;: Notion says neither it nor its AI providers train on your data by default; below Enterprise its AI providers keep data for up to 30 days, and its processor agreement rules out sensitive personal data.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/perplexity-personal-vs-enterprise#plan-perplexity-personal&quot;&gt;Perplexity&lt;/a&gt;: Perplexity's Free, Pro and Max use your data to train its AI unless you switch that &lt;strong&gt;off&lt;/strong&gt;, and switching it &lt;strong&gt;off&lt;/strong&gt; doesn't remove what was already collected.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/perplexity-personal-vs-enterprise#plan-perplexity-enterprise&quot;&gt;Perplexity&lt;/a&gt;: Perplexity Enterprise Pro and Enterprise Max don't train on your data and include a processor agreement, but data is processed in the US.&lt;/li&gt;
+&lt;li&gt;The question &amp;quot;People reading chats&amp;quot; is now &amp;quot;People reading what you enter&amp;quot;, because not every tool is a chat.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business&quot;&gt;ChatGPT&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/copilot-personal-vs-work&quot;&gt;Copilot&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/gemini-personal-vs-workspace&quot;&gt;Gemini&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/claude-personal-vs-team&quot;&gt;Claude&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/deepseek-business-data&quot;&gt;DeepSeek&lt;/a&gt;: No facts about ChatGPT, Copilot, Gemini, Claude or DeepSeek changed.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://noxiom.com/ai-accounts-changes#v2-0-0&quot;&gt;All changes&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noxiom.com,2026:ai-accounts-changes/1.3.0</id>
+    <title>Full check: all 41 sources re-read</title>
+    <link rel="alternate" type="text/html" href="https://noxiom.com/ai-accounts-changes#v1-3-0"/>
+    <published>2026-11-29T12:01:00Z</published>
+    <updated>2026-11-29T12:01:00Z</updated>
+    <category term="check" label="Full check"/>
+    <content type="html">&lt;p&gt;Full check. Version 1.3.0 of the AI accounts guide.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business#plan-chatgpt-business&quot;&gt;ChatGPT&lt;/a&gt;: ChatGPT Business: with a storage region outside the US, a copy of every prompt and response is also kept in the US for a limited time, and the region doesn't decide where requests are processed.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/copilot-personal-vs-work#plan-copilot-chat-work&quot;&gt;Copilot&lt;/a&gt;: Microsoft Copilot Chat on the web can also use organisational content through an agent that has access to it.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/copilot-personal-vs-work#plan-m365-copilot&quot;&gt;Copilot&lt;/a&gt;: Microsoft 365 Copilot Business is now Microsoft Copilot Business, and three Microsoft pages moved.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/claude-personal-vs-team#plan-claude-work&quot;&gt;Claude&lt;/a&gt;: The Claude page now says Team doesn't train on your content &amp;quot;by default&amp;quot;, in Anthropic's own words.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/deepseek-business-data&quot;&gt;DeepSeek&lt;/a&gt;: The Dutch data protection authority's DeepSeek warning now follows the article's wording: think twice before entering personal or sensitive information.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business&quot;&gt;ChatGPT&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/claude-personal-vs-team&quot;&gt;Claude&lt;/a&gt;: New known gaps: ChatGPT Go and Claude Ultra, personal plans that the vendors' training pages don't name yet.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://noxiom.com/ai-accounts-changes#v1-3-0&quot;&gt;All changes&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noxiom.com,2026:ai-accounts-changes/1.2.0</id>
+    <title>Corrections after re-reading 22 vendor pages</title>
+    <link rel="alternate" type="text/html" href="https://noxiom.com/ai-accounts-changes#v1-2-0"/>
+    <published>2026-11-29T12:00:00Z</published>
+    <updated>2026-11-29T12:00:00Z</updated>
+    <category term="correction" label="Corrections"/>
+    <content type="html">&lt;p&gt;Corrections. Version 1.2.0 of the AI accounts guide.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/gemini-personal-vs-workspace#plan-gemini-personal&quot;&gt;Gemini&lt;/a&gt;: Gemini personal accounts now have a separate training setting, &amp;quot;Chat content including text &amp;amp; uploads&amp;quot;, &lt;strong&gt;on&lt;/strong&gt; by default if you are over 18.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/copilot-personal-vs-work&quot;&gt;Copilot&lt;/a&gt;: Microsoft has renamed Microsoft 365 Copilot to Microsoft Copilot, and Microsoft 365 Copilot Chat to Microsoft Copilot Chat.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/copilot-personal-vs-work#plan-copilot-chat-work&quot;&gt;Copilot&lt;/a&gt;: Microsoft Copilot Chat in Outlook can read the user's own mail and some files, and Microsoft's pages disagree on this.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/claude-personal-vs-team#plan-claude-work&quot;&gt;Claude&lt;/a&gt;: On Claude Team and Enterprise, chats sent as feedback can be used for training.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business&quot;&gt;ChatGPT&lt;/a&gt;: On ChatGPT Business and Enterprise, feedback people choose to share can be used for training.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://noxiom.com/ai-accounts-changes#v1-2-0&quot;&gt;All changes&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noxiom.com,2026:ai-accounts-changes/1.1.0</id>
+    <title>The questions people ask, and the register in Excel</title>
+    <link rel="alternate" type="text/html" href="https://noxiom.com/ai-accounts-changes#v1-1-0"/>
+    <published>2026-11-23T12:00:00Z</published>
+    <updated>2026-11-23T12:00:00Z</updated>
+    <category term="editorial" label="No vendor facts changed"/>
+    <content type="html">&lt;p&gt;No vendor facts changed. Version 1.1.0 of the AI accounts guide.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Added the questions people ask in their own words: company data in ChatGPT, confidential information, and whether an employer can see chats.&lt;/li&gt;
+&lt;li&gt;The accounts register is now an Excel file, which opens correctly in Dutch Excel too.&lt;/li&gt;
+&lt;li&gt;Linked to the new kit for when client data went into an AI tool.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://noxiom.com/ai-accounts-changes#v1-1-0&quot;&gt;All changes&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <id>tag:noxiom.com,2026:ai-accounts-changes/1.0.0</id>
+    <title>First version: ChatGPT, Copilot, Gemini, Claude and DeepSeek</title>
+    <link rel="alternate" type="text/html" href="https://noxiom.com/ai-accounts-changes#v1-0-0"/>
+    <published>2026-11-22T12:00:00Z</published>
+    <updated>2026-11-22T12:00:00Z</updated>
+    <category term="first" label="First version"/>
+    <content type="html">&lt;p&gt;First version. Version 1.0.0 of the AI accounts guide.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business&quot;&gt;ChatGPT&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/copilot-personal-vs-work&quot;&gt;Copilot&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/gemini-personal-vs-workspace&quot;&gt;Gemini&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/claude-personal-vs-team&quot;&gt;Claude&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/deepseek-business-data&quot;&gt;DeepSeek&lt;/a&gt;: First version: 5 tools and 11 account types, every fact checked against the vendors' own pages on 22 November 2026.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://noxiom.com/ai-accounts-changes#v1-0-0&quot;&gt;All changes&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+</feed>

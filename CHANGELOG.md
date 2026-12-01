@@ -2,6 +2,11 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 1 December 2026 (later)
+
+- **AI accounts guide** 2.0.1: what changed, on its own page at noxiom.com/ai-accounts-changes and as an Atom feed at noxiom.com/ai-accounts-changes.xml, both rendered from the guide's change log. Each change log entry now has a version, kind and title, and one-sentence items tagged with the tools and topics they are about; each item links to its tool page. Price changes are left off the page and the feed; the hub's change log keeps every entry's full text. Every guide page links to the changes page and advertises the feed. `node src/changes.mjs linkedin` prints the month's LinkedIn draft from the same items. No vendor facts changed.
+- The tool check (kit 4) is live since 1 December 2026; the README says so.
+
 ## 1 December 2026
 
 - **AI accounts guide** 2.0.0: DeepL, Grammarly, Notion AI and Perplexity added, 4 tools and 11 account types, every fact checked against the vendors' own pages on 1 December 2026 (75 new sources, 116 in all). The batch was picked from the question backlog (#22) and Google autocomplete on 1 Dec 2026. Points worth knowing:

@@ -7,8 +7,8 @@ Free, maintained templates and checklists for the moments a 10-50 person firm ac
 | Situation | Web page | Status |
 |---|---|---|
 | Someone put client data into an AI tool | [For the firm](https://noxiom.com/ai-data-incident) and [for staff](https://noxiom.com/pasted-company-data-into-ai) | Live (1.0.0, 23 Nov 2026) |
-| What AI tools do with business data, per account (9 tools) | [noxiom.com/ai-accounts](https://noxiom.com/ai-accounts) (source in [`guide/`](guide/)) | Live, checked monthly |
-| A colleague wants to use a new AI tool | [noxiom.com/ai-tool-check](https://noxiom.com/ai-tool-check) (ten questions, browser only) | Released, 1.0.0 (live once the website PR merges) |
+| What AI tools do with business data, per account (9 tools) | [noxiom.com/ai-accounts](https://noxiom.com/ai-accounts) (source in [`guide/`](guide/)); what changed at [noxiom.com/ai-accounts-changes](https://noxiom.com/ai-accounts-changes), also as an [Atom feed](https://noxiom.com/ai-accounts-changes.xml) | Live, checked monthly |
+| A colleague wants to use a new AI tool | [noxiom.com/ai-tool-check](https://noxiom.com/ai-tool-check) (ten questions, browser only) | Live (1.0.0, 1 Dec 2026) |
 
 More are planned: see [`kits/README.md`](kits/README.md).
 
@@ -36,7 +36,7 @@ Node 22 or later, no install step:
 node src/render.mjs                    # kit pages, Word files, Markdown, schema
 node --test 'test/*.test.mjs'          # kit tests
 node scripts/browser-check.mjs <outdir> # use the statement builder in headless Edge (WSL); report, screenshots, downloads
-cd guide && node src/render.mjs        # guide pages, data, Excel register
+cd guide && node src/render.mjs        # guide pages, changes page and feed, data, Excel register
 cd guide && node --test 'test/*.test.mjs'   # guide tests
 node src/preview.mjs path/to/website   # local preview of everything inside a copy of the live site
 ```

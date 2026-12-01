@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- include: head-meta -->
+    <title>{{seo_title}} | Noxiom</title>
+    <meta name="description" content="{{meta_description}}" />
+    <link rel="canonical" href="{{canonical}}" />
+    <link rel="alternate" type="application/atom+xml" title="{{feed_title}}" href="{{feed_url}}" />
+    <meta property="og:title" content="{{title}}" />
+    <meta property="og:description" content="{{meta_description}}" />
+    <meta property="og:url" content="{{canonical}}" />
+    <meta property="article:modified_time" content="{{latest_iso}}" />
+{{jsonld}}
+    <style>
+{{guide_css}}
+{{changes_css}}
+    </style>
+  </head>
+  <body>
+    <!-- include: header -->
+    <main id="main" class="guide">
+      <section class="report-wrap">
+        <!-- include: res-{{res_key}}-top -->
+        <article class="report-doc">
+          <div class="report-head">
+            <span class="report-eyebrow"><span class="brandname">Noxiom</span> &middot; Free guide &middot; Change log</span>
+            <h1>{{title}}</h1>
+            <p class="guide-lead">
+              Every month the <a href="{{hub_url}}">AI accounts guide</a> is
+              checked against the vendors' own pages. This page lists what
+              changed in it, newest first: changes on the vendors' pages, and
+              corrections to our own reading. Each change links to the tool it
+              is about, where the sources are.
+            </p>
+            <p class="guide-meta">
+              <span>Last full check <strong><time datetime="{{checked_iso}}">{{checked_human}}</time></strong></span>
+              {{added_note}}
+              <span>Next check by <strong><time datetime="{{next_review_iso}}">{{next_review_human}}</time></strong></span>
+              <span>{{entry_count}} updates since <time datetime="{{first_iso}}">{{first_human}}</time></span>
+            </p>
+          </div>
+
+          <div class="changes-follow">
+            <h2 id="follow">Follow the changes</h2>
+            <p>Add this address to any feed reader, and it shows each new check as it is published:</p>
+            <p class="changes-feed"><a href="{{feed_url}}" type="application/atom+xml"><code>{{feed_abs}}</code></a></p>
+            <p class="guide-note">No sign-up and no email address needed.</p>
+          </div>
+
+{{entries}}
+
+          <div class="guide-bridge" id="help">
+            <h2>Does a change affect your team?</h2>
+            <p class="guide-measure">
+              Only if someone uses that account. The guide's
+              <a href="{{hub_url}}#check">20-minute check</a> shows which AI
+              tools and accounts your team uses. Noxiom's fixed-price AI usage
+              review finds out properly, from an anonymous staff survey, your
+              admin screens and your billing, and turns it into rules that fit
+              how your team works.
+            </p>
+            <div class="guide-cta-row">
+              <a data-cta="guide-sample" href="/sample-report" class="cta-button">Read a sample report</a>
+              <a data-cta="guide-intake" href="/contact" class="guide-text-link">Or book a 30-minute call &rarr;</a>
+            </div>
+          </div>
+
+          <details class="guide-more" id="about-changes">
+            <summary>What this page covers</summary>
+            <p>
+              Changes to what the guide says about each account: training,
+              retention, people reading what you enter, where data is stored,
+              the contract with your firm and what an admin controls. Also new
+              tools, renamed plans, new known gaps and corrections to our own
+              reading.{{left_out_note}}
+            </p>
+            <p>
+              We read the vendors' published pages; we don't audit them. A
+              vendor can change a page between our checks, so a change shows
+              here from the check that found it. The guide's own
+              <a href="{{hub_url}}#changes">change log</a> keeps the full
+              wording of every entry, and the
+              <a href="https://github.com/noxiom/ai-client-data-kits" rel="noopener">public repository</a>
+              shows every edit.
+            </p>
+            <p>
+              Spot something wrong or out of date? Email
+              <a href="mailto:contact@noxiom.com">contact@noxiom.com</a> with
+              the page and the source.
+            </p>
+          </details>
+
+<!-- include: res-{{res_key}}-more -->
+          <p class="report-footnote">
+            Written and maintained by <a href="/about">Samuil Gnocchi</a>, founder of <span class="brandname">Noxiom</span>.
+            Last updated {{latest_human}}. This page describes changes to
+            vendors' published terms; it does not verify them and is not legal
+            advice.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <!-- include: footer -->
+    <script src="scripts.js"></script>
+  </body>
+</html>

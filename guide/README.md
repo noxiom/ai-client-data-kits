@@ -1,20 +1,23 @@
 # AI accounts guide: data, pages and tests
 
-**What it is.** A free, sourced reference on what nine AI tools (ChatGPT, Microsoft Copilot, Gemini, Claude, DeepSeek, DeepL, Grammarly, Notion AI and Perplexity) do with business data, organised around the question small firms actually face: is a colleague using a **personal account** or the company's **work account**? One data file drives eleven web pages, an open dataset and a one-page register.
+**What it is.** A free, sourced reference on what nine AI tools (ChatGPT, Microsoft Copilot, Gemini, Claude, DeepSeek, DeepL, Grammarly, Notion AI and Perplexity) do with business data, organised around the question small firms actually face: is a colleague using a **personal account** or the company's **work account**? One data file drives eleven web pages, a page and an Atom feed of what changed, an open dataset and a one-page register.
 
-**Status:** version 2.0.0. The first five tools were fully checked against the vendors' own pages on 29 November 2026; DeepL, Grammarly, Notion AI and Perplexity were added and checked on 1 December 2026 (116 sources in all). First published 23 November 2026 (noxiom.com/website PR #9). To publish an update, re-render and copy `site/` into the website repo (steps in Noxiom's research notes, `first-public-asset/publishing-checklist.md`). This folder moved here, into the kits repository, on 23 Nov 2026.
+**Status:** version 2.0.1 (the changes page and feed). The first five tools were fully checked against the vendors' own pages on 29 November 2026; DeepL, Grammarly, Notion AI and Perplexity were added and checked on 1 December 2026 (116 sources in all). First published 23 November 2026 (noxiom.com/website PR #9). To publish an update, re-render and copy `site/` into the website repo (steps in Noxiom's research notes, `first-public-asset/publishing-checklist.md`). This folder moved here, into the kits repository, on 23 Nov 2026.
 
 ## What's here
 
 ```
-data/ai-accounts.json          the dataset: 9 tools, 22 account types, 116 sources (CC BY 4.0)
+data/ai-accounts.json          the dataset: 9 tools, 22 account types, 116 sources and the change
+                               log (CC BY 4.0)
 downloads/ai-accounts-register.csv   one-page accounts register with 4 example rows (the source;
                                rendered to an Excel file, which is what the pages link)
-templates/                     hub.html, tool.html, nl.html, guide.css (page copy lives here)
+templates/                     hub.html, tool.html, changes.html, guide.css, changes.css (page
+                               copy lives here)
 src/render.mjs                 data + templates -> site/ (zero dependencies)
+src/changes.mjs                the change log as a page, an Atom feed and a LinkedIn draft
 src/preview.mjs                builds a local preview inside a copy of the website
 src/stale.mjs                  says whether the monthly check is due (exit 1 if overdue)
-test/                          20 tests on the data and the rendered pages
+test/                          33 tests on the data, the rendered pages and the feed
 site/                          rendered output, mirrors website/src/ (generated)
 preview/                       local preview build (generated)
 screenshots/                   desktop and phone screenshots of the preview
@@ -34,6 +37,7 @@ screenshots/                   desktop and phone screenshots of the preview
 | `/grammarly-personal-vs-work` | Free, Premium and single-user Pro vs Pro for teams vs Enterprise | is grammarly safe for confidential information; is grammarly safe to use for work; grammarly gdpr compliant |
 | `/notion-ai-personal-vs-business` | An employee's own workspace vs Business vs Enterprise | notion ai data privacy; notion ai data retention; is notion ai gdpr compliant |
 | `/perplexity-personal-vs-enterprise` | Free, Pro and Max vs Enterprise Pro and Enterprise Max | perplexity enterprise pro vs personal pro; is perplexity safe for data; perplexity gdpr compliance |
+| `/ai-accounts-changes` | What changed, newest first: each check's changes, tagged by tool and topic and linked to the tool page. Its feed is `/ai-accounts-changes.xml` (Atom), linked from every guide page's head | chatgpt / claude / anthropic privacy policy change or update; updates to openai's privacy policy (autocomplete, 1 Dec 2026) |
 | `/nl/ai-tools-bedrijfsgegevens` | Not rendered here: the website's own Dutch article on the same research is the Dutch counterpart; the hub links to it and it links back | datalek chatgpt; persoonsgegevens in chatgpt; chatgpt business avg |
 
 The search phrases come from Google autocomplete captured on 22 Nov 2026 (`../research/autocomplete-2026-11-22.txt`) and, for the four tools added on 1 Dec 2026, on that day. They show that people search this way; they say nothing about volume.
@@ -44,7 +48,8 @@ Node 22 or later, no install step.
 
 ```bash
 node src/render.mjs            # render into site/
-node --test 'test/*.test.mjs'  # 20 tests
+node --test 'test/*.test.mjs'  # 33 tests
+node src/changes.mjs linkedin --since 2026-12-01   # the month's LinkedIn draft, to stdout
 node src/preview.mjs [website]  # build a preview inside a copy of the live site (git archive)
 cd preview && python3 serve.py 8812   # then open http://localhost:8812/ai-accounts
 node src/stale.mjs             # is the monthly check due?
@@ -60,6 +65,8 @@ node src/stale.mjs             # is the monthly check due?
 - A tool without a work plan says so.
 - No en or em dashes anywhere (the website's house rule).
 - Rendered pages: no unfilled slots or unresolved citations, exactly one h1, the right canonical URL, a title and description of sensible length, JSON-LD that parses, internal links that resolve, citations numbered 1..n with nothing cited but unlisted or listed but uncited, only the four known `data-cta` tags, and inline scripts that touch no storage or network.
+- Every change log entry has a version (newest first, the newest is the dataset's), a kind, a title and one-sentence `items`, each tagged with its `tools` and `fields`. An item that mentions money (price, cost, billed, a currency) must carry the `price` field, and price items stay off the changes page, the feed and the LinkedIn draft (`LEFT_OUT_FIELDS` in `src/changes.mjs`: they follow what tools do with data, and each tool page shows its prices with sources). The hub's change log keeps the full text.
+- The feed is well-formed Atom; entry ids (`tag:noxiom.com,2026:ai-accounts-changes/<version>`) and timestamps never change once published, and no two entries share a timestamp. The page and the feed show the same changes.
 - "on" and "off" are bold where they describe a setting's state, and nowhere else (not in scripts, titles, links or the sources list). The hub's personal-account card names every personal plan whose verdict isn't "Keep it out".
 
 ## How to update it (the monthly check)
@@ -68,11 +75,11 @@ About 60 to 90 minutes a month: 40 sources at roughly two minutes each, plus wri
 
 1. Run `node src/stale.mjs` to see what's due.
 2. Open each source URL in a browser. Several vendor sites block automated fetching, so this is a manual job by design. Compare what the page says with the `text` of each fact that cites it.
-3. If a fact changed: edit its `short` and `text`, set its `checked` to today, and add a line to `changelog` (newest first) saying what changed and when the vendor changed it, if known. If a fact didn't change, set its `checked` to today anyway.
+3. If a fact changed: edit its `short` and `text`, set its `checked` to today, and add an entry to `changelog` (newest first): `date`, `version`, `kind` (check, correction, added or editorial), a short `title`, the full `change` text for the hub, and one `items` sentence per change, tagged with its `tools`, `fields` and, for one plan, `plan`. Say when the vendor changed it, if known. Mark the newsworthy items `"highlight": true`. If a fact didn't change, set its `checked` to today anyway.
 4. Update the source's `checked` date, and its `page_date` if the vendor shows one.
 5. Set top-level `checked` to today and `next_review` to about a month later. Bump `version`: patch for wording, minor for a changed fact, major for added or removed tools.
 6. Run the tests, render, preview, then publish (see the checklist).
-7. If a change is newsworthy (a vendor starts or stops training on business data, a new EU storage option), it's a LinkedIn post. See `../distribution-plan.md`.
+7. The changes page and the feed update with the render. For the month's LinkedIn post, run `node src/changes.mjs linkedin --since <date of the last one>`: it prints the post (the highlighted items, no prices, no link) and the first comment with the link, ready to review and post on Noxiom's LinkedIn page.
 
 **Adding a tool:** add an object to `tools` with the same shape (including `faq`, `how_to_tell`, `admin_checks`, `incident_note`), add its sources, and run the tests. Between full checks, give the tool its own `checked` date (see the rules above). The kits read every tool too: kit 1 needs a Dutch tool note in `data/client-data-in-ai.json`, and kit 2 a client-facing name and statement wording in `data/firm-ai-facts.json`; their tests say what is missing. The renderer creates its page automatically; the publishing checklist lists the website files to update for a new page.
 
