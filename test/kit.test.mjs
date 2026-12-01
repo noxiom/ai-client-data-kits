@@ -456,7 +456,17 @@ test("Dutch tool notes exist for every personal account and match the guide's ch
   const tools = data.tools.filter((t) => t.plans.some((p) => p.account === "personal")).map((t) => t.id);
   assert.deepEqual(Object.keys(kit.employee_nl.tool_notes).sort(), [...tools].sort());
   assert.equal(kit.employee_nl.tool_notes_from, data.checked, "the guide was re-checked: re-translate the Dutch tool notes, then update tool_notes_from");
-  for (const id of tools) assert.ok(pages.employee_nl.includes(`href="/nl/ai-tools-bedrijfsgegevens#${id}"`), `link to the Dutch article's ${id} section`);
+  // Tools the Dutch article covers link to its section; the rest link to the
+  // English tool page, marked as English.
+  const sections = kit.employee_nl.article_sections;
+  for (const id of sections) assert.ok(tools.includes(id), `article section ${id} is not a tool in the guide`);
+  for (const id of tools) {
+    if (sections.includes(id)) assert.ok(pages.employee_nl.includes(`href="/nl/ai-tools-bedrijfsgegevens#${id}"`), `link to the Dutch article's ${id} section`);
+    else {
+      const slug = data.tools.find((t) => t.id === id).slug;
+      assert.ok(pages.employee_nl.includes(`href="/${slug}" hreflang="en"`), `${id}: link to the English page, marked as English`);
+    }
+  }
 });
 
 test("the Dutch staff handout is a valid Word file in Dutch", () => {

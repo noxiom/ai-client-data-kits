@@ -818,6 +818,74 @@
     "None": {
       "en": "None",
       "nl": "Geen"
+    },
+    "\"A limited period\"": {
+      "en": "\"A limited period\"",
+      "nl": "\"Een beperkte periode\""
+    },
+    "DeepL's data centres in the EEA": {
+      "en": "DeepL's data centres in the EEA",
+      "nl": "Datacenters van DeepL in de EER"
+    },
+    "None; personal data not allowed": {
+      "en": "None; personal data not allowed",
+      "nl": "Geen; persoonsgegevens niet toegestaan"
+    },
+    "Deleted after translation": {
+      "en": "Deleted after translation",
+      "nl": "Verwijderd na vertaling"
+    },
+    "DeepL decides: EU, US or Japan": {
+      "en": "DeepL decides: EU, US or Japan",
+      "nl": "DeepL bepaalt: EU, VS of Japan"
+    },
+    "In the terms; the firm has no control": {
+      "en": "In the terms; the firm has no control",
+      "nl": "In de voorwaarden; het bedrijf heeft geen controle"
+    },
+    "EU, US or Japan by default": {
+      "en": "EU, US or Japan by default",
+      "nl": "Standaard EU, VS of Japan"
+    },
+    "US": {
+      "en": "US",
+      "nl": "VS"
+    },
+    "Yes, until an admin switches it off": {
+      "en": "Yes, until an admin switches it off",
+      "nl": "Ja, tot een beheerder het uitzet"
+    },
+    "Your firm decides": {
+      "en": "Your firm decides",
+      "nl": "Je bedrijf beslist"
+    },
+    "Until deleted; AI providers 30 days": {
+      "en": "Until deleted; AI providers 30 days",
+      "nl": "Tot verwijdering; AI-leveranciers 30 dagen"
+    },
+    "US; AI providers worldwide": {
+      "en": "US; AI providers worldwide",
+      "nl": "VS; AI-leveranciers wereldwijd"
+    },
+    "None your firm controls": {
+      "en": "None your firm controls",
+      "nl": "Geen die je bedrijf beheert"
+    },
+    "DPA, excluding sensitive data": {
+      "en": "DPA, excluding sensitive data",
+      "nl": "Verwerkersovereenkomst, zonder gevoelige gegevens"
+    },
+    "Zero retention at most AI providers": {
+      "en": "Zero retention at most AI providers",
+      "nl": "Niets bewaard bij de meeste AI-leveranciers"
+    },
+    "EU storage option, free": {
+      "en": "EU storage option, free",
+      "nl": "Opslag in de EU mogelijk, gratis"
+    },
+    "Chats: not stated; files 7 days": {
+      "en": "Chats: not stated; files 7 days",
+      "nl": "Chats: niet vermeld; bestanden 7 dagen"
     }
   },
   "names": {
@@ -864,6 +932,50 @@
     "deepseek-app": {
       "en": "DeepSeek",
       "nl": "DeepSeek"
+    },
+    "deepl-free": {
+      "en": "DeepL free version",
+      "nl": "Gratis versie van DeepL"
+    },
+    "deepl-individual": {
+      "en": "DeepL Pro Individual",
+      "nl": "DeepL Pro Individual"
+    },
+    "deepl-team": {
+      "en": "DeepL Pro Team, Business or Enterprise",
+      "nl": "DeepL Pro Team, Business of Enterprise"
+    },
+    "grammarly-personal": {
+      "en": "Grammarly Free, Premium or single-user Pro",
+      "nl": "Grammarly Free, Premium of Pro voor één gebruiker"
+    },
+    "grammarly-team": {
+      "en": "Grammarly Pro for teams",
+      "nl": "Grammarly Pro voor teams"
+    },
+    "grammarly-enterprise": {
+      "en": "Grammarly Enterprise",
+      "nl": "Grammarly Enterprise"
+    },
+    "notion-personal": {
+      "en": "Notion AI in a personal workspace",
+      "nl": "Notion AI in een eigen werkruimte"
+    },
+    "notion-business": {
+      "en": "Notion AI on Notion Business",
+      "nl": "Notion AI in Notion Business"
+    },
+    "notion-enterprise": {
+      "en": "Notion AI on Notion Enterprise",
+      "nl": "Notion AI in Notion Enterprise"
+    },
+    "perplexity-personal": {
+      "en": "Perplexity Free, Pro or Max",
+      "nl": "Perplexity Free, Pro of Max"
+    },
+    "perplexity-enterprise": {
+      "en": "Perplexity Enterprise Pro or Enterprise Max",
+      "nl": "Perplexity Enterprise Pro of Enterprise Max"
     }
   }
 }

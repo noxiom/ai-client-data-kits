@@ -81,4 +81,4 @@ These are the AI tools the firm provides or allows for work:
 6. Microsoft: Microsoft Copilot Chat privacy and protections. https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections (checked 29 November 2026)
 7. Microsoft: Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat. https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection (checked 29 November 2026)
 
-_Vendor statements come from the vendors' own pages, as collected in the AI accounts guide at noxiom.com/ai-accounts (checked 29 November 2026). They are the vendors' promises, not facts checked by us. Made with noxiom.com/client-asks-about-ai (CC BY 4.0)._
+_Vendor statements come from the vendors' own pages, as collected in the AI accounts guide at noxiom.com/ai-accounts (checked 29 November 2026; DeepL, Grammarly, Notion AI and Perplexity on 1 December 2026). They are the vendors' promises, not facts checked by us. Made with noxiom.com/client-asks-about-ai (CC BY 4.0)._

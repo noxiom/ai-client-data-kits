@@ -1,0 +1,482 @@
+{
+  "id": "new-tool-check",
+  "title": "A colleague wants to use a new AI tool",
+  "description": "Ten questions to check an AI tool that isn't in the AI accounts guide, on the vendor's own pages, with how to read each answer and a short record the firm keeps. Runs in the browser; nothing is sent or stored.",
+  "version": "1.0.0",
+  "status": "release",
+  "checked": "2026-12-01",
+  "next_review": "2026-12-29",
+  "uses_dataset": "ai-accounts",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "changelog": [
+    {
+      "date": "2026-12-01",
+      "change": "First version: ten questions to check an AI tool that isn't in the AI accounts guide, how to read each answer, and a record you fill in and save in your browser. A blank checklist in Word for anyone who prefers paper."
+    }
+  ],
+  "sources": [],
+  "page": {
+    "slug": "ai-tool-check",
+    "title": "A colleague wants to use a new AI tool. Ten questions to check it",
+    "seo_title": "Is an AI tool safe to use for work? A ten-question check",
+    "meta_description": "A colleague wants to use an AI tool your firm hasn't checked? Ten things to look up on the vendor's own pages, how to read each answer, and a record to keep.",
+    "lead": "For any AI tool that isn't in our guide yet. Look up ten things on the vendor's own pages. The check says how to read each answer and writes a short record your firm can keep. It runs in your browser.",
+    "answer": "Start with three questions: which account would they use, does the vendor sign a processor agreement with your firm, and does the tool train on what you enter. On a personal account, or without a processor agreement, keep client data out. The other questions decide how the tool can be used, and with which data.",
+    "answer_sources": [
+      "gdpr"
+    ],
+    "steps": [
+      {
+        "title": "Is it in the guide?",
+        "text": "Type the tool's name below. If our AI accounts guide covers it, the guide's page has the answers, sourced and dated."
+      },
+      {
+        "title": "Look it up",
+        "text": "For each question, open the vendor's own page and pick the answer it gives. Where it isn't stated, say so: that is an answer too."
+      },
+      {
+        "title": "Decide and keep",
+        "text": "The check shows what each answer means. The decision is yours. Save the record (Word) and add the tool to your register."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Grammarly, DeepL or Notion AI safe for confidential information?",
+        "a": "That depends less on the tool than on the account and the plan. A personal account has no contract with your firm; a work plan usually comes with a processor agreement and admin control. Our AI accounts guide covers DeepL, Grammarly, Notion AI and Perplexity per account, with sources. For other tools, the ten questions show what to look for.",
+        "sources": []
+      },
+      {
+        "q": "Can I use an AI tool at work if the firm hasn't approved it?",
+        "a": "Ask first. In the Netherlands, personal data put into an AI chatbot against your employer's agreements counts as a data breach, according to the Dutch data protection authority. Checking a tool before anyone uses it is how a firm avoids that.",
+        "sources": [
+          "ap-chatbots"
+        ]
+      },
+      {
+        "q": "What if the vendor's pages don't answer a question?",
+        "a": "Write to the vendor and keep the answer with the record. Until then, treat the question as open, not as a yes. A sales call or a support chat is not the vendor's terms; ask for the page or the clause.",
+        "sources": []
+      },
+      {
+        "q": "Why ten questions and no score?",
+        "a": "Because one answer can decide it. Without a processor agreement, client data stays out however well the tool does on everything else. A total would hide that, so the check shows each answer and what it means.",
+        "sources": [
+          "gdpr"
+        ]
+      },
+      {
+        "q": "Does the check store or send what I fill in?",
+        "a": "No. It runs in your browser and sends nothing, not even to Noxiom. Nothing is saved on your device either: close the tab and it is gone, so save the record first.",
+        "sources": []
+      }
+    ],
+    "gap_title": "Which tools is your team really using?",
+    "gap_text": "This check covers one tool at a time, and only what the vendor promises. It can't tell you which AI tools your colleagues already use, on which accounts, or with which client data. Noxiom's fixed-price AI usage review finds out from an anonymous staff survey, your admin screens and your billing, and turns it into rules that fit how your team works."
+  },
+  "record_fields": [
+    {
+      "id": "tool",
+      "label": "Tool",
+      "hint": "The product name, for example the app or extension someone wants to install.",
+      "placeholder": "For example: a meeting note-taker"
+    },
+    {
+      "id": "vendor",
+      "label": "Vendor and plan",
+      "hint": "Who makes it, and which plan you checked. Check the plan your firm would actually use.",
+      "placeholder": "For example: Acme Inc., Team plan",
+      "optional": true
+    },
+    {
+      "id": "use",
+      "label": "What it would be used for",
+      "hint": "One line, so the record says what was decided for which use.",
+      "placeholder": "For example: summaries of internal meetings",
+      "optional": true
+    },
+    {
+      "id": "by",
+      "label": "Checked by",
+      "hint": "Name or role.",
+      "placeholder": "For example: office manager",
+      "optional": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "account",
+      "q": "Which account would they use?",
+      "why": "A vendor's promises depend on the plan, and only cover the account someone actually signs in to.",
+      "look": "Ask the colleague. Then open the vendor's pricing page: is there a business, team or enterprise plan, and is that the one your firm would buy?",
+      "maps_to": null,
+      "options": [
+        {
+          "id": "work",
+          "label": "A work plan the firm buys and manages",
+          "tone": "good",
+          "reading": "The vendor's business terms apply. Answer the other questions from that plan's pages, not the consumer ones."
+        },
+        {
+          "id": "personal",
+          "label": "A personal account, free or paid by the employee",
+          "tone": "critical",
+          "reading": "Your firm has no contract with the vendor and can't see, manage or delete the account. The consumer terms apply."
+        },
+        {
+          "id": "none",
+          "label": "No account: they use it without signing in",
+          "tone": "critical",
+          "reading": "The consumer terms apply, and there is no account your firm can manage or clean up."
+        },
+        {
+          "id": "no-work-plan",
+          "label": "The vendor has no work plan",
+          "tone": "critical",
+          "reading": "Everyone uses the consumer terms. Decide whether the tool is allowed at all, and with which data."
+        }
+      ]
+    },
+    {
+      "id": "training",
+      "q": "Does it train on what you enter?",
+      "why": "Content used for training can't be taken back out of a model.",
+      "look": "The privacy policy (search the page for \"train\", \"improve\" or \"model\"), the help article on data or AI settings, and for a work plan the business terms or trust page.",
+      "maps_to": "training",
+      "options": [
+        {
+          "id": "no",
+          "label": "No, not by default",
+          "tone": "good",
+          "reading": "Note where the vendor says so, and whether feedback people send (a thumbs up or down) is an exception."
+        },
+        {
+          "id": "opt-out",
+          "label": "Yes, unless someone switches it off",
+          "tone": "warning",
+          "reading": "Only acceptable if the setting is off on every account before anything goes in. On personal accounts your firm can't check that."
+        },
+        {
+          "id": "yes",
+          "label": "Yes, and it can't be switched off",
+          "tone": "critical",
+          "reading": "Anything entered may be used to train the vendor's models. Keep client data out."
+        },
+        {
+          "id": "not-stated",
+          "label": "The vendor's pages don't say",
+          "tone": "unknown",
+          "reading": "Treat it as open until the vendor confirms in writing."
+        }
+      ]
+    },
+    {
+      "id": "retention",
+      "q": "How long does it keep what you enter?",
+      "why": "Client data that stays with the vendor stays in your records of processing, and in any breach.",
+      "look": "The privacy policy's section on retention or deletion, and the help article on deleting history.",
+      "maps_to": "retention",
+      "options": [
+        {
+          "id": "short",
+          "label": "Deleted soon after use, or your admin sets the period",
+          "tone": "good",
+          "reading": "Note the period and who controls it."
+        },
+        {
+          "id": "until-deleted",
+          "label": "Kept until someone deletes it, or for a long fixed period",
+          "tone": "warning",
+          "reading": "It stays with the vendor until someone acts. Decide who deletes what, and when."
+        },
+        {
+          "id": "cannot-delete",
+          "label": "It can't be deleted",
+          "tone": "critical",
+          "reading": "Whatever goes in stays. Keep client data out."
+        },
+        {
+          "id": "not-stated",
+          "label": "The vendor's pages don't say",
+          "tone": "unknown",
+          "reading": "Ask the vendor, and assume it is kept until you know."
+        }
+      ]
+    },
+    {
+      "id": "human_review",
+      "q": "Can people at the vendor read it?",
+      "why": "Some vendors have staff or contractors read samples to improve quality.",
+      "look": "The privacy policy or the AI terms: search for \"review\", \"human\", \"quality\" or \"abuse\".",
+      "maps_to": "human_review",
+      "options": [
+        {
+          "id": "no",
+          "label": "No, or only to investigate abuse or answer a legal request",
+          "tone": "good",
+          "reading": "Note the exceptions the vendor names."
+        },
+        {
+          "id": "feedback",
+          "label": "Only what someone sends as feedback",
+          "tone": "warning",
+          "reading": "Tell staff not to send feedback on anything with client data in it."
+        },
+        {
+          "id": "yes",
+          "label": "Yes, people review samples",
+          "tone": "critical",
+          "reading": "Assume a person at the vendor could read anything entered. Keep client data out."
+        },
+        {
+          "id": "not-stated",
+          "label": "The vendor's pages don't say",
+          "tone": "unknown",
+          "reading": "Ask the vendor in writing."
+        }
+      ]
+    },
+    {
+      "id": "location",
+      "q": "Where is it stored and processed?",
+      "why": "Personal data that leaves the EU needs a legal basis for the transfer, such as an adequacy decision or standard contractual clauses.",
+      "look": "The privacy policy (search for \"transfer\", \"country\" or \"United States\"), the trust page, or the processor agreement.",
+      "maps_to": "location",
+      "options": [
+        {
+          "id": "eu",
+          "label": "In the EU or EEA, or your firm can choose the EU",
+          "tone": "good",
+          "reading": "Check that it covers processing as well as storage, and every feature: web search and AI features are often exceptions."
+        },
+        {
+          "id": "outside-safeguards",
+          "label": "Outside the EU, and the vendor names how transfers are covered",
+          "tone": "warning",
+          "reading": "Common for US vendors. Note which basis the vendor names, so you can answer a client who asks."
+        },
+        {
+          "id": "outside-none",
+          "label": "Outside the EU, and no basis for the transfer is named",
+          "tone": "critical",
+          "reading": "Ask the vendor how transfers are covered before any personal data goes in."
+        },
+        {
+          "id": "not-stated",
+          "label": "The vendor's pages don't say",
+          "tone": "unknown",
+          "reading": "Ask the vendor in writing."
+        }
+      ]
+    },
+    {
+      "id": "contract",
+      "q": "Does the vendor sign a processor agreement (DPA) with your firm?",
+      "why": "When a tool processes personal data for your firm, the GDPR requires a contract that sets out how (Article 28).",
+      "look": "Search the vendor's site for \"DPA\" or \"data processing agreement\". It is often part of the business terms, a page to sign, or available on request.",
+      "maps_to": "contract",
+      "options": [
+        {
+          "id": "yes",
+          "label": "Yes, for the plan your firm would use",
+          "tone": "good",
+          "reading": "Note how it is agreed (part of the terms, or signed) and keep a copy with this record."
+        },
+        {
+          "id": "higher-plan",
+          "label": "Only on a higher plan",
+          "tone": "warning",
+          "reading": "The plan in question doesn't come with one. Move to that plan, or keep personal data out."
+        },
+        {
+          "id": "no",
+          "label": "No, only consumer terms",
+          "tone": "critical",
+          "reading": "Keep client data and other personal data out."
+        },
+        {
+          "id": "not-stated",
+          "label": "The vendor's pages don't say",
+          "tone": "unknown",
+          "reading": "Ask the vendor. Until you have one, keep personal data out."
+        }
+      ]
+    },
+    {
+      "id": "admin",
+      "q": "Can your firm manage the accounts?",
+      "why": "When someone leaves, a firm-managed account stays with the firm; a personal one leaves with them.",
+      "look": "The vendor's admin or team documentation: adding and removing people, single sign-on, settings for the whole team.",
+      "maps_to": "admin",
+      "options": [
+        {
+          "id": "yes",
+          "label": "Yes: an admin adds and removes people and sets the settings",
+          "tone": "good",
+          "reading": "Decide who the admin is, and add removal to your leavers checklist."
+        },
+        {
+          "id": "partly",
+          "label": "Partly: shared billing, but little control over settings or data",
+          "tone": "warning",
+          "reading": "Note what the admin can't control, and cover it in your rules."
+        },
+        {
+          "id": "no",
+          "label": "No",
+          "tone": "critical",
+          "reading": "Your firm can't remove people or their data. Keep client data out."
+        },
+        {
+          "id": "not-stated",
+          "label": "The vendor's pages don't say",
+          "tone": "unknown",
+          "reading": "Ask the vendor what an admin can do."
+        }
+      ]
+    },
+    {
+      "id": "subprocessors",
+      "q": "Which other companies receive what you enter?",
+      "why": "Many AI features run on another company's model, such as OpenAI's or Anthropic's. That company then receives what you enter.",
+      "look": "The sub-processor list (often linked from the processor agreement or the trust page) and the vendor's AI terms.",
+      "maps_to": null,
+      "options": [
+        {
+          "id": "listed-terms",
+          "label": "A published list, and the vendor says what the AI providers may do with the data",
+          "tone": "good",
+          "reading": "Note the AI providers and what the vendor says they may do, for example no training and a set retention period."
+        },
+        {
+          "id": "listed-only",
+          "label": "A published list, but nothing on what the AI providers may do",
+          "tone": "warning",
+          "reading": "Ask the vendor whether the AI providers keep or train on what you enter."
+        },
+        {
+          "id": "not-stated",
+          "label": "No list found",
+          "tone": "unknown",
+          "reading": "Ask the vendor for its sub-processor list."
+        }
+      ]
+    },
+    {
+      "id": "access",
+      "q": "What can it read beyond what someone types?",
+      "why": "Browser extensions, meeting note-takers and connected apps can see far more than what someone pastes in.",
+      "look": "The permissions the app or extension asks for when it is installed, and the vendor's page on integrations or connectors.",
+      "maps_to": null,
+      "options": [
+        {
+          "id": "typed",
+          "label": "Only what someone types, pastes or uploads",
+          "tone": "good",
+          "reading": "The risk is limited to what people choose to enter."
+        },
+        {
+          "id": "connected-admin",
+          "label": "Connected mail, files, calendars or meetings, and an admin decides which",
+          "tone": "warning",
+          "reading": "Decide which connections are allowed, and switch the rest off."
+        },
+        {
+          "id": "everything",
+          "label": "Every page, screen or meeting it can reach, with no admin control",
+          "tone": "critical",
+          "reading": "It can collect client data nobody chose to enter. Keep it off devices and calls that carry client data."
+        },
+        {
+          "id": "not-stated",
+          "label": "The vendor's pages don't say",
+          "tone": "unknown",
+          "reading": "Look at the permissions it asks for when installed, and ask the vendor."
+        }
+      ]
+    },
+    {
+      "id": "deletion",
+      "q": "Can you get it deleted, and how do you reach the vendor?",
+      "why": "If client data goes in by mistake, you need to remove it and record what you did.",
+      "look": "The help article on deleting history or the account, and the privacy policy's contact for privacy requests.",
+      "maps_to": null,
+      "options": [
+        {
+          "id": "self",
+          "label": "Yes: you delete it yourself, and the vendor says when it is gone for good",
+          "tone": "good",
+          "reading": "Note the steps and the period, for the day it is needed."
+        },
+        {
+          "id": "request",
+          "label": "Only by asking the vendor (an address or a form)",
+          "tone": "warning",
+          "reading": "Note the address or form, and how long the vendor says it takes."
+        },
+        {
+          "id": "not-stated",
+          "label": "The vendor's pages don't say",
+          "tone": "unknown",
+          "reading": "Find the vendor's privacy contact before anyone starts using the tool."
+        }
+      ]
+    }
+  ],
+  "decision": {
+    "label": "Your decision",
+    "hint": "The check doesn't decide. Write down what your firm decided, so the record says it.",
+    "options": [
+      [
+        "allowed",
+        "Allowed, on the account checked, with the data below"
+      ],
+      [
+        "no-client-data",
+        "Allowed, but no client or other personal data"
+      ],
+      [
+        "not-allowed",
+        "Not allowed"
+      ],
+      [
+        "waiting",
+        "Not decided yet: waiting for the vendor"
+      ]
+    ],
+    "note_label": "Which data may go in, and any conditions",
+    "note_placeholder": "For example: no client names; training switched off on every account; review again in March"
+  },
+  "summary": {
+    "critical": "A problem for client data",
+    "critical_note": "Keep client data out of this account, unless the vendor's work plan answers these differently.",
+    "warning": "Has a catch",
+    "warning_note": "Decide what each catch means for your firm, and write it into your rules.",
+    "unknown": "The vendor's pages don't say",
+    "unknown_note": "Ask the vendor in writing, and keep the answers with this record.",
+    "good": "In your favour",
+    "open": "Not looked up yet",
+    "clear": "Nothing in these answers rules out client data on this account. Decide which data may go in, add the tool to your register, and check again when the vendor changes its terms.",
+    "empty": "Pick an answer for each question. What it means appears here."
+  },
+  "record": {
+    "title": "AI tool check",
+    "intro": "Checked against the vendor's own pages. The answers are what the person checking found; the decision is the firm's.",
+    "answers": "Answers",
+    "answer": "Answer",
+    "where": "Where it says so",
+    "not_noted": "not noted",
+    "not_answered": "Not looked up yet",
+    "meaning": "What the answers mean",
+    "decision": "Decision",
+    "no_decision": "Not recorded",
+    "footer": "Made with the free AI tool check at noxiom.com/ai-tool-check (version {version}). Noxiom has not checked these answers. Not legal advice."
+  },
+  "blank": {
+    "title": "AI tool check: ten questions",
+    "intro": "For an AI tool that isn't in the AI accounts guide (noxiom.com/ai-accounts). Look up each question on the vendor's own pages and tick the answer it gives. Write down the page, so the next person can check it again.",
+    "where": "Where it says so (page or link, and the date you read it)"
+  }
+}

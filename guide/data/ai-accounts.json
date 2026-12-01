@@ -1,7 +1,7 @@
 {
   "title": "Personal or work account? What AI tools do with your business data",
-  "description": "What ChatGPT, Microsoft Copilot, Gemini, Claude and DeepSeek do with business data, per account type: training, retention, human review, storage location, contract and admin control. Every fact is sourced to the vendor's own page and dated.",
-  "version": "1.3.0",
+  "description": "What nine AI tools do with business data, per account type: ChatGPT, Microsoft Copilot, Gemini, Claude, DeepSeek, DeepL, Grammarly, Notion AI and Perplexity. Training, retention, human review, storage location, contract and admin control, every fact sourced to the vendor's own page and dated.",
+  "version": "2.0.0",
   "checked": "2026-11-29",
   "next_review": "2026-12-29",
   "publisher": {
@@ -34,7 +34,7 @@
     },
     {
       "id": "human_review",
-      "label": "People reading chats"
+      "label": "People reading what you enter"
     },
     {
       "id": "location",
@@ -1239,6 +1239,1177 @@
           }
         }
       ]
+    },
+    {
+      "id": "deepl",
+      "name": "DeepL",
+      "vendor": "DeepL",
+      "slug": "deepl-free-vs-pro",
+      "checked": "2026-12-01",
+      "page_title": "DeepL free vs DeepL Pro: what happens to business data",
+      "seo_title": "Is DeepL safe for work? Free vs Pro and your business data",
+      "meta_description": "DeepL's free version trains on what you enter, and its own terms rule out personal data. DeepL Pro deletes texts after translation. Sourced and dated.",
+      "summary": "DeepL's free version trains on what you enter, and DeepL's own terms say it may not be used for confidential or personal data. DeepL Pro doesn't train on your texts, deletes them once translated and includes a processor agreement. Pro Individual is a single-user licence your firm can't manage; Team, Business and Enterprise are managed by the firm.",
+      "how_to_tell": [
+        "The free version works without signing in. DeepL Pro's terms apply only while someone is signed in to a Pro account; in the apps, the settings show that account's email address.",
+        "A firm's account can show the company's logo instead of DeepL's, a company web address or a team banner. In the admin's Users tab, the Licenses column shows who has a licence."
+      ],
+      "admin_checks": [
+        "Switch off free access for team members without a licence (Settings, Security). DeepL has it on by default, and says free access doesn't have DeepL Pro's data protection.",
+        "Give everyone who uses DeepL a licence, including Write Pro for anyone using DeepL Write: on Team it is a separate add-on.",
+        "Make people sign in: enforce login on the company network or through the browser extension, and on Business or Enterprise use domain capture to find free accounts on your email domain.",
+        "Check the Account access setting, which lets DeepL's staff into your account data. DeepL has it on by default."
+      ],
+      "incident_note": "The web translator keeps no history; in the desktop and mobile apps, clear it under History. DeepL says free-version texts are processed for a limited period to train its models, and doesn't say whether a text can be taken back out. To ask, email privacy@deepl.com. Record what you asked and when.",
+      "incident_sources": [
+        "dl-history",
+        "dl-privacy"
+      ],
+      "faq": [
+        {
+          "q": "Is DeepL GDPR compliant?",
+          "a": "We don't label any tool compliant or not. What matters is the version. DeepL's own terms say the free version may not be used for confidential or personal data, and it trains on what you enter. DeepL Pro doesn't train on your texts, deletes them after translation and includes a processor agreement.",
+          "sources": [
+            "dl-free-terms",
+            "dl-privacy",
+            "dl-pro-terms"
+          ]
+        },
+        {
+          "q": "Can I translate confidential documents with DeepL Pro?",
+          "a": "DeepL says Pro texts aren't used for training and are deleted once translated, and that only selected staff can access content, to fix technical faults. By default, business customers' content may be processed in the US or Japan as well as the EU; keeping it in one region is an add-on.",
+          "sources": [
+            "dl-privacy",
+            "dl-pro-terms",
+            "dl-trust"
+          ]
+        },
+        {
+          "q": "Does DeepL Pro cover DeepL Write?",
+          "a": "Not automatically. DeepL says the paid version of DeepL Write isn't included in a DeepL Pro plan. On Individual and Team it is the Write Pro add-on; Business includes it.",
+          "sources": [
+            "dl-write",
+            "dl-pricing"
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "id": "deepl-free",
+          "name": "DeepL free version",
+          "short_name": "Free",
+          "account": "personal",
+          "fields": {
+            "training": {
+              "short": "Yes",
+              "tone": "critical",
+              "text": "DeepL says it processes what you upload, and its translations or improvements, for a limited period to train and improve its neural networks, including corrections you make. We found no setting to switch this off.",
+              "sources": [
+                "dl-privacy",
+                "dl-free-terms"
+              ],
+              "checked": "2026-12-01"
+            },
+            "retention": {
+              "short": "\"A limited period\"",
+              "tone": "unknown",
+              "text": "DeepL keeps free-version texts for \"a limited period\" for training, without saying how long. The web translator keeps no history; the apps keep one on the device.",
+              "sources": [
+                "dl-privacy",
+                "dl-history"
+              ],
+              "checked": "2026-12-01"
+            },
+            "human_review": {
+              "short": "Not stated",
+              "tone": "unknown",
+              "text": "DeepL's privacy policy doesn't say whether people read free-version texts, apart from its section for users in South Korea.",
+              "sources": [
+                "dl-privacy"
+              ],
+              "checked": "2026-12-01"
+            },
+            "location": {
+              "short": "DeepL's data centres in the EEA",
+              "tone": "good",
+              "text": "DeepL's trust centre says its own data centres in Iceland and Sweden serve free-tier users. Its free terms reserve the right to transfer content to third parties' servers to provide the service.",
+              "sources": [
+                "dl-trust",
+                "dl-free-terms"
+              ],
+              "checked": "2026-12-01"
+            },
+            "contract": {
+              "short": "None; personal data not allowed",
+              "tone": "critical",
+              "text": "DeepL's terms say the free services may not be used for content containing confidential or personal data of any kind. Personal data is only permitted with a DeepL Pro subscription and a processor agreement.",
+              "sources": [
+                "dl-free-terms",
+                "dl-account-terms"
+              ],
+              "checked": "2026-12-01"
+            },
+            "admin": {
+              "short": "No",
+              "tone": "critical",
+              "text": "There is nothing for the firm to manage. On Business and Enterprise, domain capture finds free accounts that use the company's email domain.",
+              "sources": [
+                "dl-domain-capture"
+              ],
+              "checked": "2026-12-01"
+            },
+            "price": {
+              "short": "Free",
+              "tone": "neutral",
+              "text": "The free version costs nothing, with or without a free DeepL account.",
+              "sources": [
+                "dl-pricing"
+              ],
+              "checked": "2026-12-01"
+            }
+          },
+          "verdict": {
+            "status": "not-for-client-data",
+            "text": "DeepL's own terms say the free version may not be used for confidential or personal data, and what you enter trains its models.",
+            "sources": [
+              "dl-free-terms",
+              "dl-privacy"
+            ]
+          }
+        },
+        {
+          "id": "deepl-individual",
+          "name": "DeepL Pro Individual",
+          "short_name": "Pro Individual",
+          "account": "personal",
+          "fields": {
+            "training": {
+              "short": "No",
+              "tone": "good",
+              "text": "DeepL says texts translated with DeepL Pro are not used to improve its services, and its pricing page lists no data training for Individual. DeepL Write is covered only with the Write Pro add-on.",
+              "sources": [
+                "dl-privacy",
+                "dl-pricing",
+                "dl-write"
+              ],
+              "checked": "2026-12-01"
+            },
+            "retention": {
+              "short": "Deleted after translation",
+              "tone": "good",
+              "text": "DeepL says Pro texts are kept only as long as needed to translate them, then deleted. In some error cases it keeps an encrypted copy for up to 72 hours. Translations someone chooses to save are kept until deleted.",
+              "sources": [
+                "dl-privacy",
+                "dl-pro-terms"
+              ],
+              "checked": "2026-12-01"
+            },
+            "human_review": {
+              "short": "Only to fix technical faults",
+              "tone": "good",
+              "text": "DeepL's Pro terms allow access to content only to diagnose and solve technical issues, by selected staff, in a logged process approved by DeepL's management.",
+              "sources": [
+                "dl-pro-terms"
+              ],
+              "checked": "2026-12-01"
+            },
+            "location": {
+              "short": "DeepL decides: EU, US or Japan",
+              "tone": "warning",
+              "text": "DeepL's Pro terms let it determine where data is processed, and its help pages say customer content may be processed in different regions by default. Keeping data in one region is an add-on for sales-assisted plans, not Individual.",
+              "sources": [
+                "dl-pro-terms",
+                "dl-infrastructure"
+              ],
+              "checked": "2026-12-01"
+            },
+            "contract": {
+              "short": "In the terms; the firm has no control",
+              "tone": "warning",
+              "text": "DeepL's Pro terms include its processor agreement. If someone orders in a business capacity, the terms make their employer the customer, but the person holding the single-user licence controls all its settings.",
+              "sources": [
+                "dl-pro-terms",
+                "dl-single-user"
+              ],
+              "checked": "2026-12-01"
+            },
+            "admin": {
+              "short": "No",
+              "tone": "critical",
+              "text": "Individual is a single-user licence without team administration. Its user has full control over all settings and changes.",
+              "sources": [
+                "dl-pro-terms",
+                "dl-single-user"
+              ],
+              "checked": "2026-12-01"
+            },
+            "price": {
+              "short": "€7.49 a month, billed annually",
+              "tone": "neutral",
+              "text": "€7.49 a month billed annually, as DeepL's pricing page showed it for Germany, VAT included. Write Pro costs €6.99 a month extra.",
+              "sources": [
+                "dl-pricing"
+              ],
+              "checked": "2026-12-01"
+            }
+          },
+          "verdict": {
+            "status": "conditional",
+            "text": "No training, texts deleted after translation, and a processor agreement in DeepL's terms. But it is one person's licence that your firm can't manage: it only fits if the firm orders it in its own name and keeps control of the login.",
+            "sources": [
+              "dl-privacy",
+              "dl-pro-terms",
+              "dl-single-user"
+            ]
+          }
+        },
+        {
+          "id": "deepl-team",
+          "name": "DeepL Pro Team, Business and Enterprise",
+          "short_name": "Team, Business, Enterprise",
+          "account": "work",
+          "fields": {
+            "training": {
+              "short": "No",
+              "tone": "good",
+              "text": "DeepL says content on a paid subscription is processed only to provide the service and isn't used for training models outside your account. Team members without a licence can fall back to the free version, which does train, unless an admin switches free access off.",
+              "sources": [
+                "dl-infrastructure",
+                "dl-free-access"
+              ],
+              "checked": "2026-12-01"
+            },
+            "retention": {
+              "short": "Deleted after translation",
+              "tone": "good",
+              "text": "Texts are kept only as long as needed to translate them, with an encrypted copy for up to 72 hours in some error cases. Content you choose to save, such as glossaries, is deleted 90 days after the contract ends.",
+              "sources": [
+                "dl-pro-terms",
+                "dl-deletion"
+              ],
+              "checked": "2026-12-01"
+            },
+            "human_review": {
+              "short": "Only to fix technical faults",
+              "tone": "good",
+              "text": "DeepL's Pro terms allow access to content only to diagnose and solve technical issues, by selected staff, in a logged process approved by DeepL's management.",
+              "sources": [
+                "dl-pro-terms"
+              ],
+              "checked": "2026-12-01"
+            },
+            "location": {
+              "short": "EU, US or Japan by default",
+              "tone": "warning",
+              "text": "DeepL says business customers' content may be processed and stored in any of its AWS regions (currently the EU, the US and Japan), with standard contractual clauses for transfers outside the EEA. Keeping data in one region is an add-on for sales-assisted Team and Business customers, and standard in Enterprise.",
+              "sources": [
+                "dl-trust",
+                "dl-infrastructure"
+              ],
+              "checked": "2026-12-01"
+            },
+            "contract": {
+              "short": "DPA included",
+              "tone": "good",
+              "text": "DeepL's Pro terms say its processor agreement forms an integral part of the contract. Its privacy policy asks customers to email privacy@deepl.com to conclude one.",
+              "sources": [
+                "dl-pro-terms",
+                "dl-privacy"
+              ],
+              "checked": "2026-12-01"
+            },
+            "admin": {
+              "short": "Yes",
+              "tone": "good",
+              "text": "Team admins add and remove users, assign roles and change settings. Single sign-on needs 50 or more licences; user provisioning (SCIM) and domain capture come with Business and Enterprise.",
+              "sources": [
+                "dl-single-user",
+                "dl-team-members",
+                "dl-sso",
+                "dl-pricing"
+              ],
+              "checked": "2026-12-01"
+            },
+            "price": {
+              "short": "Team €24.99 per user a month",
+              "tone": "neutral",
+              "text": "Team is €24.99 and Business €49.99 per user a month, billed annually, as DeepL's pricing page showed them for Germany, VAT included. Enterprise is priced on request.",
+              "sources": [
+                "dl-pricing"
+              ],
+              "checked": "2026-12-01"
+            }
+          },
+          "verdict": {
+            "status": "conditional",
+            "text": "No training, texts deleted after translation, and a processor agreement. By default data may be processed in the US or Japan, and team members without a licence fall back to the free version unless an admin turns that off.",
+            "sources": [
+              "dl-trust",
+              "dl-free-access"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "grammarly",
+      "name": "Grammarly",
+      "vendor": "Grammarly (Superhuman)",
+      "slug": "grammarly-personal-vs-work",
+      "checked": "2026-12-01",
+      "page_title": "Grammarly at work: personal, team and Enterprise accounts compared",
+      "seo_title": "Is Grammarly safe for confidential information at work?",
+      "meta_description": "Grammarly trains on what you write unless it's switched off, and team plans bought online start with it on. Personal, team and Enterprise, sourced and dated.",
+      "summary": "Grammarly, now part of Superhuman, trains its models on what you write unless the setting is off. On a personal account that is up to each user, and there is no contract with your firm. Team plans bought on Grammarly's website include a processor agreement but start with training on until an admin switches it off; Enterprise starts with it off. Data is stored in the US.",
+      "how_to_tell": [
+        "In Grammarly's web app (app.grammarly.com), the label in the upper-left corner shows the plan. A member of a firm's team finds the admin's contact details on the Subscription page.",
+        "Someone signed in with a personal email address is using a personal account, also on a work computer. On Enterprise, the firm can stop employees using personal Grammarly accounts at work."
+      ],
+      "admin_checks": [
+        "Switch off \"Product Improvement and Training\" in the admin data settings. On team plans bought on Grammarly's website it starts on, and only an admin can change it.",
+        "Decide on the generative AI features (Organization, Feature access): the AI assistant, strategic suggestions and paragraph-level rewrites can each be switched off.",
+        "Set who can join: only invited colleagues, rather than anyone with your email domain.",
+        "When someone leaves, remove them from the team, and remember that their account and documents stay with them."
+      ],
+      "incident_note": "Delete the document in the Grammarly Editor and empty the trash; deleted documents otherwise stay there for 30 days. Switch off \"Product Improvement and Training\" in the account's privacy settings; Grammarly doesn't say whether that affects text already used. Privacy questions go to privacy@superhuman.com. Record what you did and when.",
+      "incident_sources": [
+        "gr-trash",
+        "gr-training",
+        "gr-privacy"
+      ],
+      "faq": [
+        {
+          "q": "Is Grammarly GDPR compliant?",
+          "a": "We don't label any tool compliant or not. What matters is the account and its settings. A personal account has no contract with your firm and trains on what you write unless that is switched off. Team and Enterprise plans include a processor agreement; on team plans bought on the website, an admin has to switch training off.",
+          "sources": [
+            "gr-training",
+            "gr-terms",
+            "gr-dpa"
+          ]
+        },
+        {
+          "q": "Can I use Grammarly for confidential information?",
+          "a": "Only on an account your firm controls, with training switched off. Grammarly stores data in the US and sends text to AI providers such as OpenAI and Anthropic, which it says it doesn't allow to train on user content. Documents saved in the Grammarly Editor are kept until they are deleted.",
+          "sources": [
+            "gr-security",
+            "gr-subprocessors",
+            "gr-faq",
+            "gr-trust"
+          ]
+        },
+        {
+          "q": "Is Grammarly now Superhuman?",
+          "a": "The company now trades as Superhuman Platform Inc., formerly Grammarly, and Grammarly is one of its products. Grammarly's privacy policy and processor agreement are on superhuman.com.",
+          "sources": [
+            "gr-privacy",
+            "gr-dpa"
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "id": "grammarly-personal",
+          "name": "Grammarly Free, Premium and single-user Pro",
+          "short_name": "Free, Pro (one person)",
+          "account": "personal",
+          "fields": {
+            "training": {
+              "short": "Yes, unless switched off",
+              "tone": "critical",
+              "text": "Grammarly says \"Product Improvement and Training\" is on for individual users by default, so what you write can train its models. You can switch it off in the account's privacy settings; Grammarly may still use writing statistics. It says it doesn't allow its AI providers to train on user content.",
+              "sources": [
+                "gr-training",
+                "gr-faq"
+              ],
+              "checked": "2026-12-01"
+            },
+            "retention": {
+              "short": "Until deleted",
+              "tone": "warning",
+              "text": "Documents saved in the Grammarly Editor are kept until you delete them or the account; deleted documents stay in the trash for 30 days. Grammarly doesn't state a period for text checked in other apps.",
+              "sources": [
+                "gr-trust",
+                "gr-trash"
+              ],
+              "checked": "2026-12-01"
+            },
+            "human_review": {
+              "short": "Only with your permission",
+              "tone": "good",
+              "text": "Grammarly says a select group may open a document with your permission to fix an account problem, and its expert writing service reads what you send it.",
+              "sources": [
+                "gr-trust"
+              ],
+              "checked": "2026-12-01"
+            },
+            "location": {
+              "short": "US",
+              "tone": "warning",
+              "text": "Grammarly says it hosts data with Amazon Web Services in the US East region. We found no EU option.",
+              "sources": [
+                "gr-security"
+              ],
+              "checked": "2026-12-01"
+            },
+            "contract": {
+              "short": "None with your firm",
+              "tone": "critical",
+              "text": "An account opened as an individual falls under Superhuman's privacy policy, with Superhuman Platform Inc. (formerly Grammarly) as controller. Grammarly's processor agreement applies to accounts opened on behalf of an organisation.",
+              "sources": [
+                "gr-terms",
+                "gr-privacy"
+              ],
+              "checked": "2026-12-01"
+            },
+            "admin": {
+              "short": "No",
+              "tone": "critical",
+              "text": "Your firm can't manage it. Grammarly's terms say an account created with an employer's email address is subject to the employer's control, and on Enterprise the firm can stop employees using personal accounts at work.",
+              "sources": [
+                "gr-terms",
+                "gr-managed-mode"
+              ],
+              "checked": "2026-12-01"
+            },
+            "price": {
+              "short": "Free; Pro $12 a month, billed annually",
+              "tone": "neutral",
+              "text": "Free costs nothing. Pro is $12 per member a month billed annually ($144 a year), or $30 billed monthly; the plans page showed €12 for the Netherlands. Grammarly's terms say fees exclude taxes.",
+              "sources": [
+                "gr-price",
+                "gr-plans",
+                "gr-terms"
+              ],
+              "checked": "2026-12-01"
+            }
+          },
+          "verdict": {
+            "status": "not-for-client-data",
+            "text": "What you write trains Grammarly's models unless the user switches that off, saved documents are kept until deleted, and there is no contract with your firm.",
+            "sources": [
+              "gr-training",
+              "gr-trust"
+            ]
+          }
+        },
+        {
+          "id": "grammarly-team",
+          "name": "Grammarly Pro for teams, bought online",
+          "short_name": "Pro for teams",
+          "account": "work",
+          "fields": {
+            "training": {
+              "short": "Yes, until an admin switches it off",
+              "tone": "warning",
+              "text": "For team accounts bought on Grammarly's website, \"Product Improvement and Training\" is on at first, and only an admin can switch it off for the whole organisation. Grammarly's Enterprise page says business customers always have training off by default; its help article says otherwise for these teams.",
+              "sources": [
+                "gr-training",
+                "gr-enterprise-page"
+              ],
+              "checked": "2026-12-01"
+            },
+            "retention": {
+              "short": "Until deleted",
+              "tone": "warning",
+              "text": "Documents in the Grammarly Editor are kept until deleted. At the end of the contract, Grammarly's processor agreement returns or destroys data on written request. Someone removed from the team keeps their account and the documents in it.",
+              "sources": [
+                "gr-faq",
+                "gr-dpa",
+                "gr-remove-members"
+              ],
+              "checked": "2026-12-01"
+            },
+            "human_review": {
+              "short": "Only with your permission",
+              "tone": "good",
+              "text": "Grammarly says a select group may open a document with your permission to fix an account problem. Its processor agreement binds staff and sub-processors to confidentiality.",
+              "sources": [
+                "gr-trust",
+                "gr-dpa"
+              ],
+              "checked": "2026-12-01"
+            },
+            "location": {
+              "short": "US",
+              "tone": "warning",
+              "text": "Grammarly's processor agreement says data may be processed in the US and wherever its sub-processors operate. Its AI providers, including OpenAI and Anthropic, are listed in the US. We found no EU option.",
+              "sources": [
+                "gr-dpa",
+                "gr-subprocessors"
+              ],
+              "checked": "2026-12-01"
+            },
+            "contract": {
+              "short": "DPA included",
+              "tone": "good",
+              "text": "Grammarly's terms say an account opened on behalf of an organisation is processed under its Data Privacy Addendum, with Superhuman as processor. A sub-processor list is published; notice of new ones comes only if you sign up for it.",
+              "sources": [
+                "gr-terms",
+                "gr-dpa",
+                "gr-subprocessors"
+              ],
+              "checked": "2026-12-01"
+            },
+            "admin": {
+              "short": "Yes, without single sign-on",
+              "tone": "good",
+              "text": "Admins remove members and can switch off the generative AI features. Single sign-on, user provisioning and blocking personal accounts are Enterprise features.",
+              "sources": [
+                "gr-remove-members",
+                "gr-genai-off",
+                "gr-superhuman-plans"
+              ],
+              "checked": "2026-12-01"
+            },
+            "price": {
+              "short": "$12 per member a month, billed annually",
+              "tone": "neutral",
+              "text": "Grammarly Pro is $12 per member a month billed annually, or $30 billed monthly, for 1 to 149 seats; the plans page showed €12 for the Netherlands. Grammarly's terms say fees exclude taxes.",
+              "sources": [
+                "gr-price",
+                "gr-pro",
+                "gr-plans",
+                "gr-terms"
+              ],
+              "checked": "2026-12-01"
+            }
+          },
+          "verdict": {
+            "status": "conditional",
+            "text": "A processor agreement and admin control, but training is on until an admin switches it off, data is processed in the US, and people who leave keep their documents.",
+            "sources": [
+              "gr-training",
+              "gr-remove-members"
+            ]
+          }
+        },
+        {
+          "id": "grammarly-enterprise",
+          "name": "Grammarly Enterprise, bought through sales",
+          "short_name": "Enterprise",
+          "account": "work",
+          "fields": {
+            "training": {
+              "short": "No, by default",
+              "tone": "good",
+              "text": "For Enterprise and other plans bought through Grammarly's sales team, \"Product Improvement and Training\" is off by default. Its Customer Business Agreement says customer data won't train generative AI models without the customer's written consent.",
+              "sources": [
+                "gr-training",
+                "gr-cba"
+              ],
+              "checked": "2026-12-01"
+            },
+            "retention": {
+              "short": "Your firm decides",
+              "tone": "good",
+              "text": "The firm can export and delete its data in the account settings during the contract. At the end, Grammarly returns or destroys it on written request.",
+              "sources": [
+                "gr-cba"
+              ],
+              "checked": "2026-12-01"
+            },
+            "human_review": {
+              "short": "Only with your permission",
+              "tone": "good",
+              "text": "Grammarly says a select group may open a document with your permission to fix an account problem. Its processor agreement binds staff and sub-processors to confidentiality.",
+              "sources": [
+                "gr-trust",
+                "gr-dpa"
+              ],
+              "checked": "2026-12-01"
+            },
+            "location": {
+              "short": "US",
+              "tone": "warning",
+              "text": "As on team plans, data may be processed in the US and wherever Grammarly's sub-processors operate. Enterprise customers can bring their own encryption keys, which controls access to stored data but not where it is.",
+              "sources": [
+                "gr-dpa",
+                "gr-security"
+              ],
+              "checked": "2026-12-01"
+            },
+            "contract": {
+              "short": "DPA included",
+              "tone": "good",
+              "text": "Grammarly's Customer Business Agreement incorporates its Data Privacy Addendum.",
+              "sources": [
+                "gr-cba"
+              ],
+              "checked": "2026-12-01"
+            },
+            "admin": {
+              "short": "Yes",
+              "tone": "good",
+              "text": "On top of the team controls: single sign-on, confidential mode, and a managed mode that stops employees using personal Grammarly accounts at work.",
+              "sources": [
+                "gr-superhuman-plans",
+                "gr-confidential",
+                "gr-managed-mode"
+              ],
+              "checked": "2026-12-01"
+            },
+            "price": {
+              "short": "On request",
+              "tone": "neutral",
+              "text": "No public price: Grammarly asks Enterprise prospects to contact sales.",
+              "sources": [
+                "gr-plans"
+              ],
+              "checked": "2026-12-01"
+            }
+          },
+          "verdict": {
+            "status": "conditional",
+            "text": "No training by default, a processor agreement and the most admin control. Data is processed in the US.",
+            "sources": [
+              "gr-training",
+              "gr-dpa"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "notion",
+      "name": "Notion AI",
+      "vendor": "Notion",
+      "slug": "notion-ai-personal-vs-business",
+      "checked": "2026-12-01",
+      "page_title": "Notion AI and business data: personal, Business and Enterprise",
+      "seo_title": "Notion AI and your data: training, retention and GDPR",
+      "meta_description": "Notion AI doesn't train on your data by default, but below Enterprise its AI providers keep it for up to 30 days. Personal, Business, Enterprise, sourced.",
+      "summary": "Notion says neither it nor its AI providers train on your data by default. What differs is the workspace. In an employee's own workspace your firm has no contract and no control. The firm's Business workspace has a processor agreement, which rules out sensitive personal data such as tax return data and ID numbers, and the AI providers keep data for up to 30 days. Enterprise adds zero retention at most AI providers and an EU storage option.",
+      "how_to_tell": [
+        "The workspace name sits at the bottom of the sidebar; clicking it lists every workspace on the same email address, so a firm's workspace and a personal one can sit side by side.",
+        "Settings shows who the workspace owners are. If the owner is the colleague and not the firm, it is a personal workspace. Only owners can see the plan."
+      ],
+      "admin_checks": [
+        "Check \"Share data to improve Notion AI\" under Settings, Notion AI, and leave it off unless you decided otherwise.",
+        "Decide which AI connectors may link Notion AI to other apps. Only workspace owners can set them up.",
+        "Decide on AI web search and AI Meeting Notes: owners can switch either off for the whole workspace.",
+        "Tell staff which client data stays out: Notion's processor agreement rules out financial information such as tax return data, health information and government ID numbers."
+      ],
+      "incident_note": "Delete the page. It stays in the trash for 30 days and is kept 30 more days before it is permanently deleted; Notion AI's embeddings of it go within 60 days. On Free, Plus and Business, the AI provider deletes its copy within 30 days. Privacy questions go to privacy@makenotion.com. Record what you did and when.",
+      "incident_sources": [
+        "nt-trash",
+        "nt-ai-security",
+        "nt-privacy-help"
+      ],
+      "faq": [
+        {
+          "q": "Is Notion AI GDPR compliant?",
+          "a": "We don't label any tool compliant or not. On the firm's own Business or Enterprise workspace, Notion includes a processor agreement and says neither it nor its AI providers train on your data by default. That agreement rules out sensitive personal data such as tax return data and ID numbers. An employee's own workspace gives your firm no contract and no control.",
+          "sources": [
+            "nt-msa",
+            "nt-dpa",
+            "nt-ai-security"
+          ]
+        },
+        {
+          "q": "Does Notion AI use my data for training?",
+          "a": "Notion says that by default neither Notion nor its AI providers use your data to train models, and its contracts with the providers prohibit it. A workspace owner can opt in to a programme that shares workspace data with Notion to improve Notion AI.",
+          "sources": [
+            "nt-ai-security",
+            "nt-leap"
+          ]
+        },
+        {
+          "q": "How long do Notion's AI providers keep my data?",
+          "a": "On Free, Plus and Business, 30 days or fewer, then the provider deletes it. On Enterprise, Notion says most models keep nothing after answering; the few that do are off unless the workspace owner switches them on.",
+          "sources": [
+            "nt-ai-security"
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "id": "notion-personal",
+          "name": "Notion workspace of your own (Free, Plus or one-person plans)",
+          "short_name": "Own workspace",
+          "account": "personal",
+          "fields": {
+            "training": {
+              "short": "No, by default",
+              "tone": "good",
+              "text": "Notion says that by default neither it nor its AI providers use your data to train models, and its contracts bar the providers from doing so. A workspace owner can opt in to sharing data to improve Notion AI; in an employee's own workspace, that owner is the employee.",
+              "sources": [
+                "nt-ai-security",
+                "nt-ai-faqs"
+              ],
+              "checked": "2026-12-01"
+            },
+            "retention": {
+              "short": "Until deleted; AI providers 30 days",
+              "tone": "warning",
+              "text": "What goes into Notion AI becomes workspace content, kept until someone deletes it. On Free, Plus and Business, the AI provider keeps data for 30 days or fewer.",
+              "sources": [
+                "nt-ai-terms",
+                "nt-ai-security"
+              ],
+              "checked": "2026-12-01"
+            },
+            "human_review": {
+              "short": "Only with your permission",
+              "tone": "good",
+              "text": "Notion support can access workspace data only after you contact support and grant access, for 28 days or until you revoke it. Feedback on AI answers is shared with the Notion team.",
+              "sources": [
+                "nt-access",
+                "nt-ai-faqs"
+              ],
+              "checked": "2026-12-01"
+            },
+            "location": {
+              "short": "US; AI providers worldwide",
+              "tone": "warning",
+              "text": "Workspaces are hosted in the United States; only Enterprise can move data to another region. Notion's sub-processor list gives its AI providers, including OpenAI and Anthropic, a global location.",
+              "sources": [
+                "nt-residency",
+                "nt-subprocessors"
+              ],
+              "checked": "2026-12-01"
+            },
+            "contract": {
+              "short": "None your firm controls",
+              "tone": "critical",
+              "text": "An employee's own Free workspace falls under Notion's Personal Use Terms, which have no processor agreement. Notion's terms put business use and paid plans under its Master Subscription Agreement, which includes one, but your firm holds no role in a workspace an employee owns.",
+              "sources": [
+                "nt-personal-terms",
+                "nt-msa"
+              ],
+              "checked": "2026-12-01"
+            },
+            "admin": {
+              "short": "No",
+              "tone": "critical",
+              "text": "The employee owns the workspace. Notion's terms say an organisation may be able to manage a workspace created with its email address; claiming such workspaces is a Notion Enterprise feature.",
+              "sources": [
+                "nt-personal-terms",
+                "nt-domain"
+              ],
+              "checked": "2026-12-01"
+            },
+            "price": {
+              "short": "Free; Plus €9.50 per seat a month",
+              "tone": "neutral",
+              "text": "Free costs nothing; Plus is €9.50 per seat a month billed yearly, as Notion's pricing page showed for the EU. Free and Plus include only a trial of Notion AI.",
+              "sources": [
+                "nt-pricing",
+                "nt-ai-faqs"
+              ],
+              "checked": "2026-12-01"
+            }
+          },
+          "verdict": {
+            "status": "not-for-client-data",
+            "text": "Your firm has no role in a workspace an employee owns: no processor agreement it controls, and no way to manage or remove what is in it.",
+            "sources": [
+              "nt-personal-terms"
+            ]
+          }
+        },
+        {
+          "id": "notion-business",
+          "name": "Notion Business, the firm's workspace",
+          "short_name": "Business",
+          "account": "work",
+          "fields": {
+            "training": {
+              "short": "No, by default",
+              "tone": "good",
+              "text": "Notion says that by default neither it nor its AI providers use your data to train models; its contracts bar the providers from training on it. The workspace owner decides whether to opt in to sharing data to improve Notion AI.",
+              "sources": [
+                "nt-ai-security",
+                "nt-leap"
+              ],
+              "checked": "2026-12-01"
+            },
+            "retention": {
+              "short": "Until deleted; AI providers 30 days",
+              "tone": "warning",
+              "text": "AI input and output are workspace content, kept until deleted. The AI provider keeps data for 30 days or fewer. Deleted pages stay in the trash for 30 days and are kept 30 more days; only Enterprise can change that.",
+              "sources": [
+                "nt-ai-terms",
+                "nt-ai-security",
+                "nt-trash"
+              ],
+              "checked": "2026-12-01"
+            },
+            "human_review": {
+              "short": "Only with your permission",
+              "tone": "good",
+              "text": "Notion support asks for approval before it looks at workspace data or runs a fix, and access ends after 28 days unless revoked sooner.",
+              "sources": [
+                "nt-access"
+              ],
+              "checked": "2026-12-01"
+            },
+            "location": {
+              "short": "US; AI providers worldwide",
+              "tone": "warning",
+              "text": "Business workspaces are hosted in the United States. Notion's AI providers, including OpenAI and Anthropic, are listed with a global location. Notion's processor agreement covers transfers to the US.",
+              "sources": [
+                "nt-residency",
+                "nt-subprocessors",
+                "nt-dpa"
+              ],
+              "checked": "2026-12-01"
+            },
+            "contract": {
+              "short": "DPA, excluding sensitive data",
+              "tone": "warning",
+              "text": "Notion's Master Subscription Agreement incorporates its Data Processing Addendum, deemed executed when the firm accepts the agreement. In Notion's processor agreement, the customer promises not to provide sensitive personal data, which Notion defines to include financial information such as tax return data, health information and government ID numbers.",
+              "sources": [
+                "nt-msa",
+                "nt-dpa"
+              ],
+              "checked": "2026-12-01"
+            },
+            "admin": {
+              "short": "Yes",
+              "tone": "good",
+              "text": "Owners and admins add and remove members and set up single sign-on. Owners control AI connectors, web search and AI Meeting Notes. Limiting AI models, user provisioning (SCIM) and the audit log are Enterprise features.",
+              "sources": [
+                "nt-members",
+                "nt-sso",
+                "nt-ai-settings",
+                "nt-models"
+              ],
+              "checked": "2026-12-01"
+            },
+            "price": {
+              "short": "€19.50 per seat a month, yearly",
+              "tone": "neutral",
+              "text": "€19.50 per seat a month billed yearly, including Notion AI, as Notion's pricing page showed for the EU. The page doesn't say whether prices include VAT.",
+              "sources": [
+                "nt-pricing"
+              ],
+              "checked": "2026-12-01"
+            }
+          },
+          "verdict": {
+            "status": "conditional",
+            "text": "No training by default, a processor agreement and admin control. The AI providers keep data for up to 30 days, data is in the US, and the agreement rules out sensitive personal data such as tax return data and ID numbers.",
+            "sources": [
+              "nt-ai-security",
+              "nt-dpa"
+            ]
+          }
+        },
+        {
+          "id": "notion-enterprise",
+          "name": "Notion Enterprise, the firm's workspace",
+          "short_name": "Enterprise",
+          "account": "work",
+          "fields": {
+            "training": {
+              "short": "No, by default",
+              "tone": "good",
+              "text": "Notion says that by default neither it nor its AI providers use your data to train models; its contracts bar the providers from training on it. The workspace owner decides whether to opt in to sharing data to improve Notion AI.",
+              "sources": [
+                "nt-ai-security",
+                "nt-leap"
+              ],
+              "checked": "2026-12-01"
+            },
+            "retention": {
+              "short": "Zero retention at most AI providers",
+              "tone": "good",
+              "text": "Notion says most of the models it uses for Enterprise keep nothing after answering; the few that do are off by default and only the owner can switch them on. Owners can set how long the trash keeps pages and when meeting transcripts are deleted.",
+              "sources": [
+                "nt-ai-security",
+                "nt-trash",
+                "nt-meeting-security"
+              ],
+              "checked": "2026-12-01"
+            },
+            "human_review": {
+              "short": "Only with your permission",
+              "tone": "good",
+              "text": "Notion support asks for approval before it looks at workspace data or runs a fix, access ends after 28 days, and every grant is recorded in the audit log.",
+              "sources": [
+                "nt-access"
+              ],
+              "checked": "2026-12-01"
+            },
+            "location": {
+              "short": "EU storage option, free",
+              "tone": "good",
+              "text": "Enterprise customers can have data at rest stored in the EU (Frankfurt), free of charge. That covers storage: AI providers and other sub-processors still process data outside the region.",
+              "sources": [
+                "nt-residency"
+              ],
+              "checked": "2026-12-01"
+            },
+            "contract": {
+              "short": "DPA, excluding sensitive data",
+              "tone": "warning",
+              "text": "As on Business, Notion's Master Subscription Agreement incorporates its Data Processing Addendum. In Notion's processor agreement, the customer promises not to provide sensitive personal data, which Notion defines to include financial information such as tax return data, health information and government ID numbers.",
+              "sources": [
+                "nt-msa",
+                "nt-dpa"
+              ],
+              "checked": "2026-12-01"
+            },
+            "admin": {
+              "short": "Yes",
+              "tone": "good",
+              "text": "Adds user provisioning (SCIM), an audit log, limits on which AI models and providers can be used, and claiming workspaces created with your email domain.",
+              "sources": [
+                "nt-pricing",
+                "nt-models",
+                "nt-domain"
+              ],
+              "checked": "2026-12-01"
+            },
+            "price": {
+              "short": "On request",
+              "tone": "neutral",
+              "text": "Notion lists Enterprise as custom pricing. Organisations with fewer than 100 employees can upgrade to it from the workspace settings.",
+              "sources": [
+                "nt-pricing",
+                "nt-upgrade"
+              ],
+              "checked": "2026-12-01"
+            }
+          },
+          "verdict": {
+            "status": "conditional",
+            "text": "No training by default, zero retention at most AI providers, an EU storage option and the most admin control. The processor agreement still rules out sensitive personal data such as tax return data and ID numbers.",
+            "sources": [
+              "nt-ai-security",
+              "nt-residency",
+              "nt-dpa"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "vendor": "Perplexity",
+      "slug": "perplexity-personal-vs-enterprise",
+      "checked": "2026-12-01",
+      "page_title": "Perplexity personal vs Enterprise: what happens to business data",
+      "seo_title": "Perplexity Pro vs Enterprise Pro: what happens to your data",
+      "meta_description": "Perplexity's Free, Pro and Max plans train on what you type unless you switch it off. Enterprise Pro doesn't, and comes with a DPA. Sourced and dated.",
+      "summary": "Perplexity's personal plans (Free, Pro and Max) use your data to train its AI unless you switch that off, and come with no contract for your firm. Enterprise Pro and Enterprise Max don't train on your data and include a processor agreement, but data is processed in the US. This page doesn't cover Perplexity's API for developers.",
+      "how_to_tell": [
+        "Perplexity's account page shows the plan name, such as Enterprise Pro, and the email address someone is signed in with. Free, Pro or Max means a personal account.",
+        "One person can have a personal account and an Enterprise one. Someone who hasn't accepted the firm's invitation, or signs in with a personal email address, is working in their personal account."
+      ],
+      "admin_checks": [
+        "Set up single sign-on with your verified domains, so nobody joins the organisation with a personal email address.",
+        "Decide on public sharing: anyone with the link can open a shared session or page. Switch it off unless you need it.",
+        "With 50 or more seats, or one Enterprise Max seat: set a data retention period and turn on audit logs. Below that, Perplexity doesn't say how long sessions are kept.",
+        "Add removing people from the organisation to your leavers checklist. Their sessions aren't deleted when they leave; they just lose access."
+      ],
+      "incident_note": "Delete the session in the Library; that also deletes its uploaded files. Then switch off \"AI data retention\" under Settings, Preferences. Perplexity says the switch only covers data from then on, and data already collected for training can't be removed. Deleting the account removes personal data within 30 days. Record what you did and when.",
+      "incident_sources": [
+        "px-deletion",
+        "px-data",
+        "px-account-deletion"
+      ],
+      "faq": [
+        {
+          "q": "Is Perplexity GDPR compliant?",
+          "a": "We don't label any tool compliant or not. What matters is the account. On Free, Pro and Max, your data trains Perplexity's AI unless you switch that off, and there is no contract with your firm. Enterprise Pro and Enterprise Max come with a processor agreement and no training, and data is processed in the US.",
+          "sources": [
+            "px-data",
+            "px-dpa",
+            "px-subprocessors"
+          ]
+        },
+        {
+          "q": "Perplexity Enterprise Pro vs a personal Pro account: what's the difference for business data?",
+          "a": "Perplexity says Enterprise data is never used for AI training, and Enterprise comes under its Enterprise terms, which include a processor agreement. A personal Pro account trains on your data by default and has neither. If someone who pays for a personal Pro account accepts the firm's invitation, Perplexity says their subscription changes to Enterprise.",
+          "sources": [
+            "px-data",
+            "px-ent-terms",
+            "px-users"
+          ]
+        },
+        {
+          "q": "Do the AI models Perplexity uses train on what I type?",
+          "a": "For Enterprise, Perplexity says its agreements with AI providers such as OpenAI and Anthropic prohibit training on your data and include zero data retention. For Free, Pro and Max, Perplexity doesn't say.",
+          "sources": [
+            "px-data",
+            "px-ent-privacy"
+          ]
+        }
+      ],
+      "plans": [
+        {
+          "id": "perplexity-personal",
+          "name": "Perplexity Free, Pro and Max",
+          "short_name": "Free, Pro, Max",
+          "account": "personal",
+          "fields": {
+            "training": {
+              "short": "Yes, unless switched off",
+              "tone": "critical",
+              "text": "Perplexity says \"AI data retention\", which lets it use your data for AI training, is on by default for Free, Pro and Max. You can switch it off under Settings, Preferences, but that only covers data from then on: data already collected for training can't be removed.",
+              "sources": [
+                "px-data"
+              ],
+              "checked": "2026-12-01"
+            },
+            "retention": {
+              "short": "While the account exists",
+              "tone": "warning",
+              "text": "Kept as long as the account is active, and removed within 30 days of deleting the account. Uploaded files are kept for 30 days by default.",
+              "sources": [
+                "px-retention",
+                "px-deletion"
+              ],
+              "checked": "2026-12-01"
+            },
+            "human_review": {
+              "short": "Not stated",
+              "tone": "unknown",
+              "text": "Perplexity's privacy notice and help pages don't say whether people review what users type.",
+              "sources": [
+                "px-privacy"
+              ],
+              "checked": "2026-12-01"
+            },
+            "location": {
+              "short": "US",
+              "tone": "warning",
+              "text": "Perplexity: \"The Services are operated by us in the United States.\" Its privacy notice says users agree to the transfer of their data, and offers a copy of the standard contractual clauses it uses.",
+              "sources": [
+                "px-terms",
+                "px-privacy"
+              ],
+              "checked": "2026-12-01"
+            },
+            "contract": {
+              "short": "None with your firm",
+              "tone": "critical",
+              "text": "Personal plans fall under Perplexity's consumer terms and privacy notice. Its processor agreement (DPA) applies to business customers whose agreement refers to it.",
+              "sources": [
+                "px-privacy",
+                "px-dpa"
+              ],
+              "checked": "2026-12-01"
+            },
+            "admin": {
+              "short": "No",
+              "tone": "critical",
+              "text": "There is no organisation or admin console. The training setting applies to individual users only.",
+              "sources": [
+                "px-data",
+                "px-plans"
+              ],
+              "checked": "2026-12-01"
+            },
+            "price": {
+              "short": "Free; Pro $20 a month",
+              "tone": "neutral",
+              "text": "Free costs nothing. Pro is $20 a month or $200 a year; Max is $200 a month or $2,000 a year. Perplexity says prices in most countries are shown before tax.",
+              "sources": [
+                "px-pro-price",
+                "px-max",
+                "px-billing"
+              ],
+              "checked": "2026-12-01"
+            }
+          },
+          "verdict": {
+            "status": "not-for-client-data",
+            "text": "What you type trains Perplexity's AI unless you switch that off, and switching it off doesn't remove what was already collected. There is no contract with your firm.",
+            "sources": [
+              "px-data"
+            ]
+          }
+        },
+        {
+          "id": "perplexity-enterprise",
+          "name": "Perplexity Enterprise Pro and Enterprise Max",
+          "short_name": "Enterprise",
+          "account": "work",
+          "fields": {
+            "training": {
+              "short": "No",
+              "tone": "good",
+              "text": "Perplexity says Enterprise data is never used for AI training, and its Enterprise terms bar it, and third parties it authorises, from training on customer content. It says its agreements with AI providers such as OpenAI and Anthropic include zero data retention and no training. If the firm moves back to a non-Enterprise plan, the consumer rules apply again.",
+              "sources": [
+                "px-data",
+                "px-ent-terms"
+              ],
+              "checked": "2026-12-01"
+            },
+            "retention": {
+              "short": "Chats: not stated; files 7 days",
+              "tone": "unknown",
+              "text": "Files uploaded to sessions are deleted after 7 days. Perplexity doesn't say how long sessions are kept by default. Admins can set a retention period only with 50 or more seats or one Enterprise Max seat. At the end of the contract, the DPA says personal data is deleted within 30 days.",
+              "sources": [
+                "px-ent-files",
+                "px-ent-retention",
+                "px-dpa"
+              ],
+              "checked": "2026-12-01"
+            },
+            "human_review": {
+              "short": "Not stated",
+              "tone": "unknown",
+              "text": "Perplexity's Enterprise terms and help pages don't say whether its staff read content. A 2025 Perplexity blog post says no engineer has access to production data by default.",
+              "sources": [
+                "px-ent-terms",
+                "px-ent-blog"
+              ],
+              "checked": "2026-12-01"
+            },
+            "location": {
+              "short": "US",
+              "tone": "warning",
+              "text": "Perplexity's sub-processor list gives the United States as the location of every sub-processor, including its cloud hosts and AI providers. Its DPA uses the EU standard contractual clauses. We found no EU data residency option.",
+              "sources": [
+                "px-subprocessors",
+                "px-dpa"
+              ],
+              "checked": "2026-12-01"
+            },
+            "contract": {
+              "short": "DPA included",
+              "tone": "good",
+              "text": "Perplexity's Enterprise terms incorporate its Data Processing Addendum, which the firm accepts when it creates the organisation. The firm is controller and Perplexity processor. A sub-processor list is published, with 10 business days' notice of changes.",
+              "sources": [
+                "px-ent-terms",
+                "px-dpa",
+                "px-ent-create"
+              ],
+              "checked": "2026-12-01"
+            },
+            "admin": {
+              "short": "Yes",
+              "tone": "good",
+              "text": "Admins invite and remove members and manage the organisation. Automatic provisioning (SCIM), audit logs and custom retention need 50 or more seats or one Enterprise Max seat.",
+              "sources": [
+                "px-admins"
+              ],
+              "checked": "2026-12-01"
+            },
+            "price": {
+              "short": "Enterprise Pro: $40 per seat a month",
+              "tone": "neutral",
+              "text": "Enterprise Pro is $40 per seat a month or $400 a year. Enterprise Max is $325 per seat a month or $3,250 a year. Perplexity's Enterprise FAQ doesn't say whether these include tax.",
+              "sources": [
+                "px-ent-pricing"
+              ],
+              "checked": "2026-12-01"
+            }
+          },
+          "verdict": {
+            "status": "conditional",
+            "text": "No training on your data, a processor agreement and admin control. Data is processed in the US, and below 50 seats Perplexity doesn't say how long chats are kept.",
+            "sources": [
+              "px-data",
+              "px-ent-retention"
+            ]
+          }
+        }
+      ]
     }
   ],
   "hub_faq": [
@@ -1301,9 +2472,23 @@
     "DeepSeek: an in-app training opt-out is described by third parties only; the policy describes opting out by email.",
     "Microsoft Copilot: only the Copilot Business price was checked, from a March 2026 Microsoft post; Microsoft's pricing page did not load.",
     "ChatGPT Go: OpenAI's pricing page lists a Go plan, but its pages on training name only Free, Plus and Pro, so we can't say whether Go follows the same training default.",
-    "Claude Ultra: Anthropic's pricing page lists a fourth personal plan, Ultra, at $200 a month, but its privacy pages on training and retention name only Free, Pro and Max, so the personal-plan facts here don't yet cover Ultra."
+    "Claude Ultra: Anthropic's pricing page lists a fourth personal plan, Ultra, at $200 a month, but its privacy pages on training and retention name only Free, Pro and Max, so the personal-plan facts here don't yet cover Ultra.",
+    "DeepL: its privacy policy says documents are processed on its infrastructure in the EEA, while its trust centre and help pages say paid customers' content may be processed in its AWS regions in the EU, the US and Japan by default.",
+    "DeepL: its terms say the processor agreement is part of the contract, while its privacy policy asks customers to email privacy@deepl.com to conclude one. We haven't seen the agreement or its sub-processor list, which sit in DeepL's trust centre.",
+    "DeepL free version: DeepL doesn't say how long texts are kept for training.",
+    "DeepL prices: the pricing page showed prices for Germany, VAT included. Prices for the Netherlands may differ.",
+    "Grammarly: its Enterprise page says business customers always have training off by default, but its help article says team accounts bought on the website start with training on. The guide follows the help article.",
+    "Grammarly: it doesn't say how long text checked outside the Grammarly Editor is kept, or whether switching training off affects text already used.",
+    "Notion: its security page says customer data is never used to train AI models, its help pages say not by default, and a workspace owner can opt in to share data to improve Notion AI.",
+    "Notion: its AI terms say feedback (a thumbs up or down) may be used to improve its models; its AI FAQ says feedback isn't used to train Notion AI.",
+    "Perplexity Enterprise: its help pages say uploaded files are deleted after 7 days, its Enterprise page says \"automatic file deletion up to 1 day\", and neither says how long sessions are kept without a custom retention policy.",
+    "Perplexity Free, Pro and Max: Perplexity doesn't say whether the AI providers it uses train on personal-plan data."
   ],
   "changelog": [
+    {
+      "date": "2026-12-01",
+      "change": "Added DeepL, Grammarly, Notion AI and Perplexity: 4 tools and 11 account types, every fact checked against the vendors' own pages on 1 December 2026. They show that date until the next full check, due by 29 December 2026. Guide 2.0.0. The question \"People reading chats\" is now \"People reading what you enter\", because not every tool is a chat. No facts about the first five tools changed."
+    },
     {
       "date": "2026-11-29",
       "change": "Full check: all 41 sources re-read on the vendors' own pages. What changed: ChatGPT Business with a storage region outside the US also keeps a copy of every prompt and response in the US for a limited time, and the region doesn't decide where requests are processed. ChatGPT Enterprise keeps data in Europe at no additional cost, but OpenAI doesn't say whether processing in Europe costs extra. Copilot Chat can also use organisational content through a pay-as-you-go agent, and its price now cites the pages that state it. Microsoft 365 Copilot Business is now Microsoft Copilot Business, and three Microsoft pages moved. Google Workspace prices are for a one-year commitment, and Business Starter also includes Gemini in Vids and basic Gemini Notebook. Claude Enterprise is billed annually, and Anthropic's pricing page says Team doesn't train on your content by default. The Dutch data protection authority's DeepSeek warning now follows the article's wording: think twice before entering personal or sensitive information. New known gaps: ChatGPT Go and Claude Ultra, which the vendors' training pages don't name yet."
@@ -1649,6 +2834,606 @@
       "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "page_date": "2016-04-27",
       "checked": "2026-11-29"
+    },
+    {
+      "id": "dl-privacy",
+      "publisher": "DeepL",
+      "title": "Privacy Policy (last updated October 2026)",
+      "url": "https://www.deepl.com/en/privacy",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dl-free-terms",
+      "publisher": "DeepL",
+      "title": "Terms of Use for the free services (last updated November 2024)",
+      "url": "https://www.deepl.com/en/terms-of-use",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dl-account-terms",
+      "publisher": "DeepL",
+      "title": "Terms and conditions for DeepL accounts (last modified November 2025)",
+      "url": "https://www.deepl.com/en/deepl-accounts-license",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dl-pro-terms",
+      "publisher": "DeepL",
+      "title": "DeepL Pro Terms and Conditions (last updated August 2026)",
+      "url": "https://www.deepl.com/en/pro-license",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dl-pricing",
+      "publisher": "DeepL",
+      "title": "Plans and pricing",
+      "url": "https://www.deepl.com/en/pro",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dl-trust",
+      "publisher": "DeepL",
+      "title": "DeepL Trust Center",
+      "url": "https://trust.deepl.com/",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dl-infrastructure",
+      "publisher": "DeepL",
+      "title": "DeepL infrastructure and data protection",
+      "url": "https://support.deepl.com/hc/en-us/articles/26380849099932-DeepL-infrastructure-and-data-protection",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dl-history",
+      "publisher": "DeepL",
+      "title": "About the translation history feature",
+      "url": "https://support.deepl.com/hc/en-us/articles/5873890995100-About-the-translation-history-feature",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dl-single-user",
+      "publisher": "DeepL",
+      "title": "Single-user vs. team member license",
+      "url": "https://support.deepl.com/hc/en-us/articles/360019893160-Single-user-vs-team-member-license",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dl-write",
+      "publisher": "DeepL",
+      "title": "About DeepL Write",
+      "url": "https://support.deepl.com/hc/en-us/articles/6318834492700-About-DeepL-Write",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dl-deletion",
+      "publisher": "DeepL",
+      "title": "About the deletion of customer content",
+      "url": "https://support.deepl.com/hc/en-us/articles/21211267297564-About-the-deletion-of-customer-content",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dl-free-access",
+      "publisher": "DeepL",
+      "title": "Enable or disable free access for team members",
+      "url": "https://support.deepl.com/hc/en-us/articles/18829544756636",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dl-sso",
+      "publisher": "DeepL",
+      "title": "About DeepL SSO",
+      "url": "https://support.deepl.com/hc/en-us/articles/4402035491730-About-DeepL-SSO",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dl-team-members",
+      "publisher": "DeepL",
+      "title": "Manage team members",
+      "url": "https://support.deepl.com/hc/en-us/articles/19708578068380-Manage-team-members",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "dl-domain-capture",
+      "publisher": "DeepL",
+      "title": "About domain capture",
+      "url": "https://support.deepl.com/hc/en-us/articles/19750198746140-About-domain-capture",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-training",
+      "publisher": "Grammarly",
+      "title": "Product Improvement and Training Control",
+      "url": "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-privacy",
+      "publisher": "Superhuman (formerly Grammarly)",
+      "title": "Privacy Policy",
+      "url": "https://superhuman.com/legal/privacy-policy",
+      "page_date": "2026-11-16",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-faq",
+      "publisher": "Grammarly",
+      "title": "Privacy and security FAQs",
+      "url": "https://support.grammarly.com/hc/en-us/articles/20916119474829-Privacy-and-security-FAQs",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-trust",
+      "publisher": "Grammarly",
+      "title": "Trust",
+      "url": "https://www.grammarly.com/trust",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-trash",
+      "publisher": "Grammarly",
+      "title": "Delete and recover documents in the Grammarly Editor",
+      "url": "https://support.grammarly.com/hc/en-us/articles/115000091371-Delete-and-recover-documents-in-the-Grammarly-Editor",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-security",
+      "publisher": "Grammarly",
+      "title": "Security",
+      "url": "https://www.grammarly.com/security",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-terms",
+      "publisher": "Grammarly",
+      "title": "Terms of Service",
+      "url": "https://www.grammarly.com/terms",
+      "page_date": "2025-10-29",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-cba",
+      "publisher": "Grammarly",
+      "title": "Customer Business Agreement",
+      "url": "https://www.grammarly.com/terms/customer-business-agreement",
+      "page_date": "2025-10-29",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-dpa",
+      "publisher": "Superhuman (formerly Grammarly)",
+      "title": "Data Privacy Addendum",
+      "url": "https://superhuman.com/legal/dpa",
+      "page_date": "2026-11-16",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-subprocessors",
+      "publisher": "Superhuman (formerly Grammarly)",
+      "title": "Subprocessors",
+      "url": "https://superhuman.com/legal/subprocessors",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-managed-mode",
+      "publisher": "Grammarly",
+      "title": "Configure Managed Mode",
+      "url": "https://support.grammarly.com/hc/en-us/articles/8341171286541-Configure-Managed-Mode",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-remove-members",
+      "publisher": "Grammarly",
+      "title": "Remove team members",
+      "url": "https://support.grammarly.com/hc/en-us/articles/115000930532-Remove-team-members",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-genai-off",
+      "publisher": "Grammarly",
+      "title": "Turn off generative AI for your team",
+      "url": "https://support.grammarly.com/hc/en-us/articles/18192682302605-Turn-off-generative-AI-for-your-team",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-confidential",
+      "publisher": "Grammarly",
+      "title": "Enable confidential mode",
+      "url": "https://support.grammarly.com/hc/en-us/articles/27455819234317-Enable-confidential-mode",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-price",
+      "publisher": "Grammarly",
+      "title": "How much does Grammarly Pro cost?",
+      "url": "https://support.grammarly.com/hc/en-us/articles/115000090011-How-much-does-Grammarly-Pro-cost",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-plans",
+      "publisher": "Grammarly",
+      "title": "Plans",
+      "url": "https://www.grammarly.com/plans",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-pro",
+      "publisher": "Grammarly",
+      "title": "Grammarly Pro",
+      "url": "https://www.grammarly.com/pro",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-enterprise-page",
+      "publisher": "Grammarly",
+      "title": "Grammarly Enterprise",
+      "url": "https://www.grammarly.com/business/enterprise",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "gr-superhuman-plans",
+      "publisher": "Superhuman (formerly Grammarly)",
+      "title": "Plans",
+      "url": "https://superhuman.com/plans",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-ai-security",
+      "publisher": "Notion",
+      "title": "Notion AI security practices",
+      "url": "https://www.notion.com/help/notion-ai-security-practices",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-ai-faqs",
+      "publisher": "Notion",
+      "title": "Notion AI FAQs",
+      "url": "https://www.notion.com/help/notion-ai-faqs",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-leap",
+      "publisher": "Notion",
+      "title": "Notion AI LEAP program FAQs",
+      "url": "https://www.notion.com/help/notion-ai-leap-program-faqs",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-ai-terms",
+      "publisher": "Notion",
+      "title": "Notion AI and Notion Credit Supplementary Terms",
+      "url": "https://www.notion.so/notion/Notion-AI-and-Notion-Credit-Supplementary-Terms-fa9034c8b5a04818a6baf3eac2adddbb",
+      "page_date": "2026-07-27",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-trash",
+      "publisher": "Notion",
+      "title": "Duplicate, delete and restore content",
+      "url": "https://www.notion.com/help/duplicate-delete-and-restore-content",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-access",
+      "publisher": "Notion",
+      "title": "Data access consent",
+      "url": "https://www.notion.com/help/data-access-consent",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-residency",
+      "publisher": "Notion",
+      "title": "Data residency",
+      "url": "https://www.notion.com/help/data-residency",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-subprocessors",
+      "publisher": "Notion",
+      "title": "Notion's List of Subprocessors",
+      "url": "https://www.notion.so/notion/Notion-s-List-of-Subprocessors-268fa5bcfa0f46b6bc29436b21676734",
+      "page_date": "2026-11-13",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-personal-terms",
+      "publisher": "Notion",
+      "title": "Personal Use Terms of Service",
+      "url": "https://www.notion.so/notion/Personal-Use-Terms-of-Service-00e4e5d0f2b9411cbee6493f15779500",
+      "page_date": "2025-09-29",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-msa",
+      "publisher": "Notion",
+      "title": "Master Subscription Agreement",
+      "url": "https://www.notion.so/notion/Master-Subscription-Agreement-4e1c5dd3e3de45dfa4a8ed60f1a43da0",
+      "page_date": "2026-08-17",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-dpa",
+      "publisher": "Notion",
+      "title": "Data Processing Addendum",
+      "url": "https://www.notion.so/notion/Data-Processing-Addendum-361b540101274b1fa7e16b90402b0d99",
+      "page_date": "2026-08-14",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-domain",
+      "publisher": "Notion",
+      "title": "Domain management",
+      "url": "https://www.notion.com/help/domain-management",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-pricing",
+      "publisher": "Notion",
+      "title": "Pricing",
+      "url": "https://www.notion.com/pricing",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-members",
+      "publisher": "Notion",
+      "title": "Add members, admins, guests and groups",
+      "url": "https://www.notion.com/help/add-members-admins-guests-and-groups",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-sso",
+      "publisher": "Notion",
+      "title": "SAML SSO configuration",
+      "url": "https://www.notion.com/help/saml-sso-configuration",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-ai-settings",
+      "publisher": "Notion",
+      "title": "Notion AI settings overview",
+      "url": "https://www.notion.com/help/notion-ai-settings-overview",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-models",
+      "publisher": "Notion",
+      "title": "Manage AI models and member credit spend",
+      "url": "https://www.notion.com/help/manage-ai-models-and-member-credit-spend",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-meeting-security",
+      "publisher": "Notion",
+      "title": "AI Meeting Notes security and privacy",
+      "url": "https://www.notion.com/help/ai-meeting-notes-security-and-privacy",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-upgrade",
+      "publisher": "Notion",
+      "title": "Upgrade or downgrade your plan",
+      "url": "https://www.notion.com/help/upgrade-or-downgrade-your-plan",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-privacy-help",
+      "publisher": "Notion",
+      "title": "Privacy",
+      "url": "https://www.notion.com/help/privacy",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-data",
+      "publisher": "Perplexity",
+      "title": "Data collection at Perplexity",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-retention",
+      "publisher": "Perplexity",
+      "title": "How long does Perplexity retain my search history, profile data and personal information?",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10354873-how-long-does-perplexity-retain-my-search-history-profile-data-and-personal-information",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-deletion",
+      "publisher": "Perplexity",
+      "title": "Self-serve data deletion",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11564562-self-serve-data-deletion",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-account-deletion",
+      "publisher": "Perplexity",
+      "title": "Account deletion",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10354879-account-deletion",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-privacy",
+      "publisher": "Perplexity",
+      "title": "Privacy Notice",
+      "url": "https://www.perplexity.ai/hub/legal/privacy-notice",
+      "page_date": "2026-10-23",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-terms",
+      "publisher": "Perplexity",
+      "title": "Terms of Service (the version in force until 1 January 2027)",
+      "url": "https://www.perplexity.ai/hub/legal/terms-of-service-prior-2026-01-23",
+      "page_date": "2026-01-23",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-plans",
+      "publisher": "Perplexity",
+      "title": "Which Perplexity subscription plan is right for you?",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-pro-price",
+      "publisher": "Perplexity",
+      "title": "Using the connector for Slack (lists the Pro and Max prices)",
+      "url": "https://www.perplexity.ai/help-center/en/articles/12167980-using-the-connector-for-slack",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-max",
+      "publisher": "Perplexity",
+      "title": "Perplexity Max",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11680686-perplexity-max",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-billing",
+      "publisher": "Perplexity",
+      "title": "Billing FAQ for Pro plan subscribers",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10353002-billing-faq-for-pro-plan-subscribers",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-ent-terms",
+      "publisher": "Perplexity",
+      "title": "Perplexity Enterprise Terms of Service",
+      "url": "https://www.perplexity.ai/hub/legal/enterprise-terms-of-service",
+      "page_date": "2026-08-03",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-dpa",
+      "publisher": "Perplexity",
+      "title": "Data Processing Addendum",
+      "url": "https://www.perplexity.ai/hub/legal/dpa",
+      "page_date": "2026-08-13",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-subprocessors",
+      "publisher": "Perplexity",
+      "title": "Subprocessors (Trust Center)",
+      "url": "https://trust.perplexity.ai/subprocessors",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-ent-privacy",
+      "publisher": "Perplexity",
+      "title": "Data retention and privacy for Enterprise organizations and users",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11187708-data-retention-and-privacy-for-enterprise-organizations-and-users",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-ent-files",
+      "publisher": "Perplexity",
+      "title": "Enterprise file limits",
+      "url": "https://www.perplexity.ai/help-center/en/articles/12009761-enterprise-file-limits",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-ent-retention",
+      "publisher": "Perplexity",
+      "title": "Data retention for Enterprise",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11652701-data-retention-for-enterprise",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-ent-blog",
+      "publisher": "Perplexity",
+      "title": "How Perplexity Enterprise Pro keeps your data secure",
+      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-enterprise-pro-keeps-your-data-secure",
+      "page_date": "2025-04-17",
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-ent-create",
+      "publisher": "Perplexity",
+      "title": "Creating an Enterprise organization",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10352988-creating-an-enterprise-organization",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-admins",
+      "publisher": "Perplexity",
+      "title": "Introduction to organization admins",
+      "url": "https://www.perplexity.ai/help-center/en/articles/12067853-introduction-to-organization-admins",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-users",
+      "publisher": "Perplexity",
+      "title": "User management for Enterprise organizations",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10352978-user-management-for-enterprise-organizations",
+      "page_date": null,
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "px-ent-pricing",
+      "publisher": "Perplexity",
+      "title": "Enterprise pricing and billing frequently asked questions",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions",
+      "page_date": null,
+      "checked": "2026-12-01"
     }
   ]
 }

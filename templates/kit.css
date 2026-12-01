@@ -16,6 +16,13 @@
 .kit-work { border: 1px solid rgba(4, 196, 251, 0.25); border-top: 3px solid var(--accent); border-radius: 12px; padding: 12px 16px; background: rgba(255, 255, 255, 0.02); margin: 10px 0 12px; }
 .kit-work p { margin: 6px 0 0 !important; color: var(--text-soft); }
 
+/* The site pins overflow-x: hidden on html and body (styles.css, NOX-36),
+   which makes body a scroll container, so the summary column's
+   position: sticky never sticks. clip stops sideways scrolling the same way
+   without making body a scroll container. Browsers without clip ignore this
+   and keep the site's rule. Kit pages only. */
+body { overflow-x: clip; }
+
 /* ------------------------------------------------------------ record builder */
 .kit-privacy { display: flex; gap: 10px; align-items: flex-start; padding: 12px 16px; border-radius: 14px; background: rgba(255, 255, 255, 0.035); font-size: 0.9em; color: var(--text-soft); margin: 0 0 18px; }
 .kit-privacy .pill-icon { background: #0ca30c; margin-top: 2px; }
@@ -155,6 +162,7 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
 .kit-doc h4 { font-size: 1.05em; border-bottom: 1px solid #ddd; padding-bottom: 2px; }
 .kit-doc h5 { font-size: 0.98em; }
 .kit-doc p, .kit-doc li { color: #1b1b1b !important; margin: 0 0 6px !important; }
+.kit-doc strong { color: #111 !important; }
 .kit-doc ul, .kit-doc ol { padding-left: 18px; margin: 0 0 6px; }
 .kit-doc .small { font-size: 0.86em; color: #555 !important; }
 .kit-doc .is-open { background: #fff4d6; border-radius: 4px; padding: 0 3px; }

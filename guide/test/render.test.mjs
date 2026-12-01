@@ -7,7 +7,7 @@ import assert from "node:assert/strict";
 import { readFileSync, mkdtempSync, rmSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { render, loadData, CTA_TAGS, EXISTING_PAGES } from "../src/render.mjs";
+import { render, loadData, latestCheck, CTA_TAGS, EXISTING_PAGES } from "../src/render.mjs";
 
 const data = loadData();
 const DASHES = new RegExp(`[${String.fromCharCode(0x2013)}${String.fromCharCode(0x2014)}]`);
@@ -67,7 +67,7 @@ test("JSON-LD blocks parse and carry the right types", () => {
     const types = blocks.map((b) => b["@type"]);
     assert.ok(types.includes("Article"), `${p.file}: no Article`);
     for (const b of blocks.filter((b) => b["@type"] === "Article")) {
-      assert.equal(b.dateModified, [data.checked, data.changelog[0].date].sort().pop());
+      assert.equal(b.dateModified, [latestCheck(data), data.changelog[0].date].sort().pop());
       assert.equal(b.author["@id"], "https://noxiom.com/about#founder", "author is the founder entity");
       assert.equal(b.url, `https://noxiom.com${p.path}`);
     }
