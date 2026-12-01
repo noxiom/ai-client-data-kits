@@ -2,6 +2,22 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 1 December 2026 (full check)
+
+- **AI accounts guide** 2.1.0: full check. The 41 sources for ChatGPT, Microsoft Copilot, Gemini, Claude and DeepSeek were re-read on the vendors' own pages on 1 Dec 2026, so all nine tools, every fact and every source now carry that date; the four tools added earlier the same day no longer carry their own date. Next check by 1 Jan 2027. What changed:
+  - ChatGPT Business and Enterprise: rating a response with a thumbs up or down doesn't allow training on that conversation, and admins can switch rating off ("Allow response feedback"). Was: feedback someone chooses to share can be used for training. OpenAI's help page already said this on 27 Nov (Wayback copy); the 29 Nov check missed it.
+  - ChatGPT Enterprise: inference residency runs the AI model in Europe, but routing, sign-in and reading text from uploaded files can still happen outside the region (was: "can also have requests processed there"). Same in the Business storage FAQ.
+  - ChatGPT Business: deleted conversations can also be kept longer than 30 days where OpenAI needs them to protect its services or others from harm (was: only where the law requires it).
+  - ChatGPT incident note: deleting a chat leaves files saved in Library unless "Also delete files uploaded or created in this chat" is ticked (OpenAI's retention page, renamed and updated 30 Nov).
+  - Microsoft Copilot Chat: it can also use content a person has open (a file in the Word, Excel or PowerPoint agents, an intranet page in Edge when page access is allowed). Its prompts and responses can fall under the retention policies used for Microsoft Copilot (was: "the same Purview retention policies you use for Microsoft 365"). Same in the FAQ.
+  - Gemini: the training setting is under Settings > Gemini History (was: Settings > History).
+  - Known gaps: OpenAI's plan comparison marks ChatGPT Go content as used for training with an opt-out; Anthropic's pricing page gives Claude Ultra the same training opt-out and two privacy pages list it as a consumer plan. Their training help pages still name only the older plans, so Go and Ultra stay out of the plan names.
+  - Prices unchanged. ChatGPT Business's $25 / $20 is for a Standard seat; "Local prices and tax may differ" is gone from ChatGPT Plus (OpenAI's page doesn't say it); "Free costs nothing" cites the pricing page; the free Copilot app cites copilot.com, a new source (117 in all), because the older-app FAQ never said it was free.
+  - Citations: tenant restrictions, SharePoint Advanced Management, the Entra ID sign-in and the web search exception for Microsoft Copilot now cite the Microsoft page that states them; DeepSeek's verdict also cites its privacy policy; ChatGPT's "central billing" also cites the Business FAQ.
+  - Eight source links go to the pages' current addresses (three OpenAI help articles, three Microsoft pages, the Workspace privacy hub, the DutchNews article). Source titles follow two renamed OpenAI articles and Google's data regions page; page dates for Microsoft's Copilot overview (30 Nov) and Anthropic's processor article (30 Oct).
+- **Client data went into an AI tool** 1.3.1: the ChatGPT note on both staff pages says to delete uploaded files too (Dutch written with AI). Re-rendered on guide 2.1.0. No change to the steps or the record. The kit's own sources keep their 29 Nov check.
+- **A client asks how you use AI with their data:** re-rendered on guide 2.1.0 (source dates and links). `test/statement.test.mjs` no longer hard-codes "november" for the Dutch check date.
+
 ## 1 December 2026 (evening)
 
 - **All kit pages:** the page's `<main>` carries `id="main"`, so the website header's "Skip to content" link lands on it, as on the guide pages. The Dutch staff page includes the website's one footer (`footer`): the site has no separate Dutch footer, so a copy into the website no longer needs a hand fix. No content or version change.

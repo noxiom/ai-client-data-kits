@@ -2,13 +2,17 @@
   "id": "client-data-in-ai",
   "title": "Client data went into an AI tool",
   "description": "What an employee and a small firm do in the first 72 hours after client or company data went into an AI tool: record it, contain it, assess the risk, decide on reporting to the Dutch data protection authority, and fix the cause.",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "status": "release",
   "checked": "2026-11-29",
   "next_review": "2026-12-29",
   "uses_dataset": "ai-accounts",
   "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" },
   "changelog": [
+    {
+      "date": "2026-12-01",
+      "change": "The ChatGPT note now says to delete uploaded files too: deleting a chat leaves files saved in Library unless you tick the box to delete them as well. The per-tool notes and account facts come from the AI accounts guide, whose nine tools were all checked on 1 December 2026 (guide 2.1.0). No change to the steps or the record."
+    },
     {
       "date": "2026-12-01",
       "change": "The four tools added to the AI accounts guide on 1 December 2026 (DeepL, Grammarly, Notion AI and Perplexity) are in the record builder's account list and in the per-tool notes on both staff pages. Their Dutch notes were written with AI and link to the English tool pages. Each account shows the date its facts were checked. No change to the steps or the record."
@@ -252,11 +256,11 @@
         "sources": []
       }
     ],
-    "tool_notes_from": "2026-11-29",
+    "tool_notes_from": "2026-12-01",
     "article_sections": ["chatgpt", "copilot", "gemini", "claude", "deepseek"],
     "english_suffix": "(Engels)",
     "tool_notes": {
-      "chatgpt": "Verwijder in een privéaccount het gesprek: OpenAI wist verwijderde chats binnen 30 dagen definitief. Kijk of \"Improve the model for everyone\" op dat moment aanstond, en noteer het.",
+      "chatgpt": "Verwijder in een privéaccount het gesprek: OpenAI wist verwijderde chats binnen 30 dagen definitief. Is er een bestand geüpload, vink dan bij het verwijderen \"Also delete files uploaded or created in this chat\" aan, of verwijder het bestand uit de Library, want anders blijft daar een opgeslagen kopie staan. Kijk of \"Improve the model for everyone\" op dat moment aanstond, en noteer het.",
       "copilot": "Verwijder in de consumentenapp het gesprek uit de chatlijst. De pagina's van Microsoft over de vernieuwde app zeggen niet hoe lang verwijderde of bewaarde chats blijven bestaan. Noteer dat je dat niet kon nagaan.",
       "gemini": "Verwijder in een privéaccount de chat uit de Gemini-geschiedenis. Let op: chats die al zijn gekozen voor beoordeling door mensen, worden tot drie jaar bewaard en verdwijnen niet met de geschiedenis.",
       "claude": "Verwijder in een privéaccount de chat: Anthropic verwijdert die binnen 30 dagen uit de opslag. Stond de instelling Model Improvement aan, dan kunnen gegevens zonder directe identificatie al in trainingsprocessen zitten, waar Anthropic ze tot vijf jaar kan bewaren. Noteer of de instelling aan- of uitstond.",
@@ -306,6 +310,7 @@
       "handout_work": "Als je een werkaccount gebruikte"
     },
     "changelog": [
+      { "date": "2026-12-01", "change": "Bij ChatGPT staat nu ook dat je geüploade bestanden verwijdert: wie een chat verwijdert, houdt de bestanden in de Library, tenzij je aanvinkt dat ze mee verwijderd worden. De informatie per AI-tool komt uit de gids over AI-accounts, waarin alle negen tools op 1 december 2026 zijn gecontroleerd. De stappen zijn niet veranderd." },
       { "date": "2026-11-29", "change": "Alle bronnen opnieuw gecontroleerd. De informatie per AI-tool komt uit de gids over AI-accounts, die dezelfde dag volledig is gecontroleerd. De stappen zijn niet veranderd." },
       { "date": "2026-11-23", "change": "Eerste Nederlandse versie van de pagina voor medewerkers, met een Word-instructie om uit te delen." }
     ]

@@ -1,9 +1,9 @@
 {
   "title": "Personal or work account? What AI tools do with your business data",
   "description": "What nine AI tools do with business data, per account type: ChatGPT, Microsoft Copilot, Gemini, Claude, DeepSeek, DeepL, Grammarly, Notion AI and Perplexity. Training, retention, human review, storage location, contract and admin control, every fact sourced to the vendor's own page and dated.",
-  "version": "2.0.1",
-  "checked": "2026-11-29",
-  "next_review": "2026-12-29",
+  "version": "2.1.0",
+  "checked": "2026-12-01",
+  "next_review": "2027-01-01",
   "publisher": {
     "name": "Noxiom",
     "url": "https://noxiom.com"
@@ -77,7 +77,7 @@
         "Tell staff plainly what admins can and can't see. OpenAI's pages disagree for Business (see the questions below), so don't promise privacy you can't confirm.",
         "Enterprise only: set a retention period and decide whether you need the Compliance API audit log."
       ],
-      "incident_note": "In a personal account, delete the conversation: OpenAI schedules deleted chats for permanent deletion within 30 days. Check whether \"Improve the model for everyone\" was on at the time, and note it in your record.",
+      "incident_note": "In a personal account, delete the conversation: OpenAI schedules deleted chats for permanent deletion within 30 days. If a file was uploaded, tick \"Also delete files uploaded or created in this chat\" when deleting, or delete it from Library, where a saved copy otherwise stays. Check whether \"Improve the model for everyone\" was on at the time, and note it in your record.",
       "incident_sources": [
         "oai-retention",
         "oai-train"
@@ -133,7 +133,7 @@
         },
         {
           "q": "Where is ChatGPT Business data stored?",
-          "a": "A new Business workspace can choose a storage region at checkout, where available; an existing workspace can't switch. OpenAI's page doesn't list the regions. Processing isn't tied to that region, and with a region outside the US a copy of every prompt and response is also kept in the US for a limited time. European data residency with processing in Europe is documented for Enterprise.",
+          "a": "A new Business workspace can choose a storage region at checkout, where available; an existing workspace can't switch. OpenAI's page doesn't list the regions. Processing isn't tied to that region, and with a region outside the US a copy of every prompt and response is also kept in the US for a limited time. For Enterprise, OpenAI documents storage in Europe and running the AI model there, though not all processing stays in the region.",
           "sources": [
             "oai-bizstorage",
             "oai-residency"
@@ -155,7 +155,7 @@
                 "oai-train",
                 "oai-controls"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "retention": {
               "short": "Until deleted",
@@ -164,7 +164,7 @@
               "sources": [
                 "oai-retention"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "human_review": {
               "short": "Not stated",
@@ -174,7 +174,7 @@
                 "oai-train",
                 "oai-euprivacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "location": {
               "short": "Outside the EEA",
@@ -183,7 +183,7 @@
               "sources": [
                 "oai-euprivacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "contract": {
               "short": "None with your firm",
@@ -193,25 +193,27 @@
                 "oai-entprivacy",
                 "oai-euprivacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "admin": {
               "short": "No",
               "tone": "critical",
               "text": "The account belongs to the person, not the firm. Admin controls such as single sign-on, central billing and retention settings exist only in Business and Enterprise workspaces.",
               "sources": [
-                "oai-bizdata"
+                "oai-bizdata",
+                "oai-bizfaq"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "price": {
               "short": "Plus: $20 a month",
               "tone": "neutral",
-              "text": "Free costs nothing. Plus is $20 a month, billed monthly. Local prices and tax may differ.",
+              "text": "Free costs nothing. Plus is $20 a month, billed monthly.",
               "sources": [
+                "oai-pricing",
                 "oai-plus"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             }
           },
           "verdict": {
@@ -228,22 +230,22 @@
             "training": {
               "short": "No, by default",
               "tone": "good",
-              "text": "OpenAI says it doesn't use Business inputs or outputs to improve its models by default. Training would need a separate agreement signed by your organisation. Feedback someone chooses to share (OpenAI calls these opt-in feedback mechanisms) can be used for training.",
+              "text": "OpenAI says it doesn't use Business inputs or outputs to improve its models by default. Training would need a separate agreement signed by your organisation. Rating a response with a thumbs up or down doesn't allow training on that conversation, and admins can switch rating off (\"Allow response feedback\").",
               "sources": [
                 "oai-train",
                 "oai-bizdata",
                 "oai-entprivacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "retention": {
               "short": "Admins decide",
               "tone": "good",
-              "text": "Workspace admins can control how long data is kept. Deleted or unsaved conversations are removed within 30 days, unless the law requires longer.",
+              "text": "Workspace admins can control how long data is kept. Deleted or unsaved conversations are removed within 30 days, unless the law requires longer or OpenAI needs them to protect its services or others from harm.",
               "sources": [
                 "oai-entprivacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "human_review": {
               "short": "Limited",
@@ -252,7 +254,7 @@
               "sources": [
                 "oai-entprivacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "location": {
               "short": "New workspaces pick a region",
@@ -261,7 +263,7 @@
               "sources": [
                 "oai-bizstorage"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "contract": {
               "short": "DPA available",
@@ -271,7 +273,7 @@
                 "oai-entprivacy",
                 "oai-dpa"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "admin": {
               "short": "Yes",
@@ -282,16 +284,16 @@
                 "oai-entprivacy",
                 "oai-bizfaq"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "price": {
               "short": "$25 monthly, $20 annual",
               "tone": "neutral",
-              "text": "$25 per user per month billed monthly, or $20 per user per month billed annually. OpenAI quotes these in USD and says prices vary by country and currency.",
+              "text": "A Standard seat is $25 per user per month billed monthly, or $20 per user per month billed annually. OpenAI quotes these in USD and says prices may vary by country and currency.",
               "sources": [
                 "oai-bizfaq"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             }
           },
           "verdict": {
@@ -308,12 +310,12 @@
             "training": {
               "short": "No, by default",
               "tone": "good",
-              "text": "OpenAI says it does not use Enterprise business data to train its models by default. Feedback someone chooses to share (OpenAI calls these opt-in feedback mechanisms) can be used for training.",
+              "text": "OpenAI says it does not use Enterprise business data to train its models by default. Training would need a separate agreement signed by your organisation. Rating a response with a thumbs up or down doesn't allow training on that conversation, and admins can switch rating off (\"Allow response feedback\").",
               "sources": [
                 "oai-entprivacy",
                 "oai-train"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "retention": {
               "short": "Admins decide",
@@ -322,7 +324,7 @@
               "sources": [
                 "oai-entprivacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "human_review": {
               "short": "Incidents only",
@@ -331,16 +333,16 @@
               "sources": [
                 "oai-entprivacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "location": {
               "short": "EU residency option",
               "tone": "good",
-              "text": "New eligible Enterprise customers can keep data at rest in Europe (the EEA and Switzerland) at no additional cost, and can also have requests processed there. OpenAI doesn't say whether processing in Europe costs extra.",
+              "text": "New eligible Enterprise customers can keep data at rest in Europe (the EEA and Switzerland) at no additional cost. With inference residency, the AI model also runs on their content in Europe, but OpenAI says other processing, such as routing, sign-in and reading text from uploaded files, can still happen outside the region. OpenAI doesn't say whether inference residency costs extra.",
               "sources": [
                 "oai-residency"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "contract": {
               "short": "DPA available",
@@ -350,7 +352,7 @@
                 "oai-entprivacy",
                 "oai-dpa"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "admin": {
               "short": "Yes",
@@ -360,7 +362,7 @@
                 "oai-bizdata",
                 "oai-entprivacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "price": {
               "short": "On request",
@@ -369,7 +371,7 @@
               "sources": [
                 "oai-pricing"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             }
           },
           "verdict": {
@@ -411,12 +413,13 @@
           "a": "It shows that enterprise data protection applies: the person is signed in with a work (Entra ID) account, and prompts and responses fall under Microsoft's Data Protection Addendum and Product Terms. No green shield means a personal Microsoft account and consumer terms.",
           "sources": [
             "ms-chat-privacy",
-            "ms-edp"
+            "ms-edp",
+            "ms-copilot-overview"
           ]
         },
         {
           "q": "What's the difference between Copilot Chat and Microsoft 365 Copilot?",
-          "a": "Microsoft now calls them Microsoft Copilot Chat and Microsoft Copilot. Copilot Chat comes with eligible Microsoft 365 work accounts at no extra cost. On the web it works from the web plus whatever people paste or upload, or what a pay-as-you-go agent can reach; in Outlook it can also read the user's own mail, calendar and some files. Microsoft Copilot (formerly Microsoft 365 Copilot) is a paid licence that can draw on your organisation's mail, files, meetings and Teams through Microsoft Graph, limited to what each user is allowed to open.",
+          "a": "Microsoft now calls them Microsoft Copilot Chat and Microsoft Copilot. Copilot Chat comes with eligible Microsoft 365 work accounts at no extra cost. It works from the web plus whatever people paste, upload or have open (such as a file in the Word, Excel or PowerPoint agents), or what a pay-as-you-go agent can reach; in Outlook it can also read the user's own mail, calendar and some files. Microsoft Copilot (formerly Microsoft 365 Copilot) is a paid licence that can draw on your organisation's mail, files, meetings and Teams through Microsoft Graph, limited to what each user is allowed to open.",
           "sources": [
             "ms-copilot-overview",
             "ms-m365-privacy",
@@ -456,7 +459,7 @@
                 "ms-consumer-history",
                 "ms-consumer-faq"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "retention": {
               "short": "Not stated",
@@ -466,7 +469,7 @@
                 "ms-consumer-history",
                 "ms-consumer-faq"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "human_review": {
               "short": "Not stated",
@@ -475,7 +478,7 @@
               "sources": [
                 "ms-consumer-faq"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "location": {
               "short": "Not stated",
@@ -485,7 +488,7 @@
                 "ms-consumer-faq",
                 "ms-chat-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "contract": {
               "short": "None with your firm",
@@ -493,27 +496,29 @@
               "text": "Use is governed by Microsoft's consumer privacy terms, with the individual. Microsoft's Data Protection Addendum covers Copilot only when people sign in with a work (Entra ID) account.",
               "sources": [
                 "ms-consumer-faq",
-                "ms-chat-privacy"
+                "ms-chat-privacy",
+                "ms-copilot-overview"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "admin": {
               "short": "No",
               "tone": "critical",
               "text": "Nothing for the firm to manage. On company devices, admins can stop personal-account sign-in to Copilot with tenant restrictions.",
               "sources": [
-                "ms-chat-privacy"
+                "ms-copilot-overview"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "price": {
               "short": "Free",
               "tone": "neutral",
-              "text": "The app is free. Copilot features are also built into Microsoft 365 Personal and Family subscriptions, which are consumer products.",
+              "text": "The app is free with a signed-in Microsoft account, with usage limits. Copilot features are also built into Microsoft 365 Personal and Family subscriptions, which are consumer products.",
               "sources": [
+                "ms-copilot-app",
                 "ms-consumer-faq"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             }
           },
           "verdict": {
@@ -535,16 +540,16 @@
                 "ms-chat-privacy",
                 "ms-edp"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "retention": {
               "short": "Your policies",
               "tone": "good",
-              "text": "Prompts and responses are stored in your Microsoft 365 tenant (in Exchange) for audit and eDiscovery, under the same Purview retention policies you use for Microsoft 365.",
+              "text": "Prompts and responses are stored in your Microsoft 365 tenant (in Exchange) for audit and eDiscovery. Admins can apply the same retention policies they use for Microsoft Copilot.",
               "sources": [
                 "ms-chat-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "human_review": {
               "short": "Opted out",
@@ -553,7 +558,7 @@
               "sources": [
                 "ms-m365-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "location": {
               "short": "EU, except web search",
@@ -562,7 +567,7 @@
               "sources": [
                 "ms-chat-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "contract": {
               "short": "DPA included",
@@ -572,17 +577,17 @@
                 "ms-chat-privacy",
                 "ms-edp"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "admin": {
               "short": "Yes",
               "tone": "good",
-              "text": "Admins can remove access, switch web search off with the \"Allow web search in Copilot\" policy, and see a usage report. Users see a green shield next to New Chat when enterprise data protection applies. On the web, Copilot Chat uses organisational content only when people paste it or add a file, or through a pay-as-you-go agent that has access to it. In Outlook it can also read the user's own mail, calendar, meetings, chats and some OneDrive and SharePoint files.",
+              "text": "Admins can remove access, switch web search off with the \"Allow web search in Copilot\" policy, and see a usage report. Users see a green shield next to New Chat when enterprise data protection applies. Copilot Chat uses organisational content only when people paste it or add a file, have it open (a file in the Word, Excel or PowerPoint agents, or an intranet page in Edge when page access is allowed), or use a pay-as-you-go agent that has access to it. In Outlook it can also read the user's own mail, calendar, meetings, chats and some OneDrive and SharePoint files.",
               "sources": [
                 "ms-chat-privacy",
                 "ms-copilot-overview"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "price": {
               "short": "Included",
@@ -592,7 +597,7 @@
                 "ms-copilot-overview",
                 "ms-chat-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             }
           },
           "verdict": {
@@ -613,7 +618,7 @@
               "sources": [
                 "ms-m365-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "retention": {
               "short": "Your policies",
@@ -622,7 +627,7 @@
               "sources": [
                 "ms-m365-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "human_review": {
               "short": "Opted out",
@@ -631,7 +636,7 @@
               "sources": [
                 "ms-m365-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "location": {
               "short": "EU, with exceptions",
@@ -639,9 +644,10 @@
               "text": "For EU customers it is an EU Data Boundary service. Exceptions: web search queries sent to Bing, and Anthropic models, which Microsoft lists as currently excluded from the EU Data Boundary.",
               "sources": [
                 "ms-m365-privacy",
-                "ms-chat-privacy"
+                "ms-chat-privacy",
+                "ms-edp"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "contract": {
               "short": "DPA included",
@@ -651,16 +657,17 @@
                 "ms-m365-privacy",
                 "ms-chat-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "admin": {
               "short": "Yes",
               "tone": "good",
               "text": "Everything Copilot Chat offers, plus Microsoft Purview and SharePoint Advanced Management. Copilot can draw on everything a user is allowed to open in mail, files, Teams and calendars, so loose sharing permissions become visible quickly.",
               "sources": [
-                "ms-m365-privacy"
+                "ms-m365-privacy",
+                "ms-copilot-overview"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "price": {
               "short": "Business: $21 per user a month",
@@ -670,7 +677,7 @@
                 "ms-business-price",
                 "ms-license"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             }
           },
           "verdict": {
@@ -747,12 +754,12 @@
             "training": {
               "short": "Yes, by default",
               "tone": "critical",
-              "text": "Google trains generative AI models on your chats while \"Chat content including text & uploads\" is on, which is the default if you are over 18. Untick it under Settings > History to keep your history without training, or switch History off, which stops training too. Chats you give feedback on can still be used.",
+              "text": "Google trains generative AI models on your chats while \"Chat content including text & uploads\" is on, which is the default if you are over 18. Untick it under Settings > Gemini History to keep your history without training, or switch History off, which stops training too. Chats you give feedback on can still be used.",
               "sources": [
                 "g-gemini-hub",
                 "g-gemini-history"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "retention": {
               "short": "18 months by default",
@@ -762,7 +769,7 @@
                 "g-gemini-hub",
                 "g-gemini-history"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "human_review": {
               "short": "Yes",
@@ -771,7 +778,7 @@
               "sources": [
                 "g-gemini-hub"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "location": {
               "short": "Not stated",
@@ -780,7 +787,7 @@
               "sources": [
                 "g-gemini-hub"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "contract": {
               "short": "None with your firm",
@@ -789,7 +796,7 @@
               "sources": [
                 "g-gemini-hub"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "admin": {
               "short": "No",
@@ -798,7 +805,7 @@
               "sources": [
                 "g-ws-hub"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "price": {
               "short": "Free; AI Pro €21.99 a month",
@@ -807,7 +814,7 @@
               "sources": [
                 "g-ai-plans"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             }
           },
           "verdict": {
@@ -828,7 +835,7 @@
               "sources": [
                 "g-ws-hub"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "retention": {
               "short": "Admins decide",
@@ -837,7 +844,7 @@
               "sources": [
                 "g-ws-hub"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "human_review": {
               "short": "Not outside your domain",
@@ -846,7 +853,7 @@
               "sources": [
                 "g-ws-hub"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "location": {
               "short": "EU option, most editions",
@@ -855,7 +862,7 @@
               "sources": [
                 "g-ws-regions"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "contract": {
               "short": "DPA included",
@@ -864,7 +871,7 @@
               "sources": [
                 "g-ws-hub"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "admin": {
               "short": "Yes",
@@ -873,7 +880,7 @@
               "sources": [
                 "g-ws-hub"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "price": {
               "short": "Included, from €6.80 per user a month",
@@ -882,7 +889,7 @@
               "sources": [
                 "g-ws-pricing"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             }
           },
           "verdict": {
@@ -969,7 +976,7 @@
                 "a-consumer-training",
                 "a-pricing"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "retention": {
               "short": "30 days, or up to 5 years",
@@ -979,7 +986,7 @@
                 "a-consumer-terms",
                 "a-consumer-retention"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "human_review": {
               "short": "Not stated",
@@ -988,7 +995,7 @@
               "sources": [
                 "a-consumer-training"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "location": {
               "short": "Not stated",
@@ -998,7 +1005,7 @@
                 "a-consumer-training",
                 "a-consumer-retention"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "contract": {
               "short": "None with your firm",
@@ -1008,7 +1015,7 @@
                 "a-consumer-terms",
                 "a-dpa"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "admin": {
               "short": "No",
@@ -1017,7 +1024,7 @@
               "sources": [
                 "a-pricing"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "price": {
               "short": "Pro: $20 a month",
@@ -1026,7 +1033,7 @@
               "sources": [
                 "a-pricing"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             }
           },
           "verdict": {
@@ -1049,7 +1056,7 @@
                 "a-processor",
                 "a-commercial-training"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "retention": {
               "short": "Until deleted; Enterprise can limit",
@@ -1060,7 +1067,7 @@
                 "a-ent-retention",
                 "a-pricing"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "human_review": {
               "short": "Not stated",
@@ -1069,7 +1076,7 @@
               "sources": [
                 "a-org-retention"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "location": {
               "short": "Stored in the US",
@@ -1078,7 +1085,7 @@
               "sources": [
                 "a-servers"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "contract": {
               "short": "DPA included",
@@ -1089,7 +1096,7 @@
                 "a-processor",
                 "a-commercial-terms"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "admin": {
               "short": "Yes",
@@ -1098,7 +1105,7 @@
               "sources": [
                 "a-pricing"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "price": {
               "short": "Team: $25 monthly, $20 annual",
@@ -1107,7 +1114,7 @@
               "sources": [
                 "a-pricing"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             }
           },
           "verdict": {
@@ -1175,7 +1182,7 @@
               "sources": [
                 "ds-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "retention": {
               "short": "While the account exists",
@@ -1184,7 +1191,7 @@
               "sources": [
                 "ds-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "human_review": {
               "short": "Not stated",
@@ -1193,7 +1200,7 @@
               "sources": [
                 "ds-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "location": {
               "short": "China",
@@ -1202,7 +1209,7 @@
               "sources": [
                 "ds-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "contract": {
               "short": "None",
@@ -1211,7 +1218,7 @@
               "sources": [
                 "ds-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "admin": {
               "short": "No",
@@ -1220,7 +1227,7 @@
               "sources": [
                 "ds-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             },
             "price": {
               "short": "Free app",
@@ -1229,13 +1236,14 @@
               "sources": [
                 "ds-privacy"
               ],
-              "checked": "2026-11-29"
+              "checked": "2026-12-01"
             }
           },
           "verdict": {
             "status": "not-for-client-data",
             "text": "Data is stored in China, it is used for training unless you opt out by email, and there is no business contract. In February 2025 the Dutch data protection authority warned users to think twice before entering personal or sensitive information into DeepSeek.",
             "sources": [
+              "ds-privacy",
               "ds-ap-warning"
             ]
           }
@@ -1247,7 +1255,6 @@
       "name": "DeepL",
       "vendor": "DeepL",
       "slug": "deepl-free-vs-pro",
-      "checked": "2026-12-01",
       "page_title": "DeepL free vs DeepL Pro: what happens to business data",
       "seo_title": "Is DeepL safe for work? Free vs Pro and your business data",
       "meta_description": "DeepL's free version trains on what you enter, and its own terms rule out personal data. DeepL Pro deletes texts after translation. Sourced and dated.",
@@ -1560,7 +1567,6 @@
       "name": "Grammarly",
       "vendor": "Grammarly (Superhuman)",
       "slug": "grammarly-personal-vs-work",
-      "checked": "2026-12-01",
       "page_title": "Grammarly at work: personal, team and Enterprise accounts compared",
       "seo_title": "Is Grammarly safe for confidential information at work?",
       "meta_description": "Grammarly trains on what you write unless it's switched off, and team plans bought online start with it on. Personal, team and Enterprise, sourced and dated.",
@@ -1878,7 +1884,6 @@
       "name": "Notion AI",
       "vendor": "Notion",
       "slug": "notion-ai-personal-vs-business",
-      "checked": "2026-12-01",
       "page_title": "Notion AI and business data: personal, Business and Enterprise",
       "seo_title": "Notion AI and your data: training, retention and GDPR",
       "meta_description": "Notion AI doesn't train on your data by default, but below Enterprise its AI providers keep it for up to 30 days. Personal, Business, Enterprise, sourced.",
@@ -2194,7 +2199,6 @@
       "name": "Perplexity",
       "vendor": "Perplexity",
       "slug": "perplexity-personal-vs-enterprise",
-      "checked": "2026-12-01",
       "page_title": "Perplexity personal vs Enterprise: what happens to business data",
       "seo_title": "Perplexity Pro vs Enterprise Pro: what happens to your data",
       "meta_description": "Perplexity's Free, Pro and Max plans train on what you type unless you switch it off. Enterprise Pro doesn't, and comes with a DPA. Sourced and dated.",
@@ -2451,7 +2455,7 @@
       "q": "Can we just block personal AI accounts?",
       "a": "Partly. Microsoft lets admins stop personal-account sign-in to Copilot on company devices with tenant restrictions, and network filters can block whole sites. None of that reaches personal phones or home computers, so clear rules and a work account people actually like using matter more than blocking.",
       "sources": [
-        "ms-chat-privacy"
+        "ms-copilot-overview"
       ]
     },
     {
@@ -2477,8 +2481,8 @@
     "Claude Team and Enterprise: we found no EU data residency option.",
     "DeepSeek: an in-app training opt-out is described by third parties only; the policy describes opting out by email.",
     "Microsoft Copilot: only the Copilot Business price was checked, from a March 2026 Microsoft post; Microsoft's pricing page did not load.",
-    "ChatGPT Go: OpenAI's pricing page lists a Go plan, but its pages on training name only Free, Plus and Pro, so we can't say whether Go follows the same training default.",
-    "Claude Ultra: Anthropic's pricing page lists a fourth personal plan, Ultra, at $200 a month, but its privacy pages on training and retention name only Free, Pro and Max, so the personal-plan facts here don't yet cover Ultra.",
+    "ChatGPT Go: OpenAI's pricing page marks content from Free, Go, Plus and Pro as used to train its models, with an opt-out, but its help pages on training and on rated conversations name only Free, Plus and Pro, so Go isn't listed with the personal plans here yet.",
+    "Claude Ultra: Anthropic's pricing page lists a fourth personal plan, Ultra, at $200 a month, with the same training opt-out as Free, Pro and Max, and two of its privacy pages now list Ultra among its consumer plans. Its pages on training and retention still name only Free, Pro and Max, so the personal-plan facts here don't yet cover Ultra.",
     "DeepL: its privacy policy says documents are processed on its infrastructure in the EEA, while its trust centre and help pages say paid customers' content may be processed in its AWS regions in the EU, the US and Japan by default.",
     "DeepL: its terms say the processor agreement is part of the contract, while its privacy policy asks customers to email privacy@deepl.com to conclude one. We haven't seen the agreement or its sub-processor list, which sit in DeepL's trust centre.",
     "DeepL free version: DeepL doesn't say how long texts are kept for training.",
@@ -2492,6 +2496,127 @@
     "Perplexity Free, Pro and Max: Perplexity doesn't say whether the AI providers it uses train on personal-plan data."
   ],
   "changelog": [
+    {
+      "date": "2026-12-01",
+      "version": "2.1.0",
+      "kind": "check",
+      "title": "Full check: all nine tools checked on 1 December",
+      "change": "Full check: the 41 sources for ChatGPT, Microsoft Copilot, Gemini, Claude and DeepSeek re-read on the vendors' own pages, so all nine tools are now checked on 1 December 2026. What changed: in ChatGPT Business and Enterprise, rating a response doesn't allow OpenAI to train on that conversation, and admins can switch rating off (OpenAI's page already said so on 29 November; the guide had said shared feedback could be used). ChatGPT Enterprise's European residency runs the AI model in Europe, but some other processing can still happen outside it. ChatGPT Business may keep deleted conversations longer than 30 days to protect its services or others from harm, as well as where the law requires it. Deleting a ChatGPT chat leaves files saved in Library unless you tick the box to delete them too, so the incident steps now say so. Copilot Chat can also use content a person has open, such as a file in the Word, Excel or PowerPoint agents, and admins can apply their Microsoft Copilot retention policies to it. Gemini's training setting is now under Settings > Gemini History. Known gaps updated: OpenAI's plan comparison marks ChatGPT Go content as used for training with an opt-out, and Anthropic now lists Claude Ultra with its consumer plans, but their help pages on training still name only the older plans. Prices are unchanged: ChatGPT Business's $25 a month ($20 billed annually) is for a Standard seat, the ChatGPT Plus line no longer says local prices and tax may differ (OpenAI's page doesn't say that), and the free Copilot app cites Microsoft's page that says it is free. Eight source links now go to the pages' current addresses, and some facts now also cite the vendor page that states them.",
+      "items": [
+        {
+          "tools": [
+            "chatgpt",
+            "copilot",
+            "gemini",
+            "claude",
+            "deepseek"
+          ],
+          "fields": [],
+          "text": "Every source for ChatGPT, Microsoft Copilot, Gemini, Claude and DeepSeek re-read on the vendors' own pages, so all nine tools in the guide are now checked on 1 December 2026."
+        },
+        {
+          "tools": [
+            "chatgpt"
+          ],
+          "fields": [
+            "training"
+          ],
+          "text": "In ChatGPT Business and Enterprise, rating a response with a thumbs up or down doesn't allow OpenAI to train on that conversation, and admins can switch rating off; the guide had said shared feedback could be used for training.",
+          "highlight": true
+        },
+        {
+          "tools": [
+            "chatgpt"
+          ],
+          "fields": [
+            "location"
+          ],
+          "plan": "chatgpt-enterprise",
+          "text": "ChatGPT Enterprise with European inference residency runs the AI model in Europe, but OpenAI says other processing, such as routing and sign-in, can still happen outside the region."
+        },
+        {
+          "tools": [
+            "chatgpt"
+          ],
+          "fields": [
+            "retention"
+          ],
+          "plan": "chatgpt-business",
+          "text": "ChatGPT Business removes deleted conversations within 30 days unless the law requires longer or OpenAI needs them to protect its services or others from harm."
+        },
+        {
+          "tools": [
+            "chatgpt"
+          ],
+          "fields": [
+            "retention"
+          ],
+          "plan": "chatgpt-personal",
+          "text": "Deleting a ChatGPT chat leaves files saved in Library unless you tick \"Also delete files uploaded or created in this chat\", so the steps for when client data went in now say so.",
+          "highlight": true
+        },
+        {
+          "tools": [
+            "copilot"
+          ],
+          "fields": [
+            "admin"
+          ],
+          "plan": "copilot-chat-work",
+          "text": "Microsoft Copilot Chat can also use content a person has open, such as a file in the Word, Excel or PowerPoint agents, or an intranet page in Edge when page access is allowed."
+        },
+        {
+          "tools": [
+            "copilot"
+          ],
+          "fields": [
+            "retention"
+          ],
+          "plan": "copilot-chat-work",
+          "text": "Copilot Chat's prompts and responses are kept in your Microsoft 365 tenant, and admins can apply the retention policies they use for Microsoft Copilot to them."
+        },
+        {
+          "tools": [
+            "gemini"
+          ],
+          "fields": [
+            "training"
+          ],
+          "plan": "gemini-personal",
+          "text": "Gemini's training setting for personal accounts is now under Settings > Gemini History."
+        },
+        {
+          "tools": [
+            "chatgpt",
+            "claude"
+          ],
+          "fields": [
+            "training"
+          ],
+          "text": "Known gaps updated: OpenAI's plan comparison marks ChatGPT Go content as used for training with an opt-out, and Anthropic now lists Claude Ultra with its consumer plans, but their help pages on training still name only the older plans."
+        },
+        {
+          "tools": [
+            "chatgpt",
+            "copilot"
+          ],
+          "fields": [
+            "price"
+          ],
+          "text": "Prices unchanged: ChatGPT Business's $25 a month ($20 billed annually) is for a Standard seat, the ChatGPT Plus line no longer says local prices and tax may differ, and the free Copilot app cites Microsoft's page that says it is free."
+        },
+        {
+          "tools": [
+            "chatgpt",
+            "copilot",
+            "gemini",
+            "deepseek"
+          ],
+          "fields": [],
+          "text": "Eight source links now go to the pages' current addresses, and some facts now also cite the vendor page that states them."
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "version": "2.0.1",
@@ -2831,23 +2956,23 @@
       "title": "How your data is used to improve model performance",
       "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "oai-controls",
       "publisher": "OpenAI",
-      "title": "Data Controls FAQ",
-      "url": "https://help.openai.com/en/articles/7730893-data-controls-faq",
+      "title": "Data controls in ChatGPT",
+      "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "oai-retention",
       "publisher": "OpenAI",
-      "title": "Chat and file retention policies in ChatGPT",
-      "url": "https://help.openai.com/en/articles/8983778-chat-and-file-retention-policies-in-chatgpt",
+      "title": "Chat and file retention in ChatGPT",
+      "url": "https://help.openai.com/en/articles/8983778-chat-and-file-retention-in-chatgpt",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "oai-euprivacy",
@@ -2855,7 +2980,7 @@
       "title": "EU privacy policy",
       "url": "https://openai.com/policies/eu-privacy-policy/",
       "page_date": "2026-08-24",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "oai-entprivacy",
@@ -2863,7 +2988,7 @@
       "title": "Enterprise privacy at OpenAI",
       "url": "https://openai.com/enterprise-privacy/",
       "page_date": "2026-01-08",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "oai-bizdata",
@@ -2871,15 +2996,15 @@
       "title": "Business data privacy, security, and compliance",
       "url": "https://openai.com/business-data/",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "oai-bizfaq",
       "publisher": "OpenAI",
       "title": "ChatGPT Business: General FAQ",
-      "url": "https://help.openai.com/en/articles/12111915-chatgpt-business-rename-faq",
+      "url": "https://help.openai.com/en/articles/8542115-chatgpt-business-general-faq",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "oai-bizstorage",
@@ -2887,7 +3012,7 @@
       "title": "Where your ChatGPT Business content is stored",
       "url": "https://help.openai.com/en/articles/20001418-where-your-chatgpt-business-content-is-stored",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "oai-residency",
@@ -2895,7 +3020,7 @@
       "title": "Data residency and inference residency for ChatGPT",
       "url": "https://help.openai.com/en/articles/9903489-data-residency-and-inference-residency-for-chatgpt",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "oai-dpa",
@@ -2903,7 +3028,7 @@
       "title": "Data Processing Addendum",
       "url": "https://openai.com/policies/data-processing-addendum/",
       "page_date": "2026-01-01",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "oai-plus",
@@ -2911,7 +3036,7 @@
       "title": "What is ChatGPT Plus?",
       "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "oai-pricing",
@@ -2919,7 +3044,7 @@
       "title": "ChatGPT pricing",
       "url": "https://chatgpt.com/pricing",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "ms-consumer-history",
@@ -2927,15 +3052,23 @@
       "title": "Microsoft Copilot activity history (updated app)",
       "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/activity-history",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "ms-consumer-faq",
       "publisher": "Microsoft",
       "title": "Privacy FAQ for Microsoft Copilot (older app)",
-      "url": "https://support.microsoft.com/en-us/topic/privacy-faq-for-microsoft-copilot-27b3a435-8dc9-4b55-9a4b-58eeb9647a7f",
+      "url": "https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
+    },
+    {
+      "id": "ms-copilot-app",
+      "publisher": "Microsoft",
+      "title": "Microsoft Copilot (sign-in page and FAQ)",
+      "url": "https://copilot.com/",
+      "page_date": null,
+      "checked": "2026-12-01"
     },
     {
       "id": "ms-chat-privacy",
@@ -2943,7 +3076,7 @@
       "title": "Microsoft Copilot Chat privacy and protections",
       "url": "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections",
       "page_date": "2026-11-19",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "ms-edp",
@@ -2951,23 +3084,23 @@
       "title": "Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat",
       "url": "https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection",
       "page_date": "2026-11-04",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "ms-copilot-overview",
       "publisher": "Microsoft",
       "title": "What is Microsoft Copilot? (licensing overview)",
       "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-overview",
-      "page_date": "2026-11-17",
-      "checked": "2026-11-29"
+      "page_date": "2026-11-30",
+      "checked": "2026-12-01"
     },
     {
       "id": "ms-m365-privacy",
       "publisher": "Microsoft",
       "title": "Data, privacy, and security for Microsoft Copilot",
-      "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy",
+      "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
       "page_date": "2026-11-04",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "ms-license",
@@ -2975,15 +3108,15 @@
       "title": "License options for Microsoft Copilot",
       "url": "https://learn.microsoft.com/en-us/copilot/plan/copilot-license-options",
       "page_date": "2026-11-04",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "ms-business-price",
       "publisher": "Microsoft Tech Community",
       "title": "Act now: lock in current pricing on Microsoft 365 Copilot Business bundles",
-      "url": "https://techcommunity.microsoft.com/t5/microsoft-365-copilot-blog/act-now-lock-in-current-pricing-on-microsoft-365-copilot/ba-p/4502628",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/act-now-lock-in-current-pricing-on-microsoft-365-copilot-business-bundles/4502628",
       "page_date": "2026-03-17",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "g-gemini-hub",
@@ -2991,7 +3124,7 @@
       "title": "Gemini Apps Privacy Hub",
       "url": "https://support.google.com/gemini/answer/13594961?hl=en",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "g-gemini-history",
@@ -2999,23 +3132,23 @@
       "title": "Manage and delete your history in Gemini Apps",
       "url": "https://support.google.com/gemini/answer/13278892?hl=en",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "g-ws-hub",
       "publisher": "Google",
       "title": "Generative AI in Google Workspace Privacy Hub",
-      "url": "https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub?hl=en",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en",
       "page_date": "2026-11-10",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "g-ws-regions",
       "publisher": "Google",
-      "title": "Data covered by data regions",
+      "title": "Google Workspace Data Regions",
       "url": "https://knowledge.workspace.google.com/admin/compliance/data-covered-by-data-regions?hl=en",
       "page_date": "2026-11-10",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "g-ws-pricing",
@@ -3023,7 +3156,7 @@
       "title": "Google Workspace pricing (Netherlands)",
       "url": "https://workspace.google.com/pricing?hl=en",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "g-ai-plans",
@@ -3031,7 +3164,7 @@
       "title": "Google One plans",
       "url": "https://one.google.com/about/plans",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "a-consumer-terms",
@@ -3039,7 +3172,7 @@
       "title": "Updates to our consumer terms",
       "url": "https://www.anthropic.com/news/updates-to-our-consumer-terms",
       "page_date": "2025-08-28",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "a-consumer-training",
@@ -3047,7 +3180,7 @@
       "title": "Is my data used for model training?",
       "url": "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training",
       "page_date": "2026-03-16",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "a-consumer-retention",
@@ -3055,7 +3188,7 @@
       "title": "How long do you store my data?",
       "url": "https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data",
       "page_date": "2026-07-01",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "a-org-retention",
@@ -3063,7 +3196,7 @@
       "title": "How long do you store my organization's data?",
       "url": "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data",
       "page_date": "2026-07-01",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "a-ent-retention",
@@ -3071,15 +3204,15 @@
       "title": "Configure custom data retention controls for Enterprise plans",
       "url": "https://privacy.claude.com/en/articles/10440198-configure-custom-data-retention-controls-for-enterprise-plans",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "a-processor",
       "publisher": "Anthropic",
       "title": "Does Anthropic act as a data processor or controller?",
       "url": "https://privacy.claude.com/en/articles/9267385-does-anthropic-act-as-a-data-processor-or-controller",
-      "page_date": null,
-      "checked": "2026-11-29"
+      "page_date": "2026-10-30",
+      "checked": "2026-12-01"
     },
     {
       "id": "a-dpa",
@@ -3087,7 +3220,7 @@
       "title": "How do I view and sign your Data Processing Addendum (DPA)?",
       "url": "https://privacy.claude.com/en/articles/7996862-how-do-i-view-and-sign-your-data-processing-addendum-dpa",
       "page_date": "2026-03-16",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "a-servers",
@@ -3095,7 +3228,7 @@
       "title": "Where are your servers located?",
       "url": "https://privacy.claude.com/en/articles/7996890-where-are-your-servers-located-do-you-host-your-models-on-eu-servers",
       "page_date": "2026-06-15",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "a-commercial-training",
@@ -3103,7 +3236,7 @@
       "title": "Is my data used for model training? (commercial products)",
       "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
       "page_date": "2026-08-18",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "a-commercial-terms",
@@ -3111,7 +3244,7 @@
       "title": "Commercial Terms of Service",
       "url": "https://www.anthropic.com/legal/commercial-terms",
       "page_date": "2025-06-17",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "a-pricing",
@@ -3119,7 +3252,7 @@
       "title": "Claude pricing",
       "url": "https://claude.com/pricing",
       "page_date": null,
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "ds-privacy",
@@ -3127,15 +3260,15 @@
       "title": "DeepSeek Privacy Policy",
       "url": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
       "page_date": "2026-02-10",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "ds-ap-warning",
       "publisher": "DutchNews.nl (reporting the Dutch data protection authority)",
       "title": "Dutch privacy watchdog warns about uploading info to DeepSeek",
-      "url": "https://www.dutchnews.nl/?p=247047",
+      "url": "https://www.dutchnews.nl/2025/02/dutch-privacy-watchdog-warns-about-uploading-info-to-deepseek/",
       "page_date": "2025-02-03",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "ap-chatbots",
@@ -3143,7 +3276,7 @@
       "title": "Caution: use of AI chatbot may lead to data breaches",
       "url": "https://www.autoriteitpersoonsgegevens.nl/en/current/caution-use-of-ai-chatbot-may-lead-to-data-breaches",
       "page_date": "2024-08-06",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "gdpr",
@@ -3151,7 +3284,7 @@
       "title": "Regulation (EU) 2016/679 (General Data Protection Regulation)",
       "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "page_date": "2016-04-27",
-      "checked": "2026-11-29"
+      "checked": "2026-12-01"
     },
     {
       "id": "dl-privacy",

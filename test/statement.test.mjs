@@ -193,7 +193,10 @@ test("Dutch documents: Dutch throughout, formal to the client, and they say AI w
   assert.ok(st.includes("HOE WIJ AI-TOOLS GEBRUIKEN MET KLANTGEGEVENS"));
   assert.ok(st.includes("geschreven met hulp van AI"));
   assert.ok(st.includes("23 november 2026"));
-  assert.ok(/gecontroleerd \d+ november 2026/.test(st));
+  // Sources carry the guide's check date, written out in Dutch (follows every re-check).
+  const NL_MONTHS = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
+  const [y, m, d] = data.checked.split("-").map(Number);
+  assert.ok(st.includes(`gecontroleerd ${d} ${NL_MONTHS[m - 1]} ${y}`), "sources show the guide's check date in Dutch");
   assert.ok(/\bu\b|\buw\b/.test(lt), "the letter addresses the client formally");
   for (const en of ["What we are still checking", "work account", "Kind regards", "checked 22"]) assert.ok(!st.includes(en) && !lt.includes(en), `English left: ${en}`);
 });
