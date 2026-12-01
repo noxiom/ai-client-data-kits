@@ -20,7 +20,7 @@ More are planned: see [`kits/README.md`](kits/README.md).
 ## How it's built
 
 ```
-guide/           the AI accounts guide: its dataset (data/ai-accounts.json, 117 vendor sources,
+guide/           the AI accounts guide: its dataset (data/ai-accounts.json, 118 vendor sources,
                  every fact dated), renderer, templates, register and tests
 data/            one JSON file per kit (text, steps, factors, questions, sources), and firm-ai-facts.json, the fact model kits 2 and 3 share
 kits/<kit>/      the templates as Markdown (generated from data/; edit the data)

@@ -1,6 +1,6 @@
 <!-- Generated from data/firm-ai-facts.json and data/client-asks-about-ai.json by src/statement.mjs, with an invented firm. Edit the data, not this file. -->
 
-[Place], 29 November 2026
+[Place], 1 December 2026
 
 **How we use AI tools with your data**
 
@@ -10,7 +10,7 @@ Thank you for asking how we use AI tools with your data. It is a fair question, 
 
 Yes, we use AI tools in our work: ChatGPT Business (work account) and Microsoft Copilot Chat (work account).
 
-Our AI statement of 29 November 2026 is attached. The main points:
+Our AI statement of 1 December 2026 is attached. The main points:
 
 - Each AI vendor we use is bound by a processing agreement with us.
 - Client material goes in only with names and other identifying details removed.

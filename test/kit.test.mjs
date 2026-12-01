@@ -156,7 +156,7 @@ test("the record holds the facts, the deadline, the vendor facts and the factors
   assert.ok(text.includes("https://help.openai.com/"), "vendor sources in the record");
   assert.ok(text.includes("Point towards reporting:"));
   assert.ok(text.includes("(not filled in)"));
-  assert.ok(text.includes("ChatGPT Free, Plus or Pro (personal account)"));
+  assert.ok(text.includes("ChatGPT Free, Go, Plus or Pro (personal account)"));
   const asProcessor = logic.recordText(browserKit, { ...state, role: "processor" }, new Date(2026, 10, 23, 10, 0));
   assert.ok(asProcessor.includes("tell the client without undue delay"));
   assert.ok(!/undefined|\[\[|NaN/.test(text));
@@ -340,7 +340,7 @@ test("the Word record made in the browser is a valid package", () => {
   const files = unzip(Buffer.from(core.zipStored(parts, "2026-11-23")));
   for (const [name, xml] of Object.entries(files)) wellFormed(xml, name);
   const doc = files["word/document.xml"];
-  for (const text of ["AI data incident record", "Discovery", "26 Nov 2026, 09:00", "Claude Free, Pro or Max", "Point towards reporting"]) assert.ok(doc.includes(text), `missing "${text}"`);
+  for (const text of ["AI data incident record", "Discovery", "26 Nov 2026, 09:00", "Claude Free, Pro, Max or Ultra", "Point towards reporting"]) assert.ok(doc.includes(text), `missing "${text}"`);
   assert.ok(!DASHES.test(doc));
 });
 

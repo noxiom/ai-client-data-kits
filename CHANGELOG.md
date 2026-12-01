@@ -2,6 +2,13 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 1 December 2026 (everything checked)
+
+- **AI accounts guide** 2.2.0: ChatGPT Go and Claude Ultra join the personal plans ("ChatGPT Free, Go, Plus or Pro", "Claude Free, Pro, Max or Ultra"), and their known gaps are gone. Go: OpenAI's plan comparison and its "What is ChatGPT Go?" article (a new source, 118 in all) say Go content is used for training with an opt-out; the training row says OpenAI's training help pages still name only Free, Plus and Pro. Go's price isn't quoted: chatgpt.com/pricing loads its prices in the browser and showed a Cloudflare check to headless Edge. Ultra: Anthropic's pricing page gives it the same "Opt-out" and lists $200 a month, billed monthly; two privacy pages name it a consumer plan; the training row says the training and retention articles don't name it yet. Summaries, FAQs, "how to tell" and kit 2's statement names follow.
+- **Client data went into an AI tool** 1.3.2: full check on 1 Dec 2026. The EDPB guidelines are still version 2.0 of 28 March 2023 (the PDF link now goes to its current path, `/system/files/documents/...`), and the AP's reporting page still shows "last edited 22 July 2026"; all 27 cited passages still hold. No change to the steps or the record.
+- **A client asks how you use AI with their data** 1.1.1: full check on 1 Dec 2026. The AI Act was read on EUR-Lex in headless Edge (only the 12/07/2024 text and the 27/07/2026 consolidation exist) and in both Official Journal PDFs; the five points of the 29 Nov note on Regulation (EU) 2026/1744 hold. KvK (12 Oct 2026), ACC and Purdue unchanged. The EU model clauses were read in the MCC-AI-Light Word file itself this time, which gave two corrections: the clauses ask suppliers to build the AI so people can oversee it and stay alert to over-relying on its output (was "keep a person watching for over-reliance"), and "Can we ask you not to use AI on our work?" is no longer listed as a client question, because no source asks it. The source links the resource page with the clauses instead of the news post.
+- Two kit tests named the old plan names; they follow the new ones.
+
 ## 1 December 2026 (full check)
 
 - **AI accounts guide** 2.1.0: full check. The 41 sources for ChatGPT, Microsoft Copilot, Gemini, Claude and DeepSeek were re-read on the vendors' own pages on 1 Dec 2026, so all nine tools, every fact and every source now carry that date; the four tools added earlier the same day no longer carry their own date. Next check by 1 Jan 2027. What changed:

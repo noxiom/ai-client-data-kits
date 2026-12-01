@@ -2,12 +2,12 @@
 
 **What it is.** A free, sourced reference on what nine AI tools (ChatGPT, Microsoft Copilot, Gemini, Claude, DeepSeek, DeepL, Grammarly, Notion AI and Perplexity) do with business data, organised around the question small firms actually face: is a colleague using a **personal account** or the company's **work account**? One data file drives eleven web pages, a page and an Atom feed of what changed, an open dataset and a one-page register.
 
-**Status:** version 2.1.0 (full check on 1 December 2026). All nine tools were checked against the vendors' own pages on 1 December 2026 (117 sources); the next check is due by 1 January 2027. First published 23 November 2026 (noxiom.com/website PR #9). To publish an update, re-render and copy `site/` into the website repo (steps in Noxiom's research notes, `first-public-asset/publishing-checklist.md`). This folder moved here, into the kits repository, on 23 Nov 2026.
+**Status:** version 2.2.0 (full check on 1 December 2026; the same day ChatGPT Go and Claude Ultra joined the personal plans). All nine tools were checked against the vendors' own pages on 1 December 2026 (118 sources); the next check is due by 1 January 2027. First published 23 November 2026 (noxiom.com/website PR #9). To publish an update, re-render and copy `site/` into the website repo (steps in Noxiom's research notes, `first-public-asset/publishing-checklist.md`). This folder moved here, into the kits repository, on 23 Nov 2026.
 
 ## What's here
 
 ```
-data/ai-accounts.json          the dataset: 9 tools, 22 account types, 117 sources and the change
+data/ai-accounts.json          the dataset: 9 tools, 22 account types, 118 sources and the change
                                log (CC BY 4.0)
 downloads/ai-accounts-register.csv   one-page accounts register with 4 example rows (the source;
                                rendered to an Excel file, which is what the pages link)

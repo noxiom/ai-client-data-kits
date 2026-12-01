@@ -894,8 +894,8 @@
   },
   "names": {
     "chatgpt-personal": {
-      "en": "ChatGPT Free, Plus or Pro",
-      "nl": "ChatGPT Free, Plus of Pro"
+      "en": "ChatGPT Free, Go, Plus or Pro",
+      "nl": "ChatGPT Free, Go, Plus of Pro"
     },
     "chatgpt-business": {
       "en": "ChatGPT Business",
@@ -926,8 +926,8 @@
       "nl": "Gemini in Google Workspace"
     },
     "claude-personal": {
-      "en": "Claude Free, Pro or Max",
-      "nl": "Claude Free, Pro of Max"
+      "en": "Claude Free, Pro, Max or Ultra",
+      "nl": "Claude Free, Pro, Max of Ultra"
     },
     "claude-work": {
       "en": "Claude Team or Enterprise",
