@@ -194,11 +194,29 @@ th[aria-sort="descending"] .sort-mark::after { content: "\25BC"; opacity: 1; fon
 .plan-price { margin: auto 0 0 !important; padding-top: 8px; border-top: 1px solid rgba(255, 255, 255, 0.06); font-size: 0.86em; }
 .plan-price span { color: var(--text-muted); margin-right: 6px; }
 
-/* Full comparison table (inside a click-to-open section) */
-.guide-compare th[scope="row"] { color: #e5e5e5; font-weight: 600; white-space: nowrap; background: rgba(255, 255, 255, 0.02); vertical-align: top; }
-.guide-compare td { line-height: 1.5; font-size: 0.95em; }
+/* Full comparison table (inside a click-to-open section). At a glance: the
+   verdict and first sentence per cell; "Details and sources" in a row's
+   heading opens the rest of that row (render.mjs, sideBySide). A narrow
+   label column gives the plans the width. */
+.guide-compare { table-layout: fixed; width: 100%; }
+.guide-compare thead th:first-child { width: 19%; }
+.guide-compare th[scope="row"] { color: #e5e5e5; font-weight: 600; white-space: normal; background: rgba(255, 255, 255, 0.02); vertical-align: top; }
+.guide-compare td { line-height: 1.5; font-size: 0.92em; overflow-wrap: break-word; }
 .guide-compare td .pill { display: flex; width: fit-content; margin-bottom: 6px; }
 .guide-cols-1 td { width: 75%; }
+.guide-compare .row-label { display: block; }
+.guide-compare .row-more { margin-top: 8px; }
+.guide-compare .row-more > summary { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border: 1px solid var(--field-border); border-radius: 999px; color: var(--accent); font-size: 0.78em; font-weight: 600; line-height: 1.3; cursor: pointer; list-style: none; }
+.guide-compare .row-more > summary::-webkit-details-marker { display: none; }
+.guide-compare .row-more > summary::after { content: "+"; font-size: 1.15em; line-height: 1; }
+.guide-compare .row-more[open] > summary::after { content: "\2212"; }
+.guide-compare .row-more > summary:hover { border-color: var(--accent); }
+/* Folded only where the browser can show it again from the row's switch;
+   elsewhere every cell shows in full. */
+@supports selector(:has(*)) {
+  .guide-compare .cell-rest { display: none; }
+  .guide-compare tr:has(.row-more[open]) .cell-rest { display: inline; }
+}
 
 sup.cite { font-size: 0.68em; margin-left: 2px; line-height: 0; }
 sup.cite a { text-decoration: none; }
@@ -228,6 +246,8 @@ sup.cite a { text-decoration: none; }
   .guide-compare td { display: block; text-align: left; }
   .guide-compare td::before { display: block; margin-bottom: 6px; color: #e5e5e5 !important; }
   .guide-compare th[scope="row"] { display: block; white-space: normal; padding: 10px 0 2px; border: none; background: none; color: var(--accent); }
+  .guide-compare th[scope="row"] { width: auto; }
+  .guide-compare .row-more { margin: 6px 0 4px; }
 }
     </style>
   </head>
@@ -284,13 +304,13 @@ sup.cite a { text-decoration: none; }
 <table class="report-table guide-compare guide-cols-1">
 <thead><tr><th scope="col"><span class="visually-hidden">Question</span></th><th scope="col"><span class="tag tag-personal">Personal</span> DeepSeek app</th></tr></thead>
 <tbody>
-<tr><th scope="row">Trains on what you type?</th><td data-label="DeepSeek app"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes</span> DeepSeek's privacy policy lists training and improving its models as a purpose. It gives users a right to opt out of training, exercised by emailing DeepSeek. Third-party guides mention an in-app setting; we haven't verified it.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></td></tr>
-<tr><th scope="row">How long it is kept</th><td data-label="DeepSeek app"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>While the account exists</span> Kept for as long as you have an account. You can delete chat history in the settings.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></td></tr>
-<tr><th scope="row">People reading what you enter</th><td data-label="DeepSeek app"><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>Not stated</span> The privacy policy doesn't say whether people review chats.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></td></tr>
-<tr><th scope="row">Where it is stored</th><td data-label="DeepSeek app"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>China</span> DeepSeek: &quot;we directly collect, process and store your Personal Data in People's Republic of China.&quot;<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></td></tr>
-<tr><th scope="row">Contract with your firm</th><td data-label="DeepSeek app"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>None</span> No business plan or processor agreement found. The controller is Hangzhou DeepSeek Artificial Intelligence Co., Ltd., and its EU representative is Prighter.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></td></tr>
-<tr><th scope="row">Can your firm manage it?</th><td data-label="DeepSeek app"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>No</span> There is no work version to manage.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></td></tr>
-<tr><th scope="row">Price</th><td data-label="DeepSeek app"><span class="pill pill-neutral">Free app</span> Free to use. No paid business plan is described.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></td></tr>
+<tr id="compare-training"><th scope="row"><span class="row-label">Trains on what you type?</span><details class="row-more" data-open-on-arrival><summary>Details<span class="visually-hidden"> and sources: Trains on what you type?</span></summary></details></th><td data-label="DeepSeek app"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes</span> <span class="cell-lead">DeepSeek's privacy policy lists training and improving its models as a purpose.</span> <span class="cell-rest">It gives users a right to opt out of training, exercised by emailing DeepSeek. Third-party guides mention an in-app setting; we haven't verified it.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></span></td></tr>
+<tr id="compare-retention"><th scope="row"><span class="row-label">How long it is kept</span><details class="row-more"><summary>Details<span class="visually-hidden"> and sources: How long it is kept</span></summary></details></th><td data-label="DeepSeek app"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>While the account exists</span> <span class="cell-lead">Kept for as long as you have an account.</span> <span class="cell-rest">You can delete chat history in the settings.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></span></td></tr>
+<tr id="compare-human_review"><th scope="row"><span class="row-label">People reading what you enter</span></th><td data-label="DeepSeek app"><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>Not stated</span> <span class="cell-lead">The privacy policy doesn't say whether people review chats.</span><sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></td></tr>
+<tr id="compare-location"><th scope="row"><span class="row-label">Where it is stored</span></th><td data-label="DeepSeek app"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>China</span> <span class="cell-lead">DeepSeek: &quot;we directly collect, process and store your Personal Data in People's Republic of China.&quot;</span><sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></td></tr>
+<tr id="compare-contract"><th scope="row"><span class="row-label">Contract with your firm</span><details class="row-more"><summary>Details<span class="visually-hidden"> and sources: Contract with your firm</span></summary></details></th><td data-label="DeepSeek app"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>None</span> <span class="cell-lead">No business plan or processor agreement found.</span> <span class="cell-rest">The controller is Hangzhou DeepSeek Artificial Intelligence Co., Ltd., and its EU representative is Prighter.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></span></td></tr>
+<tr id="compare-admin"><th scope="row"><span class="row-label">Can your firm manage it?</span></th><td data-label="DeepSeek app"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>No</span> <span class="cell-lead">There is no work version to manage.</span><sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></td></tr>
+<tr id="compare-price"><th scope="row"><span class="row-label">Price</span><details class="row-more"><summary>Details<span class="visually-hidden"> and sources: Price</span></summary></details></th><td data-label="DeepSeek app"><span class="pill pill-neutral">Free app</span> <span class="cell-lead">Free to use.</span> <span class="cell-rest">No paid business plan is described.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></span></td></tr>
 </tbody>
 </table>
 </div>

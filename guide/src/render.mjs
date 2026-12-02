@@ -318,16 +318,44 @@ ${rows.join("\n")}
 ${legend()}`;
 }
 
+// A cell's first sentence, and the rest. Abbreviations don't end a sentence.
+export function firstSentence(text) {
+  const end = /[.!?](?=\s+[A-Z0-9"\u201c(])/g;
+  let m;
+  while ((m = end.exec(text))) {
+    const head = text.slice(0, m.index + 1);
+    if (/\b(?:e\.g|i\.e|etc|vs|approx|incl|U\.S|No)\.$/i.test(head)) continue;
+    return [head, text.slice(m.index + 1).trim()];
+  }
+  return [text, ""];
+}
+
+// The comparison at a glance: each cell shows its verdict and first sentence;
+// the rest of the cell and its sources open per row, from "Details and
+// sources" in the row heading (a <details>: no script, and the stylesheet
+// shows the rest of that row's cells while it is open). The training row is
+// marked data-open-on-arrival: the website opens it when someone lands on the
+// comparison from a link (home page, search, free resources), so its click
+// path shows at once; browsing the page, every row starts at a glance.
+const OPEN_ON_ARRIVAL = new Set(["training"]);
+
 function sideBySide(data, tool) {
   const head = tool.plans
     .map((p) => `<th scope="col">${accountTag(p.account)} ${esc(p.short_name)}</th>`)
     .join("");
   const rows = data.fields.map((field) => {
+    let folded = false;
     const cells = tool.plans.map((p) => {
       const v = p.fields[field.id];
-      return `<td data-label="${esc(p.short_name)}">${pill(v.short, v.tone)} ${esc(v.text)}${cite(v.sources)}</td>`;
+      const [lead, rest] = firstSentence(v.text);
+      if (rest) folded = true;
+      const tail = rest ? ` <span class="cell-rest">${esc(rest)}${cite(v.sources)}</span>` : cite(v.sources);
+      return `<td data-label="${esc(p.short_name)}">${pill(v.short, v.tone)} <span class="cell-lead">${esc(lead)}</span>${tail}</td>`;
     });
-    return `<tr><th scope="row">${esc(field.label)}</th>${cells.join("")}</tr>`;
+    const more = folded
+      ? `<details class="row-more"${OPEN_ON_ARRIVAL.has(field.id) ? " data-open-on-arrival" : ""}><summary>Details<span class="visually-hidden"> and sources: ${esc(field.label)}</span></summary></details>`
+      : "";
+    return `<tr id="compare-${field.id}"><th scope="row"><span class="row-label">${esc(field.label)}</span>${more}</th>${cells.join("")}</tr>`;
   });
   return `<div class="report-table-wrap">
 <table class="report-table guide-compare guide-cols-${tool.plans.length}">
