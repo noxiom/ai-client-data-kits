@@ -5,7 +5,7 @@
   <subtitle>Changes to Noxiom's guide to what AI tools do with business data, per account: training, retention, people reading it, storage, contracts and admin control. Checked monthly against the vendors' own pages.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://noxiom.com/ai-accounts-changes.xml"/>
   <link rel="alternate" type="text/html" href="https://noxiom.com/ai-accounts-changes"/>
-  <updated>2026-12-02T12:00:00Z</updated>
+  <updated>2026-12-02T12:01:00Z</updated>
   <author>
     <name>Samuil Gnocchi</name>
     <uri>https://noxiom.com/about</uri>
@@ -13,6 +13,21 @@
   <rights>CC BY 4.0, Noxiom</rights>
   <icon>https://noxiom.com/favicon.png</icon>
   <logo>https://noxiom.com/img/logo.png</logo>
+  <entry>
+    <id>tag:noxiom.com,2026:ai-accounts-changes/2.4.0</id>
+    <title>Which account are you on, shared logins, and settings per device</title>
+    <link rel="alternate" type="text/html" href="https://noxiom.com/ai-accounts-changes#v2-4-0"/>
+    <published>2026-12-02T12:01:00Z</published>
+    <updated>2026-12-02T12:01:00Z</updated>
+    <category term="correction" label="Corrections"/>
+    <content type="html">&lt;p&gt;Corrections. Version 2.4.0 of the AI accounts guide.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business&quot;&gt;ChatGPT&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/copilot-personal-vs-work&quot;&gt;Copilot&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/gemini-personal-vs-workspace&quot;&gt;Gemini&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/claude-personal-vs-team&quot;&gt;Claude&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/deepseek-business-data&quot;&gt;DeepSeek&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/deepl-free-vs-pro&quot;&gt;DeepL&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/grammarly-personal-vs-work&quot;&gt;Grammarly&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/notion-ai-personal-vs-business&quot;&gt;Notion AI&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/perplexity-personal-vs-enterprise&quot;&gt;Perplexity&lt;/a&gt;: Every tool page now says what a work account looks like on screen, what the vendor's terms say about sharing one login, and whether the training setting follows you to every device.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business&quot;&gt;ChatGPT&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/copilot-personal-vs-work&quot;&gt;Copilot&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/gemini-personal-vs-workspace&quot;&gt;Gemini&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/claude-personal-vs-team&quot;&gt;Claude&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/deepseek-business-data&quot;&gt;DeepSeek&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/deepl-free-vs-pro&quot;&gt;DeepL&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/grammarly-personal-vs-work&quot;&gt;Grammarly&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/notion-ai-personal-vs-business&quot;&gt;Notion AI&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/perplexity-personal-vs-enterprise&quot;&gt;Perplexity&lt;/a&gt;: A one-minute check on the hub tells you whether you're on a work account, a personal account, or a shared account to stop and fix.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business&quot;&gt;ChatGPT&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/copilot-personal-vs-work&quot;&gt;Copilot&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/gemini-personal-vs-workspace&quot;&gt;Gemini&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/claude-personal-vs-team&quot;&gt;Claude&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/deepseek-business-data&quot;&gt;DeepSeek&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/deepl-free-vs-pro&quot;&gt;DeepL&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/grammarly-personal-vs-work&quot;&gt;Grammarly&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/notion-ai-personal-vs-business&quot;&gt;Notion AI&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/perplexity-personal-vs-enterprise&quot;&gt;Perplexity&lt;/a&gt;: OpenAI, Microsoft, Anthropic, DeepSeek, DeepL, Grammarly, Notion and Perplexity all forbid or discourage sharing one login; Google's Workspace policy rules it out for work accounts.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://noxiom.com/ai-accounts-changes#v2-4-0&quot;&gt;All changes&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:noxiom.com,2026:ai-accounts-changes/2.3.0</id>
     <title>How to switch training off, step by step, for every plan</title>

@@ -219,3 +219,20 @@ test("each tool page shows its check dates, what isn't known, and the training s
   assert.match(hub, /id="gaps"/, "hub: the gaps list has an anchor");
 });
 
+test("tool pages show the account signs, sharing and devices; the hub has the one-minute check", () => {
+  for (const t of data.tools) {
+    const html = pages.find((p) => p.file === `${t.slug}.html`).html;
+    for (const id of ["tell", "signs", "sharing", "devices"]) assert.ok(html.includes(`id="${id}"`), `${t.slug}: no #${id}`);
+  }
+  const hub = pages.find((p) => p.file === "ai-accounts.html").html;
+  const check = hub.slice(hub.indexOf('id="which-account"'), hub.indexOf('id="check"'));
+  assert.ok(check.length > 100, "hub: the one-minute check");
+  assert.equal((check.match(/<li>/g) || []).length, 4, "hub: four questions");
+  for (const r of ["result-work", "result-personal", "result-shared"]) {
+    assert.ok(check.includes(`id="${r}"`), `hub: result ${r}`);
+    assert.ok(check.includes(`href="#${r}"`), `hub: a question leads to ${r}`);
+  }
+  for (const t of data.tools) assert.ok(check.includes(`href="/${t.slug}#tell"`), `hub: links to ${t.slug}#tell`);
+  assert.ok(!/<script/.test(check), "hub: the check works without JavaScript");
+});
+

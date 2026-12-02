@@ -118,6 +118,25 @@ test("every plan says how to switch training off, with sources and a check date"
   }
 });
 
+// Which account is this? Per tool: what a user can see, what the vendor
+// says about sharing a login, and whether the setting follows the account.
+test("every tool says how to tell its accounts apart, about sharing a login, and about devices", () => {
+  for (const t of data.tools) {
+    const a = t.account;
+    assert.ok(a, `${t.id}: missing account`);
+    assert.ok(Array.isArray(a.signs) && a.signs.length >= 1, `${t.id}.account: at least one visible sign`);
+    const parts = [...a.signs, a.sharing, a.devices];
+    for (const x of parts) {
+      assert.ok(x && typeof x.text === "string" && x.text.length >= 20, `${t.id}.account: text missing`);
+      assert.ok(Array.isArray(x.sources) && x.sources.length > 0, `${t.id}.account: a line without a source: ${x && x.text}`);
+      for (const s of x.sources) assert.ok(sourceIds.has(s), `${t.id}.account: unknown source ${s}`);
+    }
+    assert.match(a.checked, ISO);
+    assert.ok(days(a.checked, toolChecked(data, t) || lastChanged(data)) <= 0, `${t.id}.account: checked after the dataset's check date`);
+    assert.ok(days(data.checked, a.checked) <= MAX_FACT_AGE_DAYS, `${t.id}.account: too old`);
+  }
+});
+
 test("known gaps say which tools they are about", () => {
   const ids = new Set(data.tools.map((t) => t.id));
   for (const g of data.known_gaps) {
@@ -154,6 +173,7 @@ test("sources are well formed, dated and all used", () => {
   for (const t of data.tools) {
     t.faq.forEach((f) => collect(f.sources));
     collect(t.incident_sources);
+    if (t.account) [...t.account.signs, t.account.sharing, t.account.devices].forEach((x) => collect(x.sources));
     for (const p of t.plans) {
       Object.values(p.fields).forEach((f) => collect(f.sources));
       collect(p.verdict.sources);

@@ -348,7 +348,7 @@
       "corrections_html": "Klopt er iets niet, of is iets verouderd? Mail naar <a href=\"mailto:contact@noxiom.com\">contact@noxiom.com</a>. We zoeken het uit, verbeteren het en zetten de wijziging hier. De bron staat openbaar op <a href=\"https://github.com/noxiom/ai-client-data-kits\" rel=\"noopener\">GitHub</a>.",
       "sources": "Bronnen",
       "sources_note": "\"Gecontroleerd\" is de datum waarop we de pagina het laatst lazen. De bronnen zijn Engelstalig.",
-      "footnote_html": "Geschreven door <a href=\"/about\" hreflang=\"en\">Samuil Gnocchi</a>, oprichter van <span class=\"brandname\">Noxiom</span>, dat onderzoekt hoe kleine bedrijven AI-tools gebruiken met klantgegevens. Gesprekken voeren we in het Engels. Vrij te hergebruiken onder <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\" rel=\"license noopener\">CC BY 4.0</a>. Geen juridisch advies.",
+      "footnote_html": "Geschreven door <a href=\"@/about\">Samuil Gnocchi</a>, oprichter van <span class=\"brandname\">Noxiom</span>, dat onderzoekt hoe kleine bedrijven AI-tools gebruiken met klantgegevens. Gesprekken voeren we in het Engels. Vrij te hergebruiken onder <a href=\"https://creativecommons.org/licenses/by/4.0/deed.nl\" rel=\"license noopener\">CC BY 4.0</a>. Geen juridisch advies.",
       "handout_tell": "Meld het bij de persoon hierboven. Je kunt dit bericht gebruiken:",
       "handout_work": "Als je een werkaccount gebruikte"
     },

@@ -459,6 +459,29 @@ function hubNotKnown(data) {
   return `<p class="guide-unknown-head"><strong>Not known yet</strong> <span>Points the vendors don't state, listed near the top of each tool page: ${listJoin(links)}. <a href="#gaps">What we couldn't confirm</a>.</span></p>`;
 }
 
+// Which account is this? What a user can see on screen, what the vendor
+// says about sharing one login, and whether the training setting follows
+// the account to every device. Every line cites the vendor's page.
+function accountBlock(data, tool) {
+  const a = tool.account;
+  const signs = a.signs.map((x) => `<li>${esc(x.text)}${cite(x.sources)}</li>`).join("\n");
+  return `<h3 id="signs">What you see on screen</h3>
+<ul class="report-list">
+${signs}
+</ul>
+<h3 id="sharing">One login for everyone?</h3>
+<p>${esc(a.sharing.text)}${cite(a.sharing.sources)}</p>
+<h3 id="devices">Does the setting follow you to every device?</h3>
+<p>${esc(a.devices.text)}${cite(a.devices.sources)}</p>`;
+}
+
+// The hub's chips to each tool's "how to tell" section.
+function tellLinks(data) {
+  return `<nav class="guide-chips" aria-label="How to tell, per tool">\n${data.tools
+    .map((t) => `<a href="/${t.slug}#tell">${esc(t.name)} &rarr;</a>`)
+    .join("\n")}\n</nav>`;
+}
+
 function changelogHtml(data) {
   return `<ul class="report-list">\n${data.changelog
     .map((c) => `<li><strong>${humanDate(c.date)}:</strong> ${esc(c.change)}</li>`)
@@ -549,6 +572,7 @@ function renderHub(data) {
     faq: faqHtml(data.hub_faq),
     known_gaps: list(data.known_gaps.map((g) => g.text)),
     hub_checked_line: hubCheckedLine(data),
+    tell_links: tellLinks(data),
     hub_not_known: hubNotKnown(data),
     changelog: changelogHtml(data),
     data_url: "/data/ai-accounts.json",
@@ -586,6 +610,7 @@ function renderTool(data, tool) {
     not_known: notKnown(data, tool),
     side_by_side: sideBySide(data, tool),
     how_to_tell: list(tool.how_to_tell),
+    account_block: accountBlock(data, tool),
     admin_heading: work ? "What an admin should check" : "What to decide",
     admin_checks: list(tool.admin_checks),
     incident_note: `${esc(tool.incident_note)}${cite(tool.incident_sources)}`,
