@@ -7,7 +7,7 @@ import assert from "node:assert/strict";
 import { readFileSync, mkdtempSync, rmSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { render, loadData, latestCheck, CTA_TAGS, EXISTING_PAGES, states } from "../src/render.mjs";
+import { render, loadData, latestCheck, CTA_TAGS, EXISTING_PAGES, states, firstSentence, esc } from "../src/render.mjs";
 import { changes, CHANGES_SLUG, FEED_FILE } from "../src/changes.mjs";
 
 const data = loadData();
@@ -168,4 +168,36 @@ test("the hub's personal-account card names any personal plan whose verdict isn'
   const exceptions = data.tools.flatMap((t) => t.plans.filter((p) => p.account === "personal" && p.verdict.status !== "not-for-client-data").map((p) => ({ t, p })));
   for (const { t, p } of exceptions) assert.ok(card.includes(`href="/${t.slug}#plan-${p.id}"`), `the card doesn't name ${p.name}`);
   if (exceptions.length) assert.ok(!/<span>No processor agreement/.test(card), "the card says no personal plan has a processor agreement");
+});
+
+// The comparison at a glance (Sam, 2 Dec 2026): verdict and first sentence per
+// cell, the rest one tap away per row, nothing dropped, and the training row
+// marked to open when a link lands on it, so its click path shows.
+test("the comparison folds each row's detail but keeps every word, with training open", () => {
+  for (const t of data.tools) {
+    const page = pages.find((p) => p.path === `/${t.slug}`).html;
+    const table = page.slice(page.indexOf('id="compare"'), page.indexOf("</table>", page.indexOf('id="compare"')));
+    for (const field of data.fields) {
+      const row = table.match(new RegExp(`<tr id="compare-${field.id}">[\\s\\S]*?</tr>`));
+      assert.ok(row, `${t.slug}: no row for ${field.id}`);
+      const plain = (html) => states.boldHtml(html).replace(/<[^>]+>/g, "");
+      for (const p of t.plans) {
+        const [lead, rest] = firstSentence(p.fields[field.id].text);
+        assert.equal(lead + (rest ? " " + rest : ""), p.fields[field.id].text, `${t.slug} ${field.id}: split changed the text`);
+        assert.ok(row[0].replace(/<[^>]+>/g, "").includes(plain(esc(lead))), `${t.slug} ${field.id} ${p.id}: first sentence missing`);
+        if (rest) assert.ok(row[0].replace(/<[^>]+>/g, "").includes(plain(esc(rest))), `${t.slug} ${field.id} ${p.id}: the rest is missing`);
+      }
+      if (/class="cell-rest"/.test(row[0])) {
+        assert.match(row[0], /<details class="row-more"( data-open-on-arrival)?><summary>Details<span class="visually-hidden"> and sources: /, `${t.slug} ${field.id}: folded with no way to open it`);
+        assert.ok(!/<details class="row-more"[^>]* open[ >]/.test(row[0]), `${t.slug} ${field.id}: every row starts at a glance`);
+        assert.equal(/data-open-on-arrival/.test(row[0]), field.id === "training", `${t.slug} ${field.id}: only training opens on arrival`);
+      }
+    }
+  }
+});
+
+test("a first sentence ends at a full stop, not inside an abbreviation", () => {
+  assert.deepEqual(firstSentence("Yes, e.g. on Free. Then more."), ["Yes, e.g. on Free.", "Then more."]);
+  assert.deepEqual(firstSentence("One sentence only."), ["One sentence only.", ""]);
+  assert.deepEqual(firstSentence('Open Settings > Data controls. "Improve the model" is on.'), ["Open Settings > Data controls.", '"Improve the model" is on.']);
 });
