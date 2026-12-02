@@ -20,7 +20,7 @@
   "mainEntityOfPage": "https://noxiom.com/deepseek-business-data",
   "inLanguage": "en",
   "datePublished": "2026-11-22",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-02",
   "author": {
     "@type": "Person",
     "@id": "https://noxiom.com/about#founder",
@@ -49,7 +49,7 @@
       "name": "Is DeepSeek GDPR compliant?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We don't label any tool compliant or not, but DeepSeek's own app is a poor fit for client data: personal data is stored in China, it is used for training unless you opt out by email, and there is no processor agreement. In February 2025 the Dutch data protection authority warned users to think twice before entering personal or other sensitive information, and started an investigation into how apps transfer personal data to China."
+        "text": "We don't label any tool compliant or not, but DeepSeek's own app is a poor fit for client data: personal data is stored in China, it is used for training unless you opt out (by email, or with a setting DeepSeek names but doesn't locate), and there is no processor agreement. In February 2025 the Dutch data protection authority warned users to think twice before entering personal or other sensitive information, and started an investigation into how apps transfer personal data to China."
       }
     },
     {
@@ -249,6 +249,23 @@ sup.cite a { text-decoration: none; }
   .guide-compare th[scope="row"] { width: auto; }
   .guide-compare .row-more { margin: 6px 0 4px; }
 }
+/* Check dates and "Not known yet", near the top of each page. */
+.guide-checked { font-size: 0.86em; color: var(--text-soft); margin: 10px 0 0 !important; }
+.guide-checked strong { color: var(--text-strong, #fff); font-weight: 600; }
+.guide-unknown { margin-top: 10px; padding: 10px 14px; border-radius: 10px; border: 1px solid rgba(255, 196, 0, 0.28); background: rgba(255, 196, 0, 0.05); font-size: 0.86em; }
+.guide-unknown-head { font-size: 0.86em; color: var(--text-soft); margin: 10px 0 0 !important; }
+.guide-unknown .guide-unknown-head { margin: 0 0 4px !important; font-size: 1em; }
+.guide-unknown ul { margin: 0; padding-left: 1.2em; color: var(--text-soft); display: flex; flex-direction: column; gap: 3px; }
+.guide-unknown-none { font-size: 0.86em; color: var(--text-muted); margin: 10px 0 0 !important; }
+/* How to switch training off, per plan. */
+.switch-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 10px 0 18px; }
+.switch-card { padding: 14px 16px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.08); background: rgba(255, 255, 255, 0.02); }
+.switch-card h3 { font-size: 1em; margin: 0; }
+.switch-summary { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: flex-start; font-size: 0.9em; color: var(--text-soft); margin: 8px 0 0 !important; }
+.switch-summary .pill { flex: 0 0 auto; }
+.switch-summary > span:last-child { flex: 1 1 200px; }
+.switch-steps { margin: 10px 0 0; padding-left: 1.4em; font-size: 0.9em; color: var(--text-soft); line-height: 1.5; display: flex; flex-direction: column; gap: 4px; }
+.switch-note { font-size: 0.84em; color: var(--text-muted); margin: 10px 0 0 !important; line-height: 1.5; }
     </style>
   </head>
   <body>
@@ -263,10 +280,18 @@ sup.cite a { text-decoration: none; }
             <p class="guide-lead">DeepSeek's own app and website store personal data in China, use it for training unless you opt out by email, and have no business plan or processor agreement. This page covers the DeepSeek service itself, not other companies that run DeepSeek's models on their own infrastructure.</p>
             <p class="guide-meta">
               <span>Checked <strong><time datetime="2026-12-01">1 December 2026</time></strong></span>
-              
+              <span>Corrected <strong><time datetime="2026-12-02">2 December 2026</time></strong></span>
               <span><a href="#sources">A source on every fact</a></span>
               <span>Part of <a href="/ai-accounts">the AI accounts guide</a></span>
             </p>
+<p class="guide-checked">Checked and confirmed against DeepSeek's live pages on <strong><time datetime="2026-12-01">1 December 2026</time></strong>; &quot;Trains on what you type?&quot; and the switch-off steps on <strong><time datetime="2026-12-02">2 December 2026</time></strong>.</p>
+<div class="guide-unknown" id="not-known">
+  <p class="guide-unknown-head"><strong>Not known yet</strong> <span>DeepSeek's pages don't state these, so we say "not stated" rather than guess:</span></p>
+  <ul>
+<li><a href="#row-human_review">People reading what you enter</a>: DeepSeek app</li>
+<li>DeepSeek: its terms say you can opt out of training by turning <strong>off</strong> &quot;Improve the model for everyone&quot;, but none of its pages we read say where that setting is; its privacy policy describes opting out by email. <a href="/ai-accounts#gaps">All gaps &rarr;</a></li>
+  </ul>
+</div>
           </div>
 
 <div class="guide-plans guide-plans-1">
@@ -292,6 +317,17 @@ sup.cite a { text-decoration: none; }
   <span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>The vendor doesn't say</span>
 </p>
 
+          <h2 id="switch-off">Training settings, plan by plan</h2>
+          <p class="guide-note">Per plan: whether it is on to start with, who can switch it <strong>off</strong>, and the steps in DeepSeek's own words and menu names. Where DeepSeek documents no switch, we say so and say what to do instead.</p>
+<div class="switch-plans">
+<article class="switch-card plan-personal" id="switch-deepseek-app">
+  <div class="plan-head"><span class="tag tag-personal">Personal</span><h3>DeepSeek app and website</h3></div>
+  <p class="switch-summary"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes</span> <span><strong>On</strong> unless you opt out. DeepSeek names the setting but doesn't say where it is; the documented route is email.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-1" aria-label="Source 1">1</a></sup></span></p>
+  <ol class="switch-steps"><li>Email privacy@deepseek.com: say you object to your personal data being used to train DeepSeek's models, and give the account's email address or phone number, since DeepSeek may ask you to verify your account details.</li><li>Keep a copy of the email and the reply in your records.</li></ol>
+  <p class="switch-note">DeepSeek's terms say you can opt out by turning <strong>off</strong> &quot;Improve the model for everyone&quot;, but its terms, privacy policy and model page don't say where that setting is. In the EU you can also write to its representative, Prighter: rep_deepseek@prighter.com, with &quot;Data Subject Request&quot; in the subject line.</p>
+</article>
+</div>
+
           <h2 id="tell">How to tell which one someone is using</h2>
 <ul class="report-list">
 <li>Every use of the DeepSeek app or website is the consumer service. There is no work account to switch to.</li>
@@ -304,7 +340,7 @@ sup.cite a { text-decoration: none; }
 <table class="report-table guide-compare guide-cols-1">
 <thead><tr><th scope="col"><span class="visually-hidden">Question</span></th><th scope="col"><span class="tag tag-personal">Personal</span> DeepSeek app</th></tr></thead>
 <tbody>
-<tr id="compare-training"><th scope="row"><span class="row-label">Trains on what you type?</span><details class="row-more" data-open-on-arrival><summary>Details<span class="visually-hidden"> and sources: Trains on what you type?</span></summary></details></th><td data-label="DeepSeek app"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes</span> <span class="cell-lead">DeepSeek's privacy policy lists training and improving its models as a purpose.</span> <span class="cell-rest">It gives users a right to opt out of training, exercised by emailing DeepSeek. Third-party guides mention an in-app setting; we haven't verified it.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></span></td></tr>
+<tr id="compare-training"><th scope="row"><span class="row-label">Trains on what you type?</span><details class="row-more" data-open-on-arrival><summary>Details<span class="visually-hidden"> and sources: Trains on what you type?</span></summary></details></th><td data-label="DeepSeek app"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes</span> <span class="cell-lead">DeepSeek's privacy policy lists training and improving its models as a purpose, and its terms say it may use what you type and its answers to develop and improve its services unless you opt out.</span> <span class="cell-rest">The terms name a setting for that, &quot;Improve the model for everyone&quot;, but none of DeepSeek's pages we read say where it is. The privacy policy also gives a right to opt out of training, exercised by emailing privacy@deepseek.com.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-3" aria-label="Source 3">3</a></sup></span></td></tr>
 <tr id="compare-retention"><th scope="row"><span class="row-label">How long it is kept</span><details class="row-more"><summary>Details<span class="visually-hidden"> and sources: How long it is kept</span></summary></details></th><td data-label="DeepSeek app"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>While the account exists</span> <span class="cell-lead">Kept for as long as you have an account.</span> <span class="cell-rest">You can delete chat history in the settings.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></span></td></tr>
 <tr id="compare-human_review"><th scope="row"><span class="row-label">People reading what you enter</span></th><td data-label="DeepSeek app"><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>Not stated</span> <span class="cell-lead">The privacy policy doesn't say whether people review chats.</span><sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></td></tr>
 <tr id="compare-location"><th scope="row"><span class="row-label">Where it is stored</span></th><td data-label="DeepSeek app"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>China</span> <span class="cell-lead">DeepSeek: &quot;we directly collect, process and store your Personal Data in People's Republic of China.&quot;</span><sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></td></tr>
@@ -324,13 +360,13 @@ sup.cite a { text-decoration: none; }
           </details>
           <details class="guide-more guide-callout" id="already-happened">
             <summary>Client data already went into a personal account?</summary>
-            <p>Delete the chat history in DeepSeek's settings. DeepSeek's policy says users exercise their privacy rights, including the training opt-out, by emailing privacy@deepseek.com. Record what you asked and when.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></p>
+            <p>Delete the chat history in DeepSeek's settings. DeepSeek's policy says users exercise their privacy rights, including the training opt-out, by emailing privacy@deepseek.com; its terms also name a setting, &quot;Improve the model for everyone&quot;, without saying where it is. Record what you asked and when.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-3" aria-label="Source 3">3</a></sup></p>
             <p>Then write down what happened, assess the risk to the people concerned, and decide on notification within 72 hours. Step by step, with a record you can fill in: <a href="/ai-data-incident">the first 72 hours</a>.</p>
           </details>
 
           <h2 id="faq">Questions</h2>
 <div class="guide-accordion">
-<details class="guide-faq"><summary>Is DeepSeek GDPR compliant?</summary><p>We don't label any tool compliant or not, but DeepSeek's own app is a poor fit for client data: personal data is stored in China, it is used for training unless you opt out by email, and there is no processor agreement. In February 2025 the Dutch data protection authority warned users to think twice before entering personal or other sensitive information, and started an investigation into how apps transfer personal data to China.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-2" aria-label="Source 2">2</a></sup></p></details>
+<details class="guide-faq"><summary>Is DeepSeek GDPR compliant?</summary><p>We don't label any tool compliant or not, but DeepSeek's own app is a poor fit for client data: personal data is stored in China, it is used for training unless you opt out (by email, or with a setting DeepSeek names but doesn't locate), and there is no processor agreement. In February 2025 the Dutch data protection authority warned users to think twice before entering personal or other sensitive information, and started an investigation into how apps transfer personal data to China.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-3" aria-label="Source 3">3</a></sup></p></details>
 <details class="guide-faq"><summary>Does DeepSeek have a business plan?</summary><p>We found none for the app and website: its privacy policy describes no business accounts or processor agreement.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></p></details>
 <details class="guide-faq"><summary>What about DeepSeek models run by other providers?</summary><p>DeepSeek's privacy policy says it doesn't cover apps that developers build on its platform, and companies that run DeepSeek's models on their own infrastructure have their own terms. Those can be very different, so assess each one separately.<sup class="cite"><a href="#src-1" aria-label="Source 1">1</a></sup></p></details>
 </div>
@@ -373,8 +409,9 @@ sup.cite a { text-decoration: none; }
               <a href="mailto:contact@noxiom.com">contact@noxiom.com</a>.
             </p>
             <ol class="guide-sources">
-<li id="src-1"><a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html" rel="noopener">DeepSeek: DeepSeek Privacy Policy</a>. Page dated 10 February 2026. Checked 1 December 2026.</li>
+<li id="src-1"><a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html" rel="noopener">DeepSeek: DeepSeek Privacy Policy</a>. Page dated 10 February 2026. Checked 2 December 2026.</li>
 <li id="src-2"><a href="https://www.dutchnews.nl/2025/02/dutch-privacy-watchdog-warns-about-uploading-info-to-deepseek/" rel="noopener">DutchNews.nl (reporting the Dutch data protection authority): Dutch privacy watchdog warns about uploading info to DeepSeek</a>. Page dated 3 February 2025. Checked 1 December 2026.</li>
+<li id="src-3"><a href="https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html" rel="noopener">DeepSeek: DeepSeek Terms of Use</a>. Page dated 27 March 2026. Checked 2 December 2026.</li>
 </ol>
           </details>
 

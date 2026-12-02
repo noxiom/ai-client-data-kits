@@ -1,7 +1,7 @@
 {
   "title": "Personal or work account? What AI tools do with your business data",
   "description": "What nine AI tools do with business data, per account type: ChatGPT, Microsoft Copilot, Gemini, Claude, DeepSeek, DeepL, Grammarly, Notion AI and Perplexity. Training, retention, human review, storage location, contract and admin control, every fact sourced to the vendor's own page and dated.",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "checked": "2026-12-01",
   "next_review": "2027-01-01",
   "publisher": {
@@ -151,14 +151,14 @@
             "training": {
               "short": "Yes, by default",
               "tone": "critical",
-              "text": "OpenAI may use what you type to train its models. Each person can switch this off under Settings > Data controls > \"Improve the model for everyone\". Temporary Chats are not used for training. Rating a response can send that whole conversation to training even after opting out. OpenAI's training help pages name only Free, Plus and Pro; its plan comparison and its Go article say Go content is used for training too, with the same opt-out.",
+              "text": "OpenAI may use what you type to train its models, and this is on by default. Each person can switch it off under Settings > Data controls > \"Improve the model for everyone\" (steps below), or with \"Do not train on my content\" in OpenAI's Privacy Portal; signed in, the choice applies on every device, from then on. Temporary Chats are not used for training. Rating a response can send that whole conversation to training even after opting out, and voice mode has its own setting. OpenAI's training help pages name only Free, Plus and Pro; its plan comparison and its Go article say Go content is used for training too, with the same opt-out.",
               "sources": [
                 "oai-train",
                 "oai-controls",
                 "oai-pricing",
                 "oai-go"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Until deleted",
@@ -223,6 +223,20 @@
           "verdict": {
             "status": "not-for-client-data",
             "text": "There is no processor contract between OpenAI and your firm, training is on unless each person switches it off, and the firm has no control over the account. Switching training off fixes only the second point."
+          },
+          "switch_off": {
+            "summary": "On by default. Each person switches it off for their own account.",
+            "steps": [
+              "On chatgpt.com, open your profile menu and select Settings.",
+              "Select Data controls.",
+              "Turn off Improve the model for everyone."
+            ],
+            "note": "In the iOS or Android app: open the sidebar, select your profile icon to open Settings, then Data controls. Signed in, the choice applies on web and mobile. It covers new conversations only, and a thumbs up or down can still send that conversation to training. Voice mode has a separate setting. Without signing in, the choice is saved in that browser only.",
+            "sources": [
+              "oai-controls",
+              "oai-train"
+            ],
+            "checked": "2026-12-02"
           }
         },
         {
@@ -234,13 +248,13 @@
             "training": {
               "short": "No, by default",
               "tone": "good",
-              "text": "OpenAI says it doesn't use Business inputs or outputs to improve its models by default. Training would need a separate agreement signed by your organisation. Rating a response with a thumbs up or down doesn't allow training on that conversation, and admins can switch rating off (\"Allow response feedback\").",
+              "text": "OpenAI says it doesn't use Business inputs or outputs to improve its models by default, so nobody has to switch anything off. Training would need a separate agreement signed by your organisation. Rating a response with a thumbs up or down doesn't allow training on that conversation, and admins can switch rating off in the Admin Console under Workspace settings > \"Allow response feedback\".",
               "sources": [
                 "oai-train",
                 "oai-bizdata",
                 "oai-entprivacy"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Admins decide",
@@ -303,6 +317,16 @@
           "verdict": {
             "status": "conditional",
             "text": "If the DPA is signed, your firm has written down which data may go in, staff actually use the company workspace instead of personal accounts, and your client agreements allow it."
+          },
+          "switch_off": {
+            "summary": "Off by default, and stays off unless your organisation signs a separate agreement. Nothing to switch off.",
+            "steps": [],
+            "note": "Rating a response doesn't allow training either. Admins can still switch rating off: in the Admin Console, Workspace settings > Allow response feedback.",
+            "sources": [
+              "oai-train",
+              "oai-controls"
+            ],
+            "checked": "2026-12-02"
           }
         },
         {
@@ -314,12 +338,12 @@
             "training": {
               "short": "No, by default",
               "tone": "good",
-              "text": "OpenAI says it does not use Enterprise business data to train its models by default. Training would need a separate agreement signed by your organisation. Rating a response with a thumbs up or down doesn't allow training on that conversation, and admins can switch rating off (\"Allow response feedback\").",
+              "text": "OpenAI says it does not use Enterprise business data to train its models by default, so nobody has to switch anything off. Training would need a separate agreement signed by your organisation. Rating a response with a thumbs up or down doesn't allow training on that conversation, and admins can switch rating off in the Admin Console under Workspace settings > \"Allow response feedback\".",
               "sources": [
                 "oai-entprivacy",
                 "oai-train"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Admins decide",
@@ -381,6 +405,16 @@
           "verdict": {
             "status": "conditional",
             "text": "The same conditions as Business, with more control: European data residency, an audit log and retention settings."
+          },
+          "switch_off": {
+            "summary": "Off by default, and stays off unless your organisation signs a separate agreement. Nothing to switch off.",
+            "steps": [],
+            "note": "Rating a response doesn't allow training either. Admins can still switch rating off: in the Admin Console, Workspace settings > Allow response feedback.",
+            "sources": [
+              "oai-train",
+              "oai-controls"
+            ],
+            "checked": "2026-12-02"
           }
         }
       ]
@@ -441,10 +475,11 @@
         },
         {
           "q": "Does the consumer Copilot app train on my conversations?",
-          "a": "For the updated app (available since 18 August 2026), Microsoft says prompts, responses and files aren't used to train foundation models. Optional feedback may still be used to improve Copilot. The older app did train on conversations unless you opted out.",
+          "a": "For the updated app (available since 18 August 2026), Microsoft says prompts, responses and files aren't used to train foundation models, and its privacy controls have no training setting, so there is nothing to switch off. Optional feedback may still be used to improve Copilot. The older app did train on conversations unless you opted out, under Privacy in your profile.",
           "sources": [
             "ms-consumer-history",
-            "ms-consumer-faq"
+            "ms-consumer-controls",
+            "ms-old-controls"
           ]
         }
       ],
@@ -458,12 +493,13 @@
             "training": {
               "short": "No (foundation models)",
               "tone": "warning",
-              "text": "Microsoft says prompts, responses and files in the updated Copilot app (available since 18 August 2026) aren't used to train foundation models. Optional feedback may be used to improve Copilot. The older app trained on conversations by default unless you opted out.",
+              "text": "Microsoft says prompts, responses and files in the updated Copilot app (available since 18 August 2026) aren't used to train foundation models, and the updated app's privacy controls have no training setting to switch off. Optional feedback may be used to improve Copilot, but not to train the foundation models. The older app trained on conversations by default unless you opted out under Privacy (steps below).",
               "sources": [
                 "ms-consumer-history",
-                "ms-consumer-faq"
+                "ms-consumer-controls",
+                "ms-old-controls"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Not stated",
@@ -528,6 +564,17 @@
           "verdict": {
             "status": "not-for-client-data",
             "text": "Microsoft's training change helps, but there is still no contract with your firm and no admin control, and retention and review aren't stated for the updated app."
+          },
+          "switch_off": {
+            "summary": "The updated app (since 18 August 2026) doesn't train foundation models on your chats, and has no training setting. Nothing to switch off.",
+            "steps": [],
+            "note": "Still on the older app? It trains by default. On copilot.com, select your profile icon, select your profile name, then Privacy, and opt out of Training on conversation activity and Training on voice conversations. In the Copilot app for Windows or macOS: profile icon, then Settings > Privacy. In the older mobile app: open the menu, select your profile icon, then Account > Privacy.",
+            "sources": [
+              "ms-consumer-history",
+              "ms-consumer-controls",
+              "ms-old-controls"
+            ],
+            "checked": "2026-12-02"
           }
         },
         {
@@ -539,12 +586,12 @@
             "training": {
               "short": "No",
               "tone": "good",
-              "text": "Microsoft: \"Copilot Chat does not use your data to train foundation models.\"",
+              "text": "Microsoft: \"Copilot Chat does not use your data to train foundation models.\" Nothing to switch off.",
               "sources": [
                 "ms-chat-privacy",
                 "ms-edp"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Your policies",
@@ -607,6 +654,15 @@
           "verdict": {
             "status": "conditional",
             "text": "If staff are signed in with their work account (green shield), your firm has decided which data may go in, and you have made a decision about web search, which falls outside the DPA."
+          },
+          "switch_off": {
+            "summary": "Not used to train foundation models. Nothing to switch off.",
+            "steps": [],
+            "sources": [
+              "ms-chat-privacy",
+              "ms-edp"
+            ],
+            "checked": "2026-12-02"
           }
         },
         {
@@ -618,11 +674,11 @@
             "training": {
               "short": "No",
               "tone": "good",
-              "text": "Microsoft says prompts, responses and data accessed through Microsoft Graph aren't used to train foundation models.",
+              "text": "Microsoft says prompts, responses and data accessed through Microsoft Graph aren't used to train foundation models, so there is nothing to switch off. Optional feedback may be used to improve Microsoft Copilot, but not to train the foundation models.",
               "sources": [
                 "ms-m365-privacy"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Your policies",
@@ -687,6 +743,15 @@
           "verdict": {
             "status": "conditional",
             "text": "The same conditions as Copilot Chat, plus one more: fix file and mailbox permissions before rollout, because Copilot shows people whatever they already have access to."
+          },
+          "switch_off": {
+            "summary": "Not used to train foundation models. Nothing to switch off.",
+            "steps": [],
+            "note": "Optional feedback may be used to improve Microsoft Copilot; Microsoft says it isn't used to train the foundation models.",
+            "sources": [
+              "ms-m365-privacy"
+            ],
+            "checked": "2026-12-02"
           }
         }
       ]
@@ -758,12 +823,12 @@
             "training": {
               "short": "Yes, by default",
               "tone": "critical",
-              "text": "Google trains generative AI models on your chats while \"Chat content including text & uploads\" is on, which is the default if you are over 18. Untick it under Settings > Gemini History to keep your history without training, or switch History off, which stops training too. Chats you give feedback on can still be used.",
+              "text": "Google trains generative AI models on your chats while \"Chat content including text & uploads\" is on, which is the default if you are over 18. Each person can untick it under Settings > Gemini History (steps below) and keep their history; switching History off also stops training on future chats. Chats you give feedback on can still be used. Temporary chats aren't used for training.",
               "sources": [
                 "g-gemini-hub",
                 "g-gemini-history"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "18 months by default",
@@ -824,6 +889,21 @@
           "verdict": {
             "status": "not-for-client-data",
             "text": "Training is on by default, people may read chats, and Google itself asks users not to enter confidential information."
+          },
+          "switch_off": {
+            "summary": "On by default if you are over 18. Each person switches it off, and can keep their history.",
+            "steps": [
+              "On your computer, go to gemini.google.com.",
+              "Click Settings, then Gemini History.",
+              "Next to \"Chat content including text & uploads\", uncheck the box.",
+              "Click Turn off."
+            ],
+            "note": "\"Audio and Gemini Live videos & screenshares\" is a separate box, off by default. Turning Gemini History off also stops training on future chats, unless you give feedback. Temporary chats aren't used for training.",
+            "sources": [
+              "g-gemini-history",
+              "g-gemini-hub"
+            ],
+            "checked": "2026-12-02"
           }
         },
         {
@@ -835,11 +915,12 @@
             "training": {
               "short": "No, without permission",
               "tone": "good",
-              "text": "Google: \"Workspace does not use customer data for training models without customer's prior permission or instruction.\"",
+              "text": "Google: \"Workspace does not use customer data for training models without customer's prior permission or instruction.\" Nothing to switch off; Gemini History for work accounts is controlled by your Workspace administrator.",
               "sources": [
-                "g-ws-hub"
+                "g-ws-hub",
+                "g-gemini-history"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Admins decide",
@@ -899,6 +980,16 @@
           "verdict": {
             "status": "conditional",
             "text": "If staff use their work account, your firm has decided which data may go in, and you have set retention and, where needed, a European data region."
+          },
+          "switch_off": {
+            "summary": "Off: Google doesn't train on Workspace data without your organisation's permission. Nothing to switch off.",
+            "steps": [],
+            "note": "Gemini History settings for work accounts are controlled by your Google Workspace administrator.",
+            "sources": [
+              "g-ws-hub",
+              "g-gemini-history"
+            ],
+            "checked": "2026-12-02"
           }
         }
       ]
@@ -924,10 +1015,11 @@
         "Enterprise: use domain capture to bring personal accounts created with your work domain into the organisation.",
         "Data is stored in the US. Check that the standard contractual clauses in Anthropic's DPA fit what your client agreements say about transfers."
       ],
-      "incident_note": "In a personal account, delete the chat: Anthropic deletes it from back-end storage within 30 days. If the Model Improvement setting was on, de-identified data may already be in training pipelines, where Anthropic says it can be kept for up to five years. Record which it was.",
+      "incident_note": "In a personal account, delete the chat: Anthropic deletes it from back-end storage within 30 days. If the model improvement setting (\"Help Improve our AI models\", under Settings > Privacy) was on, de-identified data may already be in training pipelines, where Anthropic says it can be kept for up to five years. Record which it was.",
       "incident_sources": [
         "a-consumer-retention",
-        "a-consumer-terms"
+        "a-consumer-terms",
+        "a-model-setting"
       ],
       "faq": [
         {
@@ -974,14 +1066,15 @@
             "training": {
               "short": "Yes, unless switched off",
               "tone": "critical",
-              "text": "Each user chooses through the Model Improvement privacy setting, and Anthropic's pricing page lists training for these plans as opt-out. Incognito chats are never used. Chats flagged for safety review, and chats you give feedback on, can be used either way. The pricing page lists Ultra with the same opt-out; Anthropic's training and retention articles name only Free, Pro and Max.",
+              "text": "Each user chooses, at sign-up and at any time after, under Settings > Privacy > \"Help Improve our AI models\" (steps below), and Anthropic's pricing page lists training for these plans as opt-out. Switching it off covers new and resumed chats; data already in a training run stays there. Incognito chats are never used. Chats flagged for safety review, and chats you give feedback on, can be used either way. The pricing page lists Ultra with the same opt-out; Anthropic's training and retention articles name only Free, Pro and Max.",
               "sources": [
                 "a-consumer-terms",
                 "a-consumer-training",
+                "a-model-setting",
                 "a-pricing",
                 "a-processor"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "30 days, or up to 5 years",
@@ -1044,6 +1137,21 @@
           "verdict": {
             "status": "not-for-client-data",
             "text": "There is no processor contract with your firm, training is on unless each person switches it off, and retention can run to five years."
+          },
+          "switch_off": {
+            "summary": "Each person chooses whether their chats train Claude, at sign-up and at any time after. Anthropic's pricing page lists training on these plans as opt-out.",
+            "steps": [
+              "Select your name in the settings menu and click the drop-down button.",
+              "Select Settings, then Privacy.",
+              "Under Help Improve our AI models, click the button to toggle it off."
+            ],
+            "note": "The same in the mobile app (no drop-down). It applies to new and resumed chats; data already in a training run stays there. Incognito chats are never used, but chats flagged for safety review, and chats you rate with a thumbs up or down, can be used either way.",
+            "sources": [
+              "a-model-setting",
+              "a-consumer-terms",
+              "a-consumer-training"
+            ],
+            "checked": "2026-12-02"
           }
         },
         {
@@ -1055,13 +1163,13 @@
             "training": {
               "short": "No, by default",
               "tone": "good",
-              "text": "Anthropic's Commercial Terms say it may not train models on customer content. Two exceptions: chats people send as feedback or bug reports, and data from an organisation that joins Anthropic's Development Partner Program. Owners can switch feedback off under Organization settings > Data and Privacy > \"Rate chats\".",
+              "text": "Anthropic's Commercial Terms say it may not train models on customer content, so members have nothing to switch off. Two exceptions: chats people send as feedback or bug reports, and data from an organisation that joins Anthropic's Development Partner Program. Primary Owners and Owners can switch feedback off with the \"Rate chats\" setting under Organization settings > Data and Privacy.",
               "sources": [
                 "a-commercial-terms",
                 "a-processor",
                 "a-commercial-training"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Until deleted; Enterprise can limit",
@@ -1125,6 +1233,20 @@
           "verdict": {
             "status": "conditional",
             "text": "If your firm has decided which data may go in and staff use the organisation's accounts. Data is stored in the US, so the transfer rests on the standard contractual clauses in the DPA; check that fits your client agreements."
+          },
+          "switch_off": {
+            "summary": "Off by default. Nothing for members to switch off.",
+            "steps": [
+              "Optional, as Primary Owner or Owner: open Organization settings > Data and Privacy.",
+              "Switch off Rate chats, so members can't send chats as feedback, which Anthropic may train on."
+            ],
+            "note": "Leave the Development Partner Program off unless you mean to share data with Anthropic for training.",
+            "sources": [
+              "a-commercial-training",
+              "a-commercial-terms",
+              "a-processor"
+            ],
+            "checked": "2026-12-02"
           }
         }
       ]
@@ -1145,17 +1267,19 @@
         "There is no work version to configure. Decide whether DeepSeek is allowed at all, write the decision into your rules, and tell staff.",
         "If you block it on company devices or the office network, remember that blocking doesn't reach personal phones."
       ],
-      "incident_note": "Delete the chat history in DeepSeek's settings. DeepSeek's policy says users exercise their privacy rights, including the training opt-out, by emailing privacy@deepseek.com. Record what you asked and when.",
+      "incident_note": "Delete the chat history in DeepSeek's settings. DeepSeek's policy says users exercise their privacy rights, including the training opt-out, by emailing privacy@deepseek.com; its terms also name a setting, \"Improve the model for everyone\", without saying where it is. Record what you asked and when.",
       "incident_sources": [
-        "ds-privacy"
+        "ds-privacy",
+        "ds-terms"
       ],
       "faq": [
         {
           "q": "Is DeepSeek GDPR compliant?",
-          "a": "We don't label any tool compliant or not, but DeepSeek's own app is a poor fit for client data: personal data is stored in China, it is used for training unless you opt out by email, and there is no processor agreement. In February 2025 the Dutch data protection authority warned users to think twice before entering personal or other sensitive information, and started an investigation into how apps transfer personal data to China.",
+          "a": "We don't label any tool compliant or not, but DeepSeek's own app is a poor fit for client data: personal data is stored in China, it is used for training unless you opt out (by email, or with a setting DeepSeek names but doesn't locate), and there is no processor agreement. In February 2025 the Dutch data protection authority warned users to think twice before entering personal or other sensitive information, and started an investigation into how apps transfer personal data to China.",
           "sources": [
             "ds-privacy",
-            "ds-ap-warning"
+            "ds-ap-warning",
+            "ds-terms"
           ]
         },
         {
@@ -1183,11 +1307,12 @@
             "training": {
               "short": "Yes",
               "tone": "critical",
-              "text": "DeepSeek's privacy policy lists training and improving its models as a purpose. It gives users a right to opt out of training, exercised by emailing DeepSeek. Third-party guides mention an in-app setting; we haven't verified it.",
+              "text": "DeepSeek's privacy policy lists training and improving its models as a purpose, and its terms say it may use what you type and its answers to develop and improve its services unless you opt out. The terms name a setting for that, \"Improve the model for everyone\", but none of DeepSeek's pages we read say where it is. The privacy policy also gives a right to opt out of training, exercised by emailing privacy@deepseek.com.",
               "sources": [
-                "ds-privacy"
+                "ds-privacy",
+                "ds-terms"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "While the account exists",
@@ -1251,6 +1376,19 @@
               "ds-privacy",
               "ds-ap-warning"
             ]
+          },
+          "switch_off": {
+            "summary": "On unless you opt out. DeepSeek names the setting but doesn't say where it is; the documented route is email.",
+            "steps": [
+              "Email privacy@deepseek.com: say you object to your personal data being used to train DeepSeek's models, and give the account's email address or phone number, since DeepSeek may ask you to verify your account details.",
+              "Keep a copy of the email and the reply in your records."
+            ],
+            "note": "DeepSeek's terms say you can opt out by turning off \"Improve the model for everyone\", but its terms, privacy policy and model page don't say where that setting is. In the EU you can also write to its representative, Prighter: rep_deepseek@prighter.com, with \"Data Subject Request\" in the subject line.",
+            "sources": [
+              "ds-terms",
+              "ds-privacy"
+            ],
+            "checked": "2026-12-02"
           }
         }
       ]
@@ -1317,12 +1455,13 @@
             "training": {
               "short": "Yes",
               "tone": "critical",
-              "text": "DeepL says it processes what you upload, and its translations or improvements, for a limited period to train and improve its neural networks, including corrections you make. We found no setting to switch this off.",
+              "text": "DeepL says it processes what you upload, and its translations or improvements, for a limited period to train and improve its neural networks, including corrections you make. DeepL's pages describe no setting to switch this off. The way out is a paid DeepL Pro plan, which DeepL says doesn't use your texts for training; its free terms also forbid confidential or personal data in the free version.",
               "sources": [
                 "dl-privacy",
-                "dl-free-terms"
+                "dl-free-terms",
+                "dl-pricing"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "\"A limited period\"",
@@ -1389,6 +1528,19 @@
               "dl-free-terms",
               "dl-privacy"
             ]
+          },
+          "switch_off": {
+            "summary": "Always on: DeepL trains on free-version texts, and its pages describe no setting to switch it off.",
+            "steps": [
+              "Keep confidential and personal data out of the free version: DeepL's free terms don't allow it.",
+              "For client work, use a DeepL Pro plan, which DeepL says doesn't use your texts for training."
+            ],
+            "sources": [
+              "dl-privacy",
+              "dl-free-terms",
+              "dl-pricing"
+            ],
+            "checked": "2026-12-02"
           }
         },
         {
@@ -1400,13 +1552,13 @@
             "training": {
               "short": "No",
               "tone": "good",
-              "text": "DeepL says texts translated with DeepL Pro are not used to improve its services, and its pricing page lists no data training for Individual. DeepL Write is covered only with the Write Pro add-on.",
+              "text": "DeepL says texts translated with DeepL Pro are not used to improve its services, and its pricing page lists no data training for Individual, so there is nothing to switch off. DeepL Write is covered only with DeepL Write Pro: a DeepL Pro plan doesn't include the paid version of Write.",
               "sources": [
                 "dl-privacy",
                 "dl-pricing",
                 "dl-write"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Deleted after translation",
@@ -1476,6 +1628,17 @@
               "dl-pro-terms",
               "dl-single-user"
             ]
+          },
+          "switch_off": {
+            "summary": "Off: DeepL says Pro texts aren't used for training. Nothing to switch off.",
+            "steps": [],
+            "note": "DeepL Write isn't covered by a DeepL Pro plan: that needs DeepL Write Pro, or a bundle of both.",
+            "sources": [
+              "dl-privacy",
+              "dl-pricing",
+              "dl-write"
+            ],
+            "checked": "2026-12-02"
           }
         },
         {
@@ -1487,12 +1650,12 @@
             "training": {
               "short": "No",
               "tone": "good",
-              "text": "DeepL says content on a paid subscription is processed only to provide the service and isn't used for training models outside your account. Team members without a licence can fall back to the free version, which does train, unless an admin switches free access off.",
+              "text": "DeepL says content on a paid subscription is processed only to provide the service and isn't used for training models outside your account. Team members without a licence can fall back to the free version, which does train: free access starts on, and a team admin can switch it off under the Settings tab, Security section (steps below).",
               "sources": [
                 "dl-infrastructure",
                 "dl-free-access"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Deleted after translation",
@@ -1563,6 +1726,19 @@
               "dl-trust",
               "dl-free-access"
             ]
+          },
+          "switch_off": {
+            "summary": "Off for members with a licence. Members without one fall back to the free version, which trains, until an admin switches free access off.",
+            "steps": [
+              "As team admin, go to the Settings tab in your account and scroll down to the Security section.",
+              "Click the toggles to disable DeepL Translator (free version) and DeepL Write (free version)."
+            ],
+            "note": "Members without a licence then see \"DeepL Translator isn't enabled for you\" or \"DeepL Write isn't enabled for you\". Switch free access back on if the subscription ends.",
+            "sources": [
+              "dl-free-access",
+              "dl-infrastructure"
+            ],
+            "checked": "2026-12-02"
           }
         }
       ]
@@ -1581,12 +1757,12 @@
         "Someone signed in with a personal email address is using a personal account, also on a work computer. On Enterprise, the firm can stop employees using personal Grammarly accounts at work."
       ],
       "admin_checks": [
-        "Switch off \"Product Improvement and Training\" in the admin data settings. On team plans bought on Grammarly's website it starts on, and only an admin can change it.",
+        "Switch off \"Product Improvement and Training\" in the admin data settings (account.grammarly.com/admin/data_settings). On team plans bought on Grammarly's website it starts on, and only an admin can change it.",
         "Decide on the generative AI features (Organization, Feature access): the AI assistant, strategic suggestions and paragraph-level rewrites can each be switched off.",
         "Set who can join: only invited colleagues, rather than anyone with your email domain.",
         "When someone leaves, remove them from the team, and remember that their account and documents stay with them."
       ],
-      "incident_note": "Delete the document in the Grammarly Editor and empty the trash; deleted documents otherwise stay there for 30 days. Switch off \"Product Improvement and Training\" in the account's privacy settings; Grammarly doesn't say whether that affects text already used. Privacy questions go to privacy@superhuman.com. Record what you did and when.",
+      "incident_note": "Delete the document in the Grammarly Editor and empty the trash; deleted documents otherwise stay there for 30 days. Switch off \"Product Improvement and Training\" at account.grammarly.com/security/privacy (single-user Pro: account.grammarly.com/admin/data_settings); Grammarly doesn't say whether that affects text already used. Privacy questions go to privacy@superhuman.com. Record what you did and when.",
       "incident_sources": [
         "gr-trash",
         "gr-training",
@@ -1631,12 +1807,12 @@
             "training": {
               "short": "Yes, unless switched off",
               "tone": "critical",
-              "text": "Grammarly says \"Product Improvement and Training\" is on for individual users by default, so what you write can train its models. You can switch it off in the account's privacy settings; Grammarly may still use writing statistics. It says it doesn't allow its AI providers to train on user content.",
+              "text": "Grammarly says \"Product Improvement and Training\" is on for individual users by default, so what you write can train its models. Each person can switch it off with the toggle at account.grammarly.com/security/privacy (Free and Premium) or account.grammarly.com/admin/data_settings (single-user Pro). Grammarly may still use writing statistics. It says it doesn't allow its AI providers to train on user content.",
               "sources": [
                 "gr-training",
                 "gr-faq"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Until deleted",
@@ -1705,6 +1881,18 @@
               "gr-training",
               "gr-trust"
             ]
+          },
+          "switch_off": {
+            "summary": "On by default. Each person switches it off.",
+            "steps": [
+              "Free or Premium: go to account.grammarly.com/security/privacy. Single-user Pro: go to account.grammarly.com/admin/data_settings.",
+              "Click the \"Product Improvement and Training\" toggle to turn it off."
+            ],
+            "note": "Grammarly may still use writing statistics, such as words written and suggestions accepted. Someone who leaves a company team keeps the team's setting, and can change it.",
+            "sources": [
+              "gr-training"
+            ],
+            "checked": "2026-12-02"
           }
         },
         {
@@ -1716,12 +1904,12 @@
             "training": {
               "short": "Yes, until an admin switches it off",
               "tone": "warning",
-              "text": "For team accounts bought on Grammarly's website, \"Product Improvement and Training\" is on at first, and only an admin can switch it off for the whole organisation. Grammarly's Enterprise page says business customers always have training off by default; its help article says otherwise for these teams.",
+              "text": "For team accounts bought on Grammarly's website, \"Product Improvement and Training\" is on at first, and only an admin can switch it off, for the whole organisation, at account.grammarly.com/admin/data_settings. Grammarly's Enterprise page says business customers always have training off by default; its help article says otherwise for these teams.",
               "sources": [
                 "gr-training",
                 "gr-enterprise-page"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Until deleted",
@@ -1796,6 +1984,18 @@
               "gr-training",
               "gr-remove-members"
             ]
+          },
+          "switch_off": {
+            "summary": "On at first. Only an admin can switch it off, for the whole organisation.",
+            "steps": [
+              "As admin, go to account.grammarly.com/admin/data_settings.",
+              "Click the \"Product Improvement and Training\" toggle. A green checkmark means it is on; clicking it turns training off."
+            ],
+            "note": "People who join the team take on the organisation's setting.",
+            "sources": [
+              "gr-training"
+            ],
+            "checked": "2026-12-02"
           }
         },
         {
@@ -1807,12 +2007,12 @@
             "training": {
               "short": "No, by default",
               "tone": "good",
-              "text": "For Enterprise and other plans bought through Grammarly's sales team, \"Product Improvement and Training\" is off by default. Its Customer Business Agreement says customer data won't train generative AI models without the customer's written consent.",
+              "text": "For Enterprise and other plans bought through Grammarly's sales team, \"Product Improvement and Training\" is off by default, so nothing needs switching off. Its Customer Business Agreement says customer data won't train generative AI models without the customer's written consent.",
               "sources": [
                 "gr-training",
                 "gr-cba"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Your firm decides",
@@ -1880,6 +2080,15 @@
               "gr-training",
               "gr-dpa"
             ]
+          },
+          "switch_off": {
+            "summary": "Off by default for plans bought through Grammarly's sales team. Nothing to switch off.",
+            "steps": [],
+            "sources": [
+              "gr-training",
+              "gr-cba"
+            ],
+            "checked": "2026-12-02"
           }
         }
       ]
@@ -1945,13 +2154,13 @@
             "training": {
               "short": "No, by default",
               "tone": "good",
-              "text": "Notion says that by default neither it nor its AI providers use your data to train models, and its contracts bar the providers from doing so. Workspace owners and admins can opt in to sharing data to improve Notion AI; in an employee's own workspace, that is the employee.",
+              "text": "Notion says that by default neither it nor its AI providers use your data to train models, and its contracts bar the providers from doing so. Workspace owners and admins can opt in to sharing data to improve Notion AI; in an employee's own workspace, that is the employee. It is switched off again under Settings > General, \"Share data to improve Notion AI\" (steps below).",
               "sources": [
                 "nt-ai-security",
                 "nt-ai-faqs",
                 "nt-leap"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Until deleted; AI providers 30 days",
@@ -2020,6 +2229,21 @@
             "sources": [
               "nt-personal-terms"
             ]
+          },
+          "switch_off": {
+            "summary": "Off by default. Only needs switching off if the workspace owner opted in to sharing data.",
+            "steps": [
+              "In your sidebar, go to Settings.",
+              "Under Workspace, select General.",
+              "Toggle off Share data to improve Notion AI."
+            ],
+            "note": "In an employee's own workspace, the employee is the owner. Notion's AI FAQ puts the same setting under Settings > Notion AI. Afterwards, no new data from the workspace is kept.",
+            "sources": [
+              "nt-leap",
+              "nt-ai-faqs",
+              "nt-ai-security"
+            ],
+            "checked": "2026-12-02"
           }
         },
         {
@@ -2031,12 +2255,12 @@
             "training": {
               "short": "No, by default",
               "tone": "good",
-              "text": "Notion says that by default neither it nor its AI providers use your data to train models; its contracts bar the providers from training on it. Workspace owners and admins decide whether to opt in to sharing data to improve Notion AI.",
+              "text": "Notion says that by default neither it nor its AI providers use your data to train models; its contracts bar the providers from training on it. Workspace owners and admins decide whether to opt in to sharing data to improve Notion AI, and can switch it off again under Settings > General (steps below).",
               "sources": [
                 "nt-ai-security",
                 "nt-leap"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Until deleted; AI providers 30 days",
@@ -2108,6 +2332,21 @@
               "nt-ai-security",
               "nt-dpa"
             ]
+          },
+          "switch_off": {
+            "summary": "Off by default. Only workspace owners and admins can opt in to sharing data, and switch it off again.",
+            "steps": [
+              "In your sidebar, go to Settings.",
+              "Under Workspace, select General.",
+              "Toggle off Share data to improve Notion AI."
+            ],
+            "note": "Notion's AI FAQ puts the same setting under Settings > Notion AI. Afterwards, no new data from the workspace is kept.",
+            "sources": [
+              "nt-leap",
+              "nt-ai-faqs",
+              "nt-ai-security"
+            ],
+            "checked": "2026-12-02"
           }
         },
         {
@@ -2119,12 +2358,12 @@
             "training": {
               "short": "No, by default",
               "tone": "good",
-              "text": "Notion says that by default neither it nor its AI providers use your data to train models; its contracts bar the providers from training on it. Workspace owners and admins decide whether to opt in to sharing data to improve Notion AI.",
+              "text": "Notion says that by default neither it nor its AI providers use your data to train models; its contracts bar the providers from training on it. Workspace owners and admins decide whether to opt in to sharing data to improve Notion AI, and can switch it off again under Settings > General (steps below).",
               "sources": [
                 "nt-ai-security",
                 "nt-leap"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Zero retention at most AI providers",
@@ -2195,6 +2434,21 @@
               "nt-residency",
               "nt-dpa"
             ]
+          },
+          "switch_off": {
+            "summary": "Off by default. Only workspace owners and admins can opt in to sharing data, and switch it off again.",
+            "steps": [
+              "In your sidebar, go to Settings.",
+              "Under Workspace, select General.",
+              "Toggle off Share data to improve Notion AI."
+            ],
+            "note": "Notion's AI FAQ puts the same setting under Settings > Notion AI. Afterwards, no new data from the workspace is kept.",
+            "sources": [
+              "nt-leap",
+              "nt-ai-faqs",
+              "nt-ai-security"
+            ],
+            "checked": "2026-12-02"
           }
         }
       ]
@@ -2218,7 +2472,7 @@
         "With 50 or more seats, or one Enterprise Max seat: set a data retention period and turn on audit logs. Below that, sessions are kept until someone deletes them.",
         "Add removing people from the organisation to your leavers checklist. Their sessions aren't deleted when they leave; they just lose access."
       ],
-      "incident_note": "Delete the session in the Library; that also deletes its uploaded files. Then switch off \"AI data retention\" under Settings, Preferences. Perplexity says the switch only covers data from then on, and data already collected for training can't be removed. Deleting the account removes personal data within 30 days. Record what you did and when.",
+      "incident_note": "Delete the session in the Library; that also deletes its uploaded files. Then switch off \"AI data retention\" under Settings > Preferences (Artificial Intelligence). Perplexity says the switch only covers data from then on, and data already collected for training can't be removed. Deleting the account removes personal data within 30 days. Record what you did and when.",
       "incident_sources": [
         "px-deletion",
         "px-data",
@@ -2245,8 +2499,9 @@
         },
         {
           "q": "Do the AI models Perplexity uses train on what I type?",
-          "a": "For Enterprise, Perplexity says its agreements with AI providers such as OpenAI and Anthropic prohibit training on your data and include zero data retention. For Free, Pro and Max, Perplexity doesn't say.",
+          "a": "Perplexity says no: its agreements with third-party model providers such as OpenAI and Anthropic prohibit them from using Perplexity data to train their models, and it says data processed through Perplexity isn't retained or used to train external models. For Enterprise, its help pages add zero data retention and no training in its agreements with AI providers.",
           "sources": [
+            "px-thirdparty",
             "px-data",
             "px-ent-privacy"
           ]
@@ -2262,11 +2517,12 @@
             "training": {
               "short": "Yes, unless switched off",
               "tone": "critical",
-              "text": "Perplexity says \"AI data retention\", which lets it use your data for AI training, is on by default for Free, Pro and Max. You can switch it off under Settings, Preferences, but that only covers data from then on: data already collected for training can't be removed.",
+              "text": "Perplexity says \"AI data retention\", which lets it use your data for AI training, is on by default for Free, Pro and Max. Each person can switch it off under Settings > Preferences (steps below), but that only covers data from then on: data already collected for training can't be removed. Perplexity says its agreements with third-party model providers such as OpenAI and Anthropic prohibit them from training on Perplexity data.",
               "sources": [
-                "px-data"
+                "px-data",
+                "px-thirdparty"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "While the account exists",
@@ -2335,6 +2591,20 @@
             "sources": [
               "px-data"
             ]
+          },
+          "switch_off": {
+            "summary": "On by default for Free, Pro and Max. Each person switches it off.",
+            "steps": [
+              "Go to your Settings.",
+              "Go to the Preferences page.",
+              "Under Artificial Intelligence, find the AI data retention toggle.",
+              "Toggle it off."
+            ],
+            "note": "If the toggle is on, your data is being collected for AI training. Switching it off only covers data from then on: data already collected can't be removed.",
+            "sources": [
+              "px-data"
+            ],
+            "checked": "2026-12-02"
           }
         },
         {
@@ -2346,12 +2616,12 @@
             "training": {
               "short": "No",
               "tone": "good",
-              "text": "Perplexity says Enterprise data is never used for AI training, and its Enterprise terms bar it, and third parties it authorises, from training on customer content. It says its agreements with AI providers such as OpenAI and Anthropic include zero data retention and no training. If the firm moves back to a non-Enterprise plan, the consumer rules apply again.",
+              "text": "Perplexity says Enterprise data is never used for AI training, so there is nothing to switch off, and its Enterprise terms bar it, and third parties it authorises, from training on customer content. It says its agreements with AI providers such as OpenAI and Anthropic include zero data retention and no training. If the firm moves back to a non-Enterprise plan, the consumer rules apply again and each person has to switch AI data retention off.",
               "sources": [
                 "px-data",
                 "px-ent-terms"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-02"
             },
             "retention": {
               "short": "Until deleted; files 7 days",
@@ -2422,6 +2692,15 @@
               "px-ent-retention",
               "px-dpa"
             ]
+          },
+          "switch_off": {
+            "summary": "Off: Perplexity says Enterprise data is never used for AI training. Nothing to switch off.",
+            "steps": [],
+            "note": "If the firm moves back to a Free or other non-Enterprise plan, AI data retention starts on again, and each person has to switch it off under Settings > Preferences.",
+            "sources": [
+              "px-data"
+            ],
+            "checked": "2026-12-02"
           }
         }
       ]
@@ -2480,25 +2759,190 @@
     }
   ],
   "known_gaps": [
-    "Consumer Copilot (the app updated on 18 August 2026): Microsoft's pages don't state the retention period, human review or data location.",
-    "Microsoft Copilot Chat: Microsoft's pages disagree on whether it can use organisational content. Its privacy page says Copilot Chat in Outlook can read the user's mail, calendar and some files; its web search page says Copilot Chat users can't call up organisational content.",
-    "ChatGPT Business: OpenAI doesn't list which storage regions are offered, and its pages disagree on whether admins can read members' chats.",
-    "Claude Team and Enterprise: we found no EU data residency option.",
-    "DeepSeek: an in-app training opt-out is described by third parties only; the policy describes opting out by email.",
-    "Microsoft Copilot: only the Copilot Business price was checked, from a March 2026 Microsoft post; Microsoft's pricing page did not load.",
-    "DeepL: its privacy policy says documents are processed on its infrastructure in the EEA, while its trust centre and help pages say paid customers' content may be processed in its AWS regions in the EU, the US and Japan by default.",
-    "DeepL: its terms say the processor agreement is part of the contract, while its privacy policy asks customers to email privacy@deepl.com to conclude one. We haven't seen the agreement or its sub-processor list, which sit in DeepL's trust centre.",
-    "DeepL free version: DeepL doesn't say how long texts are kept for training.",
-    "DeepL prices: the pricing page showed prices for Germany, VAT included. Prices for the Netherlands may differ.",
-    "Grammarly: its Enterprise page says business customers always have training off by default, but its help article says team accounts bought on the website start with training on. The guide follows the help article.",
-    "Grammarly: it doesn't say how long text checked outside the Grammarly Editor is kept, or whether switching training off affects text already used.",
-    "Grammarly: Superhuman's plans page also lists Superhuman Business, which bundles Grammarly with Superhuman's Mail, Docs and Go. The guide covers Grammarly's own plans only and hasn't checked Superhuman Business.",
-    "Notion: its security page says customer data is never used to train AI models, its help pages say not by default, and workspace owners and admins can opt in to share data to improve Notion AI.",
-    "Notion: its AI terms say feedback (a thumbs up or down) may be used to improve its models; its AI FAQ says feedback isn't used to train Notion AI.",
-    "Perplexity Enterprise: its help pages say uploaded files are deleted after 7 days, while its Enterprise page says \"automatic file deletion up to 1 day\".",
-    "Perplexity Free, Pro and Max: Perplexity doesn't say whether the AI providers it uses train on personal-plan data."
+    {
+      "tools": [
+        "copilot"
+      ],
+      "text": "Consumer Copilot (the app updated on 18 August 2026): Microsoft's pages don't state the retention period, human review or data location."
+    },
+    {
+      "tools": [
+        "copilot"
+      ],
+      "text": "Microsoft Copilot Chat: Microsoft's pages disagree on whether it can use organisational content. Its privacy page says Copilot Chat in Outlook can read the user's mail, calendar and some files; its web search page says Copilot Chat users can't call up organisational content."
+    },
+    {
+      "tools": [
+        "chatgpt"
+      ],
+      "text": "ChatGPT Business: OpenAI doesn't list which storage regions are offered, and its pages disagree on whether admins can read members' chats."
+    },
+    {
+      "tools": [
+        "claude"
+      ],
+      "text": "Claude Team and Enterprise: we found no EU data residency option."
+    },
+    {
+      "tools": [
+        "deepseek"
+      ],
+      "text": "DeepSeek: its terms say you can opt out of training by turning off \"Improve the model for everyone\", but none of its pages we read say where that setting is; its privacy policy describes opting out by email."
+    },
+    {
+      "tools": [
+        "copilot"
+      ],
+      "text": "Microsoft Copilot: only the Copilot Business price was checked, from a March 2026 Microsoft post; Microsoft's pricing page did not load."
+    },
+    {
+      "tools": [
+        "deepl"
+      ],
+      "text": "DeepL: its privacy policy says documents are processed on its infrastructure in the EEA, while its trust centre and help pages say paid customers' content may be processed in its AWS regions in the EU, the US and Japan by default."
+    },
+    {
+      "tools": [
+        "deepl"
+      ],
+      "text": "DeepL: its terms say the processor agreement is part of the contract, while its privacy policy asks customers to email privacy@deepl.com to conclude one. We haven't seen the agreement or its sub-processor list, which sit in DeepL's trust centre."
+    },
+    {
+      "tools": [
+        "deepl"
+      ],
+      "text": "DeepL free version: DeepL doesn't say how long texts are kept for training."
+    },
+    {
+      "tools": [
+        "deepl"
+      ],
+      "text": "DeepL prices: the pricing page showed prices for Germany, VAT included. Prices for the Netherlands may differ."
+    },
+    {
+      "tools": [
+        "grammarly"
+      ],
+      "text": "Grammarly: its Enterprise page says business customers always have training off by default, but its help article says team accounts bought on the website start with training on. The guide follows the help article."
+    },
+    {
+      "tools": [
+        "grammarly"
+      ],
+      "text": "Grammarly: it doesn't say how long text checked outside the Grammarly Editor is kept, or whether switching training off affects text already used."
+    },
+    {
+      "tools": [
+        "grammarly"
+      ],
+      "text": "Grammarly: Superhuman's plans page also lists Superhuman Business, which bundles Grammarly with Superhuman's Mail, Docs and Go. The guide covers Grammarly's own plans only and hasn't checked Superhuman Business."
+    },
+    {
+      "tools": [
+        "notion"
+      ],
+      "text": "Notion: its security page says customer data is never used to train AI models, its help pages say not by default, and workspace owners and admins can opt in to share data to improve Notion AI."
+    },
+    {
+      "tools": [
+        "notion"
+      ],
+      "text": "Notion: its AI terms say feedback (a thumbs up or down) may be used to improve its models; its AI FAQ says feedback isn't used to train Notion AI."
+    },
+    {
+      "tools": [
+        "perplexity"
+      ],
+      "text": "Perplexity Enterprise: its help pages say uploaded files are deleted after 7 days, while its Enterprise page says \"automatic file deletion up to 1 day\"."
+    }
   ],
   "changelog": [
+    {
+      "date": "2026-12-02",
+      "version": "2.3.0",
+      "kind": "correction",
+      "title": "How to switch training off, step by step, for every plan",
+      "change": "Correction and additions after re-reading the training pages of all nine vendors on 2 December 2026. Every tool page now has a section on switching training off, per plan: whether it is on by default, who can switch it off, the vendor's own clicks and menu names, and what to do where there is no switch. Claude's setting is \"Help Improve our AI models\" under Settings > Privacy. Grammarly's toggle is at account.grammarly.com/security/privacy (single-user Pro and team admins: account.grammarly.com/admin/data_settings). Perplexity's is under Settings > Preferences > Artificial Intelligence. DeepSeek's terms name a setting, \"Improve the model for everyone\", but don't say where it is; email privacy@deepseek.com still works. DeepL has no switch: use DeepL Pro, and team admins can switch off free access under Settings > Security. Notion's data sharing is under Settings > General. The updated Copilot app has no training setting; the older one's is under Privacy. Perplexity also says its agreements bar its AI providers from training on its data, for every plan, so that known gap is gone. Each tool page now shows its check dates and what the vendor doesn't state, near the top. Sources we didn't re-read keep their 1 December date; the next full check is due by 1 January 2027.",
+      "items": [
+        {
+          "tools": [
+            "chatgpt",
+            "copilot",
+            "gemini",
+            "claude",
+            "deepseek",
+            "deepl",
+            "grammarly",
+            "notion",
+            "perplexity"
+          ],
+          "fields": [
+            "training"
+          ],
+          "text": "Every tool page now says, per plan, whether training is on by default, who can switch it off, and the vendor's own clicks to do it.",
+          "highlight": true
+        },
+        {
+          "tools": [
+            "claude"
+          ],
+          "fields": [
+            "training"
+          ],
+          "plan": "claude-personal",
+          "text": "Claude Free, Pro, Max and Ultra: the setting is \"Help Improve our AI models\", under Settings > Privacy."
+        },
+        {
+          "tools": [
+            "grammarly"
+          ],
+          "fields": [
+            "training"
+          ],
+          "text": "Grammarly: the training toggle is at account.grammarly.com/security/privacy, or account.grammarly.com/admin/data_settings for single-user Pro and team admins."
+        },
+        {
+          "tools": [
+            "perplexity"
+          ],
+          "fields": [
+            "training"
+          ],
+          "plan": "perplexity-personal",
+          "text": "Perplexity Free, Pro and Max: \"AI data retention\" is under Settings > Preferences > Artificial Intelligence, and Perplexity says its AI providers may not train on its data."
+        },
+        {
+          "tools": [
+            "deepseek"
+          ],
+          "fields": [
+            "training"
+          ],
+          "plan": "deepseek-app",
+          "text": "DeepSeek's terms name an \"Improve the model for everyone\" setting but don't say where it is; opting out by email still works.",
+          "highlight": true
+        },
+        {
+          "tools": [
+            "deepl"
+          ],
+          "fields": [
+            "training"
+          ],
+          "text": "DeepL's free version has no switch for training: use DeepL Pro, and team admins can switch off free access under Settings > Security."
+        },
+        {
+          "tools": [
+            "copilot"
+          ],
+          "fields": [
+            "training"
+          ],
+          "plan": "copilot-personal",
+          "text": "The updated Copilot app has no training setting because it doesn't train foundation models on your chats; the older app's opt-out is under Privacy."
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "version": "2.2.0",
@@ -2998,7 +3442,7 @@
       "title": "How your data is used to improve model performance",
       "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "oai-controls",
@@ -3006,7 +3450,7 @@
       "title": "Data controls in ChatGPT",
       "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "oai-retention",
@@ -3014,7 +3458,7 @@
       "title": "Chat and file retention in ChatGPT",
       "url": "https://help.openai.com/en/articles/8983778-chat-and-file-retention-in-chatgpt",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "oai-euprivacy",
@@ -3030,7 +3474,7 @@
       "title": "Enterprise privacy at OpenAI",
       "url": "https://openai.com/enterprise-privacy/",
       "page_date": "2026-01-08",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "oai-bizdata",
@@ -3086,15 +3530,15 @@
       "title": "What is ChatGPT Go?",
       "url": "https://help.openai.com/en/articles/11989085-what-is-chatgpt-go",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "oai-pricing",
       "publisher": "OpenAI",
       "title": "ChatGPT pricing",
-      "url": "https://chatgpt.com/pricing",
+      "url": "https://chatgpt.com/pricing/",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "ms-consumer-history",
@@ -3102,7 +3546,15 @@
       "title": "Microsoft Copilot activity history (updated app)",
       "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/activity-history",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "ms-consumer-controls",
+      "publisher": "Microsoft",
+      "title": "Microsoft Copilot for individuals: your privacy controls and choices (updated app)",
+      "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls",
+      "page_date": null,
+      "checked": "2026-12-02"
     },
     {
       "id": "ms-consumer-faq",
@@ -3110,7 +3562,15 @@
       "title": "Privacy FAQ for Microsoft Copilot (older app)",
       "url": "https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "ms-old-controls",
+      "publisher": "Microsoft",
+      "title": "Microsoft Copilot privacy controls (older app)",
+      "url": "https://support.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-privacy-controls",
+      "page_date": null,
+      "checked": "2026-12-02"
     },
     {
       "id": "ms-copilot-app",
@@ -3126,7 +3586,7 @@
       "title": "Microsoft Copilot Chat privacy and protections",
       "url": "https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections",
       "page_date": "2026-11-19",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "ms-edp",
@@ -3134,7 +3594,7 @@
       "title": "Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat",
       "url": "https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection",
       "page_date": "2026-11-04",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "ms-copilot-overview",
@@ -3150,7 +3610,7 @@
       "title": "Data, privacy, and security for Microsoft Copilot",
       "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
       "page_date": "2026-11-04",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "ms-license",
@@ -3174,7 +3634,7 @@
       "title": "Gemini Apps Privacy Hub",
       "url": "https://support.google.com/gemini/answer/13594961?hl=en",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "g-gemini-history",
@@ -3182,7 +3642,7 @@
       "title": "Manage and delete your history in Gemini Apps",
       "url": "https://support.google.com/gemini/answer/13278892?hl=en",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "g-ws-hub",
@@ -3190,7 +3650,7 @@
       "title": "Generative AI in Google Workspace Privacy Hub",
       "url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en",
       "page_date": "2026-11-10",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "g-ws-regions",
@@ -3222,7 +3682,7 @@
       "title": "Updates to our consumer terms",
       "url": "https://www.anthropic.com/news/updates-to-our-consumer-terms",
       "page_date": "2025-08-28",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "a-consumer-training",
@@ -3230,7 +3690,15 @@
       "title": "Is my data used for model training?",
       "url": "https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training",
       "page_date": "2026-03-16",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "a-model-setting",
+      "publisher": "Anthropic",
+      "title": "How do I change my model improvement privacy settings?",
+      "url": "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings",
+      "page_date": "2026-08-03",
+      "checked": "2026-12-02"
     },
     {
       "id": "a-consumer-retention",
@@ -3262,7 +3730,7 @@
       "title": "Does Anthropic act as a data processor or controller?",
       "url": "https://privacy.claude.com/en/articles/9267385-does-anthropic-act-as-a-data-processor-or-controller",
       "page_date": "2026-10-30",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "a-dpa",
@@ -3286,7 +3754,7 @@
       "title": "Is my data used for model training? (commercial products)",
       "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
       "page_date": "2026-08-18",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "a-commercial-terms",
@@ -3294,7 +3762,7 @@
       "title": "Commercial Terms of Service",
       "url": "https://www.anthropic.com/legal/commercial-terms",
       "page_date": "2025-06-17",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "a-pricing",
@@ -3302,7 +3770,7 @@
       "title": "Claude pricing",
       "url": "https://claude.com/pricing",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "ds-privacy",
@@ -3310,7 +3778,15 @@
       "title": "DeepSeek Privacy Policy",
       "url": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
       "page_date": "2026-02-10",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "ds-terms",
+      "publisher": "DeepSeek",
+      "title": "DeepSeek Terms of Use",
+      "url": "https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html",
+      "page_date": "2026-03-27",
+      "checked": "2026-12-02"
     },
     {
       "id": "ds-ap-warning",
@@ -3342,7 +3818,7 @@
       "title": "Privacy Policy (last updated October 2026)",
       "url": "https://www.deepl.com/en/privacy",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "dl-free-terms",
@@ -3350,7 +3826,7 @@
       "title": "Terms of Use for the free services (last updated November 2024)",
       "url": "https://www.deepl.com/en/terms-of-use",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "dl-account-terms",
@@ -3374,7 +3850,7 @@
       "title": "Plans and pricing",
       "url": "https://www.deepl.com/en/pro",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "dl-trust",
@@ -3390,7 +3866,7 @@
       "title": "DeepL infrastructure and data protection",
       "url": "https://support.deepl.com/hc/en-us/articles/26380849099932-DeepL-infrastructure-and-data-protection",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "dl-history",
@@ -3414,7 +3890,7 @@
       "title": "About DeepL Write",
       "url": "https://support.deepl.com/hc/en-us/articles/6318834492700-About-DeepL-Write",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "dl-deletion",
@@ -3427,10 +3903,10 @@
     {
       "id": "dl-free-access",
       "publisher": "DeepL",
-      "title": "Enable or disable free access for team members",
-      "url": "https://support.deepl.com/hc/en-us/articles/18829544756636",
+      "title": "Manage access to the free version of DeepL for logged in users",
+      "url": "https://support.deepl.com/hc/en-us/articles/18829544756636-Manage-access-to-the-free-version-of-DeepL-for-logged-in-users",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "dl-sso",
@@ -3462,7 +3938,7 @@
       "title": "Product Improvement and Training Control",
       "url": "https://support.grammarly.com/hc/en-us/articles/25555503115277-Product-Improvement-and-Training-Control",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "gr-privacy",
@@ -3478,7 +3954,7 @@
       "title": "Privacy and security FAQs",
       "url": "https://support.grammarly.com/hc/en-us/articles/20916119474829-Privacy-and-security-FAQs",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "gr-trust",
@@ -3518,7 +3994,7 @@
       "title": "Customer Business Agreement",
       "url": "https://www.grammarly.com/terms/customer-business-agreement",
       "page_date": "2025-10-29",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "gr-dpa",
@@ -3598,7 +4074,7 @@
       "title": "Grammarly Enterprise",
       "url": "https://www.grammarly.com/business/enterprise",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "gr-superhuman-plans",
@@ -3614,7 +4090,7 @@
       "title": "Notion AI security practices",
       "url": "https://www.notion.com/help/notion-ai-security-practices",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "nt-ai-faqs",
@@ -3622,7 +4098,7 @@
       "title": "Notion AI FAQs",
       "url": "https://www.notion.com/help/notion-ai-faqs",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "nt-leap",
@@ -3630,7 +4106,7 @@
       "title": "Notion AI LEAP program FAQs",
       "url": "https://www.notion.com/help/notion-ai-leap-program-faqs",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "nt-ai-terms",
@@ -3773,8 +4249,16 @@
       "publisher": "Perplexity",
       "title": "Data collection at Perplexity",
       "url": "https://www.perplexity.ai/help-center/en/articles/11564572-data-collection-at-perplexity",
-      "page_date": null,
-      "checked": "2026-12-01"
+      "page_date": "2026-11-20",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "px-thirdparty",
+      "publisher": "Perplexity",
+      "title": "Are third-party model providers training on my data?",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10354963-are-third-party-model-providers-training-on-my-data",
+      "page_date": "2026-09-14",
+      "checked": "2026-12-02"
     },
     {
       "id": "px-retention",
@@ -3854,7 +4338,7 @@
       "title": "Perplexity Enterprise Terms of Service",
       "url": "https://www.perplexity.ai/hub/legal/enterprise-terms-of-service",
       "page_date": "2026-08-03",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "px-dpa",
@@ -3878,7 +4362,7 @@
       "title": "Data retention and privacy for Enterprise organizations and users",
       "url": "https://www.perplexity.ai/help-center/en/articles/11187708-data-retention-and-privacy-for-enterprise-organizations-and-users",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "px-ent-files",
@@ -3936,5 +4420,6 @@
       "page_date": null,
       "checked": "2026-12-01"
     }
-  ]
+  ],
+  "corrected": "2026-12-02"
 }

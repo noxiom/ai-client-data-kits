@@ -13,3 +13,10 @@
 .tc-static p { font-size: 0.9em; margin: 6px 0 !important; color: var(--text-soft); }
 .tc-static ul { list-style: none; padding: 0; margin: 8px 0 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.88em; color: var(--text-soft); }
 .tc-static ul li { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+.tc-steps { margin: 4px 0 8px; padding-left: 1.4em; font-size: 0.86em; color: var(--text-soft); line-height: 1.5; display: flex; flex-direction: column; gap: 4px; }
+.tc-steps li { padding-left: 2px; }
+.tc-tell-head { font-size: 0.82em; color: var(--text-soft); margin: 6px 0 2px !important; }
+.tc-tell { list-style: disc; margin: 0 0 8px; padding-left: 1.4em; font-size: 0.84em; color: var(--text-muted); line-height: 1.5; display: flex; flex-direction: column; gap: 4px; }
+.tc-static ul.tc-tell { list-style: disc; padding-left: 1.4em; display: flex; }
+.tc-static ul.tc-tell li { display: list-item; }
+.tc-tell strong { color: var(--text-soft); font-weight: 600; }

@@ -75,6 +75,34 @@ function recordFieldsHtml(kit) {
     .join("\n");
 }
 
+// Where to look, as numbered steps, and what each answer looks like on a
+// vendor's page (quoted from vendors' own pages, with sources).
+function howToCheck(q) {
+  const steps = (q.steps || []).map((t) => `<li>${esc(t)}</li>`).join("");
+  const tell = q.options
+    .filter((o) => o.looks_like)
+    .map((o) => `<li><strong>${esc(o.label)}:</strong> ${esc(o.looks_like)}${cite(o.sources || [])}</li>`)
+    .join("\n");
+  return `<p class="tc-look"><strong>Where to look:</strong> ${esc(q.look)}</p>
+    <ol class="tc-steps">${steps}</ol>
+    <p class="tc-tell-head"><strong>How to tell which answer it is</strong></p>
+    <ul class="tc-tell">
+${tell}
+    </ul>`;
+}
+
+// When the quoted vendor wording in "How to tell" was last read on the
+// vendors' live pages: from the check dates of the sources it cites.
+function examplesChecked(kit, data) {
+  const byId = new Map(allSources4(kit, data).map((s) => [s.id, s]));
+  const ids = [...new Set(kit.questions.flatMap((q) => q.options.flatMap((o) => o.sources || [])))];
+  const dates = [...new Set(ids.map((id) => byId.get(id).checked))].sort();
+  if (!dates.length) return "";
+  const t = (d) => `<strong><time datetime="${d}">${humanDate(d)}</time></strong>`;
+  const when = dates.length === 1 ? `on ${t(dates[0])}` : `between ${t(dates[0])} and ${t(dates.at(-1))}`;
+  return `<p class="guide-checked">The vendor wording quoted under "How to tell" was checked and confirmed against the vendors' live pages ${when}.</p>`;
+}
+
 function questionsFormHtml(kit) {
   const n = kit.questions.length;
   return kit.questions
@@ -84,7 +112,7 @@ function questionsFormHtml(kit) {
   <div class="kit-group"><div class="kit-field" role="radiogroup" aria-labelledby="l-${q.id}">
     <span class="kit-label" id="l-${q.id}">${esc(q.q)}</span>
     <span class="kit-hint">${esc(q.why)}</span>
-    <p class="tc-look"><strong>Where to look:</strong> ${esc(q.look)}</p>
+    ${howToCheck(q)}
     ${choiceList(`q-${q.id}`, "radio", q.options.map((o) => [o.id, o.label]), true)}
     <p class="tc-reading" data-reading="${q.id}" hidden></p>
     <label class="kit-field"><span class="kit-hint">Where it says so (page or link)</span>${input(`data-where="${q.id}" placeholder="https://..."`)}</label>
@@ -106,7 +134,7 @@ function staticQuestions(kit) {
   return `<ol class="tc-static">
 ${kit.questions
   .map(
-    (q) => `<li><h3>${esc(q.q)}</h3><p>${esc(q.why)}</p><p><strong>Where to look:</strong> ${esc(q.look)}</p><ul>
+    (q) => `<li><h3>${esc(q.q)}</h3><p>${esc(q.why)}</p>${howToCheck(q)}<p class="tc-tell-head"><strong>What each answer means</strong></p><ul>
 ${q.options.map((o) => `<li>${pill(o.label, o.tone)}<span>${esc(o.reading)}</span></li>`).join("\n")}
 </ul></li>`,
   )
@@ -141,6 +169,7 @@ export function renderCheckPage(kit, data) {
     lead: esc(p.lead),
     jsonld: jsonLd(ld),
     checked_iso: kit.checked,
+    examples_checked: examplesChecked(kit, data),
     checked_human: humanDate(kit.checked),
     next_review_human: humanDate(kit.next_review),
     version: esc(kit.version),
@@ -179,6 +208,9 @@ export function blankBlocks(kit) {
       { type: "h1", text: `${i + 1}. ${q.q}` },
       { type: "p", text: q.why },
       { type: "p", text: `**Where to look:** ${q.look}` },
+      ...(q.steps || []).map((t, j) => ({ type: "p", text: `${j + 1}. ${t}` })),
+      { type: "p", text: "**How to tell which answer it is:**" },
+      ...q.options.filter((o) => o.looks_like).map((o) => ({ type: "p", text: `**${o.label}:** ${o.looks_like}` })),
       { type: "checks", items: q.options.map((o) => `**${o.label}.** ${TONE_LABELS[o.tone]}: ${o.reading}`) },
       { type: "field", label: b.where },
     ]),

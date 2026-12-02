@@ -369,6 +369,96 @@ ${rows.join("\n")}
 
 const list = (items) => `<ul class="report-list">\n${items.map((i) => `<li>${esc(i)}</li>`).join("\n")}\n</ul>`;
 
+// How to switch training off, per plan: the default, who can switch it,
+// the vendor's own clicks, and what to do where there is no switch.
+function switchOff(data, tool) {
+  const cards = tool.plans.map((p) => {
+    const sw = p.switch_off;
+    const f = p.fields.training;
+    const steps = sw.steps.length ? `\n  <ol class="switch-steps">${sw.steps.map((t) => `<li>${esc(t)}</li>`).join("")}</ol>` : "";
+    const note = sw.note ? `\n  <p class="switch-note">${esc(sw.note)}</p>` : "";
+    return `<article class="switch-card plan-${p.account}" id="switch-${p.id}">
+  <div class="plan-head">${accountTag(p.account)}<h3>${esc(p.name)}</h3></div>
+  <p class="switch-summary">${pill(f.short, f.tone)} <span>${esc(sw.summary)}${cite(sw.sources)}</span></p>${steps}${note}
+</article>`;
+  });
+  return `<div class="switch-plans">\n${cards.join("\n")}\n</div>`;
+}
+
+// The dates this page's facts were last read on the vendor's live pages:
+// one date, or the general date plus what was re-read later.
+function checkedLine(data, tool) {
+  const label = Object.fromEntries(data.fields.map((f) => [f.id, f.label]));
+  const by = new Map();
+  const add = (date, what) => by.set(date, new Set([...(by.get(date) || []), what]));
+  for (const p of tool.plans) {
+    for (const [id, f] of Object.entries(p.fields)) add(f.checked, `"${label[id]}"`);
+    if (p.switch_off) add(p.switch_off.checked, "the switch-off steps");
+  }
+  const dates = [...by.keys()].sort();
+  const t = (d) => `<time datetime="${d}">${humanDate(d)}</time>`;
+  const first = `Checked and confirmed against ${esc(tool.vendor)}'s live pages on <strong>${t(dates[0])}</strong>`;
+  const later = dates.slice(1).map((d) => `${esc(listJoin([...by.get(d)]))} on <strong>${t(d)}</strong>`);
+  return `<p class="guide-checked">${[first, ...later].join("; ")}.</p>`;
+}
+
+// What the vendor doesn't state for this tool: every fact marked unknown,
+// linked to its row in the full comparison, plus the known gaps tagged
+// with this tool, linked to the hub's list.
+function notKnown(data, tool) {
+  const label = Object.fromEntries(data.fields.map((f) => [f.id, f.label]));
+  const facts = data.fields
+    .filter((field) => field.id !== "price")
+    .flatMap((field) => {
+      const plans = tool.plans.filter((p) => p.fields[field.id].tone === "unknown");
+      if (!plans.length) return [];
+      return [`<li><a href="#row-${field.id}">${esc(label[field.id])}</a>: ${esc(plans.map((p) => p.short_name).join("; "))}</li>`];
+    });
+  const gaps = data.known_gaps
+    .filter((g) => g.tools.includes(tool.id))
+    .map((g) => `<li>${esc(g.text)} <a href="/${HUB_SLUG}#gaps">All gaps &rarr;</a></li>`);
+  const items = [...facts, ...gaps];
+  if (!items.length) return `<p class="guide-unknown-none">Not known yet: nothing. ${esc(tool.vendor)}'s pages state every point this page covers.</p>`;
+  return `<div class="guide-unknown" id="not-known">
+  <p class="guide-unknown-head"><strong>Not known yet</strong> <span>${esc(tool.vendor)}'s pages don't state these, so we say "not stated" rather than guess:</span></p>
+  <ul>
+${items.join("\n")}
+  </ul>
+</div>`;
+}
+
+// The hub's version of both: the dates across all tools, and how many
+// points each tool's vendor leaves open, linked to that tool's list.
+function hubCheckedLine(data) {
+  const label = Object.fromEntries(data.fields.map((f) => [f.id, f.label]));
+  const by = new Map();
+  const add = (date, what) => by.set(date, new Set([...(by.get(date) || []), what]));
+  for (const t of data.tools)
+    for (const p of t.plans) {
+      for (const [id, f] of Object.entries(p.fields)) add(f.checked, `"${label[id]}"`);
+      if (p.switch_off) add(p.switch_off.checked, "the switch-off steps");
+    }
+  const dates = [...by.keys()].sort();
+  const t = (d) => `<time datetime="${d}">${humanDate(d)}</time>`;
+  const first = `Checked and confirmed against the vendors' live pages on <strong>${t(dates[0])}</strong>`;
+  const later = dates.slice(1).map((d) => `${esc(listJoin([...by.get(d)]))} on <strong>${t(d)}</strong>`);
+  return `<p class="guide-checked">${[first, ...later].join("; ")}, for all ${data.tools.length} tools.</p>`;
+}
+
+function hubNotKnown(data) {
+  const counts = data.tools
+    .map((t) => {
+      const facts = data.fields
+        .filter((f) => f.id !== "price")
+        .filter((f) => t.plans.some((p) => p.fields[f.id].tone === "unknown")).length;
+      const gaps = data.known_gaps.filter((g) => g.tools.includes(t.id)).length;
+      return { t, n: facts + gaps };
+    })
+    .filter((x) => x.n > 0);
+  const links = counts.map(({ t, n }) => `<a href="/${t.slug}#not-known">${esc(t.name)} (${n})</a>`);
+  return `<p class="guide-unknown-head"><strong>Not known yet</strong> <span>Points the vendors don't state, listed near the top of each tool page: ${listJoin(links)}. <a href="#gaps">What we couldn't confirm</a>.</span></p>`;
+}
+
 function changelogHtml(data) {
   return `<ul class="report-list">\n${data.changelog
     .map((c) => `<li><strong>${humanDate(c.date)}:</strong> ${esc(c.change)}</li>`)
@@ -457,7 +547,9 @@ function renderHub(data) {
     tool_links: toolLinks(data),
     personal_exception: personalException(data),
     faq: faqHtml(data.hub_faq),
-    known_gaps: list(data.known_gaps),
+    known_gaps: list(data.known_gaps.map((g) => g.text)),
+    hub_checked_line: hubCheckedLine(data),
+    hub_not_known: hubNotKnown(data),
     changelog: changelogHtml(data),
     data_url: "/data/ai-accounts.json",
     register_url: "/downloads/ai-accounts-register.xlsx",
@@ -489,6 +581,9 @@ function renderTool(data, tool) {
     summary: esc(tool.summary),
     jsonld: jsonLd(ld),
     plan_cards: planCards(data, tool),
+    switch_off: switchOff(data, tool),
+    checked_line: checkedLine(data, tool),
+    not_known: notKnown(data, tool),
     side_by_side: sideBySide(data, tool),
     how_to_tell: list(tool.how_to_tell),
     admin_heading: work ? "What an admin should check" : "What to decide",

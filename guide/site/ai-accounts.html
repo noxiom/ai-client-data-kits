@@ -20,7 +20,7 @@
   "mainEntityOfPage": "https://noxiom.com/ai-accounts",
   "inLanguage": "en",
   "datePublished": "2026-11-22",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-02",
   "author": {
     "@type": "Person",
     "@id": "https://noxiom.com/about#founder",
@@ -57,8 +57,8 @@
       "url": "https://noxiom.com/img/logo.png"
     }
   },
-  "dateModified": "2026-12-01",
-  "version": "2.2.0",
+  "dateModified": "2026-12-02",
+  "version": "2.3.0",
   "keywords": [
     "ChatGPT",
     "Microsoft Copilot",
@@ -333,6 +333,23 @@ sup.cite a { text-decoration: none; }
   .guide-compare th[scope="row"] { width: auto; }
   .guide-compare .row-more { margin: 6px 0 4px; }
 }
+/* Check dates and "Not known yet", near the top of each page. */
+.guide-checked { font-size: 0.86em; color: var(--text-soft); margin: 10px 0 0 !important; }
+.guide-checked strong { color: var(--text-strong, #fff); font-weight: 600; }
+.guide-unknown { margin-top: 10px; padding: 10px 14px; border-radius: 10px; border: 1px solid rgba(255, 196, 0, 0.28); background: rgba(255, 196, 0, 0.05); font-size: 0.86em; }
+.guide-unknown-head { font-size: 0.86em; color: var(--text-soft); margin: 10px 0 0 !important; }
+.guide-unknown .guide-unknown-head { margin: 0 0 4px !important; font-size: 1em; }
+.guide-unknown ul { margin: 0; padding-left: 1.2em; color: var(--text-soft); display: flex; flex-direction: column; gap: 3px; }
+.guide-unknown-none { font-size: 0.86em; color: var(--text-muted); margin: 10px 0 0 !important; }
+/* How to switch training off, per plan. */
+.switch-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 10px 0 18px; }
+.switch-card { padding: 14px 16px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.08); background: rgba(255, 255, 255, 0.02); }
+.switch-card h3 { font-size: 1em; margin: 0; }
+.switch-summary { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: flex-start; font-size: 0.9em; color: var(--text-soft); margin: 8px 0 0 !important; }
+.switch-summary .pill { flex: 0 0 auto; }
+.switch-summary > span:last-child { flex: 1 1 200px; }
+.switch-steps { margin: 10px 0 0; padding-left: 1.4em; font-size: 0.9em; color: var(--text-soft); line-height: 1.5; display: flex; flex-direction: column; gap: 4px; }
+.switch-note { font-size: 0.84em; color: var(--text-muted); margin: 10px 0 0 !important; line-height: 1.5; }
     </style>
   </head>
   <body>
@@ -351,13 +368,15 @@ sup.cite a { text-decoration: none; }
             </p>
             <p class="guide-meta">
               <span>Checked <strong><time datetime="2026-12-01">1 December 2026</time></strong></span>
-              
+              <span>Corrected <strong><time datetime="2026-12-02">2 December 2026</time></strong></span>
               
               <span>9 tools, 22 account types</span>
               <span><a href="#sources">A source on every fact</a></span>
               <span><a href="#reuse">Open data</a></span>
               <span><a href="/ai-accounts-changes">What changed</a></span>
             </p>
+<p class="guide-checked">Checked and confirmed against the vendors' live pages on <strong><time datetime="2026-12-01">1 December 2026</time></strong>; &quot;Trains on what you type?&quot; and the switch-off steps on <strong><time datetime="2026-12-02">2 December 2026</time></strong>, for all 9 tools.</p>
+<p class="guide-unknown-head"><strong>Not known yet</strong> <span>Points the vendors don't state, listed near the top of each tool page: <a href="/chatgpt-personal-vs-business#not-known">ChatGPT (2)</a>, <a href="/copilot-personal-vs-work#not-known">Microsoft Copilot (6)</a>, <a href="/gemini-personal-vs-workspace#not-known">Gemini (1)</a>, <a href="/claude-personal-vs-team#not-known">Claude (3)</a>, <a href="/deepseek-business-data#not-known">DeepSeek (2)</a>, <a href="/deepl-free-vs-pro#not-known">DeepL (6)</a>, <a href="/grammarly-personal-vs-work#not-known">Grammarly (3)</a>, <a href="/notion-ai-personal-vs-business#not-known">Notion AI (2)</a> and <a href="/perplexity-personal-vs-enterprise#not-known">Perplexity (2)</a>. <a href="#gaps">What we couldn't confirm</a>.</span></p>
           </div>
 
           <div class="guide-versus">
@@ -722,14 +741,14 @@ sup.cite a { text-decoration: none; }
             <p><strong>It tells you</strong> what each vendor publicly states about each account type on the date shown, where vendors are silent, and where their own pages contradict each other.</p>
             <p><strong>It doesn't</strong> verify that vendors keep their promises (we read their terms; we don't audit them), cover negotiated enterprise contracts or every setting, tell you whether your firm's use is lawful, or show which tools and accounts your team actually uses. It is not legal advice.</p>
           </details>
-          <details class="guide-more">
+          <details class="guide-more" id="gaps">
             <summary>What we couldn't confirm</summary>
 <ul class="report-list">
 <li>Consumer Copilot (the app updated on 18 August 2026): Microsoft's pages don't state the retention period, human review or data location.</li>
 <li>Microsoft Copilot Chat: Microsoft's pages disagree on whether it can use organisational content. Its privacy page says Copilot Chat in Outlook can read the user's mail, calendar and some files; its web search page says Copilot Chat users can't call up organisational content.</li>
 <li>ChatGPT Business: OpenAI doesn't list which storage regions are offered, and its pages disagree on whether admins can read members' chats.</li>
 <li>Claude Team and Enterprise: we found no EU data residency option.</li>
-<li>DeepSeek: an in-app training opt-out is described by third parties only; the policy describes opting out by email.</li>
+<li>DeepSeek: its terms say you can opt out of training by turning <strong>off</strong> &quot;Improve the model for everyone&quot;, but none of its pages we read say where that setting is; its privacy policy describes opting out by email.</li>
 <li>Microsoft Copilot: only the Copilot Business price was checked, from a March 2026 Microsoft post; Microsoft's pricing page did not load.</li>
 <li>DeepL: its privacy policy says documents are processed on its infrastructure in the EEA, while its trust centre and help pages say paid customers' content may be processed in its AWS regions in the EU, the US and Japan by default.</li>
 <li>DeepL: its terms say the processor agreement is part of the contract, while its privacy policy asks customers to email privacy@deepl.com to conclude one. We haven't seen the agreement or its sub-processor list, which sit in DeepL's trust centre.</li>
@@ -741,7 +760,6 @@ sup.cite a { text-decoration: none; }
 <li>Notion: its security page says customer data is never used to train AI models, its help pages say not by default, and workspace owners and admins can opt in to share data to improve Notion AI.</li>
 <li>Notion: its AI terms say feedback (a thumbs up or down) may be used to improve its models; its AI FAQ says feedback isn't used to train Notion AI.</li>
 <li>Perplexity Enterprise: its help pages say uploaded files are deleted after 7 days, while its Enterprise page says &quot;automatic file deletion up to 1 day&quot;.</li>
-<li>Perplexity Free, Pro and Max: Perplexity doesn't say whether the AI providers it uses train on personal-plan data.</li>
 </ul>
           </details>
           <details class="guide-more">
@@ -772,6 +790,7 @@ sup.cite a { text-decoration: none; }
             <summary>Change log and corrections <span class="summary-hint">next check by 1 January 2027</span></summary>
             <p>Each change by date, linked to the tool it is about, with a feed to follow: <a href="/ai-accounts-changes">what changed</a>.</p>
 <ul class="report-list">
+<li><strong>2 December 2026:</strong> Correction and additions after re-reading the training pages of all nine vendors on 2 December 2026. Every tool page now has a section on switching training <strong>off</strong>, per plan: whether it is <strong>on</strong> by default, who can switch it <strong>off</strong>, the vendor's own clicks and menu names, and what to do where there is no switch. Claude's setting is &quot;Help Improve our AI models&quot; under Settings &gt; Privacy. Grammarly's toggle is at account.grammarly.com/security/privacy (single-user Pro and team admins: account.grammarly.com/admin/data_settings). Perplexity's is under Settings &gt; Preferences &gt; Artificial Intelligence. DeepSeek's terms name a setting, &quot;Improve the model for everyone&quot;, but don't say where it is; email privacy@deepseek.com still works. DeepL has no switch: use DeepL Pro, and team admins can switch <strong>off</strong> free access under Settings &gt; Security. Notion's data sharing is under Settings &gt; General. The updated Copilot app has no training setting; the older one's is under Privacy. Perplexity also says its agreements bar its AI providers from training on its data, for every plan, so that known gap is gone. Each tool page now shows its check dates and what the vendor doesn't state, near the top. Sources we didn't re-read keep their 1 December date; the next full check is due by 1 January 2027.</li>
 <li><strong>1 December 2026:</strong> Correction: ChatGPT Go and Claude Ultra are now listed with the personal plans, and their two known gaps are gone. OpenAI's plan comparison and its Go article say Go content is used for training, with the same opt-out as Free, Plus and Pro; Anthropic's pricing page gives Ultra the same opt-out as Free, Pro and Max, and two of its privacy pages list Ultra as a consumer plan. Both vendors' main training help pages don't name them yet, and the tool pages say so. Ultra is $200 a month, billed monthly; we couldn't read Go's price on OpenAI's pages.</li>
 <li><strong>1 December 2026:</strong> Full check: the 41 sources for ChatGPT, Microsoft Copilot, Gemini, Claude and DeepSeek re-read on the vendors' own pages, so all nine tools are now checked on 1 December 2026. What changed: in ChatGPT Business and Enterprise, rating a response doesn't allow OpenAI to train on that conversation, and admins can switch rating <strong>off</strong> (OpenAI's page already said so on 29 November; the guide had said shared feedback could be used). ChatGPT Enterprise's European residency runs the AI model in Europe, but some other processing can still happen outside it. ChatGPT Business may keep deleted conversations longer than 30 days to protect its services or others from harm, as well as where the law requires it. Deleting a ChatGPT chat leaves files saved in Library unless you tick the box to delete them too, so the incident steps now say so. Copilot Chat can also use content a person has open, such as a file in the Word, Excel or PowerPoint agents, and admins can apply their Microsoft Copilot retention policies to it. Gemini's training setting is now under Settings &gt; Gemini History. Known gaps updated: OpenAI's plan comparison marks ChatGPT Go content as used for training with an opt-out, and Anthropic now lists Claude Ultra with its consumer plans, but their help pages on training still name only the older plans. Prices are unchanged: ChatGPT Business's $25 a month ($20 billed annually) is for a Standard seat, the ChatGPT Plus line no longer says local prices and tax may differ (OpenAI's page doesn't say that), and the free Copilot app cites Microsoft's page that says it is free. Eight source links now go to the pages' current addresses, and some facts now also cite the vendor page that states them.</li>
 <li><strong>1 December 2026:</strong> Added a page that lists every change by date, with each change linked to its tool, and an Atom feed of the same changes (noxiom.com/ai-accounts-changes). No vendor facts changed.</li>
@@ -789,9 +808,9 @@ sup.cite a { text-decoration: none; }
             <ol class="guide-sources">
 <li id="src-1"><a href="https://www.autoriteitpersoonsgegevens.nl/en/current/caution-use-of-ai-chatbot-may-lead-to-data-breaches" rel="noopener">Autoriteit Persoonsgegevens (Dutch data protection authority): Caution: use of AI chatbot may lead to data breaches</a>. Page dated 6 August 2024. Checked 1 December 2026.</li>
 <li id="src-2"><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" rel="noopener">EUR-Lex: Regulation (EU) 2016/679 (General Data Protection Regulation)</a>. Page dated 27 April 2016. Checked 1 December 2026.</li>
-<li id="src-3"><a href="https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance" rel="noopener">OpenAI: How your data is used to improve model performance</a>. Checked 1 December 2026.</li>
-<li id="src-4"><a href="https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections" rel="noopener">Microsoft: Microsoft Copilot Chat privacy and protections</a>. Page dated 19 November 2026. Checked 1 December 2026.</li>
-<li id="src-5"><a href="https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en" rel="noopener">Google: Generative AI in Google Workspace Privacy Hub</a>. Page dated 10 November 2026. Checked 1 December 2026.</li>
+<li id="src-3"><a href="https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance" rel="noopener">OpenAI: How your data is used to improve model performance</a>. Checked 2 December 2026.</li>
+<li id="src-4"><a href="https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections" rel="noopener">Microsoft: Microsoft Copilot Chat privacy and protections</a>. Page dated 19 November 2026. Checked 2 December 2026.</li>
+<li id="src-5"><a href="https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub?hl=en" rel="noopener">Google: Generative AI in Google Workspace Privacy Hub</a>. Page dated 10 November 2026. Checked 2 December 2026.</li>
 <li id="src-6"><a href="https://learn.microsoft.com/en-us/copilot/plan/copilot-overview" rel="noopener">Microsoft: What is Microsoft Copilot? (licensing overview)</a>. Page dated 30 November 2026. Checked 1 December 2026.</li>
 </ol>
           </details>

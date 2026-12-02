@@ -96,6 +96,37 @@ test("every plan has every field, each with a short value, text, sources and a c
   }
 });
 
+// Every plan says how to switch training off: the default and who can
+// change it, the vendor's own steps (or none, said plainly), sources and a
+// check date under the same rules as the facts.
+test("every plan says how to switch training off, with sources and a check date", () => {
+  for (const t of data.tools) {
+    for (const p of t.plans) {
+      const sw = p.switch_off;
+      assert.ok(sw, `${p.id}: missing switch_off`);
+      for (const extra of Object.keys(sw)) assert.ok(["summary", "steps", "note", "sources", "checked"].includes(extra), `${p.id}.switch_off: unexpected key ${extra}`);
+      assert.ok(typeof sw.summary === "string" && sw.summary.length >= 20, `${p.id}.switch_off: summary`);
+      assert.ok(Array.isArray(sw.steps), `${p.id}.switch_off: steps must be a list (empty when there is nothing to do)`);
+      for (const step of sw.steps) assert.ok(step.length >= 10 && /\.$/.test(step), `${p.id}.switch_off: a step is a sentence: ${step}`);
+      if (!sw.steps.length) assert.match(sw.summary + (sw.note || ""), /nothing to switch off|no (training )?setting|no switch/i, `${p.id}.switch_off: no steps, so say there is nothing to switch off`);
+      assert.ok(sw.sources.length > 0, `${p.id}.switch_off: no source`);
+      for (const s of sw.sources) assert.ok(sourceIds.has(s), `${p.id}.switch_off: unknown source ${s}`);
+      assert.match(sw.checked, ISO);
+      assert.ok(days(sw.checked, toolChecked(data, t) || lastChanged(data)) <= 0, `${p.id}.switch_off: checked after the dataset's check date`);
+      assert.ok(days(data.checked, sw.checked) <= MAX_FACT_AGE_DAYS, `${p.id}.switch_off: too old`);
+    }
+  }
+});
+
+test("known gaps say which tools they are about", () => {
+  const ids = new Set(data.tools.map((t) => t.id));
+  for (const g of data.known_gaps) {
+    assert.ok(typeof g.text === "string" && g.text.length > 20, "a gap needs its text");
+    assert.ok(Array.isArray(g.tools) && g.tools.length > 0, `${g.text}: tag it with its tools`);
+    for (const id of g.tools) assert.ok(ids.has(id), `${g.text}: unknown tool ${id}`);
+  }
+});
+
 test("a tool without a work plan says so in its copy", () => {
   for (const t of data.tools) {
     const kinds = new Set(t.plans.map((p) => p.account));
@@ -126,6 +157,7 @@ test("sources are well formed, dated and all used", () => {
     for (const p of t.plans) {
       Object.values(p.fields).forEach((f) => collect(f.sources));
       collect(p.verdict.sources);
+      collect(p.switch_off && p.switch_off.sources);
     }
   }
   data.hub_faq.forEach((f) => collect(f.sources));

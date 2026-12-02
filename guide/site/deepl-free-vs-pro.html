@@ -20,7 +20,7 @@
   "mainEntityOfPage": "https://noxiom.com/deepl-free-vs-pro",
   "inLanguage": "en",
   "datePublished": "2026-11-22",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-02",
   "author": {
     "@type": "Person",
     "@id": "https://noxiom.com/about#founder",
@@ -249,6 +249,23 @@ sup.cite a { text-decoration: none; }
   .guide-compare th[scope="row"] { width: auto; }
   .guide-compare .row-more { margin: 6px 0 4px; }
 }
+/* Check dates and "Not known yet", near the top of each page. */
+.guide-checked { font-size: 0.86em; color: var(--text-soft); margin: 10px 0 0 !important; }
+.guide-checked strong { color: var(--text-strong, #fff); font-weight: 600; }
+.guide-unknown { margin-top: 10px; padding: 10px 14px; border-radius: 10px; border: 1px solid rgba(255, 196, 0, 0.28); background: rgba(255, 196, 0, 0.05); font-size: 0.86em; }
+.guide-unknown-head { font-size: 0.86em; color: var(--text-soft); margin: 10px 0 0 !important; }
+.guide-unknown .guide-unknown-head { margin: 0 0 4px !important; font-size: 1em; }
+.guide-unknown ul { margin: 0; padding-left: 1.2em; color: var(--text-soft); display: flex; flex-direction: column; gap: 3px; }
+.guide-unknown-none { font-size: 0.86em; color: var(--text-muted); margin: 10px 0 0 !important; }
+/* How to switch training off, per plan. */
+.switch-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 10px 0 18px; }
+.switch-card { padding: 14px 16px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.08); background: rgba(255, 255, 255, 0.02); }
+.switch-card h3 { font-size: 1em; margin: 0; }
+.switch-summary { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: flex-start; font-size: 0.9em; color: var(--text-soft); margin: 8px 0 0 !important; }
+.switch-summary .pill { flex: 0 0 auto; }
+.switch-summary > span:last-child { flex: 1 1 200px; }
+.switch-steps { margin: 10px 0 0; padding-left: 1.4em; font-size: 0.9em; color: var(--text-soft); line-height: 1.5; display: flex; flex-direction: column; gap: 4px; }
+.switch-note { font-size: 0.84em; color: var(--text-muted); margin: 10px 0 0 !important; line-height: 1.5; }
     </style>
   </head>
   <body>
@@ -263,10 +280,22 @@ sup.cite a { text-decoration: none; }
             <p class="guide-lead">DeepL's free version trains on what you enter, and DeepL's own terms say it may not be used for confidential or personal data. DeepL Pro doesn't train on your texts, deletes them once translated and offers a processor agreement, which DeepL's privacy policy says to conclude by emailing privacy@deepl.com. Pro Individual is a single-user licence your firm can't manage; Team, Business and Enterprise are managed by the firm.</p>
             <p class="guide-meta">
               <span>Checked <strong><time datetime="2026-12-01">1 December 2026</time></strong></span>
-              
+              <span>Corrected <strong><time datetime="2026-12-02">2 December 2026</time></strong></span>
               <span><a href="#sources">A source on every fact</a></span>
               <span>Part of <a href="/ai-accounts">the AI accounts guide</a></span>
             </p>
+<p class="guide-checked">Checked and confirmed against DeepL's live pages on <strong><time datetime="2026-12-01">1 December 2026</time></strong>; &quot;Trains on what you type?&quot; and the switch-off steps on <strong><time datetime="2026-12-02">2 December 2026</time></strong>.</p>
+<div class="guide-unknown" id="not-known">
+  <p class="guide-unknown-head"><strong>Not known yet</strong> <span>DeepL's pages don't state these, so we say "not stated" rather than guess:</span></p>
+  <ul>
+<li><a href="#row-retention">How long it is kept</a>: Free</li>
+<li><a href="#row-human_review">People reading what you enter</a>: Free</li>
+<li>DeepL: its privacy policy says documents are processed on its infrastructure in the EEA, while its trust centre and help pages say paid customers' content may be processed in its AWS regions in the EU, the US and Japan by default. <a href="/ai-accounts#gaps">All gaps &rarr;</a></li>
+<li>DeepL: its terms say the processor agreement is part of the contract, while its privacy policy asks customers to email privacy@deepl.com to conclude one. We haven't seen the agreement or its sub-processor list, which sit in DeepL's trust centre. <a href="/ai-accounts#gaps">All gaps &rarr;</a></li>
+<li>DeepL free version: DeepL doesn't say how long texts are kept for training. <a href="/ai-accounts#gaps">All gaps &rarr;</a></li>
+<li>DeepL prices: the pricing page showed prices for Germany, VAT included. Prices for the Netherlands may differ. <a href="/ai-accounts#gaps">All gaps &rarr;</a></li>
+  </ul>
+</div>
           </div>
 
 <div class="guide-plans guide-plans-3">
@@ -320,6 +349,27 @@ sup.cite a { text-decoration: none; }
   <span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>The vendor doesn't say</span>
 </p>
 
+          <h2 id="switch-off">Training settings, plan by plan</h2>
+          <p class="guide-note">Per plan: whether it is on to start with, who can switch it <strong>off</strong>, and the steps in DeepL's own words and menu names. Where DeepL documents no switch, we say so and say what to do instead.</p>
+<div class="switch-plans">
+<article class="switch-card plan-personal" id="switch-deepl-free">
+  <div class="plan-head"><span class="tag tag-personal">Personal</span><h3>DeepL free version</h3></div>
+  <p class="switch-summary"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes</span> <span>Always on: DeepL trains on free-version texts, and its pages describe no setting to switch it <strong>off</strong>.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-7" aria-label="Source 7">7</a></sup></span></p>
+  <ol class="switch-steps"><li>Keep confidential and personal data out of the free version: DeepL's free terms don't allow it.</li><li>For client work, use a DeepL Pro plan, which DeepL says doesn't use your texts for training.</li></ol>
+</article>
+<article class="switch-card plan-personal" id="switch-deepl-individual">
+  <div class="plan-head"><span class="tag tag-personal">Personal</span><h3>DeepL Pro Individual</h3></div>
+  <p class="switch-summary"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No</span> <span><strong>Off</strong>: DeepL says Pro texts aren't used for training. Nothing to switch <strong>off</strong>.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-7" aria-label="Source 7">7</a>, <a href="#src-8" aria-label="Source 8">8</a></sup></span></p>
+  <p class="switch-note">DeepL Write isn't covered by a DeepL Pro plan: that needs DeepL Write Pro, or a bundle of both.</p>
+</article>
+<article class="switch-card plan-work" id="switch-deepl-team">
+  <div class="plan-head"><span class="tag tag-work">Work</span><h3>DeepL Pro Team, Business and Enterprise</h3></div>
+  <p class="switch-summary"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No</span> <span><strong>Off</strong> for members with a licence. Members without one fall back to the free version, which trains, until an admin switches free access <strong>off</strong>.<sup class="cite"><a href="#src-6" aria-label="Source 6">6</a>, <a href="#src-9" aria-label="Source 9">9</a></sup></span></p>
+  <ol class="switch-steps"><li>As team admin, go to the Settings tab in your account and scroll down to the Security section.</li><li>Click the toggles to disable DeepL Translator (free version) and DeepL Write (free version).</li></ol>
+  <p class="switch-note">Members without a licence then see &quot;DeepL Translator isn't enabled for you&quot; or &quot;DeepL Write isn't enabled for you&quot;. Switch free access back on if the subscription ends.</p>
+</article>
+</div>
+
           <h2 id="tell">How to tell which one someone is using</h2>
 <ul class="report-list">
 <li>The free version works without signing in. DeepL Pro's terms apply only while someone is signed in to a Pro account; in the apps, the settings show that account's email address.</li>
@@ -333,7 +383,7 @@ sup.cite a { text-decoration: none; }
 <table class="report-table guide-compare guide-cols-3">
 <thead><tr><th scope="col"><span class="visually-hidden">Question</span></th><th scope="col"><span class="tag tag-personal">Personal</span> Free</th><th scope="col"><span class="tag tag-personal">Personal</span> Pro Individual</th><th scope="col"><span class="tag tag-work">Work</span> Team, Business, Enterprise</th></tr></thead>
 <tbody>
-<tr id="compare-training"><th scope="row"><span class="row-label">Trains on what you type?</span><details class="row-more" data-open-on-arrival><summary>Details<span class="visually-hidden"> and sources: Trains on what you type?</span></summary></details></th><td data-label="Free"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes</span> <span class="cell-lead">DeepL says it processes what you upload, and its translations or improvements, for a limited period to train and improve its neural networks, including corrections you make.</span> <span class="cell-rest">We found no setting to switch this <strong>off</strong>.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-1" aria-label="Source 1">1</a></sup></span></td><td data-label="Pro Individual"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No</span> <span class="cell-lead">DeepL says texts translated with DeepL Pro are not used to improve its services, and its pricing page lists no data training for Individual.</span> <span class="cell-rest">DeepL Write is covered only with the Write Pro add-on.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-7" aria-label="Source 7">7</a>, <a href="#src-8" aria-label="Source 8">8</a></sup></span></td><td data-label="Team, Business, Enterprise"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No</span> <span class="cell-lead">DeepL says content on a paid subscription is processed only to provide the service and isn't used for training models outside your account.</span> <span class="cell-rest">Team members without a licence can fall back to the free version, which does train, unless an admin switches free access <strong>off</strong>.<sup class="cite"><a href="#src-9" aria-label="Source 9">9</a>, <a href="#src-6" aria-label="Source 6">6</a></sup></span></td></tr>
+<tr id="compare-training"><th scope="row"><span class="row-label">Trains on what you type?</span><details class="row-more" data-open-on-arrival><summary>Details<span class="visually-hidden"> and sources: Trains on what you type?</span></summary></details></th><td data-label="Free"><span class="pill pill-critical"><span class="pill-icon" aria-hidden="true">✕</span><span class="visually-hidden">A problem for client data: </span>Yes</span> <span class="cell-lead">DeepL says it processes what you upload, and its translations or improvements, for a limited period to train and improve its neural networks, including corrections you make.</span> <span class="cell-rest">DeepL's pages describe no setting to switch this <strong>off</strong>. The way out is a paid DeepL Pro plan, which DeepL says doesn't use your texts for training; its free terms also forbid confidential or personal data in the free version.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-7" aria-label="Source 7">7</a></sup></span></td><td data-label="Pro Individual"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No</span> <span class="cell-lead">DeepL says texts translated with DeepL Pro are not used to improve its services, and its pricing page lists no data training for Individual, so there is nothing to switch <strong>off</strong>.</span> <span class="cell-rest">DeepL Write is covered only with DeepL Write Pro: a DeepL Pro plan doesn't include the paid version of Write.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-7" aria-label="Source 7">7</a>, <a href="#src-8" aria-label="Source 8">8</a></sup></span></td><td data-label="Team, Business, Enterprise"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>No</span> <span class="cell-lead">DeepL says content on a paid subscription is processed only to provide the service and isn't used for training models outside your account.</span> <span class="cell-rest">Team members without a licence can fall back to the free version, which does train: free access starts <strong>on</strong>, and a team admin can switch it <strong>off</strong> under the Settings tab, Security section (steps below).<sup class="cite"><a href="#src-9" aria-label="Source 9">9</a>, <a href="#src-6" aria-label="Source 6">6</a></sup></span></td></tr>
 <tr id="compare-retention"><th scope="row"><span class="row-label">How long it is kept</span><details class="row-more"><summary>Details<span class="visually-hidden"> and sources: How long it is kept</span></summary></details></th><td data-label="Free"><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>&quot;A limited period&quot;</span> <span class="cell-lead">DeepL keeps free-version texts for &quot;a limited period&quot; for training, without saying how long.</span> <span class="cell-rest">The web translator keeps no history; the apps keep one on the device.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-10" aria-label="Source 10">10</a></sup></span></td><td data-label="Pro Individual"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Deleted after translation</span> <span class="cell-lead">DeepL says Pro texts are kept only as long as needed to translate them, then deleted.</span> <span class="cell-rest">In some error cases it keeps an encrypted copy for up to 72 hours. Translations someone chooses to save are kept until deleted.<sup class="cite"><a href="#src-2" aria-label="Source 2">2</a>, <a href="#src-3" aria-label="Source 3">3</a></sup></span></td><td data-label="Team, Business, Enterprise"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Deleted after translation</span> <span class="cell-lead">Texts are kept only as long as needed to translate them, with an encrypted copy for up to 72 hours in some error cases.</span> <span class="cell-rest">Content you choose to save, such as glossaries, is deleted 90 days after the contract ends.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-11" aria-label="Source 11">11</a></sup></span></td></tr>
 <tr id="compare-human_review"><th scope="row"><span class="row-label">People reading what you enter</span></th><td data-label="Free"><span class="pill pill-unknown"><span class="pill-icon" aria-hidden="true">?</span><span class="visually-hidden">The vendor doesn't say: </span>Not stated</span> <span class="cell-lead">DeepL's privacy policy doesn't say whether people read free-version texts, apart from its section for users in South Korea.</span><sup class="cite"><a href="#src-2" aria-label="Source 2">2</a></sup></td><td data-label="Pro Individual"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Only to fix technical faults</span> <span class="cell-lead">DeepL's Pro terms allow access to content only to diagnose and solve technical issues, by selected staff, in a logged process approved by DeepL's management.</span><sup class="cite"><a href="#src-3" aria-label="Source 3">3</a></sup></td><td data-label="Team, Business, Enterprise"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>Only to fix technical faults</span> <span class="cell-lead">DeepL's Pro terms allow access to content only to diagnose and solve technical issues, by selected staff, in a logged process approved by DeepL's management.</span><sup class="cite"><a href="#src-3" aria-label="Source 3">3</a></sup></td></tr>
 <tr id="compare-location"><th scope="row"><span class="row-label">Where it is stored</span><details class="row-more"><summary>Details<span class="visually-hidden"> and sources: Where it is stored</span></summary></details></th><td data-label="Free"><span class="pill pill-good"><span class="pill-icon" aria-hidden="true">✓</span><span class="visually-hidden">In your favour: </span>DeepL's data centres in the EEA</span> <span class="cell-lead">DeepL's trust centre says its own data centres in Iceland and Sweden serve free-tier users.</span> <span class="cell-rest">Its free terms reserve the right to transfer content to third parties' servers to provide the service.<sup class="cite"><a href="#src-5" aria-label="Source 5">5</a>, <a href="#src-1" aria-label="Source 1">1</a></sup></span></td><td data-label="Pro Individual"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>DeepL decides: EU, US or Japan</span> <span class="cell-lead">DeepL's Pro terms let it determine where data is processed, and its help pages say customer content may be processed in different regions by default.</span> <span class="cell-rest">Keeping data in one region is an add-on for sales-assisted plans, not Individual.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-9" aria-label="Source 9">9</a></sup></span></td><td data-label="Team, Business, Enterprise"><span class="pill pill-warning"><span class="pill-icon" aria-hidden="true">!</span><span class="visually-hidden">Has a catch: </span>EU, US or Japan by default</span> <span class="cell-lead">DeepL says business customers' content may be processed and stored in any of its AWS regions (currently the EU, the US and Japan), with standard contractual clauses for transfers outside the EEA.</span> <span class="cell-rest">Keeping data in one region is an add-on for sales-assisted Team and Business customers, and standard in Enterprise.<sup class="cite"><a href="#src-5" aria-label="Source 5">5</a>, <a href="#src-9" aria-label="Source 9">9</a></sup></span></td></tr>
@@ -404,15 +454,15 @@ sup.cite a { text-decoration: none; }
               <a href="mailto:contact@noxiom.com">contact@noxiom.com</a>.
             </p>
             <ol class="guide-sources">
-<li id="src-1"><a href="https://www.deepl.com/en/terms-of-use" rel="noopener">DeepL: Terms of Use for the free services (last updated November 2024)</a>. Checked 1 December 2026.</li>
-<li id="src-2"><a href="https://www.deepl.com/en/privacy" rel="noopener">DeepL: Privacy Policy (last updated October 2026)</a>. Checked 1 December 2026.</li>
+<li id="src-1"><a href="https://www.deepl.com/en/terms-of-use" rel="noopener">DeepL: Terms of Use for the free services (last updated November 2024)</a>. Checked 2 December 2026.</li>
+<li id="src-2"><a href="https://www.deepl.com/en/privacy" rel="noopener">DeepL: Privacy Policy (last updated October 2026)</a>. Checked 2 December 2026.</li>
 <li id="src-3"><a href="https://www.deepl.com/en/pro-license" rel="noopener">DeepL: DeepL Pro Terms and Conditions (last updated August 2026)</a>. Checked 1 December 2026.</li>
 <li id="src-4"><a href="https://support.deepl.com/hc/en-us/articles/360019893160-Single-user-vs-team-member-license" rel="noopener">DeepL: Single-user vs. team member license</a>. Checked 1 December 2026.</li>
 <li id="src-5"><a href="https://trust.deepl.com/" rel="noopener">DeepL: DeepL Trust Center</a>. Checked 1 December 2026.</li>
-<li id="src-6"><a href="https://support.deepl.com/hc/en-us/articles/18829544756636" rel="noopener">DeepL: Enable or disable free access for team members</a>. Checked 1 December 2026.</li>
-<li id="src-7"><a href="https://www.deepl.com/en/pro" rel="noopener">DeepL: Plans and pricing</a>. Checked 1 December 2026.</li>
-<li id="src-8"><a href="https://support.deepl.com/hc/en-us/articles/6318834492700-About-DeepL-Write" rel="noopener">DeepL: About DeepL Write</a>. Checked 1 December 2026.</li>
-<li id="src-9"><a href="https://support.deepl.com/hc/en-us/articles/26380849099932-DeepL-infrastructure-and-data-protection" rel="noopener">DeepL: DeepL infrastructure and data protection</a>. Checked 1 December 2026.</li>
+<li id="src-6"><a href="https://support.deepl.com/hc/en-us/articles/18829544756636-Manage-access-to-the-free-version-of-DeepL-for-logged-in-users" rel="noopener">DeepL: Manage access to the free version of DeepL for logged in users</a>. Checked 2 December 2026.</li>
+<li id="src-7"><a href="https://www.deepl.com/en/pro" rel="noopener">DeepL: Plans and pricing</a>. Checked 2 December 2026.</li>
+<li id="src-8"><a href="https://support.deepl.com/hc/en-us/articles/6318834492700-About-DeepL-Write" rel="noopener">DeepL: About DeepL Write</a>. Checked 2 December 2026.</li>
+<li id="src-9"><a href="https://support.deepl.com/hc/en-us/articles/26380849099932-DeepL-infrastructure-and-data-protection" rel="noopener">DeepL: DeepL infrastructure and data protection</a>. Checked 2 December 2026.</li>
 <li id="src-10"><a href="https://support.deepl.com/hc/en-us/articles/5873890995100-About-the-translation-history-feature" rel="noopener">DeepL: About the translation history feature</a>. Checked 1 December 2026.</li>
 <li id="src-11"><a href="https://support.deepl.com/hc/en-us/articles/21211267297564-About-the-deletion-of-customer-content" rel="noopener">DeepL: About the deletion of customer content</a>. Checked 1 December 2026.</li>
 <li id="src-12"><a href="https://www.deepl.com/en/deepl-accounts-license" rel="noopener">DeepL: Terms and conditions for DeepL accounts (last modified November 2025)</a>. Checked 1 December 2026.</li>

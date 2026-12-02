@@ -2,9 +2,9 @@
   "id": "new-tool-check",
   "title": "A colleague wants to use a new AI tool",
   "description": "Ten questions to check an AI tool that isn't in the AI accounts guide, on the vendor's own pages, with how to read each answer and a short record the firm keeps. Runs in the browser; nothing is sent or stored.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "release",
-  "checked": "2026-12-01",
+  "checked": "2026-12-02",
   "next_review": "2026-12-29",
   "uses_dataset": "ai-accounts",
   "license": {
@@ -12,6 +12,10 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "changelog": [
+    {
+      "date": "2026-12-02",
+      "change": "Each question now says what to look for, where, and in which words, in numbered steps, and what each answer looks like on a vendor's page, with examples quoted from vendors' own pages read on 2 December 2026."
+    },
     {
       "date": "2026-12-01",
       "change": "First version: ten questions to check an AI tool that isn't in the AI accounts guide, how to read each answer, and a record you fill in and save in your browser. A blank checklist in Word for anyone who prefers paper."
@@ -110,66 +114,100 @@
       "id": "account",
       "q": "Which account would they use?",
       "why": "A vendor's promises depend on the plan, and only cover the account someone actually signs in to.",
-      "look": "Ask the colleague. Then open the vendor's pricing page: is there a business, team or enterprise plan, and is that the one your firm would buy?",
+      "look": "Ask the colleague, then the vendor's pricing page.",
       "maps_to": null,
       "options": [
         {
           "id": "work",
           "label": "A work plan the firm buys and manages",
           "tone": "good",
-          "reading": "The vendor's business terms apply. Answer the other questions from that plan's pages, not the consumer ones."
+          "reading": "The vendor's business terms apply. Answer the other questions from that plan's pages, not the consumer ones.",
+          "looks_like": "The colleague would sign in to an account the firm set up, and the pricing page lists a business plan with admin controls, such as ChatGPT Business or Claude Team.",
+          "sources": [
+            "oai-pricing",
+            "a-pricing"
+          ]
         },
         {
           "id": "personal",
           "label": "A personal account, free or paid by the employee",
           "tone": "critical",
-          "reading": "Your firm has no contract with the vendor and can't see, manage or delete the account. The consumer terms apply."
+          "reading": "Your firm has no contract with the vendor and can't see, manage or delete the account. The consumer terms apply.",
+          "looks_like": "They sign in with their own email address, or pay for it themselves. An expense claim for the tool is a clue."
         },
         {
           "id": "none",
           "label": "No account: they use it without signing in",
           "tone": "critical",
-          "reading": "The consumer terms apply, and there is no account your firm can manage or clean up."
+          "reading": "The consumer terms apply, and there is no account your firm can manage or clean up.",
+          "looks_like": "They open the website and start typing without signing in."
         },
         {
           "id": "no-work-plan",
           "label": "The vendor has no work plan",
           "tone": "critical",
-          "reading": "Everyone uses the consumer terms. Decide whether the tool is allowed at all, and with which data."
+          "reading": "Everyone uses the consumer terms. Decide whether the tool is allowed at all, and with which data.",
+          "looks_like": "The pricing page lists only personal plans, or no plans at all. DeepSeek, for example, offers no business plan."
         }
+      ],
+      "steps": [
+        "Ask the colleague which account they would sign in with: one the firm pays for and manages, or their own (a personal email address, or paid by them).",
+        "Open the vendor's website and find the pricing page: usually \"Pricing\" or \"Plans\" in the top menu.",
+        "Look for a plan called Business, Team or Enterprise, with an admin console or central billing. That is a work plan. A bigger personal plan (Plus, Pro, Premium) is not."
       ]
     },
     {
       "id": "training",
       "q": "Does it train on what you enter?",
       "why": "Content used for training can't be taken back out of a model.",
-      "look": "The privacy policy (search the page for \"train\", \"improve\" or \"model\"), the help article on data or AI settings, and for a work plan the business terms or trust page.",
+      "look": "The privacy policy, the help centre's article on training, and for a work plan the business terms.",
       "maps_to": "training",
       "options": [
         {
           "id": "no",
           "label": "No, not by default",
           "tone": "good",
-          "reading": "Note where the vendor says so, and whether feedback people send (a thumbs up or down) is an exception."
+          "reading": "Note where the vendor says so, and whether feedback people send (a thumbs up or down) is an exception.",
+          "looks_like": "A plain statement that your plan isn't used for training by default. OpenAI: \"By default, we don't use inputs or outputs from ChatGPT Business, ChatGPT Enterprise, ChatGPT Edu, or our API to improve our models.\"",
+          "sources": [
+            "oai-train"
+          ]
         },
         {
           "id": "opt-out",
           "label": "Yes, unless someone switches it off",
           "tone": "warning",
-          "reading": "Only acceptable if the setting is off on every account before anything goes in. On personal accounts your firm can't check that."
+          "reading": "Only acceptable if the setting is off on every account before anything goes in. On personal accounts your firm can't check that.",
+          "looks_like": "A named setting that starts on, with the clicks to switch it off: OpenAI's \"Improve the model for everyone\", Grammarly's \"Product Improvement and Training\" (\"on for individual users by default\"), Perplexity's \"AI data retention\". Switch it off before client work, and note who did it and when.",
+          "sources": [
+            "oai-controls",
+            "gr-training",
+            "px-data"
+          ]
         },
         {
           "id": "yes",
           "label": "Yes, and it can't be switched off",
           "tone": "critical",
-          "reading": "Anything entered may be used to train the vendor's models. Keep client data out."
+          "reading": "Anything entered may be used to train the vendor's models. Keep client data out.",
+          "looks_like": "The policy says it trains and names no setting. DeepL's free version: \"We process the content you upload and their translations or improvements for a limited period of time to train and improve our neural networks and algorithms.\"",
+          "sources": [
+            "dl-privacy"
+          ]
         },
         {
           "id": "not-stated",
           "label": "The vendor's pages don't say",
           "tone": "unknown",
-          "reading": "Treat it as open until the vendor confirms in writing."
+          "reading": "Treat it as open until the vendor confirms in writing.",
+          "looks_like": "None of the searches finds a sentence about training or improving models. Email the privacy contact named in the privacy policy, ask whether what you enter is used for training on your plan, and keep the answer."
         }
+      ],
+      "steps": [
+        "Open the vendor's privacy policy: the \"Privacy\" link at the bottom of its website.",
+        "Press Ctrl+F (Cmd+F on a Mac) and search for \"train\", then \"improve\" and \"model\". Read each sentence that turns up, and note whether it says \"by default\".",
+        "Search the vendor's help centre for \"training\" or \"improve the model\". That article usually names the setting and the clicks to reach it.",
+        "For a work plan, search the business terms or the trust page for the same words."
       ]
     },
     {
@@ -183,245 +221,362 @@
           "id": "short",
           "label": "Deleted soon after use, or your admin sets the period",
           "tone": "good",
-          "reading": "Note the period and who controls it."
+          "reading": "Note the period and who controls it.",
+          "looks_like": "A short, fixed period, or a setting your admin controls. DeepL Pro: \"After complete performance of the contractually agreed services all submitted texts or documents and their translations or improvements will be deleted.\"",
+          "sources": [
+            "dl-privacy"
+          ]
         },
         {
           "id": "until-deleted",
           "label": "Kept until someone deletes it, or for a long fixed period",
           "tone": "warning",
-          "reading": "It stays with the vendor until someone acts. Decide who deletes what, and when."
+          "reading": "It stays with the vendor until someone acts. Decide who deletes what, and when.",
+          "looks_like": "Kept until someone deletes it, then a period before it is gone. OpenAI, for a deleted chat: \"OpenAI schedules it for permanent deletion from its systems within 30 days\". Google, even with Gemini History off: \"your conversations will be saved with your account for around two months\".",
+          "sources": [
+            "oai-retention",
+            "g-gemini-history"
+          ]
         },
         {
           "id": "cannot-delete",
           "label": "It can't be deleted",
           "tone": "critical",
-          "reading": "Whatever goes in stays. Keep client data out."
+          "reading": "Whatever goes in stays. Keep client data out.",
+          "looks_like": "The vendor says some of it can't be taken back. Perplexity, on training data: \"Previously collected training data cannot be deleted or removed\".",
+          "sources": [
+            "px-data"
+          ]
         },
         {
           "id": "not-stated",
           "label": "The vendor's pages don't say",
           "tone": "unknown",
-          "reading": "Ask the vendor, and assume it is kept until you know."
+          "reading": "Ask the vendor, and assume it is kept until you know.",
+          "looks_like": "No period and no deletion steps on any page. Ask the privacy contact how long your plan keeps what you enter."
         }
+      ],
+      "steps": [
+        "In the privacy policy, search for \"retain\", \"retention\", \"delete\" and \"days\".",
+        "Search the help centre for \"delete\" plus the product's word for what you enter (chat, history, document). It often says how long a deleted item stays.",
+        "For a work plan, look in the admin documentation for a retention setting the admin controls."
       ]
     },
     {
       "id": "human_review",
       "q": "Can people at the vendor read it?",
       "why": "Some vendors have staff or contractors read samples to improve quality.",
-      "look": "The privacy policy or the AI terms: search for \"review\", \"human\", \"quality\" or \"abuse\".",
+      "look": "The privacy policy or the AI terms, and the help article on feedback.",
       "maps_to": "human_review",
       "options": [
         {
           "id": "no",
           "label": "No, or only to investigate abuse or answer a legal request",
           "tone": "good",
-          "reading": "Note the exceptions the vendor names."
+          "reading": "Note the exceptions the vendor names.",
+          "looks_like": "No people reading it, or only to investigate abuse or answer the law. Google Workspace: \"Your content is not human reviewed or otherwise used for Generative AI model training outside your domain without permission.\"",
+          "sources": [
+            "g-ws-hub"
+          ]
         },
         {
           "id": "feedback",
           "label": "Only what someone sends as feedback",
           "tone": "warning",
-          "reading": "Tell staff not to send feedback on anything with client data in it."
+          "reading": "Tell staff not to send feedback on anything with client data in it.",
+          "looks_like": "Only what someone sends as feedback. Notion: \"Your feedback isn't used to train Notion AI. Instead, it's shared with the Notion team to help us improve the experience.\"",
+          "sources": [
+            "nt-ai-faqs"
+          ]
         },
         {
           "id": "yes",
           "label": "Yes, people review samples",
           "tone": "critical",
-          "reading": "Assume a person at the vendor could read anything entered. Keep client data out."
+          "reading": "Assume a person at the vendor could read anything entered. Keep client data out.",
+          "looks_like": "The policy says people read samples. Google, for personal Gemini accounts: \"Human reviewers (including trained reviewers from our service providers) review some of the data we collect for these purposes.\"",
+          "sources": [
+            "g-gemini-hub"
+          ]
         },
         {
           "id": "not-stated",
           "label": "The vendor's pages don't say",
           "tone": "unknown",
-          "reading": "Ask the vendor in writing."
+          "reading": "Ask the vendor in writing.",
+          "looks_like": "None of these words turns up. Ask the privacy contact whether people at the vendor can read what you enter."
         }
+      ],
+      "steps": [
+        "In the privacy policy and any AI terms, search for \"review\", \"human\", \"reviewer\" and \"quality\".",
+        "Search the help centre for \"feedback\" (the thumbs up or down): sending feedback often lets the vendor's staff read that conversation."
       ]
     },
     {
       "id": "location",
       "q": "Where is it stored and processed?",
       "why": "Personal data that leaves the EU needs a legal basis for the transfer, such as an adequacy decision or standard contractual clauses.",
-      "look": "The privacy policy (search for \"transfer\", \"country\" or \"United States\"), the trust page, or the processor agreement.",
+      "look": "The privacy policy, the trust page, or the processor agreement.",
       "maps_to": "location",
       "options": [
         {
           "id": "eu",
           "label": "In the EU or EEA, or your firm can choose the EU",
           "tone": "good",
-          "reading": "Check that it covers processing as well as storage, and every feature: web search and AI features are often exceptions."
+          "reading": "Check that it covers processing as well as storage, and every feature: web search and AI features are often exceptions.",
+          "looks_like": "Stored and processed in the EU or EEA, or an EU region your firm can choose. Check the plan: DeepL offers data residency to customers on plans managed by its sales team.",
+          "sources": [
+            "dl-infrastructure"
+          ]
         },
         {
           "id": "outside-safeguards",
           "label": "Outside the EU, and the vendor names how transfers are covered",
           "tone": "warning",
-          "reading": "Common for US vendors. Note which basis the vendor names, so you can answer a client who asks."
+          "reading": "Common for US vendors. Note which basis the vendor names, so you can answer a client who asks.",
+          "looks_like": "Outside the EU, with the basis named. Grammarly names the \"EU-U.S. Data Privacy Framework (EU-U.S. DPF)\" for personal data from the EU.",
+          "sources": [
+            "gr-faq"
+          ]
         },
         {
           "id": "outside-none",
           "label": "Outside the EU, and no basis for the transfer is named",
           "tone": "critical",
-          "reading": "Ask the vendor how transfers are covered before any personal data goes in."
+          "reading": "Ask the vendor how transfers are covered before any personal data goes in.",
+          "looks_like": "Outside the EU, with no basis named for the transfer. DeepSeek: \"we directly collect, process and store your Personal Data in People's Republic of China.\"",
+          "sources": [
+            "ds-privacy"
+          ]
         },
         {
           "id": "not-stated",
           "label": "The vendor's pages don't say",
           "tone": "unknown",
-          "reading": "Ask the vendor in writing."
+          "reading": "Ask the vendor in writing.",
+          "looks_like": "No country, region or transfer basis on any page. Ask the privacy contact where your data is stored and processed."
         }
+      ],
+      "steps": [
+        "In the privacy policy, search for \"transfer\", \"country\", \"United States\" and \"EEA\".",
+        "On the trust or security page, and in the processor agreement for a work plan, search for \"region\" or \"data residency\".",
+        "If it goes outside the EU, note the basis the vendor names: an adequacy decision (for the US, the EU-U.S. Data Privacy Framework) or standard contractual clauses."
       ]
     },
     {
       "id": "contract",
       "q": "Does the vendor sign a processor agreement (DPA) with your firm?",
       "why": "When a tool processes personal data for your firm, the GDPR requires a contract that sets out how (Article 28).",
-      "look": "Search the vendor's site for \"DPA\" or \"data processing agreement\". It is often part of the business terms, a page to sign, or available on request.",
+      "look": "The vendor's legal pages or trust centre: search for \"DPA\".",
       "maps_to": "contract",
       "options": [
         {
           "id": "yes",
           "label": "Yes, for the plan your firm would use",
           "tone": "good",
-          "reading": "Note how it is agreed (part of the terms, or signed) and keep a copy with this record."
+          "reading": "Note how it is agreed (part of the terms, or signed) and keep a copy with this record.",
+          "looks_like": "A processor agreement that covers your plan, and how to conclude it. DeepL's privacy policy, for DeepL Pro: \"our Ts&Cs provide for the conclusion of a data processing agreement\" and \"To enter into such an agreement, please contact privacy@deepl.com.\"",
+          "sources": [
+            "dl-privacy"
+          ]
         },
         {
           "id": "higher-plan",
           "label": "Only on a higher plan",
           "tone": "warning",
-          "reading": "The plan in question doesn't come with one. Move to that plan, or keep personal data out."
+          "reading": "The plan in question doesn't come with one. Move to that plan, or keep personal data out.",
+          "looks_like": "The processor agreement is offered on Business, Team or Enterprise plans, but not on the plan your colleague would use."
         },
         {
           "id": "no",
           "label": "No, only consumer terms",
           "tone": "critical",
-          "reading": "Keep client data and other personal data out."
+          "reading": "Keep client data and other personal data out.",
+          "looks_like": "Only consumer terms, sometimes with a warning. DeepL's free terms: \"you may not use the Free Services for processing content containing confidential or personal data of any kind.\"",
+          "sources": [
+            "dl-free-terms"
+          ]
         },
         {
           "id": "not-stated",
           "label": "The vendor's pages don't say",
           "tone": "unknown",
-          "reading": "Ask the vendor. Until you have one, keep personal data out."
+          "reading": "Ask the vendor. Until you have one, keep personal data out.",
+          "looks_like": "No processor agreement anywhere. Email the privacy contact and ask whether they sign one for your plan."
         }
+      ],
+      "steps": [
+        "Search the web for the vendor's name plus \"DPA\", or look for \"DPA\", \"Data Processing Addendum\" or \"Data Processing Agreement\" in the footer, the legal pages or the trust centre.",
+        "Check which plans it covers. It is often for business plans only.",
+        "Note how it is concluded: part of the business terms, a form to sign online, or by email on request."
       ]
     },
     {
       "id": "admin",
       "q": "Can your firm manage the accounts?",
       "why": "When someone leaves, a firm-managed account stays with the firm; a personal one leaves with them.",
-      "look": "The vendor's admin or team documentation: adding and removing people, single sign-on, settings for the whole team.",
+      "look": "The vendor's admin or team documentation.",
       "maps_to": "admin",
       "options": [
         {
           "id": "yes",
           "label": "Yes: an admin adds and removes people and sets the settings",
           "tone": "good",
-          "reading": "Decide who the admin is, and add removal to your leavers checklist."
+          "reading": "Decide who the admin is, and add removal to your leavers checklist.",
+          "looks_like": "Admin pages that add and remove people and set the settings for the whole team. Grammarly: \"Only admins can change the Product Improvement and Training setting for multi-user accounts.\" DeepL: \"If you are a team admin, you can enable or disable access to the free version of DeepL for users that don't have a license.\"",
+          "sources": [
+            "gr-training",
+            "dl-free-access"
+          ]
         },
         {
           "id": "partly",
           "label": "Partly: shared billing, but little control over settings or data",
           "tone": "warning",
-          "reading": "Note what the admin can't control, and cover it in your rules."
+          "reading": "Note what the admin can't control, and cover it in your rules.",
+          "looks_like": "One bill for the team, but each person keeps their own settings and data, and the admin pages say little else."
         },
         {
           "id": "no",
           "label": "No",
           "tone": "critical",
-          "reading": "Your firm can't remove people or their data. Keep client data out."
+          "reading": "Your firm can't remove people or their data. Keep client data out.",
+          "looks_like": "No admin documentation at all: everyone has a separate account."
         },
         {
           "id": "not-stated",
           "label": "The vendor's pages don't say",
           "tone": "unknown",
-          "reading": "Ask the vendor what an admin can do."
+          "reading": "Ask the vendor what an admin can do.",
+          "looks_like": "Nothing on admins or teams. Ask the vendor's sales or support contact what an admin can control."
         }
+      ],
+      "steps": [
+        "Search the help centre for \"admin\", \"members\", \"remove user\" and \"SSO\" (single sign-on).",
+        "Check that an admin can add and remove people and change settings for everyone, such as training or access to the free version."
       ]
     },
     {
       "id": "subprocessors",
       "q": "Which other companies receive what you enter?",
       "why": "Many AI features run on another company's model, such as OpenAI's or Anthropic's. That company then receives what you enter.",
-      "look": "The sub-processor list (often linked from the processor agreement or the trust page) and the vendor's AI terms.",
+      "look": "The sub-processor list and the vendor's AI terms.",
       "maps_to": null,
       "options": [
         {
           "id": "listed-terms",
           "label": "A published list, and the vendor says what the AI providers may do with the data",
           "tone": "good",
-          "reading": "Note the AI providers and what the vendor says they may do, for example no training and a set retention period."
+          "reading": "Note the AI providers and what the vendor says they may do, for example no training and a set retention period.",
+          "looks_like": "A list, and a statement of what the AI providers may do. Notion: \"The current AI provider list with access to Customer Data is always up to date on our Subprocessor page.\" Perplexity: \"Perplexity's agreements with third-party model providers like OpenAI and Anthropic prohibit using Perplexity data for training their models.\"",
+          "sources": [
+            "nt-ai-security",
+            "px-thirdparty"
+          ]
         },
         {
           "id": "listed-only",
           "label": "A published list, but nothing on what the AI providers may do",
           "tone": "warning",
-          "reading": "Ask the vendor whether the AI providers keep or train on what you enter."
+          "reading": "Ask the vendor whether the AI providers keep or train on what you enter.",
+          "looks_like": "A list of company names, with nothing on whether the AI providers keep or train on your data."
         },
         {
           "id": "not-stated",
           "label": "No list found",
           "tone": "unknown",
-          "reading": "Ask the vendor for its sub-processor list."
+          "reading": "Ask the vendor for its sub-processor list.",
+          "looks_like": "No list found. Ask the privacy contact for the sub-processor list."
         }
+      ],
+      "steps": [
+        "Search the vendor's site for \"subprocessors\" or \"sub-processors\". It is often linked from the processor agreement or the trust centre.",
+        "On the list, look for AI companies (such as OpenAI, Anthropic, Google or Microsoft), then search the AI terms or help centre for what they may do with your data."
       ]
     },
     {
       "id": "access",
       "q": "What can it read beyond what someone types?",
       "why": "Browser extensions, meeting note-takers and connected apps can see far more than what someone pastes in.",
-      "look": "The permissions the app or extension asks for when it is installed, and the vendor's page on integrations or connectors.",
+      "look": "The permissions screen when it is installed, and the help article on connectors.",
       "maps_to": null,
       "options": [
         {
           "id": "typed",
           "label": "Only what someone types, pastes or uploads",
           "tone": "good",
-          "reading": "The risk is limited to what people choose to enter."
+          "reading": "The risk is limited to what people choose to enter.",
+          "looks_like": "It only gets what someone types, pastes or uploads, and asks for no access to mail, files or meetings."
         },
         {
           "id": "connected-admin",
           "label": "Connected mail, files, calendars or meetings, and an admin decides which",
           "tone": "warning",
-          "reading": "Decide which connections are allowed, and switch the rest off."
+          "reading": "Decide which connections are allowed, and switch the rest off.",
+          "looks_like": "Connections to mail, files or meetings, limited to what the person can open, with an admin deciding which. Notion: \"Permissions are respected: Notion AI can only ever use content you give it access to.\"",
+          "sources": [
+            "nt-ai-security"
+          ]
         },
         {
           "id": "everything",
           "label": "Every page, screen or meeting it can reach, with no admin control",
           "tone": "critical",
-          "reading": "It can collect client data nobody chose to enter. Keep it off devices and calls that carry client data."
+          "reading": "It can collect client data nobody chose to enter. Keep it off devices and calls that carry client data.",
+          "looks_like": "It reads every page, screen or meeting it can reach, and the admin pages offer no way to limit it."
         },
         {
           "id": "not-stated",
           "label": "The vendor's pages don't say",
           "tone": "unknown",
-          "reading": "Look at the permissions it asks for when installed, and ask the vendor."
+          "reading": "Look at the permissions it asks for when installed, and ask the vendor.",
+          "looks_like": "Nothing on what it can read. Ask the vendor before installing it."
         }
+      ],
+      "steps": [
+        "Before installing a browser extension or app, read the permissions it asks for on its store page or install screen.",
+        "Search the help centre for \"connectors\", \"integrations\" or \"permissions\": which mail, files, calendars or meetings it can reach, and who decides."
       ]
     },
     {
       "id": "deletion",
       "q": "Can you get it deleted, and how do you reach the vendor?",
       "why": "If client data goes in by mistake, you need to remove it and record what you did.",
-      "look": "The help article on deleting history or the account, and the privacy policy's contact for privacy requests.",
+      "look": "The help article on deleting history or the account, and the privacy policy's contact.",
       "maps_to": null,
       "options": [
         {
           "id": "self",
           "label": "Yes: you delete it yourself, and the vendor says when it is gone for good",
           "tone": "good",
-          "reading": "Note the steps and the period, for the day it is needed."
+          "reading": "Note the steps and the period, for the day it is needed.",
+          "looks_like": "Steps you can follow yourself, and a period after which it is gone. Microsoft Copilot: \"Next to the chat, select ...More, and then select Delete\". OpenAI, after deletion: \"within 30 days\".",
+          "sources": [
+            "ms-consumer-controls",
+            "oai-retention"
+          ]
         },
         {
           "id": "request",
           "label": "Only by asking the vendor (an address or a form)",
           "tone": "warning",
-          "reading": "Note the address or form, and how long the vendor says it takes."
+          "reading": "Note the address or form, and how long the vendor says it takes.",
+          "looks_like": "Only by asking. DeepSeek: \"To exercise your rights, you or an authorized agent may submit a request by emailing us at privacy@deepseek.com.\"",
+          "sources": [
+            "ds-privacy"
+          ]
         },
         {
           "id": "not-stated",
           "label": "The vendor's pages don't say",
           "tone": "unknown",
-          "reading": "Find the vendor's privacy contact before anyone starts using the tool."
+          "reading": "Find the vendor's privacy contact before anyone starts using the tool.",
+          "looks_like": "No delete steps and no privacy contact on any page. Treat it as something you can't take back."
         }
+      ],
+      "steps": [
+        "Search the help centre for \"delete\" plus the product's word for it (chat, history, document, session). Follow the steps once on a test item.",
+        "In the privacy policy, find the privacy contact (an email address or a form) for anything you can't delete yourself."
       ]
     }
   ],

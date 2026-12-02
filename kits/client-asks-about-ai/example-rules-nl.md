@@ -45,14 +45,14 @@ Zolang een punt niet is besloten, vraag het eerst na: onze officemanager, privac
 
 ### Bronnen bij wat de leveranciers zeggen
 
-_1. OpenAI: How your data is used to improve model performance. https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance (gecontroleerd 1 december 2026)_
+_1. OpenAI: How your data is used to improve model performance. https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance (gecontroleerd 2 december 2026)_
 
 _2. OpenAI: Business data privacy, security, and compliance. https://openai.com/business-data/ (gecontroleerd 1 december 2026)_
 
-_3. OpenAI: Enterprise privacy at OpenAI. https://openai.com/enterprise-privacy/ (gecontroleerd 1 december 2026)_
+_3. OpenAI: Enterprise privacy at OpenAI. https://openai.com/enterprise-privacy/ (gecontroleerd 2 december 2026)_
 
-_4. Microsoft: Microsoft Copilot Chat privacy and protections. https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections (gecontroleerd 1 december 2026)_
+_4. Microsoft: Microsoft Copilot Chat privacy and protections. https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections (gecontroleerd 2 december 2026)_
 
-_5. Microsoft: Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat. https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection (gecontroleerd 1 december 2026)_
+_5. Microsoft: Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat. https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection (gecontroleerd 2 december 2026)_
 
-_Wat de leveranciers zeggen, komt van hun eigen pagina's, zoals verzameld in de AI accounts guide op noxiom.com/ai-accounts (gecontroleerd 1 december 2026). Het is de tekst van de leveranciers, geen controle van de eigen accounts van ons bedrijf. De Nederlandse tekst is geschreven met hulp van AI. Gemaakt met noxiom.com/client-asks-about-ai (CC BY 4.0)._
+_Wat de leveranciers zeggen, komt van hun eigen pagina's, zoals verzameld in de AI accounts guide op noxiom.com/ai-accounts (gecontroleerd 2 december 2026). Het is de tekst van de leveranciers, geen controle van de eigen accounts van ons bedrijf. De Nederlandse tekst is geschreven met hulp van AI. Gemaakt met noxiom.com/client-asks-about-ai (CC BY 4.0)._

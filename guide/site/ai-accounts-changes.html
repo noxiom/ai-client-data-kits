@@ -9,7 +9,7 @@
     <meta property="og:title" content="What changed: AI tools and your business data" />
     <meta property="og:description" content="What changed in what ChatGPT, Copilot, Gemini, Claude, DeepL and other AI tools do with business data, month by month, from the vendors' own pages." />
     <meta property="og:url" content="https://noxiom.com/ai-accounts-changes" />
-    <meta property="article:modified_time" content="2026-12-01" />
+    <meta property="article:modified_time" content="2026-12-02" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -20,7 +20,7 @@
   "mainEntityOfPage": "https://noxiom.com/ai-accounts-changes",
   "inLanguage": "en",
   "datePublished": "2026-12-01",
-  "dateModified": "2026-12-01",
+  "dateModified": "2026-12-02",
   "author": {
     "@type": "Person",
     "@id": "https://noxiom.com/about#founder",
@@ -221,6 +221,23 @@ sup.cite a { text-decoration: none; }
   .guide-compare th[scope="row"] { width: auto; }
   .guide-compare .row-more { margin: 6px 0 4px; }
 }
+/* Check dates and "Not known yet", near the top of each page. */
+.guide-checked { font-size: 0.86em; color: var(--text-soft); margin: 10px 0 0 !important; }
+.guide-checked strong { color: var(--text-strong, #fff); font-weight: 600; }
+.guide-unknown { margin-top: 10px; padding: 10px 14px; border-radius: 10px; border: 1px solid rgba(255, 196, 0, 0.28); background: rgba(255, 196, 0, 0.05); font-size: 0.86em; }
+.guide-unknown-head { font-size: 0.86em; color: var(--text-soft); margin: 10px 0 0 !important; }
+.guide-unknown .guide-unknown-head { margin: 0 0 4px !important; font-size: 1em; }
+.guide-unknown ul { margin: 0; padding-left: 1.2em; color: var(--text-soft); display: flex; flex-direction: column; gap: 3px; }
+.guide-unknown-none { font-size: 0.86em; color: var(--text-muted); margin: 10px 0 0 !important; }
+/* How to switch training off, per plan. */
+.switch-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 10px 0 18px; }
+.switch-card { padding: 14px 16px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.08); background: rgba(255, 255, 255, 0.02); }
+.switch-card h3 { font-size: 1em; margin: 0; }
+.switch-summary { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: flex-start; font-size: 0.9em; color: var(--text-soft); margin: 8px 0 0 !important; }
+.switch-summary .pill { flex: 0 0 auto; }
+.switch-summary > span:last-child { flex: 1 1 200px; }
+.switch-steps { margin: 10px 0 0; padding-left: 1.4em; font-size: 0.9em; color: var(--text-soft); line-height: 1.5; display: flex; flex-direction: column; gap: 4px; }
+.switch-note { font-size: 0.84em; color: var(--text-muted); margin: 10px 0 0 !important; line-height: 1.5; }
 /* The "What changed" page, on top of guide.css. Inlined in that page only. */
 .changes-follow { border: 1px solid var(--field-border); border-radius: 12px; padding: 4px 16px 6px; margin: 0 0 8px; background: rgba(255, 255, 255, 0.02); }
 .guide .changes-follow h2 { font-size: 1.05em; margin: 12px 0 6px; }
@@ -260,10 +277,10 @@ sup.cite a { text-decoration: none; }
               is about, where the sources are.
             </p>
             <p class="guide-meta">
-              <span>Last full check <strong><time datetime="2026-12-01">1 December 2026</time></strong></span>
+              <span>Last full check <strong><time datetime="2026-12-02">2 December 2026</time></strong></span>
               
               <span>Next check by <strong><time datetime="2027-01-01">1 January 2027</time></strong></span>
-              <span>8 updates since <time datetime="2026-11-22">22 November 2026</time></span>
+              <span>9 updates since <time datetime="2026-11-22">22 November 2026</time></span>
             </p>
           </div>
 
@@ -275,6 +292,19 @@ sup.cite a { text-decoration: none; }
           </div>
 
 <ol class="changes-list">
+<li class="change-entry" id="v2-3-0">
+  <p class="change-date"><time datetime="2026-12-02">2 December 2026</time><span class="change-kind change-kind-correction">Corrections</span><span class="change-version">Version 2.3.0</span></p>
+  <h2>How to switch training <strong>off</strong>, step by step, for every plan</h2>
+  <ul class="change-items">
+    <li><span class="change-tags"><a class="change-tool" href="/chatgpt-personal-vs-business">ChatGPT</a><a class="change-tool" href="/copilot-personal-vs-work">Copilot</a><a class="change-tool" href="/gemini-personal-vs-workspace">Gemini</a><a class="change-tool" href="/claude-personal-vs-team">Claude</a><a class="change-tool" href="/deepseek-business-data">DeepSeek</a><a class="change-tool" href="/deepl-free-vs-pro">DeepL</a><a class="change-tool" href="/grammarly-personal-vs-work">Grammarly</a><a class="change-tool" href="/notion-ai-personal-vs-business">Notion AI</a><a class="change-tool" href="/perplexity-personal-vs-enterprise">Perplexity</a><span class="change-field">Training</span></span><span class="change-text">Every tool page now says, per plan, whether training is <strong>on</strong> by default, who can switch it <strong>off</strong>, and the vendor's own clicks to do it.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/claude-personal-vs-team#plan-claude-personal">Claude</a><span class="change-field">Training</span></span><span class="change-text">Claude Free, Pro, Max and Ultra: the setting is &quot;Help Improve our AI models&quot;, under Settings &gt; Privacy.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/grammarly-personal-vs-work">Grammarly</a><span class="change-field">Training</span></span><span class="change-text">Grammarly: the training toggle is at account.grammarly.com/security/privacy, or account.grammarly.com/admin/data_settings for single-user Pro and team admins.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/perplexity-personal-vs-enterprise#plan-perplexity-personal">Perplexity</a><span class="change-field">Training</span></span><span class="change-text">Perplexity Free, Pro and Max: &quot;AI data retention&quot; is under Settings &gt; Preferences &gt; Artificial Intelligence, and Perplexity says its AI providers may not train on its data.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/deepseek-business-data#plan-deepseek-app">DeepSeek</a><span class="change-field">Training</span></span><span class="change-text">DeepSeek's terms name an &quot;Improve the model for everyone&quot; setting but don't say where it is; opting out by email still works.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/deepl-free-vs-pro">DeepL</a><span class="change-field">Training</span></span><span class="change-text">DeepL's free version has no switch for training: use DeepL Pro, and team admins can switch <strong>off</strong> free access under Settings &gt; Security.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/copilot-personal-vs-work#plan-copilot-personal">Copilot</a><span class="change-field">Training</span></span><span class="change-text">The updated Copilot app has no training setting because it doesn't train foundation models on your chats; the older app's opt-out is under Privacy.</span></li>
+  </ul>
+</li>
 <li class="change-entry" id="v2-2-0">
   <p class="change-date"><time datetime="2026-12-01">1 December 2026</time><span class="change-kind change-kind-correction">Corrections</span><span class="change-version">Version 2.2.0</span></p>
   <h2>ChatGPT Go and Claude Ultra join the personal plans</h2>
@@ -407,7 +437,7 @@ sup.cite a { text-decoration: none; }
 <!-- include: res-ai-accounts-changes-more -->
           <p class="report-footnote">
             Written and maintained by <a href="/about">Samuil Gnocchi</a>, founder of <span class="brandname">Noxiom</span>.
-            Last updated 1 December 2026. This page describes changes to
+            Last updated 2 December 2026. This page describes changes to
             vendors' published terms; it does not verify them and is not legal
             advice.
           </p>
