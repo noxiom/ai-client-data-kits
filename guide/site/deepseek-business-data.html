@@ -266,6 +266,15 @@ sup.cite a { text-decoration: none; }
 .switch-summary > span:last-child { flex: 1 1 200px; }
 .switch-steps { margin: 10px 0 0; padding-left: 1.4em; font-size: 0.9em; color: var(--text-soft); line-height: 1.5; display: flex; flex-direction: column; gap: 4px; }
 .switch-note { font-size: 0.84em; color: var(--text-muted); margin: 10px 0 0 !important; line-height: 1.5; }
+/* Which account are you on? The one-minute self-check on the hub. */
+.selfcheck { margin: 8px 0 14px; padding-left: 1.4em; display: flex; flex-direction: column; gap: 10px; color: var(--text-soft); line-height: 1.5; }
+.selfcheck strong { color: #f0f0f0; display: block; }
+.selfcheck-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 6px 0 14px; }
+.selfcheck-result { padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.08); background: rgba(255, 255, 255, 0.02); }
+.selfcheck-result p { margin: 8px 0 0 !important; font-size: 0.92em; color: var(--text-soft); line-height: 1.5; }
+.selfcheck-result:target { border-color: var(--accent); }
+.result-shared { border-color: rgba(255, 107, 107, 0.4); }
+.tag-shared { background: rgba(255, 107, 107, 0.15); color: #ff8a8a; }
     </style>
   </head>
   <body>
@@ -330,6 +339,15 @@ sup.cite a { text-decoration: none; }
 <ul class="report-list">
 <li>Every use of the DeepSeek app or website is the consumer service. There is no work account to switch to.</li>
 </ul>
+<h3 id="signs">What you see on screen</h3>
+<ul class="report-list">
+<li>There is no work version to tell apart: DeepSeek's terms only describe a person who will &quot;register an account using your Email or third-party account&quot;, and the pages we read show no team, organisation or admin settings in the app. Every DeepSeek app account is a personal account.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a></sup></li>
+<li>Its &quot;Enterprise Verified&quot; accounts belong to the API developer platform, not the app, and DeepSeek says there is &quot;no difference in user benefits or product features&quot;.<sup class="cite"><a href="#src-4" aria-label="Source 4">4</a></sup></li>
+</ul>
+<h3 id="sharing">One login for everyone?</h3>
+<p>DeepSeek's terms: &quot;Do not transfer, lend, rent, or provide your account to others in any form.&quot; There is no admin who could remove someone. If you think someone else uses your account, its FAQ points to Settings, Account settings, &quot;Log out of all devices&quot;.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-5" aria-label="Source 5">5</a></sup></p>
+<h3 id="devices">Does the setting follow you to every device?</h3>
+<p>DeepSeek doesn't say whether &quot;Improve the model for everyone&quot; is stored on the account or per device, and its English pages don't say where the setting is. Your chat history follows your user ID across devices. If you find the setting, check it on each device; the documented route is still email.<sup class="cite"><a href="#src-3" aria-label="Source 3">3</a>, <a href="#src-1" aria-label="Source 1">1</a>, <a href="#src-6" aria-label="Source 6">6</a></sup></p>
 
           <details class="guide-more" id="compare">
             <summary>Full comparison, in the vendor's words <span class="summary-hint">with sources</span></summary>
@@ -410,6 +428,9 @@ sup.cite a { text-decoration: none; }
 <li id="src-1"><a href="https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html" rel="noopener">DeepSeek: DeepSeek Privacy Policy</a>. Page dated 10 February 2026. Checked 2 December 2026.</li>
 <li id="src-2"><a href="https://www.dutchnews.nl/2025/02/dutch-privacy-watchdog-warns-about-uploading-info-to-deepseek/" rel="noopener">DutchNews.nl (reporting the Dutch data protection authority): Dutch privacy watchdog warns about uploading info to DeepSeek</a>. Page dated 3 February 2025. Checked 1 December 2026.</li>
 <li id="src-3"><a href="https://cdn.deepseek.com/policies/en-US/deepseek-terms-of-use.html" rel="noopener">DeepSeek: DeepSeek Terms of Use</a>. Page dated 27 March 2026. Checked 2 December 2026.</li>
+<li id="src-4"><a href="https://static.deepseek.com/faq/index.html?lang=en#/category/4/question/verification-types" rel="noopener">DeepSeek: DeepSeek FAQ: personal and enterprise verification</a>. Checked 2 December 2026.</li>
+<li id="src-5"><a href="https://static.deepseek.com/faq/index.html?lang=en#/category/2/question/all-device-logout" rel="noopener">DeepSeek: DeepSeek FAQ: log out of all devices</a>. Checked 2 December 2026.</li>
+<li id="src-6"><a href="https://static.deepseek.com/faq/index.html?lang=en#/category/3/question/sync-issue" rel="noopener">DeepSeek: DeepSeek FAQ: syncing across devices</a>. Checked 2 December 2026.</li>
 </ol>
           </details>
 

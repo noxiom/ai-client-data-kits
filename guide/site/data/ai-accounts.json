@@ -1,7 +1,7 @@
 {
   "title": "Personal or work account? What AI tools do with your business data",
   "description": "What nine AI tools do with business data, per account type: ChatGPT, Microsoft Copilot, Gemini, Claude, DeepSeek, DeepL, Grammarly, Notion AI and Perplexity. Training, retention, human review, storage location, contract and admin control, every fact sourced to the vendor's own page and dated.",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "checked": "2026-12-01",
   "next_review": "2027-01-01",
   "publisher": {
@@ -417,7 +417,47 @@
             "checked": "2026-12-02"
           }
         }
-      ]
+      ],
+      "account": {
+        "signs": [
+          {
+            "text": "Open the profile menu: it shows the account or workspace you are in, with a checkmark, and you switch there. OpenAI: \"If you're unsure which account you're using, check the active account shown in the account menu.\"",
+            "sources": [
+              "oai-multi"
+            ]
+          },
+          {
+            "text": "Business and Enterprise have an Admin Console where owners manage members and see the invoices; a personal account has neither. Personal and work workspaces keep their chats and settings separate.",
+            "sources": [
+              "oai-members",
+              "oai-bizfaq",
+              "oai-multi"
+            ]
+          },
+          {
+            "text": "Don't go by the name alone: \"Workspaces with the same display name can still be separate workspaces.\"",
+            "sources": [
+              "oai-bizfaq"
+            ]
+          }
+        ],
+        "sharing": {
+          "text": "OpenAI's terms: \"You may not share your account credentials or make your account available to anyone else and are responsible for all activities that occur under your account.\" Its business terms say an account may \"only be provisioned to, registered for, and used by, a single End User\". A personal account keeps its own chats, files, memory and settings, so everyone with the login shares them; in Business, owners can remove members.",
+          "sources": [
+            "oai-terms-eu",
+            "oai-services",
+            "oai-multi",
+            "oai-members"
+          ]
+        },
+        "devices": {
+          "text": "Yes, once you're signed in: \"Improve the model for everyone applies to your account across web and mobile devices.\" Without signing in, the choice is saved in that browser only, and voice mode has a separate setting, so check both. In Business and Enterprise, the workspace's settings apply.",
+          "sources": [
+            "oai-controls"
+          ]
+        },
+        "checked": "2026-12-02"
+      }
     },
     {
       "id": "copilot",
@@ -754,7 +794,51 @@
             "checked": "2026-12-02"
           }
         }
-      ]
+      ],
+      "account": {
+        "signs": [
+          {
+            "text": "In the Microsoft Copilot app, a \"Work\" or \"Personal\" label sits next to your profile in the navigation pane, and each account type has its own background colour.",
+            "sources": [
+              "ms-app-start",
+              "ms-manage"
+            ]
+          },
+          {
+            "text": "With a work account, a green shield next to the New Chat button shows that enterprise data protection applies.",
+            "sources": [
+              "ms-chat-privacy"
+            ]
+          },
+          {
+            "text": "A work or school account is tied to your work or school email. Signing in with a personal Microsoft account, an Apple ID or a Google account means a personal account, and you can't use both at the same time.",
+            "sources": [
+              "ms-app-start",
+              "ms-chat-faq"
+            ]
+          }
+        ],
+        "sharing": {
+          "text": "Microsoft's Services Agreement: \"You cannot transfer your Microsoft account credentials to another user or entity.\" For work accounts, every user of the service needs a licence of their own, admins manage access in the Microsoft 365 admin center, and Copilot Chat prompts and responses are logged so your IT admin can review them.",
+          "sources": [
+            "ms-msa",
+            "ms-product-terms",
+            "ms-manage",
+            "ms-data-work"
+          ]
+        },
+        "devices": {
+          "text": "There is no training setting to carry in the updated app: Microsoft says it doesn't train foundation models on your chats, and you must be signed in to use it. Its other privacy settings sit under Settings > Personalization; Microsoft doesn't say whether they sync, so check them on each device. The older app had training switches on copilot.com and in the mobile app separately. Work accounts don't train, by contract.",
+          "sources": [
+            "ms-consumer-history",
+            "ms-copilot-terms",
+            "ms-consumer-controls",
+            "ms-old-controls",
+            "ms-data-work"
+          ]
+        },
+        "checked": "2026-12-02"
+      }
     },
     {
       "id": "gemini",
@@ -992,7 +1076,46 @@
             "checked": "2026-12-02"
           }
         }
-      ]
+      ],
+      "account": {
+        "signs": [
+          {
+            "text": "The email address: a personal Google account ends with @gmail.com, a work account with your company's own domain. Google: \"If the account you want help with ends in @gmail.com, no administrator manages your account.\"",
+            "sources": [
+              "g-chrome-managed",
+              "g-who-admin"
+            ]
+          },
+          {
+            "text": "Work accounts have visible limits: Google says users with a work or school account \"cannot delete chats or create public links for chats\", and only the Workspace administrator can switch their Gemini History off.",
+            "sources": [
+              "g-ws-gemini"
+            ]
+          },
+          {
+            "text": "The Pro, Expanded or Ultra badge at the top shows your licence level, not whether the account is personal or work. The pages we read show no work-account indicator in Gemini itself.",
+            "sources": [
+              "g-ws-gemini"
+            ]
+          }
+        ],
+        "sharing": {
+          "text": "Google's personal terms say \"You're responsible for what you do with your Google Account\" but don't ban sharing in so many words. For Workspace, Google's acceptable use policy rules out granting \"multiple individuals access to an individual End User Account other than via the delegation features provided within the Services\". Your Gemini history lives in the account: \"Google stores your Gemini history in your Google Account.\"",
+          "sources": [
+            "g-tos",
+            "g-ws-aup",
+            "g-gemini-history"
+          ]
+        },
+        "devices": {
+          "text": "The training settings live in Gemini History in your Google account, and \"To manage Gemini History, you need to sign in to Gemini Apps.\" Google doesn't say in so many words that they apply on every device. Chat content and audio or Gemini Live are separate settings. In Workspace, the admin sets history for everyone, or per department.",
+          "sources": [
+            "g-gemini-history",
+            "g-admin-onoff"
+          ]
+        },
+        "checked": "2026-12-02"
+      }
     },
     {
       "id": "claude",
@@ -1249,7 +1372,53 @@
             "checked": "2026-12-02"
           }
         }
-      ]
+      ],
+      "account": {
+        "signs": [
+          {
+            "text": "Click your initials or name in the lower left corner: the menu shows the email address you're logged in with, and a blue checkmark shows which account you're using, your personal one or your organisation's.",
+            "sources": [
+              "a-move-personal"
+            ]
+          },
+          {
+            "text": "A Team or Enterprise account is separate from a personal one, even for the same person: \"If you already use Claude with a personal email address, your Team is a separate account under your work email address.\"",
+            "sources": [
+              "a-team-start"
+            ]
+          },
+          {
+            "text": "Only Team and Enterprise have Organization settings, where Owners manage members and only Owners and Primary Owners see the billing. A personal plan is paid under Settings > Billing.",
+            "sources": [
+              "a-manage-members",
+              "a-team-seats"
+            ]
+          },
+          {
+            "text": "The email domain alone doesn't prove it: Owners can add public domains such as @gmail.com as allowed domains for members.",
+            "sources": [
+              "a-account-faqs"
+            ]
+          }
+        ],
+        "sharing": {
+          "text": "Anthropic's consumer terms: \"You may not share your Account login information, Anthropic API key, or Account credentials with anyone else or make your Account available to anyone else.\" On Team and Enterprise, each seat is for one named person: \"Users can't share login credentials or let others use their account.\" Removing a member \"ends the member's sessions on every device\".",
+          "sources": [
+            "a-consumer-tos",
+            "a-team-seats",
+            "a-manage-members"
+          ]
+        },
+        "devices": {
+          "text": "Anthropic ties the setting to your account (\"unless you opt out of training through your account settings\") and gives the same steps on desktop, browser and mobile, but doesn't say outright that it applies on every device, so check it on each device you use. Team and Enterprise accounts aren't used for training by default.",
+          "sources": [
+            "a-consumer-tos",
+            "a-model-setting",
+            "a-commercial-training"
+          ]
+        },
+        "checked": "2026-12-02"
+      }
     },
     {
       "id": "deepseek",
@@ -1391,7 +1560,39 @@
             "checked": "2026-12-02"
           }
         }
-      ]
+      ],
+      "account": {
+        "signs": [
+          {
+            "text": "There is no work version to tell apart: DeepSeek's terms only describe a person who will \"register an account using your Email or third-party account\", and the pages we read show no team, organisation or admin settings in the app. Every DeepSeek app account is a personal account.",
+            "sources": [
+              "ds-terms"
+            ]
+          },
+          {
+            "text": "Its \"Enterprise Verified\" accounts belong to the API developer platform, not the app, and DeepSeek says there is \"no difference in user benefits or product features\".",
+            "sources": [
+              "ds-faq-enterprise"
+            ]
+          }
+        ],
+        "sharing": {
+          "text": "DeepSeek's terms: \"Do not transfer, lend, rent, or provide your account to others in any form.\" There is no admin who could remove someone. If you think someone else uses your account, its FAQ points to Settings, Account settings, \"Log out of all devices\".",
+          "sources": [
+            "ds-terms",
+            "ds-faq-logout"
+          ]
+        },
+        "devices": {
+          "text": "DeepSeek doesn't say whether \"Improve the model for everyone\" is stored on the account or per device, and its English pages don't say where the setting is. Your chat history follows your user ID across devices. If you find the setting, check it on each device; the documented route is still email.",
+          "sources": [
+            "ds-terms",
+            "ds-privacy",
+            "ds-faq-sync"
+          ]
+        },
+        "checked": "2026-12-02"
+      }
     },
     {
       "id": "deepl",
@@ -1741,7 +1942,54 @@
             "checked": "2026-12-02"
           }
         }
-      ]
+      ],
+      "account": {
+        "signs": [
+          {
+            "text": "In your DeepL account, the Subscription tab shows the plan, and team members also see a \"Team membership\" section.",
+            "sources": [
+              "dl-change-plan",
+              "dl-team-members"
+            ]
+          },
+          {
+            "text": "In the browser extension, an account icon shows you're logged in, and a shield icon marks the functions your plan covers; a function without a shield isn't covered.",
+            "sources": [
+              "dl-ext-start"
+            ]
+          },
+          {
+            "text": "Individual is a single-seat plan. On a team plan, admins manage users and see the invoices.",
+            "sources": [
+              "dl-add-licenses",
+              "dl-team-roles"
+            ]
+          },
+          {
+            "text": "If your firm ordered it, your firm is the customer: \"If you place the order in a business capacity, the entity you work for will be the Customer.\"",
+            "sources": [
+              "dl-pro-terms"
+            ]
+          }
+        ],
+        "sharing": {
+          "text": "DeepL's Pro terms: a Single-User License is for one person, and its use \"is only allowed and possible on one device at a time\"; more people need a team licence or more licences. In a team, \"each user in the team, including admins and team members, needs unique login credentials\", and admins can remove members.",
+          "sources": [
+            "dl-pro-terms",
+            "dl-team-roles",
+            "dl-team-members"
+          ]
+        },
+        "devices": {
+          "text": "There is no training switch to carry; what counts is whether you're signed in to your Pro account in that app. \"Being logged in on DeepL website won't automatically log you in to the app\", and the browser extension needs its own login, so check you're signed in on each app and device. Translation history in the desktop and mobile apps is stored on that device only.",
+          "sources": [
+            "dl-desktop-start",
+            "dl-ext-start",
+            "dl-history"
+          ]
+        },
+        "checked": "2026-12-02"
+      }
     },
     {
       "id": "grammarly",
@@ -2091,7 +2339,53 @@
             "checked": "2026-12-02"
           }
         }
-      ]
+      ],
+      "account": {
+        "signs": [
+          {
+            "text": "At app.grammarly.com, the label in the upper-left corner shows your plan.",
+            "sources": [
+              "gr-current-plan"
+            ]
+          },
+          {
+            "text": "On a team plan you join a named team: you see the team name and its admin, and admins handle members, roles and billing.",
+            "sources": [
+              "gr-join-customize",
+              "gr-roles"
+            ]
+          },
+          {
+            "text": "Where the training switch is tells you too: Free and Premium have it at account.grammarly.com/security/privacy; on a team plan only admins can change it; on plans bought through Grammarly's sales team it is off, with no toggle.",
+            "sources": [
+              "gr-training"
+            ]
+          },
+          {
+            "text": "An account opened with your work email falls under your employer: Grammarly's terms say your use under it \"is subject to that Organization's control\".",
+            "sources": [
+              "gr-terms"
+            ]
+          }
+        ],
+        "sharing": {
+          "text": "Grammarly's terms: \"Your Credentials are unique to you and must not be shared with other persons, entities, or end users, except as permitted by these Terms.\" Its business agreement: \"Each End User account must be designated for use by one individual only\". One account works on up to five devices, and the Your devices page shows which ones have access, so you can check nobody else uses it.",
+          "sources": [
+            "gr-terms",
+            "gr-cba",
+            "gr-new-device",
+            "gr-secure"
+          ]
+        },
+        "devices": {
+          "text": "The training setting sits in your web account settings and covers content \"into an application or website where our product is active\". Grammarly says other account preferences changed there \"apply across all Grammarly products you use\", but doesn't say so in those words for training. On team plans the admin's choice applies to everyone, and people who join take on the team's setting.",
+          "sources": [
+            "gr-training",
+            "gr-desktop-guide"
+          ]
+        },
+        "checked": "2026-12-02"
+      }
     },
     {
       "id": "notion",
@@ -2451,7 +2745,53 @@
             "checked": "2026-12-02"
           }
         }
-      ]
+      ],
+      "account": {
+        "signs": [
+          {
+            "text": "The workspace name sits at the bottom of the sidebar. Click it to open the workspace switcher, which lists every workspace on your email address.",
+            "sources": [
+              "nt-switch-ws"
+            ]
+          },
+          {
+            "text": "Plans are per workspace, not per person: one account can have a free workspace of its own and the firm's Business workspace, each billed separately.",
+            "sources": [
+              "nt-upgrade",
+              "nt-billing"
+            ]
+          },
+          {
+            "text": "The Members tab in Settings shows whether you're a guest, member, admin or workspace owner, and Settings shows who the workspace owners are.",
+            "sources": [
+              "nt-ws-settings",
+              "nt-owner-data"
+            ]
+          },
+          {
+            "text": "In the firm's workspace, the owner \"could have access to the data you store in that Notion workspace, including any private pages in that workspace.\"",
+            "sources": [
+              "nt-owner-data"
+            ]
+          }
+        ],
+        "sharing": {
+          "text": "Notion's personal terms: \"Sharing of your User login or password is prohibited.\" For firms, its subscription agreement says customers won't \"share User account credentials, or use them in multiple locations at the same time\". Removing a member means \"that person will instantly lose access to the workspace\".",
+          "sources": [
+            "nt-personal-terms",
+            "nt-msa",
+            "nt-whos-who"
+          ]
+        },
+        "devices": {
+          "text": "\"Share data to improve Notion AI\" is a workspace setting, switched by the workspace's owners or admins (\"on a per workspace level\"), so it is the same for everyone in that workspace, whichever device they use. Your own workspace and the firm's have separate settings.",
+          "sources": [
+            "nt-leap",
+            "nt-ai-faqs"
+          ]
+        },
+        "checked": "2026-12-02"
+      }
     },
     {
       "id": "perplexity",
@@ -2703,7 +3043,47 @@
             "checked": "2026-12-02"
           }
         }
-      ]
+      ],
+      "account": {
+        "signs": [
+          {
+            "text": "\"Each email address is a separate Perplexity account\". Account settings show the email address and your plan, for example Enterprise Max.",
+            "sources": [
+              "px-which-billed",
+              "px-acct-settings"
+            ]
+          },
+          {
+            "text": "Enterprise has organisation settings run by admins, who manage billing and members; \"Only Admins can edit the organization name, logo, and description.\"",
+            "sources": [
+              "px-access-control",
+              "px-admins"
+            ]
+          },
+          {
+            "text": "The email domain doesn't prove it: unless the firm sets up single sign-on, people can join the Enterprise organisation with personal email addresses.",
+            "sources": [
+              "px-users"
+            ]
+          }
+        ],
+        "sharing": {
+          "text": "Perplexity: \"Sharing your account is strongly discouraged due to privacy and security concerns. It also violates our Terms of Use, risking account suspension or termination.\" Its Enterprise terms say users \"may not make their individual accounts accessible to other Customer personnel or to third parties\". Admins move a seat by removing one member and inviting the next.",
+          "sources": [
+            "px-acct-mgmt",
+            "px-ent-terms",
+            "px-users"
+          ]
+        },
+        "devices": {
+          "text": "\"AI data retention\" sits in your account settings (perplexity.ai/account/details) and \"applies to individual users only\". Perplexity doesn't say whether it covers every device and app, Comet included, so check it in each app you sign in to. Enterprise data is never used for training.",
+          "sources": [
+            "px-acct-settings",
+            "px-data"
+          ]
+        },
+        "checked": "2026-12-02"
+      }
     }
   ],
   "hub_faq": [
@@ -2857,6 +3237,62 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-02",
+      "version": "2.4.0",
+      "kind": "correction",
+      "title": "Which account are you on, shared logins, and settings per device",
+      "change": "Correction and additions after reading the vendors' account, terms and help pages on 2 December 2026. Every tool page now says what a work account looks like on screen (a workspace or organisation name, Copilot's Work label and green shield, the sign-in email, who gets the invoice, whether there is an admin console), what the vendor's terms say about sharing one login, and whether the training setting follows your account to every device or has to be checked per device or app. ChatGPT: signed in, the setting applies on web and mobile; signed out, only in that browser. DeepL: the website, desktop app and browser extension each need their own login. Claude, Gemini, Grammarly and Perplexity tie the setting to the account but don't say in so many words that it applies on every device. The hub has a one-minute check for beginners: work account, personal account, or a shared account to stop and fix. Sources we didn't re-read keep their 1 December date.",
+      "items": [
+        {
+          "tools": [
+            "chatgpt",
+            "copilot",
+            "gemini",
+            "claude",
+            "deepseek",
+            "deepl",
+            "grammarly",
+            "notion",
+            "perplexity"
+          ],
+          "fields": [],
+          "text": "Every tool page now says what a work account looks like on screen, what the vendor's terms say about sharing one login, and whether the training setting follows you to every device.",
+          "highlight": true
+        },
+        {
+          "tools": [
+            "chatgpt",
+            "copilot",
+            "gemini",
+            "claude",
+            "deepseek",
+            "deepl",
+            "grammarly",
+            "notion",
+            "perplexity"
+          ],
+          "fields": [],
+          "text": "A one-minute check on the hub tells you whether you're on a work account, a personal account, or a shared account to stop and fix.",
+          "highlight": true
+        },
+        {
+          "tools": [
+            "chatgpt",
+            "copilot",
+            "gemini",
+            "claude",
+            "deepseek",
+            "deepl",
+            "grammarly",
+            "notion",
+            "perplexity"
+          ],
+          "fields": [],
+          "text": "OpenAI, Microsoft, Anthropic, DeepSeek, DeepL, Grammarly, Notion and Perplexity all forbid or discourage sharing one login; Google's Workspace policy rules it out for work accounts."
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "version": "2.3.0",
@@ -3490,7 +3926,7 @@
       "title": "ChatGPT Business: General FAQ",
       "url": "https://help.openai.com/en/articles/8542115-chatgpt-business-general-faq",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "oai-bizstorage",
@@ -3541,6 +3977,38 @@
       "checked": "2026-12-02"
     },
     {
+      "id": "oai-terms-eu",
+      "publisher": "OpenAI",
+      "title": "Europe Terms of Use",
+      "url": "https://openai.com/policies/eu-terms-of-use/",
+      "page_date": "2026-01-16",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "oai-services",
+      "publisher": "OpenAI",
+      "title": "OpenAI Services Agreement",
+      "url": "https://openai.com/policies/services-agreement/",
+      "page_date": "2025-12-01",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "oai-multi",
+      "publisher": "OpenAI",
+      "title": "Using multiple ChatGPT accounts on web and mobile",
+      "url": "https://help.openai.com/en/articles/20001068-using-multiple-chatgpt-accounts-on-web-and-mobile",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "oai-members",
+      "publisher": "OpenAI",
+      "title": "Managing members, seat types, and roles in ChatGPT Business",
+      "url": "https://help.openai.com/en/articles/8542216-managing-members-seat-types-and-roles-in-chatgpt-business",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
       "id": "ms-consumer-history",
       "publisher": "Microsoft",
       "title": "Microsoft Copilot activity history (updated app)",
@@ -3570,6 +4038,62 @@
       "title": "Microsoft Copilot privacy controls (older app)",
       "url": "https://support.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-privacy-controls",
       "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "ms-app-start",
+      "publisher": "Microsoft",
+      "title": "Get started with the Microsoft Copilot app",
+      "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/what-is-microsoft-copilot-app",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "ms-manage",
+      "publisher": "Microsoft",
+      "title": "Manage Copilot Chat",
+      "url": "https://learn.microsoft.com/en-us/copilot/manage/manage-copilot-chat",
+      "page_date": "2026-11-03",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "ms-chat-faq",
+      "publisher": "Microsoft",
+      "title": "Frequently asked questions about Microsoft Copilot Chat",
+      "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/frequently-asked-questions-about-microsoft-365-copilot-chat",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "ms-data-work",
+      "publisher": "Microsoft",
+      "title": "Data protection when using Microsoft Copilot Chat for work or school",
+      "url": "https://support.microsoft.com/en-us/privacy/data-protection-when-using-microsoft-365-copilot-chat-for-work-or-school",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "ms-msa",
+      "publisher": "Microsoft",
+      "title": "Microsoft Services Agreement",
+      "url": "https://www.microsoft.com/en-us/servicesagreement",
+      "page_date": "2026-07-30",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "ms-product-terms",
+      "publisher": "Microsoft",
+      "title": "Microsoft Product Terms: Online Services",
+      "url": "https://www.microsoft.com/licensing/terms/product/ForOnlineServices/all",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "ms-copilot-terms",
+      "publisher": "Microsoft",
+      "title": "Microsoft Copilot Terms of Use",
+      "url": "https://www.microsoft.com/en-us/copilot/termsofuse",
+      "page_date": "2026-08-18",
       "checked": "2026-12-02"
     },
     {
@@ -3645,6 +4169,54 @@
       "checked": "2026-12-02"
     },
     {
+      "id": "g-ws-gemini",
+      "publisher": "Google",
+      "title": "Use Gemini Apps with a work or school Google Account",
+      "url": "https://support.google.com/gemini/answer/14620100?hl=en&co=DASHER._Family%3DBusiness-Enterprise",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "g-chrome-managed",
+      "publisher": "Google",
+      "title": "Check if your Chrome browser is managed",
+      "url": "https://support.google.com/chrome/answer/9281740?hl=en&co=GENIE.Platform%3DDesktop",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "g-who-admin",
+      "publisher": "Google",
+      "title": "Who is my administrator?",
+      "url": "https://support.google.com/a/users/answer/15593939?hl=en",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "g-tos",
+      "publisher": "Google",
+      "title": "Google Terms of Service",
+      "url": "https://policies.google.com/terms?hl=en",
+      "page_date": "2026-07-30",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "g-ws-aup",
+      "publisher": "Google",
+      "title": "Google Cloud Acceptable Use Policy (applies to Google Workspace)",
+      "url": "https://workspace.google.com/intl/en/terms/use_policy/",
+      "page_date": "2026-10-12",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "g-admin-onoff",
+      "publisher": "Google",
+      "title": "Turn the Gemini App on or off",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-the-gemini-app-on-or-off?hl=en",
+      "page_date": "2026-11-10",
+      "checked": "2026-12-02"
+    },
+    {
       "id": "g-ws-hub",
       "publisher": "Google",
       "title": "Generative AI in Google Workspace Privacy Hub",
@@ -3685,6 +4257,14 @@
       "checked": "2026-12-02"
     },
     {
+      "id": "a-consumer-tos",
+      "publisher": "Anthropic",
+      "title": "Consumer Terms of Service",
+      "url": "https://www.anthropic.com/legal/consumer-terms",
+      "page_date": "2025-10-08",
+      "checked": "2026-12-02"
+    },
+    {
       "id": "a-consumer-training",
       "publisher": "Anthropic",
       "title": "Is my data used for model training?",
@@ -3698,6 +4278,46 @@
       "title": "How do I change my model improvement privacy settings?",
       "url": "https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings",
       "page_date": "2026-08-03",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "a-move-personal",
+      "publisher": "Anthropic",
+      "title": "Move your personal Claude account to a Team or Enterprise organization",
+      "url": "https://support.claude.com/en/articles/9267400-move-your-personal-claude-account-to-a-team-or-enterprise-organization",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "a-team-start",
+      "publisher": "Anthropic",
+      "title": "Get started with the Team plan",
+      "url": "https://support.claude.com/en/articles/9267247-get-started-with-the-team-plan",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "a-team-seats",
+      "publisher": "Anthropic",
+      "title": "Purchase and manage seats on Team plans",
+      "url": "https://support.claude.com/en/articles/12004354-purchase-and-manage-seats-on-team-plans",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "a-manage-members",
+      "publisher": "Anthropic",
+      "title": "Manage members on Team and Enterprise plans",
+      "url": "https://support.claude.com/en/articles/13133750-manage-members-on-team-and-enterprise-plans",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "a-account-faqs",
+      "publisher": "Anthropic",
+      "title": "Account management FAQs",
+      "url": "https://support.claude.com/en/articles/13325567-account-management-faqs",
+      "page_date": null,
       "checked": "2026-12-02"
     },
     {
@@ -3789,6 +4409,30 @@
       "checked": "2026-12-02"
     },
     {
+      "id": "ds-faq-logout",
+      "publisher": "DeepSeek",
+      "title": "DeepSeek FAQ: log out of all devices",
+      "url": "https://static.deepseek.com/faq/index.html?lang=en#/category/2/question/all-device-logout",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "ds-faq-sync",
+      "publisher": "DeepSeek",
+      "title": "DeepSeek FAQ: syncing across devices",
+      "url": "https://static.deepseek.com/faq/index.html?lang=en#/category/3/question/sync-issue",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "ds-faq-enterprise",
+      "publisher": "DeepSeek",
+      "title": "DeepSeek FAQ: personal and enterprise verification",
+      "url": "https://static.deepseek.com/faq/index.html?lang=en#/category/4/question/verification-types",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
       "id": "ds-ap-warning",
       "publisher": "DutchNews.nl (reporting the Dutch data protection authority)",
       "title": "Dutch privacy watchdog warns about uploading info to DeepSeek",
@@ -3842,7 +4486,7 @@
       "title": "DeepL Pro Terms and Conditions (last updated August 2026)",
       "url": "https://www.deepl.com/en/pro-license",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "dl-pricing",
@@ -3874,7 +4518,7 @@
       "title": "About the translation history feature",
       "url": "https://support.deepl.com/hc/en-us/articles/5873890995100-About-the-translation-history-feature",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "dl-single-user",
@@ -3922,7 +4566,7 @@
       "title": "Manage team members",
       "url": "https://support.deepl.com/hc/en-us/articles/19708578068380-Manage-team-members",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "dl-domain-capture",
@@ -3931,6 +4575,46 @@
       "url": "https://support.deepl.com/hc/en-us/articles/19750198746140-About-domain-capture",
       "page_date": null,
       "checked": "2026-12-01"
+    },
+    {
+      "id": "dl-change-plan",
+      "publisher": "DeepL",
+      "title": "Change plan",
+      "url": "https://support.deepl.com/hc/en-us/articles/360019358999-Change-plan",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "dl-add-licenses",
+      "publisher": "DeepL",
+      "title": "Add licenses to a subscription",
+      "url": "https://support.deepl.com/hc/en-us/articles/4409792993170-Add-licenses-to-a-subscription",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "dl-team-roles",
+      "publisher": "DeepL",
+      "title": "Team roles",
+      "url": "https://support.deepl.com/hc/en-us/articles/4409289884306-Team-roles",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "dl-ext-start",
+      "publisher": "DeepL",
+      "title": "Get started: DeepL browser extensions",
+      "url": "https://support.deepl.com/hc/en-us/articles/4407516019218-Get-started-DeepL-browser-extensions",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "dl-desktop-start",
+      "publisher": "DeepL",
+      "title": "Get started with DeepL desktop apps",
+      "url": "https://support.deepl.com/hc/en-us/articles/18606772245916-Get-started-with-DeepL-desktop-apps",
+      "page_date": null,
+      "checked": "2026-12-02"
     },
     {
       "id": "gr-training",
@@ -3986,7 +4670,7 @@
       "title": "Terms of Service",
       "url": "https://www.grammarly.com/terms",
       "page_date": "2025-10-29",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "gr-cba",
@@ -4085,6 +4769,54 @@
       "checked": "2026-12-01"
     },
     {
+      "id": "gr-current-plan",
+      "publisher": "Grammarly",
+      "title": "Where can I check my current plan?",
+      "url": "https://support.grammarly.com/hc/en-us/articles/36063232375949-Where-can-I-check-my-current-plan",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "gr-join-customize",
+      "publisher": "Grammarly",
+      "title": "Customize how new members join your organization's account",
+      "url": "https://support.grammarly.com/hc/en-us/articles/19489029001869-Customize-how-new-members-join-your-organization-s-account",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "gr-roles",
+      "publisher": "Grammarly",
+      "title": "Manage team member roles",
+      "url": "https://support.grammarly.com/hc/en-us/articles/360059662992-Manage-team-member-roles",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "gr-new-device",
+      "publisher": "Grammarly",
+      "title": "Access Grammarly on a new device",
+      "url": "https://support.grammarly.com/hc/en-us/articles/115000091571-Access-Grammarly-on-a-new-device",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "gr-secure",
+      "publisher": "Grammarly",
+      "title": "How can I keep my account secure?",
+      "url": "https://support.grammarly.com/hc/en-us/articles/115000090212-How-can-I-keep-my-account-secure",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "gr-desktop-guide",
+      "publisher": "Grammarly",
+      "title": "Grammarly for Windows and Grammarly for Mac user guide",
+      "url": "https://support.grammarly.com/hc/en-us/articles/4412816078349-Grammarly-for-Windows-and-Grammarly-for-Mac-user-guide",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
       "id": "nt-ai-security",
       "publisher": "Notion",
       "title": "Notion AI security practices",
@@ -4154,7 +4886,7 @@
       "title": "Personal Use Terms of Service (effective 5 April 2024; page last updated 29 September 2025)",
       "url": "https://www.notion.so/notion/Personal-Use-Terms-of-Service-00e4e5d0f2b9411cbee6493f15779500",
       "page_date": "2025-09-29",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "nt-msa",
@@ -4162,7 +4894,7 @@
       "title": "Master Subscription Agreement",
       "url": "https://www.notion.so/notion/Master-Subscription-Agreement-4e1c5dd3e3de45dfa4a8ed60f1a43da0",
       "page_date": "2026-08-17",
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "nt-dpa",
@@ -4234,7 +4966,7 @@
       "title": "Upgrade or downgrade your plan",
       "url": "https://www.notion.com/help/upgrade-or-downgrade-your-plan",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "nt-privacy-help",
@@ -4243,6 +4975,46 @@
       "url": "https://www.notion.com/help/privacy",
       "page_date": null,
       "checked": "2026-12-01"
+    },
+    {
+      "id": "nt-switch-ws",
+      "publisher": "Notion",
+      "title": "Create, join & leave Notion workspaces",
+      "url": "https://www.notion.com/help/create-delete-and-switch-workspaces",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "nt-billing",
+      "publisher": "Notion",
+      "title": "Manage billing in Notion",
+      "url": "https://www.notion.com/help/billing",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "nt-ws-settings",
+      "publisher": "Notion",
+      "title": "Workspace settings in Notion",
+      "url": "https://www.notion.com/help/workspace-settings",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "nt-owner-data",
+      "publisher": "Notion",
+      "title": "Data your workspace owner can access",
+      "url": "https://www.notion.com/help/data-accessible-by-your-workspace-owner",
+      "page_date": null,
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "nt-whos-who",
+      "publisher": "Notion",
+      "title": "Who's who in a Notion workspace",
+      "url": "https://www.notion.com/help/whos-who-in-a-workspace",
+      "page_date": null,
+      "checked": "2026-12-02"
     },
     {
       "id": "px-data",
@@ -4402,7 +5174,7 @@
       "title": "Introduction to organization admins",
       "url": "https://www.perplexity.ai/help-center/en/articles/12067853-introduction-to-organization-admins",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "px-users",
@@ -4410,7 +5182,7 @@
       "title": "User management for Enterprise organizations",
       "url": "https://www.perplexity.ai/help-center/en/articles/10352978-user-management-for-enterprise-organizations",
       "page_date": null,
-      "checked": "2026-12-01"
+      "checked": "2026-12-02"
     },
     {
       "id": "px-ent-pricing",
@@ -4419,6 +5191,38 @@
       "url": "https://www.perplexity.ai/help-center/en/articles/10352986-enterprise-pricing-and-billing-frequently-asked-questions",
       "page_date": null,
       "checked": "2026-12-01"
+    },
+    {
+      "id": "px-acct-settings",
+      "publisher": "Perplexity",
+      "title": "Account settings",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10352993-account-settings",
+      "page_date": "2026-12-01",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "px-acct-mgmt",
+      "publisher": "Perplexity",
+      "title": "Account management and security",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10352998-account-management-and-security",
+      "page_date": "2026-08-29",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "px-which-billed",
+      "publisher": "Perplexity",
+      "title": "Unrecognized charges or finding which account is billed",
+      "url": "https://www.perplexity.ai/help-center/en/articles/2026120101-unrecognized-charges-or-finding-which-account-is-billed",
+      "page_date": "2026-12-01",
+      "checked": "2026-12-02"
+    },
+    {
+      "id": "px-access-control",
+      "publisher": "Perplexity",
+      "title": "Managing users and access control",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11187370-managing-users-and-access-control",
+      "page_date": "2026-11-23",
+      "checked": "2026-12-02"
     }
   ],
   "corrected": "2026-12-02"

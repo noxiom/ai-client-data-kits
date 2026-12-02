@@ -2,6 +2,12 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 2 December 2026 (which account are you on)
+
+- **AI accounts guide** 2.4.0 (correction, same `corrected` date): every tool page's "How to tell which one someone is using" gains three parts from the vendors' own account, terms and help pages, read on 2 December 2026: what you see on screen (workspace or organisation name and switcher, Copilot's Work label and green shield, the sign-in email, plan labels, who gets the invoice, admin consoles), what the terms say about sharing one login (quoted), and whether the training setting follows the account to every device or needs checking per device or app. New data: `account` per tool (`signs`, `sharing`, `devices`, sources, check date); a test requires it. 46 new sources (169 in all).
+- The hub gets a one-minute check for beginners: four yes or no questions leading to a work account, a personal account, or a shared account to stop and fix, with links to each tool's section. Static HTML, no script; a render test checks the four questions, the three results and the links.
+- **Client data went into an AI tool**: the Dutch page's author link is `@/about`, as the website changed it when /nl/over-ons appeared, so a re-render no longer reverts it. Kit pages re-render with the guide's new styles only.
+
 ## 2 December 2026 (how to check, step by step)
 
 - **A colleague wants to use a new AI tool** 1.1.0: each of the ten questions now says what to look for, where, and in which words, as numbered steps (for example: open the privacy policy from the "Privacy" link, press Ctrl+F, search for "train", then "improve" and "model"), and "How to tell which answer it is": what each answer looks like on a vendor's page, with examples quoted from vendors' own pages read on 2 December 2026 (OpenAI, Grammarly, Perplexity, DeepL, Google, Notion, Microsoft, DeepSeek). Where no wording turns up, the step says to email the privacy contact and keep the answer. The page says when the quoted wording was read. The same steps are in the static list and the blank Word checklist. New data: `steps` per question, `looks_like` and `sources` per answer; a test requires them.

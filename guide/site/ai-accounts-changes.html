@@ -238,6 +238,15 @@ sup.cite a { text-decoration: none; }
 .switch-summary > span:last-child { flex: 1 1 200px; }
 .switch-steps { margin: 10px 0 0; padding-left: 1.4em; font-size: 0.9em; color: var(--text-soft); line-height: 1.5; display: flex; flex-direction: column; gap: 4px; }
 .switch-note { font-size: 0.84em; color: var(--text-muted); margin: 10px 0 0 !important; line-height: 1.5; }
+/* Which account are you on? The one-minute self-check on the hub. */
+.selfcheck { margin: 8px 0 14px; padding-left: 1.4em; display: flex; flex-direction: column; gap: 10px; color: var(--text-soft); line-height: 1.5; }
+.selfcheck strong { color: #f0f0f0; display: block; }
+.selfcheck-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 6px 0 14px; }
+.selfcheck-result { padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.08); background: rgba(255, 255, 255, 0.02); }
+.selfcheck-result p { margin: 8px 0 0 !important; font-size: 0.92em; color: var(--text-soft); line-height: 1.5; }
+.selfcheck-result:target { border-color: var(--accent); }
+.result-shared { border-color: rgba(255, 107, 107, 0.4); }
+.tag-shared { background: rgba(255, 107, 107, 0.15); color: #ff8a8a; }
 /* The "What changed" page, on top of guide.css. Inlined in that page only. */
 .changes-follow { border: 1px solid var(--field-border); border-radius: 12px; padding: 4px 16px 6px; margin: 0 0 8px; background: rgba(255, 255, 255, 0.02); }
 .guide .changes-follow h2 { font-size: 1.05em; margin: 12px 0 6px; }
@@ -280,7 +289,7 @@ sup.cite a { text-decoration: none; }
               <span>Last full check <strong><time datetime="2026-12-02">2 December 2026</time></strong></span>
               
               <span>Next check by <strong><time datetime="2027-01-01">1 January 2027</time></strong></span>
-              <span>9 updates since <time datetime="2026-11-22">22 November 2026</time></span>
+              <span>10 updates since <time datetime="2026-11-22">22 November 2026</time></span>
             </p>
           </div>
 
@@ -292,6 +301,15 @@ sup.cite a { text-decoration: none; }
           </div>
 
 <ol class="changes-list">
+<li class="change-entry" id="v2-4-0">
+  <p class="change-date"><time datetime="2026-12-02">2 December 2026</time><span class="change-kind change-kind-correction">Corrections</span><span class="change-version">Version 2.4.0</span></p>
+  <h2>Which account are you on, shared logins, and settings per device</h2>
+  <ul class="change-items">
+    <li><span class="change-tags"><a class="change-tool" href="/chatgpt-personal-vs-business">ChatGPT</a><a class="change-tool" href="/copilot-personal-vs-work">Copilot</a><a class="change-tool" href="/gemini-personal-vs-workspace">Gemini</a><a class="change-tool" href="/claude-personal-vs-team">Claude</a><a class="change-tool" href="/deepseek-business-data">DeepSeek</a><a class="change-tool" href="/deepl-free-vs-pro">DeepL</a><a class="change-tool" href="/grammarly-personal-vs-work">Grammarly</a><a class="change-tool" href="/notion-ai-personal-vs-business">Notion AI</a><a class="change-tool" href="/perplexity-personal-vs-enterprise">Perplexity</a></span><span class="change-text">Every tool page now says what a work account looks like on screen, what the vendor's terms say about sharing one login, and whether the training setting follows you to every device.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/chatgpt-personal-vs-business">ChatGPT</a><a class="change-tool" href="/copilot-personal-vs-work">Copilot</a><a class="change-tool" href="/gemini-personal-vs-workspace">Gemini</a><a class="change-tool" href="/claude-personal-vs-team">Claude</a><a class="change-tool" href="/deepseek-business-data">DeepSeek</a><a class="change-tool" href="/deepl-free-vs-pro">DeepL</a><a class="change-tool" href="/grammarly-personal-vs-work">Grammarly</a><a class="change-tool" href="/notion-ai-personal-vs-business">Notion AI</a><a class="change-tool" href="/perplexity-personal-vs-enterprise">Perplexity</a></span><span class="change-text">A one-minute check on the hub tells you whether you're on a work account, a personal account, or a shared account to stop and fix.</span></li>
+    <li><span class="change-tags"><a class="change-tool" href="/chatgpt-personal-vs-business">ChatGPT</a><a class="change-tool" href="/copilot-personal-vs-work">Copilot</a><a class="change-tool" href="/gemini-personal-vs-workspace">Gemini</a><a class="change-tool" href="/claude-personal-vs-team">Claude</a><a class="change-tool" href="/deepseek-business-data">DeepSeek</a><a class="change-tool" href="/deepl-free-vs-pro">DeepL</a><a class="change-tool" href="/grammarly-personal-vs-work">Grammarly</a><a class="change-tool" href="/notion-ai-personal-vs-business">Notion AI</a><a class="change-tool" href="/perplexity-personal-vs-enterprise">Perplexity</a></span><span class="change-text">OpenAI, Microsoft, Anthropic, DeepSeek, DeepL, Grammarly, Notion and Perplexity all forbid or discourage sharing one login; Google's Workspace policy rules it out for work accounts.</span></li>
+  </ul>
+</li>
 <li class="change-entry" id="v2-3-0">
   <p class="change-date"><time datetime="2026-12-02">2 December 2026</time><span class="change-kind change-kind-correction">Corrections</span><span class="change-version">Version 2.3.0</span></p>
   <h2>How to switch training <strong>off</strong>, step by step, for every plan</h2>
