@@ -35,6 +35,7 @@ test("data: ten questions, each with where to look and answers that each mean so
   const ids = kit.questions.map((q) => q.id);
   assert.equal(new Set(ids).size, ids.length, "question ids are unique");
   const guideFields = new Set(data.fields.map((f) => f.id));
+  const allIds = new Set([...data.sources, ...kit.sources].map((x) => x.id));
   for (const q of kit.questions) {
     assert.match(q.q, /\?$/, `${q.id}: a question ends with a question mark`);
     assert.ok(q.why.length > 20 && q.look.length > 20, `${q.id}: why and where to look`);
@@ -49,6 +50,15 @@ test("data: ten questions, each with where to look and answers that each mean so
     assert.ok(q.options.some((o) => o.tone !== "good"), `${q.id}: at least one answer that isn't`);
     if (q.id !== "account") assert.ok(q.options.some((o) => o.tone === "unknown"), `${q.id}: "the vendor doesn't say" is an answer`);
     if (q.maps_to !== null) assert.ok(guideFields.has(q.maps_to), `${q.id}: maps to unknown guide field ${q.maps_to}`);
+    // Where to look, as steps someone can follow, and what each answer
+    // looks like on a vendor's page; quoted examples cite their source.
+    assert.ok(Array.isArray(q.steps) && q.steps.length >= 2, `${q.id}: at least two steps`);
+    for (const step of q.steps) assert.ok(step.length >= 20 && /[.:]$/.test(step), `${q.id}: a step is a sentence: ${step}`);
+    for (const o of q.options) {
+      assert.ok(typeof o.looks_like === "string" && o.looks_like.length > 20, `${q.id}.${o.id}: what this answer looks like`);
+      if (/"[^"]{20,}"/.test(o.looks_like)) assert.ok((o.sources || []).length > 0, `${q.id}.${o.id}: quoted vendor wording needs its source`);
+      for (const id of o.sources || []) assert.ok(allIds.has(id), `${q.id}.${o.id}: unknown source ${id}`);
+    }
   }
   // The questions cover every fact the guide records, except the price.
   const mapped = new Set(kit.questions.map((q) => q.maps_to).filter(Boolean));

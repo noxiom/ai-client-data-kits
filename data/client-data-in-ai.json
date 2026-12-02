@@ -2,13 +2,20 @@
   "id": "client-data-in-ai",
   "title": "Client data went into an AI tool",
   "description": "What an employee and a small firm do in the first 72 hours after client or company data went into an AI tool: record it, contain it, assess the risk, decide on reporting to the Dutch data protection authority, and fix the cause.",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "status": "release",
   "checked": "2026-12-01",
   "next_review": "2027-01-01",
   "uses_dataset": "ai-accounts",
-  "license": { "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/" },
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
   "changelog": [
+    {
+      "date": "2026-12-02",
+      "change": "The per-tool notes name the exact place of each training setting, from the AI accounts guide 2.3.0 (vendors' training pages re-read on 2 December 2026): Claude's \"Help Improve our AI models\" under Settings > Privacy, Grammarly's toggle at account.grammarly.com/security/privacy, Perplexity's \"AI data retention\" under Settings > Preferences, and the DeepSeek setting its terms name without saying where it is. No change to the steps or the record."
+    },
     {
       "date": "2026-12-01",
       "change": "Full check: every source re-read on 1 December 2026. The EDPB guidelines (still version 2.0 of 28 March 2023) and the AP's reporting page (last edited 22 July 2026) still say what the steps rely on; the EDPB link goes to the file's current address. The per-tool notes and account facts come from the AI accounts guide, fully checked the same day (guide 2.2.0), which now lists ChatGPT Go and Claude Ultra with the personal plans. No change to the steps or the record."
@@ -21,16 +28,27 @@
       "date": "2026-12-01",
       "change": "The four tools added to the AI accounts guide on 1 December 2026 (DeepL, Grammarly, Notion AI and Perplexity) are in the record builder's account list and in the per-tool notes on both staff pages. Their Dutch notes were written with AI and link to the English tool pages. Each account shows the date its facts were checked. No change to the steps or the record."
     },
-    { "date": "2026-11-29", "change": "Full check: every source re-read on 29 November 2026. The EDPB guidelines and the AP's reporting page still say what the steps rely on; the AP page now shows its date (last edited 22 July 2026). The per-tool notes and account facts come from the AI accounts guide, fully checked the same day (guide 1.3.0). No change to the steps or the record." },
+    {
+      "date": "2026-11-29",
+      "change": "Full check: every source re-read on 29 November 2026. The EDPB guidelines and the AP's reporting page still say what the steps rely on; the AP page now shows its date (last edited 22 July 2026). The per-tool notes and account facts come from the AI accounts guide, fully checked the same day (guide 1.3.0). No change to the steps or the record."
+    },
     {
       "date": "2026-11-23",
       "change": "The staff pages state the reporting rule as the law puts it: report unless the breach is unlikely to put anyone at risk, as soon as possible and within 72 hours where possible, tell the people concerned when the risk is high, and if the firm handles the data for a client, tell that client, who decides. Dutch wording fixes on the Dutch page."
     },
-    { "date": "2026-11-23", "change": "A Dutch version of the staff page at /nl/klantgegevens-in-ai-tool, with a Dutch staff handout in Word. The Dutch text was written with AI." },
-    { "date": "2026-11-23", "change": "Easier on phones (larger touch targets, a save bar, Share). An AI assistant can now fill in the record: copy its instructions, paste its answer back. Save to continue later as .json; the record itself saves as Word." },
-    { "date": "2026-11-23", "change": "First version: a page for staff, a page for the firm with the incident record builder, and Word templates for the record and a staff handout." }
+    {
+      "date": "2026-11-23",
+      "change": "A Dutch version of the staff page at /nl/klantgegevens-in-ai-tool, with a Dutch staff handout in Word. The Dutch text was written with AI."
+    },
+    {
+      "date": "2026-11-23",
+      "change": "Easier on phones (larger touch targets, a save bar, Share). An AI assistant can now fill in the record: copy its instructions, paste its answer back. Save to continue later as .json; the record itself saves as Word."
+    },
+    {
+      "date": "2026-11-23",
+      "change": "First version: a page for staff, a page for the firm with the incident record builder, and Word templates for the record and a staff handout."
+    }
   ],
-
   "sources": [
     {
       "id": "edpb-breach",
@@ -50,7 +68,6 @@
       "note": "Read in full on 1 Dec 2026 (a direct request returned the page; on 29 Nov automated fetching tools got HTTP 403 from the AP site). The page says it was last edited on 22 July 2026."
     }
   ],
-
   "employee": {
     "slug": "pasted-company-data-into-ai",
     "seo_title": "Pasted company or client data into ChatGPT? What to do now",
@@ -91,7 +108,9 @@
     ],
     "message": "Hi [name], I need to report something. On [date] at about [time] I put [describe the kind of information, not the information itself] from [a client / our own files] into [tool], using my [personal / work] account. I have [not yet] deleted the conversation. Can we talk today?",
     "work_account": "If your firm gave you a work account (for example ChatGPT Business, or Copilot with the green shield) and its rules allow this kind of information in it, this may not be an incident at all. The Dutch data protection authority says that when chatbot use is part of an organisation's policy, it is not a data breach. If you're not sure what the rules allow, tell your manager anyway.",
-    "work_account_sources": ["ap-chatbots"],
+    "work_account_sources": [
+      "ap-chatbots"
+    ],
     "next": [
       "Your firm writes the incident down.",
       "It assesses the risk to the people whose information it was.",
@@ -103,7 +122,10 @@
       {
         "q": "Is it a data breach if I put client data into ChatGPT?",
         "a": "If it included personal data and you used the tool against your employer's agreements, the Dutch data protection authority says it is a data breach. It has to be reported to the authority unless it is unlikely to put the people concerned at any risk. Your firm makes that call.",
-        "sources": ["ap-chatbots", "gdpr"]
+        "sources": [
+          "ap-chatbots",
+          "gdpr"
+        ]
       },
       {
         "q": "Should I delete the conversation straight away?",
@@ -118,7 +140,9 @@
       {
         "q": "It was company information, but nothing about people. Does it still matter?",
         "a": "It isn't a personal data breach under the GDPR, because no personal data was involved. It can still matter: client contracts often require confidentiality, and the tool may keep or train on what you typed. Tell your manager so the firm can check.",
-        "sources": ["gdpr"]
+        "sources": [
+          "gdpr"
+        ]
       },
       {
         "q": "Can my employer see what I typed into ChatGPT?",
@@ -171,7 +195,6 @@
       "handout_work": "If you used a work account"
     }
   },
-
   "employee_nl": {
     "lang": "nl",
     "slug": "nl/klantgegevens-in-ai-tool",
@@ -215,7 +238,9 @@
     ],
     "message": "Hoi [naam], ik moet iets melden. Op [datum] rond [tijd] heb ik [beschrijf het soort gegevens, niet de gegevens zelf] van [een klant / ons eigen bedrijf] in [tool] gezet, met mijn [privé / werk]account. Ik heb het gesprek [nog niet] verwijderd. Kunnen we vandaag even praten?",
     "work_account": "Heeft je bedrijf je een werkaccount gegeven (bijvoorbeeld ChatGPT Business, of Copilot met het groene schild) en staan jullie afspraken dit soort gegevens daarin toe? Dan is het misschien helemaal geen incident. Volgens de Autoriteit Persoonsgegevens is het geen datalek als het gebruik van de chatbot bij het beleid van de organisatie hoort. Weet je niet zeker wat de afspraken toestaan, meld het dan toch.",
-    "work_account_sources": ["ap-chatbots"],
+    "work_account_sources": [
+      "ap-chatbots"
+    ],
     "next": [
       "Je bedrijf legt het incident vast.",
       "Het beoordeelt het risico voor de mensen van wie de gegevens zijn.",
@@ -227,12 +252,18 @@
       {
         "q": "Is het een datalek als ik klantgegevens in ChatGPT zet?",
         "a": "Zaten er persoonsgegevens bij en gebruikte je de tool tegen de afspraken met je werkgever in, dan is het volgens de Autoriteit Persoonsgegevens een datalek. Het moet gemeld worden bij de AP, tenzij het waarschijnlijk geen risico oplevert voor de mensen om wie het gaat. Dat beoordeelt je bedrijf.",
-        "sources": ["ap-chatbots", "gdpr"]
+        "sources": [
+          "ap-chatbots",
+          "gdpr"
+        ]
       },
       {
         "q": "Binnen hoeveel tijd moet een datalek gemeld worden?",
         "a": "Zo snel mogelijk, en waar het kan binnen 72 uur nadat het bedrijf ervan weet. Een latere melding moet de reden voor de vertraging noemen. Melden is de taak van je bedrijf, niet van jou. Jouw deel is dat het bedrijf het vandaag weet.",
-        "sources": ["gdpr", "edpb-breach"]
+        "sources": [
+          "gdpr",
+          "edpb-breach"
+        ]
       },
       {
         "q": "Moet ik het gesprek meteen verwijderen?",
@@ -247,7 +278,9 @@
       {
         "q": "Het waren bedrijfsgegevens, maar niets over personen. Maakt het dan uit?",
         "a": "Dan is het geen datalek onder de AVG, want er zaten geen persoonsgegevens bij. Het kan toch uitmaken: contracten met klanten eisen vaak geheimhouding, en de tool kan bewaren of trainen op wat je typte. Meld het bij je leidinggevende, zodat het bedrijf het kan nagaan.",
-        "sources": ["gdpr"]
+        "sources": [
+          "gdpr"
+        ]
       },
       {
         "q": "Kan mijn werkgever zien wat ik in ChatGPT typ?",
@@ -261,18 +294,24 @@
       }
     ],
     "tool_notes_from": "2026-12-01",
-    "article_sections": ["chatgpt", "copilot", "gemini", "claude", "deepseek"],
+    "article_sections": [
+      "chatgpt",
+      "copilot",
+      "gemini",
+      "claude",
+      "deepseek"
+    ],
     "english_suffix": "(Engels)",
     "tool_notes": {
       "chatgpt": "Verwijder in een privéaccount het gesprek: OpenAI wist verwijderde chats binnen 30 dagen definitief. Is er een bestand geüpload, vink dan bij het verwijderen \"Also delete files uploaded or created in this chat\" aan, of verwijder het bestand uit de Library, want anders blijft daar een opgeslagen kopie staan. Kijk of \"Improve the model for everyone\" op dat moment aanstond, en noteer het.",
       "copilot": "Verwijder in de consumentenapp het gesprek uit de chatlijst. De pagina's van Microsoft over de vernieuwde app zeggen niet hoe lang verwijderde of bewaarde chats blijven bestaan. Noteer dat je dat niet kon nagaan.",
       "gemini": "Verwijder in een privéaccount de chat uit de Gemini-geschiedenis. Let op: chats die al zijn gekozen voor beoordeling door mensen, worden tot drie jaar bewaard en verdwijnen niet met de geschiedenis.",
-      "claude": "Verwijder in een privéaccount de chat: Anthropic verwijdert die binnen 30 dagen uit de opslag. Stond de instelling Model Improvement aan, dan kunnen gegevens zonder directe identificatie al in trainingsprocessen zitten, waar Anthropic ze tot vijf jaar kan bewaren. Noteer of de instelling aan- of uitstond.",
-      "deepseek": "Wis de chatgeschiedenis in de instellingen van DeepSeek. Volgens het privacybeleid van DeepSeek oefen je je privacyrechten uit, ook bezwaar tegen training, door te mailen naar privacy@deepseek.com. Noteer wat je vroeg en wanneer.",
+      "claude": "Verwijder in een privéaccount de chat: Anthropic verwijdert die binnen 30 dagen uit de opslag. Stond de instelling voor modelverbetering aan (\"Help Improve our AI models\", onder Settings > Privacy), dan kunnen gegevens zonder directe identificatie al in trainingsprocessen zitten, waar Anthropic ze tot vijf jaar kan bewaren. Noteer of de instelling aan- of uitstond.",
+      "deepseek": "Wis de chatgeschiedenis in de instellingen van DeepSeek. Volgens het privacybeleid van DeepSeek oefen je je privacyrechten uit, ook bezwaar tegen training, door te mailen naar privacy@deepseek.com; de gebruiksvoorwaarden noemen ook een instelling, \"Improve the model for everyone\", maar zeggen niet waar die staat. Noteer wat je vroeg en wanneer.",
       "deepl": "De webvertaler bewaart geen geschiedenis; wis in de desktop- en mobiele apps de geschiedenis onder History. Volgens DeepL worden teksten uit de gratis versie een beperkte periode gebruikt om de modellen te trainen, en DeepL zegt niet of je een tekst er weer uit kunt halen. Vraag het via privacy@deepl.com en noteer wat je vroeg en wanneer.",
-      "grammarly": "Verwijder het document in de Grammarly Editor en leeg de prullenbak; verwijderde documenten blijven daar anders 30 dagen staan. Zet \"Product Improvement and Training\" uit in de privacyinstellingen van het account. Grammarly zegt niet of dat ook geldt voor tekst die al is gebruikt. Noteer wat je deed en wanneer.",
+      "grammarly": "Verwijder het document in de Grammarly Editor en leeg de prullenbak; verwijderde documenten blijven daar anders 30 dagen staan. Zet \"Product Improvement and Training\" uit op account.grammarly.com/security/privacy (Pro voor één gebruiker: account.grammarly.com/admin/data_settings). Grammarly zegt niet of dat ook geldt voor tekst die al is gebruikt. Noteer wat je deed en wanneer.",
       "notion": "Verwijder de pagina. Die blijft 30 dagen in de prullenbak en wordt daarna nog 30 dagen bewaard voordat Notion hem definitief verwijdert. Bij Free, Plus en Business verwijdert de AI-leverancier zijn kopie binnen 30 dagen. Noteer wat je deed en wanneer.",
-      "perplexity": "Verwijder de sessie in de Library; daarmee verdwijnen ook de geüploade bestanden. Zet daarna \"AI data retention\" uit onder Settings, Preferences. Volgens Perplexity geldt dat alleen voor gegevens vanaf dat moment: wat al voor training is verzameld, kan niet meer worden verwijderd. Noteer wat je deed en wanneer."
+      "perplexity": "Verwijder de sessie in de Library; daarmee verdwijnen ook de geüploade bestanden. Zet daarna \"AI data retention\" uit onder Settings > Preferences (Artificial Intelligence). Volgens Perplexity geldt dat alleen voor gegevens vanaf dat moment: wat al voor training is verzameld, kan niet meer worden verwijderd. Noteer wat je deed en wanneer."
     },
     "handout": {
       "title": "Per ongeluk bedrijfsgegevens in een AI-tool gezet?",
@@ -314,13 +353,28 @@
       "handout_work": "Als je een werkaccount gebruikte"
     },
     "changelog": [
-      { "date": "2026-12-01", "change": "Alle bronnen opnieuw gecontroleerd op 1 december 2026. De richtlijnen van de EDPB en de meldpagina van de AP zeggen nog steeds waar de stappen op steunen. De informatie per AI-tool komt uit de gids over AI-accounts, die dezelfde dag volledig is gecontroleerd en nu ook ChatGPT Go en Claude Ultra bij de privé-abonnementen noemt. De stappen zijn niet veranderd." },
-      { "date": "2026-12-01", "change": "Bij ChatGPT staat nu ook dat je geüploade bestanden verwijdert: wie een chat verwijdert, houdt de bestanden in de Library, tenzij je aanvinkt dat ze mee verwijderd worden. De informatie per AI-tool komt uit de gids over AI-accounts, waarin alle negen tools op 1 december 2026 zijn gecontroleerd. De stappen zijn niet veranderd." },
-      { "date": "2026-11-29", "change": "Alle bronnen opnieuw gecontroleerd. De informatie per AI-tool komt uit de gids over AI-accounts, die dezelfde dag volledig is gecontroleerd. De stappen zijn niet veranderd." },
-      { "date": "2026-11-23", "change": "Eerste Nederlandse versie van de pagina voor medewerkers, met een Word-instructie om uit te delen." }
+      {
+        "date": "2026-12-02",
+        "change": "De notities per AI-tool noemen nu precies waar de traininginstelling staat, uit de gids over AI-accounts 2.3.0 (de trainingspagina's van de leveranciers opnieuw gelezen op 2 december 2026): bij Claude \"Help Improve our AI models\" onder Settings > Privacy, bij Grammarly de schakelaar op account.grammarly.com/security/privacy, bij Perplexity \"AI data retention\" onder Settings > Preferences, en bij DeepSeek de instelling die de voorwaarden noemen zonder te zeggen waar die staat. Door AI geschreven voor een Nederlandse lezer."
+      },
+      {
+        "date": "2026-12-01",
+        "change": "Alle bronnen opnieuw gecontroleerd op 1 december 2026. De richtlijnen van de EDPB en de meldpagina van de AP zeggen nog steeds waar de stappen op steunen. De informatie per AI-tool komt uit de gids over AI-accounts, die dezelfde dag volledig is gecontroleerd en nu ook ChatGPT Go en Claude Ultra bij de privé-abonnementen noemt. De stappen zijn niet veranderd."
+      },
+      {
+        "date": "2026-12-01",
+        "change": "Bij ChatGPT staat nu ook dat je geüploade bestanden verwijdert: wie een chat verwijdert, houdt de bestanden in de Library, tenzij je aanvinkt dat ze mee verwijderd worden. De informatie per AI-tool komt uit de gids over AI-accounts, waarin alle negen tools op 1 december 2026 zijn gecontroleerd. De stappen zijn niet veranderd."
+      },
+      {
+        "date": "2026-11-29",
+        "change": "Alle bronnen opnieuw gecontroleerd. De informatie per AI-tool komt uit de gids over AI-accounts, die dezelfde dag volledig is gecontroleerd. De stappen zijn niet veranderd."
+      },
+      {
+        "date": "2026-11-23",
+        "change": "Eerste Nederlandse versie van de pagina voor medewerkers, met een Word-instructie om uit te delen."
+      }
     ]
   },
-
   "owner": {
     "slug": "ai-data-incident",
     "seo_title": "Client data went into an AI tool: the first 72 hours",
@@ -335,7 +389,10 @@
         "when": "First hour",
         "text": "Which tool and account, when, what kind of data and whose, how it went in, who found it. Describe the data; don't copy it.",
         "detail": "The GDPR requires a record of every personal data breach, including the ones you don't report: the facts, the effects and what you did about it. The record builder below produces one.",
-        "sources": ["gdpr", "edpb-breach"]
+        "sources": [
+          "gdpr",
+          "edpb-breach"
+        ]
       },
       {
         "id": "contain",
@@ -351,7 +408,9 @@
         "when": "Day 1",
         "text": "Is this your firm's own data, or do you handle it for a client under a processing agreement?",
         "detail": "If you are the client's processor, tell the client without undue delay. The client assesses the risk and decides about the authority; your processing agreement may set its own deadline. If you are the controller, the next steps are yours.",
-        "sources": ["edpb-breach"]
+        "sources": [
+          "edpb-breach"
+        ]
       },
       {
         "id": "assess",
@@ -359,7 +418,9 @@
         "when": "Day 1 to 2",
         "text": "To the people whose data it was: how sensitive, how many, can it be undone, can the recipient be relied on.",
         "detail": "These are the criteria the European data protection authorities use. The record builder shows which of your answers point towards reporting and which may lower the risk. It never decides for you.",
-        "sources": ["edpb-breach"]
+        "sources": [
+          "edpb-breach"
+        ]
       },
       {
         "id": "decide",
@@ -367,7 +428,11 @@
         "when": "Within 72 hours",
         "text": "Report to the Autoriteit Persoonsgegevens unless the breach is unlikely to put anyone at risk. Tell the people concerned too if the risk is high.",
         "detail": "The 72 hours run from when your firm became reasonably certain that personal data was compromised. If you don't have every detail yet, you can report in phases. Record the decision and the reasons, whichever way it goes.",
-        "sources": ["gdpr", "edpb-breach", "ap-report"]
+        "sources": [
+          "gdpr",
+          "edpb-breach",
+          "ap-report"
+        ]
       },
       {
         "id": "fix",
@@ -382,27 +447,40 @@
       {
         "q": "Do we have to report it to the Autoriteit Persoonsgegevens?",
         "a": "Only you can decide that. The rule: report within 72 hours of becoming aware, unless the breach is unlikely to result in a risk to the people concerned. The Dutch authority says reporting is mandatory in many chatbot cases. The European guidance says that if in doubt, you should report.",
-        "sources": ["gdpr", "ap-chatbots", "edpb-breach"]
+        "sources": [
+          "gdpr",
+          "ap-chatbots",
+          "edpb-breach"
+        ]
       },
       {
         "q": "When do the 72 hours start?",
         "a": "When your firm has a reasonable degree of certainty that personal data was compromised. A short first investigation to establish that doesn't count, but it should start straight away.",
-        "sources": ["edpb-breach"]
+        "sources": [
+          "edpb-breach"
+        ]
       },
       {
         "q": "We handle this data for a client. Who reports?",
         "a": "If you are the client's processor, your duty is to tell the client without undue delay. You don't have to assess the risk first; the client does that and decides about reporting. Your processing agreement may set a shorter deadline.",
-        "sources": ["edpb-breach"]
+        "sources": [
+          "edpb-breach"
+        ]
       },
       {
         "q": "We decided not to report. Do we still need a record?",
         "a": "Yes. The GDPR requires a record of every personal data breach, including the facts, the effects and what you did. The authority can ask to see it.",
-        "sources": ["gdpr", "edpb-breach"]
+        "sources": [
+          "gdpr",
+          "edpb-breach"
+        ]
       },
       {
         "q": "Was it a breach if the employee used a work account we pay for?",
         "a": "If using it with this data was within your rules, the Dutch authority doesn't treat it as a data breach, though it says such use is often not permitted by law. Record what happened and check that the use had a proper basis.",
-        "sources": ["ap-chatbots"]
+        "sources": [
+          "ap-chatbots"
+        ]
       },
       {
         "q": "Does this page send or keep what I type?",
@@ -411,7 +489,6 @@
       }
     ]
   },
-
   "record": {
     "intro": "Describe the data by type. Don't enter the data itself, or the names of the people or the client: add those in your own copy.",
     "sections": [
@@ -419,200 +496,536 @@
         "id": "discovery",
         "title": "Discovery",
         "fields": [
-          { "id": "aware_at", "type": "datetime", "label": "When did the firm become aware?", "hint": "When someone responsible was reasonably certain that personal data went in. The 72 hours count from here." },
-          { "id": "reported_by", "type": "select", "label": "How was it found?", "options": [
-            ["self", "They reported it themselves"],
-            ["colleague", "A colleague noticed"],
-            ["outside", "A client or outsider told us"],
-            ["check", "We found it in a check"]
-          ] }
+          {
+            "id": "aware_at",
+            "type": "datetime",
+            "label": "When did the firm become aware?",
+            "hint": "When someone responsible was reasonably certain that personal data went in. The 72 hours count from here."
+          },
+          {
+            "id": "reported_by",
+            "type": "select",
+            "label": "How was it found?",
+            "options": [
+              [
+                "self",
+                "They reported it themselves"
+              ],
+              [
+                "colleague",
+                "A colleague noticed"
+              ],
+              [
+                "outside",
+                "A client or outsider told us"
+              ],
+              [
+                "check",
+                "We found it in a check"
+              ]
+            ]
+          }
         ]
       },
       {
         "id": "what",
         "title": "What happened",
         "fields": [
-          { "id": "happened_at", "type": "datetime", "label": "When did it happen (roughly)?", "optional": true },
-          { "id": "plan", "type": "plan", "label": "Which tool and account?", "hint": "Not sure? Each tool page in the AI accounts guide explains how to tell a personal account from a work account." },
-          { "id": "how", "type": "select", "label": "How did it go in?", "options": [
-            ["pasted", "Pasted or typed text"],
-            ["upload", "Uploaded a file"],
-            ["connected", "Connected mailbox or drive"],
-            ["meeting", "Meeting recording or transcript"],
-            ["other", "Something else"]
-          ] },
-          { "id": "rules", "type": "radio", "label": "Was this within your rules for AI tools?", "options": [
-            ["allowed", "Allowed under our rules"],
-            ["against", "Against our rules"],
-            ["none", "We have no rules on this"],
-            ["unsure", "Not sure"]
-          ] },
-          { "id": "training", "type": "radio", "label": "Was the tool's training setting on at the time?", "options": [
-            ["on", "On"],
-            ["off", "Off, or a temporary chat"],
-            ["unsure", "Not sure"],
-            ["na", "Not applicable: work account"]
-          ] },
-          { "id": "shared", "type": "radio", "label": "Was the chat shared with a link?", "options": [
-            ["yes", "Yes"],
-            ["no", "No"],
-            ["unsure", "Not sure"]
-          ] }
+          {
+            "id": "happened_at",
+            "type": "datetime",
+            "label": "When did it happen (roughly)?",
+            "optional": true
+          },
+          {
+            "id": "plan",
+            "type": "plan",
+            "label": "Which tool and account?",
+            "hint": "Not sure? Each tool page in the AI accounts guide explains how to tell a personal account from a work account."
+          },
+          {
+            "id": "how",
+            "type": "select",
+            "label": "How did it go in?",
+            "options": [
+              [
+                "pasted",
+                "Pasted or typed text"
+              ],
+              [
+                "upload",
+                "Uploaded a file"
+              ],
+              [
+                "connected",
+                "Connected mailbox or drive"
+              ],
+              [
+                "meeting",
+                "Meeting recording or transcript"
+              ],
+              [
+                "other",
+                "Something else"
+              ]
+            ]
+          },
+          {
+            "id": "rules",
+            "type": "radio",
+            "label": "Was this within your rules for AI tools?",
+            "options": [
+              [
+                "allowed",
+                "Allowed under our rules"
+              ],
+              [
+                "against",
+                "Against our rules"
+              ],
+              [
+                "none",
+                "We have no rules on this"
+              ],
+              [
+                "unsure",
+                "Not sure"
+              ]
+            ]
+          },
+          {
+            "id": "training",
+            "type": "radio",
+            "label": "Was the tool's training setting on at the time?",
+            "options": [
+              [
+                "on",
+                "On"
+              ],
+              [
+                "off",
+                "Off, or a temporary chat"
+              ],
+              [
+                "unsure",
+                "Not sure"
+              ],
+              [
+                "na",
+                "Not applicable: work account"
+              ]
+            ]
+          },
+          {
+            "id": "shared",
+            "type": "radio",
+            "label": "Was the chat shared with a link?",
+            "options": [
+              [
+                "yes",
+                "Yes"
+              ],
+              [
+                "no",
+                "No"
+              ],
+              [
+                "unsure",
+                "Not sure"
+              ]
+            ]
+          }
         ]
       },
       {
         "id": "data",
         "title": "The data",
         "fields": [
-          { "id": "categories", "type": "checkbox", "label": "What kind of data went in?", "options": [
-            ["contact", "Names and contact details"],
-            ["financial", "Financial details: bank account, salary, invoices, debts"],
-            ["id_numbers", "Identity numbers or documents: BSN, passport, driving licence"],
-            ["health", "Health information, including sick leave"],
-            ["special", "Other special categories: ethnic origin, religion, political views, trade union membership, sexual orientation, biometric or genetic data"],
-            ["criminal", "Criminal records or offences"],
-            ["children", "Data about children"],
-            ["hr", "Employee or job applicant information: CVs, assessments"],
-            ["credentials", "Passwords, access keys or tokens"],
-            ["business", "Confidential business information, no personal data"],
-            ["unsure", "Not sure what was in it"]
-          ] },
-          { "id": "people", "type": "select", "label": "About how many people's data?", "options": [
-            ["1", "1"],
-            ["2-10", "2 to 10"],
-            ["11-100", "11 to 100"],
-            ["101-1000", "101 to 1,000"],
-            ["1000+", "More than 1,000"],
-            ["unknown", "Not known yet"]
-          ] },
-          { "id": "whose", "type": "checkbox", "label": "Whose data?", "options": [
-            ["client", "A client's customers or staff"],
-            ["staff", "Our own staff"],
-            ["applicants", "Job applicants"],
-            ["other", "Someone else"]
-          ] },
-          { "id": "description", "type": "textarea", "label": "Short description", "hint": "By type only. For example: \"payroll export with names, salaries and bank account numbers of about 40 employees of a client\".", "optional": true }
+          {
+            "id": "categories",
+            "type": "checkbox",
+            "label": "What kind of data went in?",
+            "options": [
+              [
+                "contact",
+                "Names and contact details"
+              ],
+              [
+                "financial",
+                "Financial details: bank account, salary, invoices, debts"
+              ],
+              [
+                "id_numbers",
+                "Identity numbers or documents: BSN, passport, driving licence"
+              ],
+              [
+                "health",
+                "Health information, including sick leave"
+              ],
+              [
+                "special",
+                "Other special categories: ethnic origin, religion, political views, trade union membership, sexual orientation, biometric or genetic data"
+              ],
+              [
+                "criminal",
+                "Criminal records or offences"
+              ],
+              [
+                "children",
+                "Data about children"
+              ],
+              [
+                "hr",
+                "Employee or job applicant information: CVs, assessments"
+              ],
+              [
+                "credentials",
+                "Passwords, access keys or tokens"
+              ],
+              [
+                "business",
+                "Confidential business information, no personal data"
+              ],
+              [
+                "unsure",
+                "Not sure what was in it"
+              ]
+            ]
+          },
+          {
+            "id": "people",
+            "type": "select",
+            "label": "About how many people's data?",
+            "options": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "2-10",
+                "2 to 10"
+              ],
+              [
+                "11-100",
+                "11 to 100"
+              ],
+              [
+                "101-1000",
+                "101 to 1,000"
+              ],
+              [
+                "1000+",
+                "More than 1,000"
+              ],
+              [
+                "unknown",
+                "Not known yet"
+              ]
+            ]
+          },
+          {
+            "id": "whose",
+            "type": "checkbox",
+            "label": "Whose data?",
+            "options": [
+              [
+                "client",
+                "A client's customers or staff"
+              ],
+              [
+                "staff",
+                "Our own staff"
+              ],
+              [
+                "applicants",
+                "Job applicants"
+              ],
+              [
+                "other",
+                "Someone else"
+              ]
+            ]
+          },
+          {
+            "id": "description",
+            "type": "textarea",
+            "label": "Short description",
+            "hint": "By type only. For example: \"payroll export with names, salaries and bank account numbers of about 40 employees of a client\".",
+            "optional": true
+          }
         ]
       },
       {
         "id": "role",
         "title": "Your firm's role",
         "fields": [
-          { "id": "role", "type": "radio", "label": "For this data, is your firm the controller or a processor?", "options": [
-            ["controller", "Controller: our own data, or we decide what happens with it"],
-            ["processor", "Processor: we handle it for a client under a processing agreement"],
-            ["unsure", "Not sure"]
-          ] }
+          {
+            "id": "role",
+            "type": "radio",
+            "label": "For this data, is your firm the controller or a processor?",
+            "options": [
+              [
+                "controller",
+                "Controller: our own data, or we decide what happens with it"
+              ],
+              [
+                "processor",
+                "Processor: we handle it for a client under a processing agreement"
+              ],
+              [
+                "unsure",
+                "Not sure"
+              ]
+            ]
+          }
         ]
       },
       {
         "id": "contain",
         "title": "Containment",
         "fields": [
-          { "id": "actions", "type": "actions", "label": "What has been done? Tick each step as it happens; the time is added to the record.", "options": [
-            ["deleted", "Conversation deleted"],
-            ["link", "Share link removed"],
-            ["training_off", "Training setting switched off"],
-            ["secrets", "Passwords or keys that went in changed"],
-            ["vendor", "Vendor asked to delete the data, where it offers that"],
-            ["client", "Client informed"],
-            ["contact", "Privacy officer or adviser involved"]
-          ] }
+          {
+            "id": "actions",
+            "type": "actions",
+            "label": "What has been done? Tick each step as it happens; the time is added to the record.",
+            "options": [
+              [
+                "deleted",
+                "Conversation deleted"
+              ],
+              [
+                "link",
+                "Share link removed"
+              ],
+              [
+                "training_off",
+                "Training setting switched off"
+              ],
+              [
+                "secrets",
+                "Passwords or keys that went in changed"
+              ],
+              [
+                "vendor",
+                "Vendor asked to delete the data, where it offers that"
+              ],
+              [
+                "client",
+                "Client informed"
+              ],
+              [
+                "contact",
+                "Privacy officer or adviser involved"
+              ]
+            ]
+          }
         ]
       },
       {
         "id": "decision",
         "title": "Decision",
         "fields": [
-          { "id": "decision", "type": "radio", "label": "Report to the Autoriteit Persoonsgegevens?", "options": [
-            ["report", "Yes, reported"],
-            ["no", "No: unlikely to result in a risk to the people concerned"],
-            ["client", "Not ours to decide: we are the processor and told the client"],
-            ["open", "Not decided yet"]
-          ] },
-          { "id": "individuals", "type": "radio", "label": "Tell the people concerned?", "options": [
-            ["yes", "Yes"],
-            ["no", "No: the risk is not high"],
-            ["open", "Not decided yet"]
-          ] },
-          { "id": "reasons", "type": "textarea", "label": "Reasons for the decision", "hint": "Which factors weighed most, and who advised." },
-          { "id": "decided_by", "type": "text", "label": "Decided by (role)", "hint": "For example: owner, after advice from our privacy adviser." },
-          { "id": "fix", "type": "textarea", "label": "What changes so it doesn't happen again", "optional": true }
+          {
+            "id": "decision",
+            "type": "radio",
+            "label": "Report to the Autoriteit Persoonsgegevens?",
+            "options": [
+              [
+                "report",
+                "Yes, reported"
+              ],
+              [
+                "no",
+                "No: unlikely to result in a risk to the people concerned"
+              ],
+              [
+                "client",
+                "Not ours to decide: we are the processor and told the client"
+              ],
+              [
+                "open",
+                "Not decided yet"
+              ]
+            ]
+          },
+          {
+            "id": "individuals",
+            "type": "radio",
+            "label": "Tell the people concerned?",
+            "options": [
+              [
+                "yes",
+                "Yes"
+              ],
+              [
+                "no",
+                "No: the risk is not high"
+              ],
+              [
+                "open",
+                "Not decided yet"
+              ]
+            ]
+          },
+          {
+            "id": "reasons",
+            "type": "textarea",
+            "label": "Reasons for the decision",
+            "hint": "Which factors weighed most, and who advised."
+          },
+          {
+            "id": "decided_by",
+            "type": "text",
+            "label": "Decided by (role)",
+            "hint": "For example: owner, after advice from our privacy adviser."
+          },
+          {
+            "id": "fix",
+            "type": "textarea",
+            "label": "What changes so it doesn't happen again",
+            "optional": true
+          }
         ]
       }
     ]
   },
-
   "assistant": {
     "intro": "On your phone, or rather talk it through? An AI assistant can ask you the questions and fill in the record. You paste its answer back here, check it, and save.",
     "caution": "Use your firm's work account for this, not a personal one, and describe the data by type, never the data itself.",
     "prompt": "Help me fill in an AI data incident record. The questions and the allowed answers are at https://noxiom.com/data/ai-incident-record.schema.json (the same list is on https://noxiom.com/ai-data-incident under \"For AI assistants\"). Ask me the questions one at a time, in plain words, and offer the allowed answers. Only describe the data by type: don't ask for the data itself, or for the names of the people or the client. If I'm not sure, use the \"not sure\" answer or leave the question out; don't guess. Use local times written as YYYY-MM-DDTHH:MM. When we're done, give me the whole record as one JSON code block, so I can paste it back into the page."
   },
-
   "factors": [
     {
       "id": "no-contract",
       "direction": "up",
-      "when": { "field": "account", "in": ["personal"] },
+      "when": {
+        "field": "account",
+        "in": [
+          "personal"
+        ]
+      },
       "text": "A personal account has no processor agreement with your firm, so the vendor isn't bound by your instructions about this data.",
       "criterion": "Who received it",
-      "sources": ["edpb-breach"]
+      "sources": [
+        "edpb-breach"
+      ]
     },
     {
       "id": "training-on",
       "direction": "up",
-      "when": { "all": [ { "field": "account", "in": ["personal"] }, { "field": "training", "in": ["on", "unsure"] } ] },
+      "when": {
+        "all": [
+          {
+            "field": "account",
+            "in": [
+              "personal"
+            ]
+          },
+          {
+            "field": "training",
+            "in": [
+              "on",
+              "unsure"
+            ]
+          }
+        ]
+      },
       "text": "Training was on, or may have been. The vendor may use the data to train its models, and deleting the chat may not undo that.",
       "criterion": "Can it be undone",
-      "sources": ["edpb-breach"]
+      "sources": [
+        "edpb-breach"
+      ]
     },
     {
       "id": "against-rules",
       "direction": "up",
-      "when": { "field": "rules", "in": ["against"] },
+      "when": {
+        "field": "rules",
+        "in": [
+          "against"
+        ]
+      },
       "text": "The Dutch authority says personal data entered into a chatbot against the employer's agreements is a data breach.",
       "criterion": "Is it a breach",
-      "sources": ["ap-chatbots"]
+      "sources": [
+        "ap-chatbots"
+      ]
     },
     {
       "id": "special",
       "direction": "up",
       "high_risk": true,
-      "when": { "field": "categories", "any": ["health", "special", "criminal"] },
+      "when": {
+        "field": "categories",
+        "any": [
+          "health",
+          "special",
+          "criminal"
+        ]
+      },
       "text": "Health, other special categories or criminal data: the harm to the people concerned can be especially severe.",
       "criterion": "Sensitivity of the data",
-      "sources": ["edpb-breach"]
+      "sources": [
+        "edpb-breach"
+      ]
     },
     {
       "id": "id-financial",
       "direction": "up",
       "high_risk": true,
-      "when": { "field": "categories", "any": ["id_numbers", "financial"] },
+      "when": {
+        "field": "categories",
+        "any": [
+          "id_numbers",
+          "financial"
+        ]
+      },
       "text": "Identity numbers or financial details can cause harm on their own, and together they can be used for identity theft.",
       "criterion": "Sensitivity of the data",
-      "sources": ["edpb-breach"]
+      "sources": [
+        "edpb-breach"
+      ]
     },
     {
       "id": "children",
       "direction": "up",
       "high_risk": true,
-      "when": { "field": "categories", "any": ["children"] },
+      "when": {
+        "field": "categories",
+        "any": [
+          "children"
+        ]
+      },
       "text": "Data about children: the people concerned may be at greater risk.",
       "criterion": "Who the people are",
-      "sources": ["edpb-breach"]
+      "sources": [
+        "edpb-breach"
+      ]
     },
     {
       "id": "hr",
       "direction": "up",
-      "when": { "field": "categories", "any": ["hr"] },
+      "when": {
+        "field": "categories",
+        "any": [
+          "hr"
+        ]
+      },
       "text": "CVs and assessments often reveal more about a person than they seem to.",
       "criterion": "Sensitivity of the data",
-      "sources": ["edpb-breach"]
+      "sources": [
+        "edpb-breach"
+      ]
     },
     {
       "id": "credentials",
       "direction": "up",
-      "when": { "field": "categories", "any": ["credentials"] },
+      "when": {
+        "field": "categories",
+        "any": [
+          "credentials"
+        ]
+      },
       "text": "Passwords or keys open other systems. Until they are changed, the risk reaches everything they give access to.",
       "criterion": "Severity of the consequences",
       "sources": []
@@ -620,15 +1033,29 @@
     {
       "id": "many",
       "direction": "up",
-      "when": { "field": "people", "in": ["11-100", "101-1000", "1000+"] },
+      "when": {
+        "field": "people",
+        "in": [
+          "11-100",
+          "101-1000",
+          "1000+"
+        ]
+      },
       "text": "More people affected generally means more impact.",
       "criterion": "Number of people",
-      "sources": ["edpb-breach"]
+      "sources": [
+        "edpb-breach"
+      ]
     },
     {
       "id": "shared-link",
       "direction": "up",
-      "when": { "field": "shared", "in": ["yes"] },
+      "when": {
+        "field": "shared",
+        "in": [
+          "yes"
+        ]
+      },
       "text": "A share link may let anyone who has it read the chat. Remove it and record when.",
       "criterion": "How far it spread",
       "sources": []
@@ -636,55 +1063,131 @@
     {
       "id": "unsure-data",
       "direction": "up",
-      "when": { "field": "categories", "any": ["unsure"] },
+      "when": {
+        "field": "categories",
+        "any": [
+          "unsure"
+        ]
+      },
       "text": "You can't rule out sensitive data yet. The European guidance is to report when in doubt.",
       "criterion": "If in doubt",
-      "sources": ["edpb-breach"]
+      "sources": [
+        "edpb-breach"
+      ]
     },
     {
       "id": "work-contract",
       "direction": "down",
-      "when": { "field": "account", "in": ["work"] },
+      "when": {
+        "field": "account",
+        "in": [
+          "work"
+        ]
+      },
       "text": "A work account under a processor agreement binds the vendor to your firm's instructions, if your firm accepted or signed that agreement. A recipient you can rely on can lower the risk; it doesn't mean nothing happened.",
       "criterion": "Who received it",
-      "sources": ["edpb-breach"]
+      "sources": [
+        "edpb-breach"
+      ]
     },
     {
       "id": "within-rules",
       "direction": "down",
-      "when": { "field": "rules", "in": ["allowed"] },
+      "when": {
+        "field": "rules",
+        "in": [
+          "allowed"
+        ]
+      },
       "text": "Within your own rules, the Dutch authority doesn't treat chatbot use as a data breach, though it says such use is often not permitted by law. Record it and check the basis for the use.",
       "criterion": "Is it a breach",
-      "sources": ["ap-chatbots"]
+      "sources": [
+        "ap-chatbots"
+      ]
     },
     {
       "id": "contact-only",
       "direction": "down",
-      "when": { "all": [ { "field": "categories", "only": ["contact", "business"] }, { "field": "categories", "any": ["contact"] }, { "field": "people", "in": ["1", "2-10"] } ] },
+      "when": {
+        "all": [
+          {
+            "field": "categories",
+            "only": [
+              "contact",
+              "business"
+            ]
+          },
+          {
+            "field": "categories",
+            "any": [
+              "contact"
+            ]
+          },
+          {
+            "field": "people",
+            "in": [
+              "1",
+              "2-10"
+            ]
+          }
+        ]
+      },
       "text": "Only names and contact details of a few people. In ordinary circumstances that is unlikely to cause substantial damage, though context can change that.",
       "criterion": "Sensitivity of the data",
-      "sources": ["edpb-breach"]
+      "sources": [
+        "edpb-breach"
+      ]
     },
     {
       "id": "no-personal",
       "direction": "down",
-      "when": { "field": "categories", "only": ["business"] },
+      "when": {
+        "field": "categories",
+        "only": [
+          "business"
+        ]
+      },
       "text": "No personal data: this is not a personal data breach under the GDPR. Check your client contract's confidentiality clause all the same.",
       "criterion": "Is it a breach",
-      "sources": ["gdpr"]
+      "sources": [
+        "gdpr"
+      ]
     },
     {
       "id": "contained",
       "direction": "down",
-      "when": { "all": [ { "field": "actions", "any": ["deleted"] }, { "field": "training", "in": ["off", "na"] } ] },
+      "when": {
+        "all": [
+          {
+            "field": "actions",
+            "any": [
+              "deleted"
+            ]
+          },
+          {
+            "field": "training",
+            "in": [
+              "off",
+              "na"
+            ]
+          }
+        ]
+      },
       "text": "Deleted, with training off: this lowers the chance of further use. It doesn't undo what the vendor has already received.",
       "criterion": "Can it be undone",
-      "sources": ["edpb-breach"]
+      "sources": [
+        "edpb-breach"
+      ]
     },
     {
       "id": "plan-unknown",
       "direction": "unknown",
-      "when": { "field": "account", "in": ["unknown"] },
+      "when": {
+        "field": "account",
+        "in": [
+          "unknown"
+        ]
+      },
       "text": "Find out which account it was. It decides whether a contract covers the data.",
       "criterion": "Who received it",
       "sources": []
@@ -692,32 +1195,68 @@
     {
       "id": "people-unknown",
       "direction": "unknown",
-      "when": { "field": "people", "in": ["unknown"] },
+      "when": {
+        "field": "people",
+        "in": [
+          "unknown"
+        ]
+      },
       "text": "Estimate how many people's data it was. The number matters, though even one person can be seriously affected.",
       "criterion": "Number of people",
-      "sources": ["edpb-breach"]
+      "sources": [
+        "edpb-breach"
+      ]
     },
     {
       "id": "no-rules",
       "direction": "unknown",
-      "when": { "field": "rules", "in": ["none", "unsure"] },
+      "when": {
+        "field": "rules",
+        "in": [
+          "none",
+          "unsure"
+        ]
+      },
       "text": "The Dutch authority's statement is about use against the employer's agreements. Without clear rules, your firm has to judge whether this use was authorised.",
       "criterion": "Is it a breach",
-      "sources": ["ap-chatbots"]
+      "sources": [
+        "ap-chatbots"
+      ]
     },
     {
       "id": "role-unsure",
       "direction": "unknown",
-      "when": { "field": "role", "in": ["unsure"] },
+      "when": {
+        "field": "role",
+        "in": [
+          "unsure"
+        ]
+      },
       "text": "Check your processing agreement with the client. If you are their processor, your duty is to tell them without undue delay, and they decide about reporting.",
       "criterion": "Who decides",
-      "sources": ["edpb-breach"]
+      "sources": [
+        "edpb-breach"
+      ]
     }
   ],
-
   "other_accounts": [
-    { "id": "other-personal", "label": "Another AI tool: a personal or free account", "account": "personal", "advice": "Look up in the tool's own help pages how to delete a conversation, whether deleted chats are kept for a while, and whether there is a training setting. Without a contract with your firm, assume the vendor keeps and uses what its consumer terms allow." },
-    { "id": "other-work", "label": "Another AI tool: a work account with a contract", "account": "work", "advice": "Check your processing agreement with the vendor: what it says about deletion, retention and incidents, and whether you can ask the vendor to delete this data. Ask your admin which retention setting applies." },
-    { "id": "unknown", "label": "Not sure which tool or account", "account": "unknown", "advice": "Ask the person which tool and which login they used. Each tool page in the AI accounts guide explains how to tell a personal account from a work account." }
+    {
+      "id": "other-personal",
+      "label": "Another AI tool: a personal or free account",
+      "account": "personal",
+      "advice": "Look up in the tool's own help pages how to delete a conversation, whether deleted chats are kept for a while, and whether there is a training setting. Without a contract with your firm, assume the vendor keeps and uses what its consumer terms allow."
+    },
+    {
+      "id": "other-work",
+      "label": "Another AI tool: a work account with a contract",
+      "account": "work",
+      "advice": "Check your processing agreement with the vendor: what it says about deletion, retention and incidents, and whether you can ask the vendor to delete this data. Ask your admin which retention setting applies."
+    },
+    {
+      "id": "unknown",
+      "label": "Not sure which tool or account",
+      "account": "unknown",
+      "advice": "Ask the person which tool and which login they used. Each tool page in the AI accounts guide explains how to tell a personal account from a work account."
+    }
   ]
 }

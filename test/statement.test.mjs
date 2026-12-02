@@ -331,10 +331,12 @@ test("page: every account in the guide can be ticked, with its own questions", (
 test("page: the browser data parses and matches the guide", () => {
   const parsed = JSON.parse(html.match(/<script type="application\/json" id="kit-data">([\s\S]*?)<\/script>/)[1]);
   assert.equal(parsed.plans.length, data.tools.flatMap((t) => t.plans).length);
-  // The guide's check date, written out in Dutch (follows every re-check).
+  // The guide's check date, written out in Dutch (follows every re-check,
+  // and a correction between checks, as the guide's own pages do).
   const NL_MONTHS = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
-  const [y, m, d] = data.checked.split("-").map(Number);
-  assert.ok(parsed.guideChecked.nl.startsWith(`${d} ${NL_MONTHS[m - 1]} ${y}`), "starts with the last full check");
+  const latest = [data.checked, data.corrected].filter(Boolean).sort().pop();
+  const [y, m, d] = latest.split("-").map(Number);
+  assert.ok(parsed.guideChecked.nl.startsWith(`${d} ${NL_MONTHS[m - 1]} ${y}`), "starts with the last full check or correction");
   // Tools added after the full check carry their own date, named in both languages.
   for (const t of data.tools.filter((t) => t.checked && t.checked > data.checked)) {
     const [ty, tm, td] = t.checked.split("-").map(Number);

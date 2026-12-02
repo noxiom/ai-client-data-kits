@@ -2,7 +2,7 @@
 
 # AI tool check: Quillnote (an invented meeting note-taker)
 
-**Tool:** Quillnote (an invented meeting note-taker). **Vendor and plan:** Quillnote Ltd., Team plan. **What it would be used for:** Summaries of internal team meetings. **Checked by:** Office manager. **Date:** 1 December 2026.
+**Tool:** Quillnote (an invented meeting note-taker). **Vendor and plan:** Quillnote Ltd., Team plan. **What it would be used for:** Summaries of internal team meetings. **Checked by:** Office manager. **Date:** 2 December 2026.
 
 Checked against the vendor's own pages. The answers are what the person checking found; the decision is the firm's.
 
@@ -86,4 +86,4 @@ Allowed, but no client or other personal data.
 
 Internal meetings only, never client calls, until the vendor says what its AI provider may do with recordings.
 
-_Made with the free AI tool check at noxiom.com/ai-tool-check (version 1.0.0). Noxiom has not checked these answers. Not legal advice._
+_Made with the free AI tool check at noxiom.com/ai-tool-check (version 1.1.0). Noxiom has not checked these answers. Not legal advice._

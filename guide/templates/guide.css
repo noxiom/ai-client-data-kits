@@ -175,3 +175,20 @@ sup.cite a { text-decoration: none; }
   .guide-compare th[scope="row"] { width: auto; }
   .guide-compare .row-more { margin: 6px 0 4px; }
 }
+/* Check dates and "Not known yet", near the top of each page. */
+.guide-checked { font-size: 0.86em; color: var(--text-soft); margin: 10px 0 0 !important; }
+.guide-checked strong { color: var(--text-strong, #fff); font-weight: 600; }
+.guide-unknown { margin-top: 10px; padding: 10px 14px; border-radius: 10px; border: 1px solid rgba(255, 196, 0, 0.28); background: rgba(255, 196, 0, 0.05); font-size: 0.86em; }
+.guide-unknown-head { font-size: 0.86em; color: var(--text-soft); margin: 10px 0 0 !important; }
+.guide-unknown .guide-unknown-head { margin: 0 0 4px !important; font-size: 1em; }
+.guide-unknown ul { margin: 0; padding-left: 1.2em; color: var(--text-soft); display: flex; flex-direction: column; gap: 3px; }
+.guide-unknown-none { font-size: 0.86em; color: var(--text-muted); margin: 10px 0 0 !important; }
+/* How to switch training off, per plan. */
+.switch-plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin: 10px 0 18px; }
+.switch-card { padding: 14px 16px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.08); background: rgba(255, 255, 255, 0.02); }
+.switch-card h3 { font-size: 1em; margin: 0; }
+.switch-summary { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: flex-start; font-size: 0.9em; color: var(--text-soft); margin: 8px 0 0 !important; }
+.switch-summary .pill { flex: 0 0 auto; }
+.switch-summary > span:last-child { flex: 1 1 200px; }
+.switch-steps { margin: 10px 0 0; padding-left: 1.4em; font-size: 0.9em; color: var(--text-soft); line-height: 1.5; display: flex; flex-direction: column; gap: 4px; }
+.switch-note { font-size: 0.84em; color: var(--text-muted); margin: 10px 0 0 !important; line-height: 1.5; }

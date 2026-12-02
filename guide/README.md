@@ -2,12 +2,12 @@
 
 **What it is.** A free, sourced reference on what nine AI tools (ChatGPT, Microsoft Copilot, Gemini, Claude, DeepSeek, DeepL, Grammarly, Notion AI and Perplexity) do with business data, organised around the question small firms actually face: is a colleague using a **personal account** or the company's **work account**? One data file drives eleven web pages, a page and an Atom feed of what changed, an open dataset and a one-page register.
 
-**Status:** version 2.2.0 (full check on 1 December 2026; the same day ChatGPT Go and Claude Ultra joined the personal plans). All nine tools were checked against the vendors' own pages on 1 December 2026 (118 sources); the next check is due by 1 January 2027. First published 23 November 2026 (noxiom.com/website PR #9). To publish an update, re-render and copy `site/` into the website repo (steps in Noxiom's research notes, `first-public-asset/publishing-checklist.md`). This folder moved here, into the kits repository, on 23 Nov 2026.
+**Status:** version 2.3.0 (full check on 1 December 2026; the training pages of all nine vendors re-read on 2 December 2026, with step-by-step switch-off instructions per plan). All nine tools were checked against the vendors' own pages on 1 December 2026 (123 sources now); the next check is due by 1 January 2027. First published 23 November 2026 (noxiom.com/website PR #9). To publish an update, re-render and copy `site/` into the website repo (steps in Noxiom's research notes, `first-public-asset/publishing-checklist.md`). This folder moved here, into the kits repository, on 23 Nov 2026.
 
 ## What's here
 
 ```
-data/ai-accounts.json          the dataset: 9 tools, 22 account types, 118 sources and the change
+data/ai-accounts.json          the dataset: 9 tools, 22 account types, 123 sources and the change
                                log (CC BY 4.0)
 downloads/ai-accounts-register.csv   one-page accounts register with 4 example rows (the source;
                                rendered to an Excel file, which is what the pages link)
@@ -17,7 +17,7 @@ src/render.mjs                 data + templates -> site/ (zero dependencies)
 src/changes.mjs                the change log as a page, an Atom feed and a LinkedIn draft
 src/preview.mjs                builds a local preview inside a copy of the website
 src/stale.mjs                  says whether the monthly check is due (exit 1 if overdue)
-test/                          33 tests on the data, the rendered pages and the feed
+test/                          36 tests on the data, the rendered pages and the feed
 site/                          rendered output, mirrors website/src/ (generated)
 preview/                       local preview build (generated)
 screenshots/                   desktop and phone screenshots of the preview
@@ -48,7 +48,7 @@ Node 22 or later, no install step.
 
 ```bash
 node src/render.mjs            # render into site/
-node --test 'test/*.test.mjs'  # 33 tests
+node --test 'test/*.test.mjs'  # 36 tests
 node src/changes.mjs linkedin --since 2026-12-01   # the month's LinkedIn draft, to stdout
 node src/preview.mjs [website]  # build a preview inside a copy of the live site (git archive)
 cd preview && python3 serve.py 8812   # then open http://localhost:8812/ai-accounts
@@ -58,6 +58,8 @@ node src/stale.mjs             # is the monthly check due?
 ## The rules the tests enforce
 
 - Every fact (7 fields x 22 account types) has a short value, a sentence, at least one source and a check date.
+- Every plan has `switch_off`: a summary (on or off to start with, and who can switch it), the vendor's own steps (an empty list says plainly that there is nothing to switch off), an optional note, sources and a check date under the same date rules as the facts. Steps use the vendor's menu names, from its current help pages.
+- Each tool page shows near the top the dates its facts and steps were checked (generated, never typed) and "Not known yet": the facts whose tone is unknown, linked to their row, and the known gaps tagged with the tool (`known_gaps` entries are `{ tools, text }`).
 - A tool added between full checks carries its own `checked` date (later than the last full check, no later than `next_review`); its facts may be dated up to that day, its page shows it, and its change log line starts with "Added". Remove the tool's `checked` at the next full check.
 - No fact or source is dated after the dataset's last full check (`checked`) or a later correction (`corrected`), and no fact more than 45 days before the last full check. A correction between checks sets `corrected`, and its change log line starts with "Correction"; the pages then show it next to the check date.
 - Every listed source is cited somewhere, every cited source is listed, and every URL is https.

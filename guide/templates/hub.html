@@ -30,14 +30,14 @@
               someone is signed in to.
             </p>
             <p class="guide-meta">
-              <span>Checked <strong><time datetime="{{checked_iso}}">{{checked_human}}</time></strong></span>
-              {{corrected_note}}
               {{added_note}}
               <span>{{tool_count}} tools, {{plan_count}} account types</span>
               <span><a href="#sources">A source on every fact</a></span>
               <span><a href="#reuse">Open data</a></span>
               <span><a href="{{changes_url}}">What changed</a></span>
             </p>
+{{hub_checked_line}}
+{{hub_not_known}}
           </div>
 
           <div class="guide-versus">
@@ -175,7 +175,7 @@
             <p><strong>It tells you</strong> what each vendor publicly states about each account type on the date shown, where vendors are silent, and where their own pages contradict each other.</p>
             <p><strong>It doesn't</strong> verify that vendors keep their promises (we read their terms; we don't audit them), cover negotiated enterprise contracts or every setting, tell you whether your firm's use is lawful, or show which tools and accounts your team actually uses. It is not legal advice.</p>
           </details>
-          <details class="guide-more">
+          <details class="guide-more" id="gaps">
             <summary>What we couldn't confirm</summary>
 {{known_gaps}}
           </details>

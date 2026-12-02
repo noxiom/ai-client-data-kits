@@ -201,3 +201,21 @@ test("a first sentence ends at a full stop, not inside an abbreviation", () => {
   assert.deepEqual(firstSentence("One sentence only."), ["One sentence only.", ""]);
   assert.deepEqual(firstSentence('Open Settings > Data controls. "Improve the model" is on.'), ["Open Settings > Data controls.", '"Improve the model" is on.']);
 });
+test("each tool page shows its check dates, what isn't known, and the training steps per plan", () => {
+  for (const t of data.tools) {
+    const page = pages.find((p) => p.file === `${t.slug}.html`);
+    assert.ok(page, `${t.slug}: page`);
+    const html = page.html;
+    assert.match(html, /<p class="guide-checked">Checked and confirmed against [^<]+ live pages on <strong><time datetime="\d{4}-\d{2}-\d{2}">/, `${t.slug}: the check line`);
+    const head = html.slice(0, html.indexOf('<div class="guide-plans'));
+    assert.ok(head.includes('class="guide-checked"') && /guide-unknown/.test(head), `${t.slug}: check line and "Not known yet" sit above the plans`);
+    for (const m of html.matchAll(/href="#(compare-[\w]+)"/g)) assert.ok(html.includes(`id="${m[1]}"`), `${t.slug}: "Not known yet" links to a missing row ${m[1]}`);
+    const unknown = data.fields.filter((f) => f.id !== "price" && t.plans.some((p) => p.fields[f.id].tone === "unknown"));
+    for (const f of unknown) assert.ok(html.includes(`href="#compare-${f.id}"`), `${t.slug}: "${f.label}" is not stated, so it is listed`);
+    for (const p of t.plans) assert.ok(html.includes(`id="switch-${p.id}"`), `${t.slug}: training steps for ${p.id}`);
+  }
+  const hub = pages.find((p) => p.file === "ai-accounts.html").html;
+  assert.match(hub, /class="guide-checked"/, "hub: the check line");
+  assert.match(hub, /id="gaps"/, "hub: the gaps list has an anchor");
+});
+

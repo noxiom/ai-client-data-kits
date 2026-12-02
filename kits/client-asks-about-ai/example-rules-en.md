@@ -45,14 +45,14 @@ Until a point is decided, ask before you go ahead: our office manager, privacy@e
 
 ### Sources for what the vendors state
 
-_1. OpenAI: How your data is used to improve model performance. https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance (checked 1 December 2026)_
+_1. OpenAI: How your data is used to improve model performance. https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance (checked 2 December 2026)_
 
 _2. OpenAI: Business data privacy, security, and compliance. https://openai.com/business-data/ (checked 1 December 2026)_
 
-_3. OpenAI: Enterprise privacy at OpenAI. https://openai.com/enterprise-privacy/ (checked 1 December 2026)_
+_3. OpenAI: Enterprise privacy at OpenAI. https://openai.com/enterprise-privacy/ (checked 2 December 2026)_
 
-_4. Microsoft: Microsoft Copilot Chat privacy and protections. https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections (checked 1 December 2026)_
+_4. Microsoft: Microsoft Copilot Chat privacy and protections. https://learn.microsoft.com/en-us/copilot/plan/privacy-and-protections (checked 2 December 2026)_
 
-_5. Microsoft: Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat. https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection (checked 1 December 2026)_
+_5. Microsoft: Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat. https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection (checked 2 December 2026)_
 
-_What the vendors state comes from their own pages, as collected in the AI accounts guide at noxiom.com/ai-accounts (checked 1 December 2026). It is the vendors' wording, not a check of the firm's own accounts. Made with noxiom.com/client-asks-about-ai (CC BY 4.0)._
+_What the vendors state comes from their own pages, as collected in the AI accounts guide at noxiom.com/ai-accounts (checked 2 December 2026). It is the vendors' wording, not a check of the firm's own accounts. Made with noxiom.com/client-asks-about-ai (CC BY 4.0)._

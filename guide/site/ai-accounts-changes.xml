@@ -5,7 +5,7 @@
   <subtitle>Changes to Noxiom's guide to what AI tools do with business data, per account: training, retention, people reading it, storage, contracts and admin control. Checked monthly against the vendors' own pages.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://noxiom.com/ai-accounts-changes.xml"/>
   <link rel="alternate" type="text/html" href="https://noxiom.com/ai-accounts-changes"/>
-  <updated>2026-12-01T12:03:00Z</updated>
+  <updated>2026-12-02T12:00:00Z</updated>
   <author>
     <name>Samuil Gnocchi</name>
     <uri>https://noxiom.com/about</uri>
@@ -13,6 +13,25 @@
   <rights>CC BY 4.0, Noxiom</rights>
   <icon>https://noxiom.com/favicon.png</icon>
   <logo>https://noxiom.com/img/logo.png</logo>
+  <entry>
+    <id>tag:noxiom.com,2026:ai-accounts-changes/2.3.0</id>
+    <title>How to switch training off, step by step, for every plan</title>
+    <link rel="alternate" type="text/html" href="https://noxiom.com/ai-accounts-changes#v2-3-0"/>
+    <published>2026-12-02T12:00:00Z</published>
+    <updated>2026-12-02T12:00:00Z</updated>
+    <category term="correction" label="Corrections"/>
+    <content type="html">&lt;p&gt;Corrections. Version 2.3.0 of the AI accounts guide.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/chatgpt-personal-vs-business&quot;&gt;ChatGPT&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/copilot-personal-vs-work&quot;&gt;Copilot&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/gemini-personal-vs-workspace&quot;&gt;Gemini&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/claude-personal-vs-team&quot;&gt;Claude&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/deepseek-business-data&quot;&gt;DeepSeek&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/deepl-free-vs-pro&quot;&gt;DeepL&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/grammarly-personal-vs-work&quot;&gt;Grammarly&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/notion-ai-personal-vs-business&quot;&gt;Notion AI&lt;/a&gt;, &lt;a href=&quot;https://noxiom.com/perplexity-personal-vs-enterprise&quot;&gt;Perplexity&lt;/a&gt;: Every tool page now says, per plan, whether training is &lt;strong&gt;on&lt;/strong&gt; by default, who can switch it &lt;strong&gt;off&lt;/strong&gt;, and the vendor's own clicks to do it.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/claude-personal-vs-team#plan-claude-personal&quot;&gt;Claude&lt;/a&gt;: Claude Free, Pro, Max and Ultra: the setting is &amp;quot;Help Improve our AI models&amp;quot;, under Settings &amp;gt; Privacy.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/grammarly-personal-vs-work&quot;&gt;Grammarly&lt;/a&gt;: Grammarly: the training toggle is at account.grammarly.com/security/privacy, or account.grammarly.com/admin/data_settings for single-user Pro and team admins.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/perplexity-personal-vs-enterprise#plan-perplexity-personal&quot;&gt;Perplexity&lt;/a&gt;: Perplexity Free, Pro and Max: &amp;quot;AI data retention&amp;quot; is under Settings &amp;gt; Preferences &amp;gt; Artificial Intelligence, and Perplexity says its AI providers may not train on its data.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/deepseek-business-data#plan-deepseek-app&quot;&gt;DeepSeek&lt;/a&gt;: DeepSeek's terms name an &amp;quot;Improve the model for everyone&amp;quot; setting but don't say where it is; opting out by email still works.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/deepl-free-vs-pro&quot;&gt;DeepL&lt;/a&gt;: DeepL's free version has no switch for training: use DeepL Pro, and team admins can switch &lt;strong&gt;off&lt;/strong&gt; free access under Settings &amp;gt; Security.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://noxiom.com/copilot-personal-vs-work#plan-copilot-personal&quot;&gt;Copilot&lt;/a&gt;: The updated Copilot app has no training setting because it doesn't train foundation models on your chats; the older app's opt-out is under Privacy.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href=&quot;https://noxiom.com/ai-accounts-changes#v2-3-0&quot;&gt;All changes&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <id>tag:noxiom.com,2026:ai-accounts-changes/2.2.0</id>
     <title>ChatGPT Go and Claude Ultra join the personal plans</title>

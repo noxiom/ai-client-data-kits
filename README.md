@@ -8,7 +8,7 @@ Free, maintained templates and checklists for the moments a 10-50 person firm ac
 |---|---|---|
 | Someone put client data into an AI tool | [For the firm](https://noxiom.com/ai-data-incident) and [for staff](https://noxiom.com/pasted-company-data-into-ai) | Live (1.0.0, 23 Nov 2026) |
 | What AI tools do with business data, per account (9 tools) | [noxiom.com/ai-accounts](https://noxiom.com/ai-accounts) (source in [`guide/`](guide/)); what changed at [noxiom.com/ai-accounts-changes](https://noxiom.com/ai-accounts-changes), also as an [Atom feed](https://noxiom.com/ai-accounts-changes.xml) | Live, checked monthly |
-| A colleague wants to use a new AI tool | [noxiom.com/ai-tool-check](https://noxiom.com/ai-tool-check) (ten questions, browser only) | Live (1.0.0, 1 Dec 2026) |
+| A colleague wants to use a new AI tool | [noxiom.com/ai-tool-check](https://noxiom.com/ai-tool-check) (ten questions, browser only) | Live (1.1.0, 2 Dec 2026) |
 | A client asks how you use AI with their data, and staff need rules | [noxiom.com/client-asks-about-ai](https://noxiom.com/client-asks-about-ai) (a statement, a letter and one page of staff rules from one set of answers, browser only) | Live (1.1.1); 1.2.0 adds the staff rules |
 
 More are planned: see [`kits/README.md`](kits/README.md).
@@ -21,7 +21,7 @@ More are planned: see [`kits/README.md`](kits/README.md).
 ## How it's built
 
 ```
-guide/           the AI accounts guide: its dataset (data/ai-accounts.json, 118 vendor sources,
+guide/           the AI accounts guide: its dataset (data/ai-accounts.json, 123 vendor sources,
                  every fact dated), renderer, templates, register and tests
 data/            one JSON file per kit (text, steps, factors, questions, sources), and firm-ai-facts.json, the fact model kits 2 and 3 share
 kits/<kit>/      the templates as Markdown (generated from data/; edit the data)
