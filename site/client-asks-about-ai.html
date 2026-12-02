@@ -462,20 +462,25 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
 .kit-toolq .kit-chip span { padding: 6px 12px; font-size: 0.84em; }
 .kit-open-list { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 0.86em; color: var(--text-soft); line-height: 1.45; }
 .kit-open-count { font-size: 1.3em; font-weight: 700; color: #f5f5f5 !important; margin: 0 0 6px !important; }
-.kit-doc-tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+.kit-doc-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.kit-doc-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.kit-doc-head .kit-doc-tabs { margin-bottom: 0; }
+.kit-doc-copy { padding: 6px 14px; font-size: 0.84em; }
 .kit-chip-btn { font: inherit; font-size: 0.84em; font-weight: 600; padding: 6px 14px; border-radius: 999px; cursor: pointer; color: var(--text-soft); background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); }
 .kit-chip-btn[aria-selected="true"] { color: #00212a; background: var(--accent); border-color: var(--accent); }
-.kit-doc { background: #fbfbf9; color: #1b1b1b; border-radius: 10px; padding: 18px 20px; font-size: 0.82em; line-height: 1.5; max-height: 70vh; overflow-y: auto; }
-.kit-doc h3, .kit-doc h4, .kit-doc h5 { color: #111 !important; margin: 12px 0 4px !important; letter-spacing: 0; }
+/* The preview on screen: the site's dark surface, never a white panel. Print
+   and the Word files keep black on white (#print-record, docx-core.js). */
+.kit-doc { background: #161c33; color: #d9dde8; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px 20px; font-size: 0.82em; line-height: 1.5; max-height: 70vh; overflow-y: auto; }
+.kit-doc h3, .kit-doc h4, .kit-doc h5 { color: #f2f4f8 !important; margin: 12px 0 4px !important; letter-spacing: 0; }
 .kit-doc h3 { font-size: 1.35em; margin-top: 0 !important; }
-.kit-doc h4 { font-size: 1.05em; border-bottom: 1px solid #ddd; padding-bottom: 2px; }
+.kit-doc h4 { font-size: 1.05em; border-bottom: 1px solid rgba(255, 255, 255, 0.14); padding-bottom: 2px; }
 .kit-doc h5 { font-size: 0.98em; }
-.kit-doc p, .kit-doc li { color: #1b1b1b !important; margin: 0 0 6px !important; }
-.kit-doc strong { color: #111 !important; }
+.kit-doc p, .kit-doc li { color: #d9dde8 !important; margin: 0 0 6px !important; }
+.kit-doc strong { color: #f2f4f8 !important; }
 .kit-doc ul, .kit-doc ol { padding-left: 18px; margin: 0 0 6px; }
-.kit-doc .small { font-size: 0.86em; color: #555 !important; }
-.kit-doc .is-open { background: #fff4d6; border-radius: 4px; padding: 0 3px; }
-.kit-doc a { color: #00495f; }
+.kit-doc .small { font-size: 0.86em; color: #aab2c7 !important; }
+.kit-doc .is-open { background: rgba(255, 196, 0, 0.14); border-radius: 4px; padding: 0 3px; }
+.kit-doc a { color: var(--accent); }
 .kit-asks { list-style: none; padding: 0; margin: 0 0 12px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
 .kit-asks li { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; background: rgba(255, 255, 255, 0.03); }
 .kit-asks-q { color: #ececec; font-weight: 600; line-height: 1.4; }
@@ -651,11 +656,15 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
                   <p class="kit-save-why">The .json file opens again here with "Open saved facts", or in an AI assistant. Keep it for the next client who asks. Nothing is uploaded.</p>
                 </div>
                 <div class="kit-card kit-doc-card">
-                  <div class="kit-doc-tabs" role="tablist" aria-label="Preview">
-                    <button type="button" role="tab" class="kit-chip-btn" id="tab-statement" aria-selected="true" aria-controls="preview">Statement</button>
-                    <button type="button" role="tab" class="kit-chip-btn" id="tab-letter" aria-selected="false" aria-controls="preview">Letter</button>
-                    <button type="button" role="tab" class="kit-chip-btn" id="tab-rules" aria-selected="false" aria-controls="preview">Staff rules</button>
+                  <div class="kit-doc-head">
+                    <div class="kit-doc-tabs" role="tablist" aria-label="Preview">
+                      <button type="button" role="tab" class="kit-chip-btn" id="tab-statement" aria-selected="true" aria-controls="preview">Statement</button>
+                      <button type="button" role="tab" class="kit-chip-btn" id="tab-letter" aria-selected="false" aria-controls="preview">Letter</button>
+                      <button type="button" role="tab" class="kit-chip-btn" id="tab-rules" aria-selected="false" aria-controls="preview">Staff rules</button>
+                    </div>
+                    <button type="button" id="doc-copy" class="kit-btn kit-doc-copy">Copy text</button>
                   </div>
+                  <p class="visually-hidden" id="doc-copy-status" role="status" aria-live="polite"></p>
                   <div class="kit-doc" id="preview" role="tabpanel"></div>
                 </div>
               </aside>
@@ -2016,15 +2025,40 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
     save(JSON.stringify(L.factsJson(K, state, now), null, 2) + "\n", "application/json", "firm-ai-facts-" + isoDay(now) + ".json");
   });
 
-  $("st-copy").addEventListener("click", function (event) {
-    var button = event.currentTarget;
-    if (!navigator.clipboard) return;
+  // Copy the document on show as plain text, paragraphs kept. Works from the
+  // button next to the preview and from the one under Save; says so out loud.
+  var DOC_NAMES = { statement: "statement", letter: "letter", rules: "staff rules" };
+  function copyFallback(text) {
+    var area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(area);
+    return ok;
+  }
+  function copyShowing(button) {
     read();
-    navigator.clipboard.writeText(L.blocksToText(currentBlocks(showing))).then(function () {
-      button.textContent = "Copied";
-      setTimeout(function () { button.textContent = "Copy as text"; }, 2000);
-    });
-  });
+    var idle = button.getAttribute("data-label") || button.textContent;
+    button.setAttribute("data-label", idle);
+    var text = L.blocksToText(currentBlocks(showing));
+    var done = function (ok) {
+      button.textContent = ok ? "Copied" : "Copy failed";
+      $("doc-copy-status").textContent = ok ? "The " + DOC_NAMES[showing] + " is copied as text." : "Copying did not work. Select the text in the preview and copy it.";
+      setTimeout(function () { button.textContent = idle; }, 2000);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(copyFallback(text)); });
+    } else {
+      done(copyFallback(text));
+    }
+  }
+  $("st-copy").addEventListener("click", function (event) { copyShowing(event.currentTarget); });
+  $("doc-copy").addEventListener("click", function (event) { copyShowing(event.currentTarget); });
 
   // The print view: the document on the preview tab, nothing else.
   $("st-print").addEventListener("click", function () {

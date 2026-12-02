@@ -388,3 +388,16 @@ test("page: carries the site's breadcrumb and 'more in this topic' includes", ()
 test("the page gives the header's skip link its target", () => {
   assert.equal((html.match(/<main id="main"[ >]/g) || []).length, 1);
 });
+
+// Sam, 2 Dec 2026: the preview was a bright white panel and the copy button
+// was easy to miss. The preview uses the site's dark surface on screen (print
+// and Word stay black on white), and a Copy button sits next to the preview
+// tabs, with a spoken status.
+test("page: the preview is dark on screen and has a copy button with a live status", () => {
+  assert.match(html, /<button type="button" id="doc-copy" class="kit-btn kit-doc-copy">Copy text<\/button>/);
+  assert.match(html, /<p class="visually-hidden" id="doc-copy-status" role="status" aria-live="polite"><\/p>/);
+  const rule = html.match(/\.kit-doc \{[^}]*\}/)[0];
+  const bg = rule.match(/background:\s*([^;]+);/)[1].trim().toLowerCase();
+  assert.ok(!/^(#fff|#ffffff|white|#fbfbf9)$/.test(bg), `the preview background is ${bg}`);
+  assert.match(html, /@media print[\s\S]*#print-record \{ display: block !important; color: #111;/, "print keeps black on white");
+});
