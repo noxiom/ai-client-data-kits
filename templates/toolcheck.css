@@ -4,7 +4,7 @@
 .tc-reading { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: flex-start; font-size: 0.86em; color: var(--text-soft); line-height: 1.45; padding: 10px 12px; border-radius: 10px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06); }
 .tc-reading[hidden], .tc-guide-match[hidden] { display: none; }
 .tc-reading .pill { flex: 0 0 auto; }
-.tc-reading span:last-child { flex: 1 1 220px; }
+.tc-reading > span:last-child { flex: 1 1 220px; }
 .tc-guide-match { display: block; font-size: 0.86em; color: var(--text-soft); line-height: 1.45; padding: 10px 12px; border-radius: 10px; border: 1px solid rgba(4, 196, 251, 0.3); background: rgba(4, 196, 251, 0.06); }
 .tc-progress { float: right; text-transform: none; letter-spacing: 0; font-weight: 600; color: var(--accent); }
 .tc-static { list-style: none; padding: 0; margin: 0 0 14px; display: flex; flex-direction: column; gap: 14px; counter-reset: tcq; }

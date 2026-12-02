@@ -2,6 +2,10 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 2 December 2026 (tool check badge)
+
+- **A colleague wants to use a new AI tool**: the verdict badge under each answer ("In your favour", "A problem for client data") showed its icon stretched into a wide oval with the label wrapped one word per line. The rule meant for the explanation text (`.tc-reading span:last-child`) also matched the icon inside the badge; it now matches only the box's own children (`.tc-reading > span:last-child`). Nothing else changes.
+
 ## 2 December 2026 (staff rules)
 
 - **A client asks how you use AI with their data** 1.2.0: the builder also writes one page of AI rules for staff, in English or Dutch, from the same answers (no new questions): which AI accounts staff may use, what may go in, what to check before anything goes to a client, and what to do when something goes wrong. The same refusal rule as the statement: a rule appears only for an answer the firm gave; a training setting reads as switched off only where the firm answered that it checked it ("vendor default, not checked" is an open point, also where the vendor says it doesn't train); everything unanswered is listed under "Not decided yet". What the vendor states about training is shown apart, with its numbered sources and their check dates. Dutch addresses staff as "je" and says it was written with AI. A third preview tab and a "Staff rules (Word)" button; an example Word file (`site/downloads/ai-rules-example.docx`) and Markdown examples in English and Dutch.
