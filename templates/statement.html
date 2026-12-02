@@ -123,11 +123,15 @@
                   <p class="kit-save-why">The .json file opens again here with "Open saved facts", or in an AI assistant. Keep it for the next client who asks. Nothing is uploaded.</p>
                 </div>
                 <div class="kit-card kit-doc-card">
-                  <div class="kit-doc-tabs" role="tablist" aria-label="Preview">
-                    <button type="button" role="tab" class="kit-chip-btn" id="tab-statement" aria-selected="true" aria-controls="preview">Statement</button>
-                    <button type="button" role="tab" class="kit-chip-btn" id="tab-letter" aria-selected="false" aria-controls="preview">Letter</button>
-                    <button type="button" role="tab" class="kit-chip-btn" id="tab-rules" aria-selected="false" aria-controls="preview">Staff rules</button>
+                  <div class="kit-doc-head">
+                    <div class="kit-doc-tabs" role="tablist" aria-label="Preview">
+                      <button type="button" role="tab" class="kit-chip-btn" id="tab-statement" aria-selected="true" aria-controls="preview">Statement</button>
+                      <button type="button" role="tab" class="kit-chip-btn" id="tab-letter" aria-selected="false" aria-controls="preview">Letter</button>
+                      <button type="button" role="tab" class="kit-chip-btn" id="tab-rules" aria-selected="false" aria-controls="preview">Staff rules</button>
+                    </div>
+                    <button type="button" id="doc-copy" class="kit-btn kit-doc-copy">Copy text</button>
                   </div>
+                  <p class="visually-hidden" id="doc-copy-status" role="status" aria-live="polite"></p>
                   <div class="kit-doc" id="preview" role="tabpanel"></div>
                 </div>
               </aside>

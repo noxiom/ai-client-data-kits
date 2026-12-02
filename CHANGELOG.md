@@ -2,6 +2,12 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 2 December 2026 (statement preview, copy button)
+
+- **A client asks how you use AI with their data**: the preview of the statement, letter and staff rules was a near-white panel (#fbfbf9) on the dark page; hovering changed nothing. It now uses the site's dark surface (#161c33, light text, all text at least 8:1 contrast), so there is no white panel on screen. Print (#print-record) and the Word files are unchanged, black on white.
+- A "Copy text" button sits next to the preview tabs and copies the document on show as plain text, paragraphs kept. The button shows "Copied", a hidden status line says which document was copied (aria-live), and it works with the keyboard. If the browser's clipboard API is missing or refused, it falls back to a select-and-copy, and says so if that fails too. "Copy as text" under Save uses the same code.
+- The shared kit stylesheet also darkens the tool check's record preview. Kit pages re-render with the new styles; no Word file changes. New test in `test/statement.test.mjs`.
+
 ## 2 December 2026 (which account are you on)
 
 - **AI accounts guide** 2.4.0 (correction, same `corrected` date): every tool page's "How to tell which one someone is using" gains three parts from the vendors' own account, terms and help pages, read on 2 December 2026: what you see on screen (workspace or organisation name and switcher, Copilot's Work label and green shield, the sign-in email, plan labels, who gets the invoice, admin consoles), what the terms say about sharing one login (quoted), and whether the training setting follows the account to every device or needs checking per device or app. New data: `account` per tool (`signs`, `sharing`, `devices`, sources, check date); a test requires it. 46 new sources (169 in all).

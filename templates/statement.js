@@ -350,15 +350,40 @@
     save(JSON.stringify(L.factsJson(K, state, now), null, 2) + "\n", "application/json", "firm-ai-facts-" + isoDay(now) + ".json");
   });
 
-  $("st-copy").addEventListener("click", function (event) {
-    var button = event.currentTarget;
-    if (!navigator.clipboard) return;
+  // Copy the document on show as plain text, paragraphs kept. Works from the
+  // button next to the preview and from the one under Save; says so out loud.
+  var DOC_NAMES = { statement: "statement", letter: "letter", rules: "staff rules" };
+  function copyFallback(text) {
+    var area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(area);
+    return ok;
+  }
+  function copyShowing(button) {
     read();
-    navigator.clipboard.writeText(L.blocksToText(currentBlocks(showing))).then(function () {
-      button.textContent = "Copied";
-      setTimeout(function () { button.textContent = "Copy as text"; }, 2000);
-    });
-  });
+    var idle = button.getAttribute("data-label") || button.textContent;
+    button.setAttribute("data-label", idle);
+    var text = L.blocksToText(currentBlocks(showing));
+    var done = function (ok) {
+      button.textContent = ok ? "Copied" : "Copy failed";
+      $("doc-copy-status").textContent = ok ? "The " + DOC_NAMES[showing] + " is copied as text." : "Copying did not work. Select the text in the preview and copy it.";
+      setTimeout(function () { button.textContent = idle; }, 2000);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(copyFallback(text)); });
+    } else {
+      done(copyFallback(text));
+    }
+  }
+  $("st-copy").addEventListener("click", function (event) { copyShowing(event.currentTarget); });
+  $("doc-copy").addEventListener("click", function (event) { copyShowing(event.currentTarget); });
 
   // The print view: the document on the preview tab, nothing else.
   $("st-print").addEventListener("click", function () {

@@ -454,20 +454,25 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
 .kit-toolq .kit-chip span { padding: 6px 12px; font-size: 0.84em; }
 .kit-open-list { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 0.86em; color: var(--text-soft); line-height: 1.45; }
 .kit-open-count { font-size: 1.3em; font-weight: 700; color: #f5f5f5 !important; margin: 0 0 6px !important; }
-.kit-doc-tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+.kit-doc-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.kit-doc-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.kit-doc-head .kit-doc-tabs { margin-bottom: 0; }
+.kit-doc-copy { padding: 6px 14px; font-size: 0.84em; }
 .kit-chip-btn { font: inherit; font-size: 0.84em; font-weight: 600; padding: 6px 14px; border-radius: 999px; cursor: pointer; color: var(--text-soft); background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.12); }
 .kit-chip-btn[aria-selected="true"] { color: #00212a; background: var(--accent); border-color: var(--accent); }
-.kit-doc { background: #fbfbf9; color: #1b1b1b; border-radius: 10px; padding: 18px 20px; font-size: 0.82em; line-height: 1.5; max-height: 70vh; overflow-y: auto; }
-.kit-doc h3, .kit-doc h4, .kit-doc h5 { color: #111 !important; margin: 12px 0 4px !important; letter-spacing: 0; }
+/* The preview on screen: the site's dark surface, never a white panel. Print
+   and the Word files keep black on white (#print-record, docx-core.js). */
+.kit-doc { background: #161c33; color: #d9dde8; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 18px 20px; font-size: 0.82em; line-height: 1.5; max-height: 70vh; overflow-y: auto; }
+.kit-doc h3, .kit-doc h4, .kit-doc h5 { color: #f2f4f8 !important; margin: 12px 0 4px !important; letter-spacing: 0; }
 .kit-doc h3 { font-size: 1.35em; margin-top: 0 !important; }
-.kit-doc h4 { font-size: 1.05em; border-bottom: 1px solid #ddd; padding-bottom: 2px; }
+.kit-doc h4 { font-size: 1.05em; border-bottom: 1px solid rgba(255, 255, 255, 0.14); padding-bottom: 2px; }
 .kit-doc h5 { font-size: 0.98em; }
-.kit-doc p, .kit-doc li { color: #1b1b1b !important; margin: 0 0 6px !important; }
-.kit-doc strong { color: #111 !important; }
+.kit-doc p, .kit-doc li { color: #d9dde8 !important; margin: 0 0 6px !important; }
+.kit-doc strong { color: #f2f4f8 !important; }
 .kit-doc ul, .kit-doc ol { padding-left: 18px; margin: 0 0 6px; }
-.kit-doc .small { font-size: 0.86em; color: #555 !important; }
-.kit-doc .is-open { background: #fff4d6; border-radius: 4px; padding: 0 3px; }
-.kit-doc a { color: #00495f; }
+.kit-doc .small { font-size: 0.86em; color: #aab2c7 !important; }
+.kit-doc .is-open { background: rgba(255, 196, 0, 0.14); border-radius: 4px; padding: 0 3px; }
+.kit-doc a { color: var(--accent); }
 .kit-asks { list-style: none; padding: 0; margin: 0 0 12px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 10px; }
 .kit-asks li { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; background: rgba(255, 255, 255, 0.03); }
 .kit-asks-q { color: #ececec; font-weight: 600; line-height: 1.4; }
