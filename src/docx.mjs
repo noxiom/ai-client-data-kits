@@ -97,8 +97,8 @@ export function useStates(s) {
 }
 const mark = (t) => (states ? states.markText(t) : t);
 
-export function docx(blocks, { title, date, lang }) {
-  return zip(core.parts(blocks, { title, date, lang }), date);
+export function docx(blocks, { title, date, lang, compact }) {
+  return zip(core.parts(blocks, { title, date, lang, compact }), date);
 }
 
 // The same blocks as Markdown, for the repository.

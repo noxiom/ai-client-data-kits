@@ -46,7 +46,7 @@
 {{why}}
           </div>
 
-          <h2 id="builder">Build your statement and letter</h2>
+          <h2 id="builder">Build your statement, letter and staff rules</h2>
           <div id="builder-wrap">
             <p class="kit-privacy">
               <span class="pill-icon" aria-hidden="true">&#x2713;</span>
@@ -110,11 +110,12 @@
                   <div class="kit-actions">
                     <button type="button" id="st-download" class="kit-btn kit-btn-primary">Statement (Word)</button>
                     <button type="button" id="lt-download" class="kit-btn kit-btn-primary">Letter (Word)</button>
+                    <button type="button" id="ru-download" class="kit-btn kit-btn-primary">Staff rules (Word)</button>
                     <button type="button" id="st-share" class="kit-btn" hidden>Share</button>
                     <button type="button" id="st-print" class="kit-btn">Print or PDF</button>
                     <button type="button" id="st-copy" class="kit-btn">Copy as text</button>
                   </div>
-                  <p class="kit-save-why">Word, so you can edit before you send: add your letterhead and the client's name there, not here.</p>
+                  <p class="kit-save-why">Word, so you can edit before you send: add your letterhead and the client's name there, not here. The staff rules are for your own team. Print, PDF and copy use the tab on show below.</p>
                   <div class="kit-actions kit-actions-quiet">
                     <button type="button" id="st-json" class="kit-btn kit-btn-quiet">Save your answers (.json)</button>
                     <button type="button" id="st-clear" class="kit-btn kit-btn-quiet">Clear</button>
@@ -125,6 +126,7 @@
                   <div class="kit-doc-tabs" role="tablist" aria-label="Preview">
                     <button type="button" role="tab" class="kit-chip-btn" id="tab-statement" aria-selected="true" aria-controls="preview">Statement</button>
                     <button type="button" role="tab" class="kit-chip-btn" id="tab-letter" aria-selected="false" aria-controls="preview">Letter</button>
+                    <button type="button" role="tab" class="kit-chip-btn" id="tab-rules" aria-selected="false" aria-controls="preview">Staff rules</button>
                   </div>
                   <div class="kit-doc" id="preview" role="tabpanel"></div>
                 </div>
@@ -135,14 +137,18 @@
 
           <h2 id="example">What you get</h2>
           <p class="guide-measure">
-            A one-page statement and a short letter, in English or Dutch.
-            Lines the firm confirmed say what was checked; lines a vendor
-            promises are kept apart with their sources; anything not confirmed
-            is listed as an open point ({{open_pill}}). Here is one for an
-            invented payroll office.
+            A one-page statement and a short letter for the client, and one
+            page of AI rules for your staff, in English or Dutch. Lines the
+            firm confirmed say what was checked; lines a vendor promises are
+            kept apart with their sources; anything not confirmed is listed as
+            an open point ({{open_pill}}). In the staff rules, a training
+            setting reads as switched off only where the firm checked it, and
+            anything undecided is listed under "Not decided yet". Here are both
+            for an invented payroll office.
           </p>
           <div class="guide-downloads">
             <a data-cta="statement-example" href="{{example_url}}" download>Example AI statement (Word): an invented payroll office, with the points it is still checking</a>
+            <a href="{{rules_example_url}}" download>Example AI rules for staff (Word): the same office, with what it hasn't decided yet</a>
           </div>
 
           <div class="guide-bridge" id="help">
@@ -170,8 +176,8 @@
           <h2 id="about">About this kit</h2>
           <details class="guide-more">
             <summary>What it does and doesn't do</summary>
-            <p><strong>It gives you</strong> the questions clients ask, the rules behind them, and a statement and letter written only from what your firm confirmed. Vendor statements come from the <a href="{{guide_url}}">AI accounts guide</a>, checked {{guide_checked_human}}.</p>
-            <p><strong>It doesn't</strong> check your setup, decide what your contracts allow, or replace advice. The Dutch wording of the statement and letter was written with AI: read it before you send it. It is not legal advice.</p>
+            <p><strong>It gives you</strong> the questions clients ask, the rules behind them, and a statement, a letter and one page of staff rules written only from what your firm confirmed. Vendor statements come from the <a href="{{guide_url}}">AI accounts guide</a>, checked {{guide_checked_human}}.</p>
+            <p><strong>It doesn't</strong> check your setup, decide what your contracts allow, or replace advice. The Dutch wording of the statement, the letter and the staff rules was written with AI: read it before you send or share it. It is not legal advice.</p>
           </details>
           <details class="guide-more" id="reuse">
             <summary>Reuse it <span class="summary-hint">CC BY 4.0</span></summary>

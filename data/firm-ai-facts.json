@@ -7,7 +7,8 @@
   "rules": [
     "A sentence appears only for an answer the firm gave. No answer, or a 'not sure' answer, becomes an open point under 'What we are still checking'.",
     "What the firm checked and what a vendor states are kept apart. Vendor statements come from the AI accounts guide, with their sources and check date.",
-    "No sentence calls a tool or the firm safe or compliant."
+    "No sentence calls a tool or the firm safe or compliant.",
+    "The staff rules follow the same rule: a rule appears only for an answer the firm gave, and a setting reads as off only where the firm checked it. Anything else is listed under 'Not decided yet'."
   ],
   "sections": [
     {
@@ -18,7 +19,7 @@
           "id": "firm_name",
           "type": "text",
           "label": "Your firm's name",
-          "hint": "Used in the statement and the letter. It stays in your browser.",
+          "hint": "Used in the statement, the letter and the staff rules. It stays in your browser.",
           "optional": true
         },
         {
@@ -980,6 +981,155 @@
     "perplexity-enterprise": {
       "en": "Perplexity Enterprise Pro or Enterprise Max",
       "nl": "Perplexity Enterprise Pro of Enterprise Max"
+    }
+  },
+  "staff_lines": {
+    "personal": {
+      "not_allowed": {
+        "en": "Don't use a personal AI account, such as your own ChatGPT, Gemini or Claude, for client work.",
+        "nl": "Gebruik geen privé-AI-account, zoals je eigen ChatGPT, Gemini of Claude, voor klantwerk."
+      },
+      "no_client_data": {
+        "en": "You may use a personal AI account, such as your own ChatGPT, Gemini or Claude, only for work that involves no client data.",
+        "nl": "Een privé-AI-account, zoals je eigen ChatGPT, Gemini of Claude, mag je alleen gebruiken voor werk zonder klantgegevens."
+      },
+      "allowed": {
+        "en": "You may use a personal AI account for work. The firm has no processing agreement for these accounts.",
+        "nl": "Je mag een privé-AI-account gebruiken voor je werk. Voor zulke accounts heeft ons bedrijf geen verwerkersovereenkomst."
+      },
+      "no_rule": {
+        "en": "Whether you may use a personal AI account, such as your own ChatGPT, Gemini or Claude, for work. There is no rule yet.",
+        "nl": "Of je een privé-AI-account, zoals je eigen ChatGPT, Gemini of Claude, mag gebruiken voor je werk. Daar is nog geen regel voor.",
+        "check": true
+      },
+      "missing": {
+        "en": "Whether you may use a personal AI account, such as your own ChatGPT, Gemini or Claude, for work.",
+        "nl": "Of je een privé-AI-account, zoals je eigen ChatGPT, Gemini of Claude, mag gebruiken voor je werk.",
+        "check": true
+      }
+    },
+    "client_data": {
+      "none": {
+        "en": "Put no client data into AI tools: only the firm's own material and public information.",
+        "nl": "Zet geen klantgegevens in AI-tools: alleen ons eigen materiaal en openbare informatie."
+      },
+      "deidentified": {
+        "en": "Client material goes into an AI tool only with names and other identifying details removed.",
+        "nl": "Materiaal van klanten gaat alleen in een AI-tool als namen en andere herkenbare gegevens eruit zijn gehaald."
+      },
+      "work_only": {
+        "en": "Client data goes only into the firm's work accounts, never into a personal account.",
+        "nl": "Klantgegevens gaan alleen in de werkaccounts van ons bedrijf, nooit in een privéaccount."
+      },
+      "no_rule": {
+        "en": "Which client data may go into AI tools. There is no rule yet.",
+        "nl": "Welke klantgegevens in AI-tools mogen. Daar is nog geen regel voor.",
+        "check": true
+      },
+      "missing": {
+        "en": "Which client data may go into AI tools.",
+        "nl": "Welke klantgegevens in AI-tools mogen.",
+        "check": true
+      }
+    },
+    "special": {
+      "never": {
+        "en": "Never put sensitive data into an AI tool: citizen service numbers (BSN), health data or other special categories of personal data.",
+        "nl": "Zet nooit gevoelige gegevens in een AI-tool: BSN, gezondheidsgegevens of andere bijzondere persoonsgegevens."
+      },
+      "agreed": {
+        "en": "Sensitive data, such as citizen service numbers (BSN) or health data, goes into an AI tool only where the client has agreed in writing.",
+        "nl": "Gevoelige gegevens, zoals BSN of gezondheidsgegevens, gaan alleen in een AI-tool als de klant daar schriftelijk mee heeft ingestemd."
+      },
+      "no_rule": {
+        "en": "The rule for sensitive data, such as citizen service numbers (BSN) and health data. There is none yet.",
+        "nl": "De regel voor gevoelige gegevens, zoals BSN en gezondheidsgegevens. Die is er nog niet.",
+        "check": true
+      },
+      "missing": {
+        "en": "The rule for sensitive data, such as citizen service numbers (BSN) and health data.",
+        "nl": "De regel voor gevoelige gegevens, zoals BSN en gezondheidsgegevens.",
+        "check": true
+      }
+    },
+    "review": {
+      "always": {
+        "en": "Check AI output before anything goes to a client. Whoever signs it off is responsible for it.",
+        "nl": "Controleer wat een AI-tool maakt voordat er iets naar een klant gaat. Wie het aftekent, is er verantwoordelijk voor."
+      },
+      "depends": {
+        "en": "When AI output must be checked before it goes to a client. Today it depends on the task.",
+        "nl": "Wanneer je wat een AI-tool maakt moet controleren voordat het naar een klant gaat. Nu hangt dat af van de taak.",
+        "check": true
+      },
+      "no_rule": {
+        "en": "The rule for checking AI output before it goes to a client. There is none yet.",
+        "nl": "De regel voor het controleren van wat een AI-tool maakt, voordat het naar een klant gaat. Die is er nog niet.",
+        "check": true
+      },
+      "missing": {
+        "en": "The rule for checking AI output before it goes to a client.",
+        "nl": "De regel voor het controleren van wat een AI-tool maakt, voordat het naar een klant gaat.",
+        "check": true
+      }
+    },
+    "opt_out": {
+      "honour": {
+        "en": "If a client prefers that we don't use AI tools on their work, don't use them on it.",
+        "nl": "Wil een klant niet dat wij AI-tools gebruiken voor zijn werk, dan doe je dat niet."
+      },
+      "discuss": {
+        "en": "If a client prefers that we don't use AI tools on their work, the firm agrees with them how we work. Follow what was agreed.",
+        "nl": "Wil een klant niet dat wij AI-tools gebruiken voor zijn werk, dan spreekt ons bedrijf met die klant af hoe we werken. Houd je aan wat is afgesproken."
+      },
+      "undecided": {
+        "en": "What to do when a client asks us not to use AI tools on their work. It hasn't been decided.",
+        "nl": "Wat je doet als een klant niet wil dat wij AI-tools gebruiken voor zijn werk. Dat is nog niet besloten.",
+        "check": true
+      },
+      "missing": {
+        "en": "What to do when a client asks us not to use AI tools on their work.",
+        "nl": "Wat je doet als een klant niet wil dat wij AI-tools gebruiken voor zijn werk.",
+        "check": true
+      }
+    },
+    "incidents": {
+      "procedure": {
+        "en": "If client data goes into an AI tool by mistake, report it straight away. The firm then records it, assesses the risk and tells the client where needed.",
+        "nl": "Komen klantgegevens per ongeluk in een AI-tool terecht, meld het dan meteen. Ons bedrijf legt het vast, schat het risico in en informeert de klant waar dat nodig is."
+      },
+      "no": {
+        "en": "What to do when client data goes into an AI tool by mistake. There is no procedure yet.",
+        "nl": "Wat je doet als klantgegevens per ongeluk in een AI-tool terechtkomen. Daar is nog geen procedure voor.",
+        "check": true
+      },
+      "missing": {
+        "en": "What to do when client data goes into an AI tool by mistake.",
+        "nl": "Wat je doet als klantgegevens per ongeluk in een AI-tool terechtkomen.",
+        "check": true
+      }
+    }
+  },
+  "staff_tool_lines": {
+    "training": {
+      "off_checked": {
+        "en": "Training on what you enter: switched off. The firm checked the setting.",
+        "nl": "Training op wat je invoert: uitgezet. Ons bedrijf heeft de instelling gecontroleerd."
+      },
+      "default": {
+        "en": "The training setting in {tool}: nobody has checked it yet. Until someone does, go by what {vendor} states.",
+        "nl": "De traininginstelling in {tool}: die heeft nog niemand gecontroleerd. Tot dat gebeurt, ga je uit van wat {vendor} zegt.",
+        "check": true
+      },
+      "on": {
+        "en": "Training on what you enter: the setting is on, so {vendor} may use what you enter to improve its models.",
+        "nl": "Training op wat je invoert: de instelling staat aan, dus {vendor} mag gebruiken wat je invoert om zijn modellen te verbeteren."
+      },
+      "unsure": {
+        "en": "The training setting in {tool}.",
+        "nl": "De traininginstelling in {tool}.",
+        "check": true
+      }
     }
   }
 }

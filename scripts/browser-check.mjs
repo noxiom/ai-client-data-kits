@@ -1,8 +1,9 @@
 // Uses the statement builder the way a person would, in a real browser:
 // headless Edge (or Chrome) over the DevTools protocol. It ticks accounts,
 // answers questions, pastes the page's own assistant example, switches to
-// Dutch, downloads both Word files and the JSON, and shoots a 1280 px and a
-// 500 px (phone) view. Prints a JSON report; files land in <outdir>.
+// Dutch, opens the letter and the staff rules, downloads the three Word files
+// and the JSON, and shoots a 1280 px and a 500 px (phone) view. Prints a JSON
+// report; files land in <outdir>.
 //
 //   node src/preview.mjs && (cd preview && python3 serve.py 8813 &)
 //   node scripts/browser-check.mjs <outdir> [url]
@@ -125,9 +126,17 @@ report.dutchTitle = await evaluate("document.querySelector('#preview h3').textCo
 await evaluate("document.getElementById('tab-letter').click()");
 await sleep(200);
 report.letterStart = await evaluate("document.getElementById('preview').textContent.slice(0, 160)");
+// The staff rules tab: its own open points.
+await evaluate("document.getElementById('tab-rules').click()");
+await sleep(200);
+report.rulesStart = await evaluate("document.getElementById('preview').textContent.slice(0, 160)");
+report.rulesOpen = await evaluate("document.querySelector('.kit-open-count').textContent");
+report.rulesOpenNote = await evaluate("document.querySelector('#open-points .kit-save-why').textContent");
+report.rulesSaysOff = await evaluate("document.getElementById('preview').textContent.includes('uitgezet')");
+await shot("desktop-rules-nl.png", 1280);
 
-// Downloads: both Word files and the JSON.
-for (const b of ["st-download", "lt-download", "st-json"]) {
+// Downloads: the three Word files and the JSON.
+for (const b of ["st-download", "lt-download", "ru-download", "st-json"]) {
   await evaluate(`document.getElementById('${b}').click()`);
   await sleep(1200);
 }

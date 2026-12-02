@@ -1,4 +1,5 @@
-// AI statement builder: the page side. Everything stays in this tab.
+// AI statement builder: the page side (statement, letter and staff rules).
+// Everything stays in this tab.
 // No network requests, no cookies, no storage of any kind: closing the tab
 // discards the answers, which is why the page asks before it closes. Files
 // are only ever made or read here, on the reader's own device.
@@ -147,27 +148,37 @@
 
   function currentBlocks(kind) {
     var now = new Date();
-    return kind === "letter" ? L.letterBlocks(K, state, now) : L.statementBlocks(K, state, now);
+    if (kind === "letter") return L.letterBlocks(K, state, now);
+    if (kind === "rules") return L.rulesBlocks(K, state, now);
+    return L.statementBlocks(K, state, now);
   }
 
   function lang() {
     return state.language === "nl" ? "nl" : "en";
   }
 
+  // The open points of the document on the preview tab: the staff rules have
+  // their own; the letter points to the statement's.
+  var OPEN_NOTE = {
+    statement: ['These go in the statement under "What we are still checking". Answer them above if you can.', "Every line in the statement is one your firm confirmed."],
+    rules: ['These go in the staff rules under "Not decided yet". Answer them above if you can.', "Every rule is one your firm decided."]
+  };
+
   function update() {
     read();
     showToolQuestions();
-    var c = L.collect(K, state, lang());
+    var kind = showing === "rules" ? "rules" : "statement";
+    var c = kind === "rules" ? L.rulesCollect(K, state, lang()) : L.collect(K, state, lang());
     var n = c.open.length;
     var wasOpen = !!$("open-points").querySelector("details[open]");
     $("open-points").innerHTML =
       '<p class="kit-open-count">' + n + "</p>" +
       (n
-        ? '<p class="kit-save-why">These go in the statement under "What we are still checking". Answer them above if you can.</p>' +
+        ? '<p class="kit-save-why">' + esc(OPEN_NOTE[kind][0]) + "</p>" +
           (n > 5 ? '<details class="kit-plan-more"' + (wasOpen ? " open" : "") + "><summary>Show them</summary>" : "") +
           '<ul class="kit-open-list">' + c.open.map(function (o) { return "<li>" + esc(o) + "</li>"; }).join("") + "</ul>" +
           (n > 5 ? "</details>" : "")
-        : '<p class="kit-save-why">Every line in the statement is one your firm confirmed.</p>');
+        : '<p class="kit-save-why">' + esc(OPEN_NOTE[kind][1]) + "</p>");
     $("gap-card").hidden = state.shadow === "checked";
     $("preview").innerHTML = blocksHtml(currentBlocks(showing), c.open);
     $("kit-bar-text").innerHTML = "<strong>" + n + (n === 1 ? " open point" : " open points") + "</strong><span>" + (c.tools.length ? c.tools.length + (c.tools.length === 1 ? " AI tool" : " AI tools") : "No tools ticked yet") + "</span>";
@@ -176,11 +187,11 @@
   app.addEventListener("input", function (event) { if (!event.target.closest(".kit-assist")) update(); });
   app.addEventListener("change", function (event) { if (!event.target.closest(".kit-assist")) update(); });
 
-  ["statement", "letter"].forEach(function (kind) {
+  var TABS = ["statement", "letter", "rules"];
+  TABS.forEach(function (kind) {
     $("tab-" + kind).addEventListener("click", function () {
       showing = kind;
-      $("tab-statement").setAttribute("aria-selected", String(kind === "statement"));
-      $("tab-letter").setAttribute("aria-selected", String(kind === "letter"));
+      TABS.forEach(function (k) { $("tab-" + k).setAttribute("aria-selected", String(k === kind)); });
       update();
     });
   });
@@ -270,11 +281,13 @@
   var DOCX = "application/vnd.openxmlformats-officedocument.wordprocessingml.document";
   var NAMES = {
     statement: { en: "ai-statement", nl: "ai-verklaring" },
-    letter: { en: "ai-letter", nl: "ai-brief" }
+    letter: { en: "ai-letter", nl: "ai-brief" },
+    rules: { en: "ai-rules-staff", nl: "ai-regels-medewerkers" }
   };
   var TITLES = {
     statement: { en: "AI statement", nl: "AI-verklaring" },
-    letter: { en: "Letter about AI", nl: "Brief over AI" }
+    letter: { en: "Letter about AI", nl: "Brief over AI" },
+    rules: { en: "Our AI rules", nl: "Onze AI-regels" }
   };
 
   function wordFile(kind) {
@@ -284,7 +297,8 @@
     var l = lang();
     var blocks = currentBlocks(kind);
     return {
-      bytes: D.zipStored(D.parts(blocks, { title: TITLES[kind][l], date: day, lang: l === "nl" ? "nl-NL" : "en-GB" }), day),
+      // The staff rules are meant to fit on one page.
+      bytes: D.zipStored(D.parts(blocks, { title: TITLES[kind][l], date: day, lang: l === "nl" ? "nl-NL" : "en-GB", compact: kind === "rules" }), day),
       name: NAMES[kind][l] + "-" + day + ".docx"
     };
   }
@@ -307,6 +321,10 @@
   });
   $("lt-download").addEventListener("click", function () {
     var w = wordFile("letter");
+    save(w.bytes, DOCX, w.name);
+  });
+  $("ru-download").addEventListener("click", function () {
+    var w = wordFile("rules");
     save(w.bytes, DOCX, w.name);
   });
 

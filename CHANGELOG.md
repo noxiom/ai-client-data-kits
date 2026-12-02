@@ -2,6 +2,14 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 2 December 2026 (staff rules)
+
+- **A client asks how you use AI with their data** 1.2.0: the builder also writes one page of AI rules for staff, in English or Dutch, from the same answers (no new questions): which AI accounts staff may use, what may go in, what to check before anything goes to a client, and what to do when something goes wrong. The same refusal rule as the statement: a rule appears only for an answer the firm gave; a training setting reads as switched off only where the firm answered that it checked it ("vendor default, not checked" is an open point, also where the vendor says it doesn't train); everything unanswered is listed under "Not decided yet". What the vendor states about training is shown apart, with its numbered sources and their check dates. Dutch addresses staff as "je" and says it was written with AI. A third preview tab and a "Staff rules (Word)" button; an example Word file (`site/downloads/ai-rules-example.docx`) and Markdown examples in English and Dutch.
+- `data/firm-ai-facts.json` gains `staff_lines` and `staff_tool_lines` (the staff wording per answer); `data/client-asks-about-ai.json` gains `documents.rules`, a FAQ entry and the 1.2.0 change log line.
+- `templates/docx-core.js` takes an optional `compact` setting (smaller type and spacing) so the staff rules fit on one page; without it the Word files are unchanged, byte for byte. The kit pages that inline the Word writer are re-rendered for that reason only.
+- New `test/rules.test.mjs` (13 tests), including: a setting reads as off only when the firm answered that it checked it; "vendor default, not checked" never becomes a rule that the setting is off; every unanswered item is an open point, never a rule; each vendor fact carries its source and the date it was read. `scripts/browser-check.mjs` also opens the staff rules tab and downloads the rules.
+- `kits/README.md`: the planned staff one-pager is built into kit 2; statuses brought up to date.
+
 ## 1 December 2026 (everything checked)
 
 - **AI accounts guide** 2.2.0: ChatGPT Go and Claude Ultra join the personal plans ("ChatGPT Free, Go, Plus or Pro", "Claude Free, Pro, Max or Ultra"), and their known gaps are gone. Go: OpenAI's plan comparison and its "What is ChatGPT Go?" article (a new source, 118 in all) say Go content is used for training with an opt-out; the training row says OpenAI's training help pages still name only Free, Plus and Pro. Go's price isn't quoted: chatgpt.com/pricing loads its prices in the browser and showed a Cloudflare check to headless Edge. Ultra: Anthropic's pricing page gives it the same "Opt-out" and lists $200 a month, billed monthly; two privacy pages name it a consumer plan; the training row says the training and retention articles don't name it yet. Summaries, FAQs, "how to tell" and kit 2's statement names follow.
