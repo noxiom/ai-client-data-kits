@@ -412,7 +412,7 @@ function notKnown(data, tool) {
     .flatMap((field) => {
       const plans = tool.plans.filter((p) => p.fields[field.id].tone === "unknown");
       if (!plans.length) return [];
-      return [`<li><a href="#row-${field.id}">${esc(label[field.id])}</a>: ${esc(plans.map((p) => p.short_name).join("; "))}</li>`];
+      return [`<li><a href="#compare-${field.id}">${esc(label[field.id])}</a>: ${esc(plans.map((p) => p.short_name).join("; "))}</li>`];
     });
   const gaps = data.known_gaps
     .filter((g) => g.tools.includes(tool.id))
