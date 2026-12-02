@@ -1,6 +1,8 @@
-// AI statement builder: the logic, with no access to the page.
-// Shared by the browser (inlined into /client-asks-about-ai) and the tests
-// (loaded with node:vm). It reads nothing from the network or the device.
+// AI statement builder: the logic, with no access to the page. It writes
+// three documents from one set of answers: the statement, the letter and the
+// staff rules. Shared by the browser (inlined into /client-asks-about-ai) and
+// the tests (loaded with node:vm). It reads nothing from the network or the
+// device.
 //
 // The one rule: a sentence appears only for an answer the firm gave. A
 // missing or "not sure" answer becomes an open point under "What we are
@@ -290,6 +292,113 @@
     return b;
   }
 
+  // ------------------------------------------------------------ staff rules
+  // One page for staff, from the same answers. The same rule holds: a rule
+  // appears only for an answer the firm gave, and a training setting reads as
+  // off only where the firm checked it. Everything else is listed under "Not
+  // decided yet". What a vendor states is shown apart, with its source.
+
+  function staffLine(K, group, value, lang) {
+    var lines = K.facts.staff_lines[group];
+    var line = (value && lines[value]) || lines.missing;
+    return { text: line[lang], check: !!line.check };
+  }
+
+  function rulesCollect(K, state, lang) {
+    var R = K.documents.rules[lang];
+    var out = { tools: [], toolsLine: null, own: [], data: [], client: [], wrong: [], open: [] };
+    var put = function (bucket, line) {
+      if (line.check) out.open.push(line.text);
+      else out[bucket].push(line.text);
+    };
+    var tools = chosenTools(K, state);
+    var none = (state.tools || []).indexOf(K.facts.no_tools.id) !== -1 && !tools.length;
+    if (none) out.toolsLine = R.tools_none;
+    else if (!tools.length) out.open.push(R.tools_empty);
+
+    var training = K.facts.staff_tool_lines.training;
+    tools.forEach(function (id) {
+      var facts = (state.tool_facts || {})[id] || {};
+      var vars = { tool: toolName(K, id, state, lang), vendor: vendorName(K, id, state, lang) };
+      var entry = { id: id, name: vars.tool, account: accountOf(K, id), lines: [], vendor: null };
+      var asked = questionsFor(K, id).some(function (q) { return q.id === "training"; });
+      if (asked) {
+        var line = (facts.training && training[facts.training]) || training.unsure;
+        var text = fill(line[lang], vars);
+        if (line.check) out.open.push(text);
+        else entry.lines.push(text);
+      }
+      var p = planById(K, id);
+      if (p) {
+        var fact = p.facts.training;
+        var short = K.facts.vendor_short[fact.short];
+        entry.vendor = { text: fill(R.vendor_says, { vendor: vars.vendor, text: short ? short[lang] : fact.short }), sources: fact.sources };
+      }
+      out.tools.push(entry);
+    });
+
+    put("own", staffLine(K, "personal", state.personal, lang));
+    if (!none) {
+      put("data", staffLine(K, "client_data", state.client_data, lang));
+      put("data", staffLine(K, "special", state.special, lang));
+      put("client", staffLine(K, "review", state.review, lang));
+      put("client", staffLine(K, "opt_out", state.opt_out, lang));
+    }
+    put("wrong", staffLine(K, "incidents", state.incidents, lang));
+    if (!state.contact) out.open.push(R.contact_open);
+    return out;
+  }
+
+  function rulesBlocks(K, state, now) {
+    var lang = langOf(state);
+    var R = K.documents.rules[lang];
+    var c = rulesCollect(K, state, lang);
+    var b = [];
+    b.push({ type: "title", text: R.title });
+    b.push({
+      type: "small",
+      text: (state.firm_name ? state.firm_name + ". " : "") + fill(R.of, { date: humanDate(now, lang) }) + "." + (state.contact ? " " + fill(R.contact, { contact: state.contact }) : "")
+    });
+    b.push({ type: "p", text: R.intro });
+
+    b.push({ type: "h1", text: R.tools });
+    if (c.toolsLine) b.push({ type: "p", text: c.toolsLine });
+    if (c.tools.length) b.push({ type: "p", text: R.tools_intro });
+    var cited = [];
+    c.tools.forEach(function (t) {
+      b.push({ type: "h2", text: t.name + " (" + R[t.account] + ")" });
+      var items = t.lines.slice();
+      if (t.vendor) {
+        t.vendor.sources.forEach(function (s) { if (cited.indexOf(s) === -1) cited.push(s); });
+        items.push(t.vendor.text + " [" + t.vendor.sources.map(function (s) { return cited.indexOf(s) + 1; }).join(", ") + "]");
+      }
+      if (items.length) b.push({ type: "bullets", items: items });
+    });
+    if (c.own.length) {
+      b.push({ type: "h2", text: R.own });
+      b.push({ type: "bullets", items: c.own });
+    }
+    [["data", R.data], ["client", R.client], ["wrong", R.wrong]].forEach(function (s) {
+      if (!c[s[0]].length) return;
+      b.push({ type: "h1", text: s[1] });
+      b.push({ type: "bullets", items: c[s[0]] });
+    });
+
+    b.push({ type: "h1", text: R.open });
+    if (c.open.length) {
+      b.push({ type: "p", text: state.contact ? fill(R.open_intro, { contact: state.contact }) : R.open_intro_empty });
+      b.push({ type: "bullets", items: c.open });
+    } else b.push({ type: "p", text: R.open_none });
+
+    // Sources in small print, numbered, so the rules stay on one page.
+    if (cited.length) {
+      b.push({ type: "h2", text: R.sources });
+      cited.forEach(function (id, n) { b.push({ type: "small", text: n + 1 + ". " + sourceText(K, id, lang) }); });
+    }
+    b.push({ type: "small", text: fill(R.footer, { guide_date: K.guideChecked[lang] }) });
+    return b;
+  }
+
   // Plain text, for "Copy as text".
   function blocksToText(blocks) {
     var plain = function (t) { return String(t).replace(/\*\*/g, ""); };
@@ -421,6 +530,8 @@
     summary: summary,
     statementBlocks: statementBlocks,
     letterBlocks: letterBlocks,
+    rulesCollect: rulesCollect,
+    rulesBlocks: rulesBlocks,
     blocksToText: blocksToText,
     factsJson: factsJson,
     normalizeFacts: normalizeFacts,

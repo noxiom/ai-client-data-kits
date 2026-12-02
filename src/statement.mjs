@@ -3,7 +3,8 @@
 //   site/client-asks-about-ai.html          the page, with the statement builder
 //   site/data/firm-ai-facts.schema.json     the firm's facts, for AI assistants
 //   site/downloads/ai-statement-example.docx   an example statement (invented firm)
-//   kits/client-asks-about-ai/*.md          the example statement and letter, EN and NL
+//   site/downloads/ai-rules-example.docx       example staff rules (the same firm)
+//   kits/client-asks-about-ai/*.md          the example statement, letter and staff rules, EN and NL
 //
 // The questions and sentences live in data/firm-ai-facts.json, the fact model
 // that kit 3 (client questionnaires) will reuse. Vendor statements come from
@@ -24,6 +25,7 @@ const { esc, pill, humanDate, fill, resolveCitations, jsonLd, faqLd, faqHtml, ci
 export const KIT2_DIR = join(ROOT, "kits", "client-asks-about-ai");
 export const FACTS_SCHEMA_PATH = "/data/firm-ai-facts.schema.json";
 export const EXAMPLE_PATH = "/downloads/ai-statement-example.docx";
+export const RULES_EXAMPLE_PATH = "/downloads/ai-rules-example.docx";
 // Every data-cta tag on this page; each must be registered in the website's
 // counter config before release. The builder's own buttons carry none.
 export const CTA_TAGS_2 = ["statement-example", "statement-check", "statement-sample", "statement-intake"];
@@ -277,6 +279,7 @@ export function renderStatementPage(kit, facts, data) {
     guide_url: `/${HUB_SLUG}`,
     guide_checked_human: checkedPhrase(data),
     example_url: EXAMPLE_PATH,
+    rules_example_url: RULES_EXAMPLE_PATH,
     open_pill: pill("Open point", "unknown"),
     changelog: changelog(kit),
     kit_data: JSON.stringify(statementData(kit, facts, data)).replaceAll("</", "<\\/"),
@@ -302,7 +305,8 @@ export function exampleBlocks(kit, facts, data, lang = "en") {
   const firm_name = lang === "nl" ? "Voorbeeld Salarisadministratie BV (een verzonnen bedrijf)" : EXAMPLE_FACTS.firm_name;
   const contact = lang === "nl" ? "onze officemanager, privacy@example.nl" : EXAMPLE_FACTS.contact;
   const { state } = logic.normalizeFacts(K, { ...EXAMPLE_FACTS, language: lang, firm_name, contact });
-  return { statement: logic.statementBlocks(K, state, exampleDate(kit)), letter: logic.letterBlocks(K, state, exampleDate(kit)) };
+  const date = exampleDate(kit);
+  return { statement: logic.statementBlocks(K, state, date), letter: logic.letterBlocks(K, state, date), rules: logic.rulesBlocks(K, state, date) };
 }
 
 export function renderStatement(outDir = join(ROOT, "site"), kit = loadKit2(), facts = loadFacts(), data = loadGuide()) {
@@ -314,15 +318,17 @@ export function renderStatement(outDir = join(ROOT, "site"), kit = loadKit2(), f
   const en = exampleBlocks(kit, facts, data, "en");
   const nl = exampleBlocks(kit, facts, data, "nl");
   writeFileSync(join(outDir, EXAMPLE_PATH), docx(en.statement, { title: "Example AI statement", date: kit.checked }));
+  writeFileSync(join(outDir, RULES_EXAMPLE_PATH), docx(en.rules, { title: "Example AI rules for staff", date: kit.checked, compact: true }));
   const generated = "<!-- Generated from data/firm-ai-facts.json and data/client-asks-about-ai.json by src/statement.mjs, with an invented firm. Edit the data, not this file. -->\n\n";
-  writeIfChanged(join(KIT2_DIR, "example-statement-en.md"), generated + markdown(en.statement));
-  writeIfChanged(join(KIT2_DIR, "example-letter-en.md"), generated + markdown(en.letter));
-  writeIfChanged(join(KIT2_DIR, "example-statement-nl.md"), generated + markdown(nl.statement));
-  writeIfChanged(join(KIT2_DIR, "example-letter-nl.md"), generated + markdown(nl.letter));
+  for (const [lang, ex] of [["en", en], ["nl", nl]]) {
+    writeIfChanged(join(KIT2_DIR, `example-statement-${lang}.md`), generated + markdown(ex.statement));
+    writeIfChanged(join(KIT2_DIR, `example-letter-${lang}.md`), generated + markdown(ex.letter));
+    writeIfChanged(join(KIT2_DIR, `example-rules-${lang}.md`), generated + markdown(ex.rules));
+  }
   return [{ file: `${kit.page.slug}.html`, path: `/${kit.page.slug}` }];
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   const pages = renderStatement(process.argv[2] || join(ROOT, "site"));
-  console.log(`Rendered ${pages.map((p) => p.path).join(", ")}, the facts schema, an example Word statement and 4 Markdown examples`);
+  console.log(`Rendered ${pages.map((p) => p.path).join(", ")}, the facts schema, the example Word statement and staff rules, and 6 Markdown examples`);
 }

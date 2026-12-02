@@ -22,7 +22,7 @@
       "description": "When the facts were saved, local time."
     },
     "language": {
-      "title": "Language of the statement and the letter",
+      "title": "Language of the statement, the letter and the staff rules",
       "enum": [
         "en",
         "nl"
@@ -30,7 +30,7 @@
     },
     "firm_name": {
       "title": "Your firm's name",
-      "description": "Used in the statement and the letter. It stays in your browser.",
+      "description": "Used in the statement, the letter and the staff rules. It stays in your browser.",
       "type": "string",
       "maxLength": 300
     },

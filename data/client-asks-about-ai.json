@@ -2,7 +2,7 @@
   "id": "client-asks-about-ai",
   "title": "A client asks how you use AI with their data",
   "description": "A one-page AI statement and a short answer letter, in English and Dutch, built in the browser from what the firm has confirmed about its AI tools. Unconfirmed points become open points, never claims.",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "status": "release",
   "checked": "2026-12-01",
   "next_review": "2027-01-01",
@@ -13,6 +13,10 @@
     "url": "https://creativecommons.org/licenses/by/4.0/"
   },
   "changelog": [
+    {
+      "date": "2026-12-02",
+      "change": "New: the builder also writes one page of AI rules for staff, in English or Dutch, from the same answers: which AI accounts staff may use, what may go in, what to check before anything goes to a client, and what to do when something goes wrong. A rule appears only where the firm decided it, a training setting reads as switched off only where the firm checked it, and anything undecided is listed under \"Not decided yet\". What the vendors state about training is shown apart, with its source and check date. The Dutch wording was written with AI."
+    },
     {
       "date": "2026-12-01",
       "change": "Full check: every source re-read on 1 December 2026: the AI Act (EUR-Lex and both Official Journal texts; nothing has amended it since Regulation (EU) 2026/1744), the KvK page, the ACC and Purdue questionnaires and the EU model clauses, this time in the clause file itself. Two corrections from the clauses: they ask suppliers to build the AI so people can oversee it and stay alert to over-relying on its output (the page said \"keep a person watching\"), and \"Can we ask you not to use AI on our work?\" is no longer listed as a question clients ask, because none of the sources asks it. The source now links the page with the clauses instead of the news post. The vendor facts come from the AI accounts guide, fully checked the same day (guide 2.2.0), which now lists ChatGPT Go and Claude Ultra with the personal plans."
@@ -87,7 +91,7 @@
     "seo_title": "Client asks how you use AI? A one-page answer and letter",
     "meta_description": "A client asks whether you use AI with their data. Build a truthful one-page AI statement and answer letter, in English or Dutch, from what you have confirmed.",
     "title": "A client asks how you use AI with their data",
-    "lead": "Often there is a renewal or a new contract waiting. Here is what clients ask, why they ask it, and a builder that turns what your firm has confirmed into a one-page statement and a short letter.",
+    "lead": "Often there is a renewal or a new contract waiting. Here is what clients ask, why they ask it, and a builder that turns what your firm has confirmed into a one-page statement, a short letter and one page of AI rules for your staff.",
     "answer": "Tell them which AI tools you use and under which accounts, what may go into them, who checks the output, and what you are still checking. Say only what you have confirmed, and keep what the vendor promises apart from what you checked yourself. The builder below writes the statement and the letter that way, in English or Dutch.",
     "asks_intro": "Client questionnaires and contract clauses come back to the same points. Here they are in the clients' own words, and where your statement answers each one.",
     "asks": [
@@ -202,6 +206,11 @@
         "sources": []
       },
       {
+        "q": "Can the same answers become AI rules for our staff?",
+        "a": "Yes. The builder also writes one page of AI rules for staff, in English or Dutch: which AI accounts they may use, what may go in, what to check before anything goes to a client, and what to do when something goes wrong. A rule appears only where your firm decided it. Anything undecided is listed as not decided yet, so staff ask before they go ahead.",
+        "sources": []
+      },
+      {
         "q": "Does this page send or keep what we enter?",
         "a": "No. The builder runs in your browser. It sends nothing and stores nothing; when you close the tab, it is gone. Save the statement as Word, or your answers as a .json file to continue later.",
         "sources": []
@@ -209,8 +218,8 @@
     ]
   },
   "builder": {
-    "intro": "Answer what you have confirmed. Leave the rest, or pick \"not sure\": it becomes an open point in the statement, never a claim.",
-    "language_label": "Language of the statement and the letter",
+    "intro": "Answer what you have confirmed. Leave the rest, or pick \"not sure\": it becomes an open point in the statement and the staff rules, never a claim or a rule.",
+    "language_label": "Language of the statement, the letter and the staff rules",
     "language_note": "The Dutch wording was written with AI. Read it before you send it.",
     "letter_fields": [
       {
@@ -322,6 +331,56 @@
         "regards": "Met vriendelijke groet,",
         "signer_empty": "[Naam, functie]",
         "firm_empty": "[Naam van het bedrijf]"
+      }
+    },
+    "rules": {
+      "en": {
+        "title": "Our AI rules",
+        "of": "Rules for staff, version of {date}",
+        "intro": "Which AI tools you may use for work, what may go into them, and what to do when something goes wrong. These rules say only what the firm has decided. Anything still open is listed at the end.",
+        "contact": "Questions: {contact}.",
+        "contact_open": "Who you ask about these rules.",
+        "tools": "The AI tools you may use",
+        "tools_intro": "The firm provides or allows these AI accounts for work:",
+        "tools_none": "The firm provides or allows no AI tools for work.",
+        "tools_empty": "Which AI tools you may use for work.",
+        "work": "work account",
+        "personal": "personal account",
+        "vendor_says": "What {vendor} states about training on this account: {text}",
+        "own": "Your own AI accounts",
+        "data": "What may go in",
+        "client": "Before anything goes to a client",
+        "wrong": "If something goes wrong",
+        "open": "Not decided yet",
+        "open_intro": "Until a point is decided, ask before you go ahead: {contact}.",
+        "open_intro_empty": "Until a point is decided, ask whoever gave you these rules before you go ahead.",
+        "open_none": "Nothing, at the date of these rules.",
+        "sources": "Sources for what the vendors state",
+        "footer": "What the vendors state comes from their own pages, as collected in the AI accounts guide at noxiom.com/ai-accounts (checked {guide_date}). It is the vendors' wording, not a check of the firm's own accounts. Made with noxiom.com/client-asks-about-ai (CC BY 4.0)."
+      },
+      "nl": {
+        "title": "Onze AI-regels",
+        "of": "Regels voor medewerkers, versie van {date}",
+        "intro": "Welke AI-tools je voor je werk mag gebruiken, wat erin mag en wat je doet als het misgaat. Deze regels zeggen alleen wat ons bedrijf heeft besloten. Wat nog openstaat, staat aan het eind.",
+        "contact": "Vragen: {contact}.",
+        "contact_open": "Bij wie je terechtkunt met vragen over deze regels.",
+        "tools": "De AI-tools die je mag gebruiken",
+        "tools_intro": "Ons bedrijf biedt deze AI-accounts aan of staat ze toe voor het werk:",
+        "tools_none": "Ons bedrijf biedt geen AI-tools aan voor het werk en staat ze niet toe.",
+        "tools_empty": "Welke AI-tools je voor je werk mag gebruiken.",
+        "work": "werkaccount",
+        "personal": "privéaccount",
+        "vendor_says": "Wat {vendor} zegt over training bij dit account: {text}",
+        "own": "Je eigen AI-accounts",
+        "data": "Wat erin mag",
+        "client": "Voordat iets naar een klant gaat",
+        "wrong": "Als het misgaat",
+        "open": "Nog niet besloten",
+        "open_intro": "Zolang een punt niet is besloten, vraag het eerst na: {contact}.",
+        "open_intro_empty": "Zolang een punt niet is besloten, vraag je het eerst aan degene die je deze regels gaf.",
+        "open_none": "Niets, op de datum van deze regels.",
+        "sources": "Bronnen bij wat de leveranciers zeggen",
+        "footer": "Wat de leveranciers zeggen, komt van hun eigen pagina's, zoals verzameld in de AI accounts guide op noxiom.com/ai-accounts (gecontroleerd {guide_date}). Het is de tekst van de leveranciers, geen controle van de eigen accounts van ons bedrijf. De Nederlandse tekst is geschreven met hulp van AI. Gemaakt met noxiom.com/client-asks-about-ai (CC BY 4.0)."
       }
     }
   }

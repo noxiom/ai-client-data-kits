@@ -1338,6 +1338,28 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
     '<w:style w:type="paragraph" w:styleId="Small"><w:name w:val="Small"/><w:basedOn w:val="Normal"/><w:qFormat/><w:rPr><w:sz w:val="18"/><w:szCs w:val="18"/><w:color w:val="555555"/></w:rPr></w:style>' +
     "</w:styles>";
 
+  // meta.compact: smaller type and spacing, for a document that should fit on
+  // one page (the staff rules). Without it, the styles are unchanged.
+  var COMPACT = [
+    ['<w:sz w:val="22"/><w:szCs w:val="22"/><w:lang', '<w:sz w:val="20"/><w:szCs w:val="20"/><w:lang'],
+    ['<w:spacing w:after="120" w:line="276" w:lineRule="auto"/>', '<w:spacing w:after="50" w:line="252" w:lineRule="auto"/>'],
+    ['<w:spacing w:after="240"/></w:pPr><w:rPr><w:b/><w:sz w:val="40"/><w:szCs w:val="40"/>', '<w:spacing w:after="40"/></w:pPr><w:rPr><w:b/><w:sz w:val="32"/><w:szCs w:val="32"/>'],
+    ['<w:spacing w:before="240" w:after="80"/>', '<w:spacing w:before="140" w:after="40"/>'],
+    ['<w:b/><w:sz w:val="28"/><w:szCs w:val="28"/>', '<w:b/><w:sz w:val="24"/><w:szCs w:val="24"/>'],
+    ['<w:spacing w:before="160" w:after="60"/>', '<w:spacing w:before="80" w:after="20"/>'],
+    ['<w:b/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Small">', '<w:b/><w:sz w:val="21"/><w:szCs w:val="21"/></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Small">'],
+    ['<w:sz w:val="18"/><w:szCs w:val="18"/><w:color w:val="555555"/>', '<w:sz w:val="16"/><w:szCs w:val="16"/><w:color w:val="555555"/>']
+  ];
+
+  function styles(meta) {
+    var s = STYLES.replace("%LANG%", meta.lang || "en-GB");
+    if (meta.compact) COMPACT.forEach(function (r) {
+      if (s.indexOf(r[0]) === -1) throw new Error("compact style not found: " + r[0]);
+      s = s.replace(r[0], r[1]);
+    });
+    return s;
+  }
+
   // The six parts of a minimal Word document, as text.
   function parts(blocks, meta) {
     var body = blocks.map(blockXml).join("");
@@ -1348,7 +1370,7 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
       { name: "docProps/core.xml", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>' + xmlEsc(meta.title) + '</dc:title><dc:creator>Noxiom</dc:creator><dcterms:created xsi:type="dcterms:W3CDTF">' + date + 'T12:00:00Z</dcterms:created><dcterms:modified xsi:type="dcterms:W3CDTF">' + date + "T12:00:00Z</dcterms:modified></cp:coreProperties>" },
       { name: "word/_rels/document.xml.rels", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>' },
       { name: "word/document.xml", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>' + body + '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="567" w:footer="567" w:gutter="0"/></w:sectPr></w:body></w:document>' },
-      { name: "word/styles.xml", data: STYLES.replace("%LANG%", meta.lang || "en-GB") }
+      { name: "word/styles.xml", data: styles(meta) }
     ];
   }
 

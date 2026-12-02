@@ -9,7 +9,7 @@ import { tmpdir } from "node:os";
 import vm from "node:vm";
 import { ROOT, loadGuide } from "../src/render.mjs";
 import {
-  KIT2_DIR, FACTS_SCHEMA_PATH, EXAMPLE_PATH, CTA_TAGS_2, EXAMPLE_FACTS, loadKit2, loadFacts, allSources2, statementData, factsSchema, renderStatementPage, renderStatement, exampleBlocks,
+  KIT2_DIR, FACTS_SCHEMA_PATH, EXAMPLE_PATH, RULES_EXAMPLE_PATH, CTA_TAGS_2, EXAMPLE_FACTS, loadKit2, loadFacts, allSources2, statementData, factsSchema, renderStatementPage, renderStatement, exampleBlocks,
 } from "../src/statement.mjs";
 import { markdown } from "../src/docx.mjs";
 import { DASHES, BANNED, strings, unzip, wellFormed, xmlText } from "./helpers.mjs";
@@ -291,7 +291,7 @@ test("page: citations are numbered 1..n and all listed", () => {
 });
 
 test("page: internal links resolve", () => {
-  const known = new Set(["/", "/about", "/contact", "/sample-report", "/ai-accounts", FACTS_SCHEMA_PATH, EXAMPLE_PATH, ...data.tools.map((t) => `/${t.slug}`)]);
+  const known = new Set(["/", "/about", "/contact", "/sample-report", "/ai-accounts", FACTS_SCHEMA_PATH, EXAMPLE_PATH, RULES_EXAMPLE_PATH, ...data.tools.map((t) => `/${t.slug}`)]);
   const markup = html.replace(/<script[\s\S]*?<\/script>/g, "");
   for (const [, href] of markup.matchAll(/href="(\/[^"#]*)(#[^"]*)?"/g)) {
     if (/\.(css|png|ico|svg)$/.test(href)) continue;
@@ -369,7 +369,7 @@ test("the Markdown examples in the repository are up to date", () => {
   const generated = "<!-- Generated from data/firm-ai-facts.json and data/client-asks-about-ai.json by src/statement.mjs, with an invented firm. Edit the data, not this file. -->\n\n";
   for (const lang of ["en", "nl"]) {
     const ex = exampleBlocks(kit, facts, data, lang);
-    for (const [file, blocks] of [[`example-statement-${lang}.md`, ex.statement], [`example-letter-${lang}.md`, ex.letter]]) {
+    for (const [file, blocks] of [[`example-statement-${lang}.md`, ex.statement], [`example-letter-${lang}.md`, ex.letter], [`example-rules-${lang}.md`, ex.rules]]) {
       assert.ok(existsSync(join(KIT2_DIR, file)), `${file} missing: run node src/render.mjs`);
       assert.equal(readFileSync(join(KIT2_DIR, file), "utf8"), generated + markdown(blocks), `${file} is stale: run node src/render.mjs`);
     }
