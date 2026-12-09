@@ -425,6 +425,15 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
 .kit-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .kit-actions-quiet { margin-top: 10px; }
 .kit-save-why { font-size: 0.78em; color: var(--text-muted) !important; margin: 8px 0 0 !important; line-height: 1.45; }
+/* Save: the Word files, then what works without Word. On a phone the second
+   group comes first. */
+.kit-save-group + .kit-save-group { margin-top: 14px; }
+@media (max-width: 600px) and (pointer: coarse) {
+  #save-card { display: flex; flex-direction: column; }
+  #save-card .kit-save-any { order: -1; margin: 0 0 14px; }
+  #save-card .kit-card-title { order: -2; }
+  #save-card .kit-save-word { margin-top: 0; }
+}
 
 /* Buttons */
 .kit-btn { display: inline-flex; align-items: center; justify-content: center; font: inherit; font-size: 0.88em; font-weight: 600; border-radius: 999px; padding: 8px 15px; min-height: 38px; box-sizing: border-box; cursor: pointer; border: 1px solid rgba(4, 196, 251, 0.4); color: var(--accent); background: rgba(4, 196, 251, 0.06); transition: background 0.15s, filter 0.15s; text-decoration: none; }
@@ -590,6 +599,11 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
               shows what it makes; the questions are listed under
               <a href="#for-assistants">For AI assistants</a>.
             </p>
+            <p class="guide-note" id="rules-note" hidden>
+              <strong>Here for the staff rules?</strong> Answer the questions
+              below. Your one page of AI rules builds in the preview, on the
+              Staff rules tab, and saves as Word, PDF or plain text.
+            </p>
             <div class="kit-layout" id="statement-builder" hidden>
               <div class="kit-form">
                 <section class="kit-assist" aria-labelledby="assist-title">
@@ -640,15 +654,23 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
                 </div>
                 <div class="kit-card" id="save-card" tabindex="-1">
                   <p class="kit-card-title">Save</p>
-                  <div class="kit-actions">
-                    <button type="button" id="st-download" class="kit-btn kit-btn-primary">Statement (Word)</button>
-                    <button type="button" id="lt-download" class="kit-btn kit-btn-primary">Letter (Word)</button>
-                    <button type="button" id="ru-download" class="kit-btn kit-btn-primary">Staff rules (Word)</button>
-                    <button type="button" id="st-share" class="kit-btn" hidden>Share</button>
-                    <button type="button" id="st-print" class="kit-btn">Print or PDF</button>
-                    <button type="button" id="st-copy" class="kit-btn">Copy as text</button>
+                  <div class="kit-save-group kit-save-word">
+                    <div class="kit-actions">
+                      <button type="button" id="st-download" class="kit-btn kit-btn-primary">Statement (Word)</button>
+                      <button type="button" id="lt-download" class="kit-btn kit-btn-primary">Letter (Word)</button>
+                      <button type="button" id="ru-download" class="kit-btn kit-btn-primary">Staff rules (Word)</button>
+                    </div>
+                    <p class="kit-save-why">Word, so you can edit before you send: add your letterhead and the client's name there, not here. The staff rules are for your own team.</p>
                   </div>
-                  <p class="kit-save-why">Word, so you can edit before you send: add your letterhead and the client's name there, not here. The staff rules are for your own team. Print, PDF and copy use the tab on show below.</p>
+                  <div class="kit-save-group kit-save-any">
+                    <div class="kit-actions">
+                      <button type="button" id="st-share" class="kit-btn" hidden>Share as text</button>
+                      <button type="button" id="st-text" class="kit-btn">Text file (.txt)</button>
+                      <button type="button" id="st-print" class="kit-btn">Print or PDF</button>
+                      <button type="button" id="st-copy" class="kit-btn">Copy as text</button>
+                    </div>
+                    <p class="kit-save-why">No Word on this device? These use the tab on show below, <span id="show-name">the statement</span>: a plain text file opens and edits anywhere, and sharing sends the text to your notes, mail or chat.</p>
+                  </div>
                   <div class="kit-actions kit-actions-quiet">
                     <button type="button" id="st-json" class="kit-btn kit-btn-quiet">Save your answers (.json)</button>
                     <button type="button" id="st-clear" class="kit-btn kit-btn-quiet">Clear</button>
@@ -1863,13 +1885,24 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
   app.addEventListener("change", function (event) { if (!event.target.closest(".kit-assist")) update(); });
 
   var TABS = ["statement", "letter", "rules"];
+  var SHOW_NAMES = { statement: "the statement", letter: "the letter", rules: "the staff rules" };
+  function show(kind) {
+    showing = kind;
+    TABS.forEach(function (k) { $("tab-" + k).setAttribute("aria-selected", String(k === kind)); });
+    $("show-name").textContent = SHOW_NAMES[kind];
+  }
   TABS.forEach(function (kind) {
     $("tab-" + kind).addEventListener("click", function () {
-      showing = kind;
-      TABS.forEach(function (k) { $("tab-" + k).setAttribute("aria-selected", String(k === kind)); });
+      show(kind);
       update();
     });
   });
+  // A link can open the builder on one document: ?doc=rules or ?doc=letter.
+  var asked = /[?&]doc=(letter|rules)(?:&|$)/.exec(location.search);
+  if (asked) {
+    show(asked[1]);
+    if (asked[1] === "rules") $("rules-note").hidden = false;
+  }
 
   $("kit-bar-save").addEventListener("click", function () {
     var card = $("save-card");
@@ -2003,20 +2036,20 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
     save(w.bytes, DOCX, w.name);
   });
 
-  // Share: the phone's own share sheet. The page sends nothing itself.
+  // Share: the phone's own share sheet, with the document on show as plain
+  // text, so it lands in notes, mail or a chat and stays editable there.
+  // The page sends nothing itself.
   var shareButton = $("st-share");
-  if (navigator.canShare && navigator.share && typeof File === "function") {
-    try {
-      if (navigator.canShare({ files: [new File(["x"], "test.docx", { type: DOCX })] })) shareButton.hidden = false;
-    } catch (e) { /* not supported */ }
-  }
+  if (navigator.share) shareButton.hidden = false;
   shareButton.addEventListener("click", function () {
-    var s = wordFile("statement");
-    var l = wordFile("letter");
-    navigator.share({
-      files: [new File([s.bytes], s.name, { type: DOCX }), new File([l.bytes], l.name, { type: DOCX })],
-      title: TITLES.statement[lang()]
-    }).catch(function () {});
+    read();
+    navigator.share({ title: TITLES[showing][lang()], text: L.blocksToText(currentBlocks(showing)) }).catch(function () {});
+  });
+
+  // A plain text file of the document on show: opens and edits on any device.
+  $("st-text").addEventListener("click", function () {
+    read();
+    save(L.blocksToText(currentBlocks(showing)) + "\n", "text/plain;charset=utf-8", NAMES[showing][lang()] + "-" + isoDay(new Date()) + ".txt");
   });
 
   $("st-json").addEventListener("click", function () {
