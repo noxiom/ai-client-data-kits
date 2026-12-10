@@ -116,6 +116,15 @@ textarea.kit-input { min-height: 84px; resize: vertical; line-height: 1.5; }
 .kit-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .kit-actions-quiet { margin-top: 10px; }
 .kit-save-why { font-size: 0.78em; color: var(--text-muted) !important; margin: 8px 0 0 !important; line-height: 1.45; }
+/* Save: the Word files, then what works without Word. On a phone the second
+   group comes first. */
+.kit-save-group + .kit-save-group { margin-top: 14px; }
+@media (max-width: 600px) and (pointer: coarse) {
+  #save-card { display: flex; flex-direction: column; }
+  #save-card .kit-save-any { order: -1; margin: 0 0 14px; }
+  #save-card .kit-card-title { order: -2; }
+  #save-card .kit-save-word { margin-top: 0; }
+}
 
 /* Buttons */
 .kit-btn { display: inline-flex; align-items: center; justify-content: center; font: inherit; font-size: 0.88em; font-weight: 600; border-radius: 999px; padding: 8px 15px; min-height: 38px; box-sizing: border-box; cursor: pointer; border: 1px solid rgba(4, 196, 251, 0.4); color: var(--accent); background: rgba(4, 196, 251, 0.06); transition: background 0.15s, filter 0.15s; text-decoration: none; }

@@ -188,13 +188,24 @@
   app.addEventListener("change", function (event) { if (!event.target.closest(".kit-assist")) update(); });
 
   var TABS = ["statement", "letter", "rules"];
+  var SHOW_NAMES = { statement: "the statement", letter: "the letter", rules: "the staff rules" };
+  function show(kind) {
+    showing = kind;
+    TABS.forEach(function (k) { $("tab-" + k).setAttribute("aria-selected", String(k === kind)); });
+    $("show-name").textContent = SHOW_NAMES[kind];
+  }
   TABS.forEach(function (kind) {
     $("tab-" + kind).addEventListener("click", function () {
-      showing = kind;
-      TABS.forEach(function (k) { $("tab-" + k).setAttribute("aria-selected", String(k === kind)); });
+      show(kind);
       update();
     });
   });
+  // A link can open the builder on one document: ?doc=rules or ?doc=letter.
+  var asked = /[?&]doc=(letter|rules)(?:&|$)/.exec(location.search);
+  if (asked) {
+    show(asked[1]);
+    if (asked[1] === "rules") $("rules-note").hidden = false;
+  }
 
   $("kit-bar-save").addEventListener("click", function () {
     var card = $("save-card");
@@ -328,20 +339,20 @@
     save(w.bytes, DOCX, w.name);
   });
 
-  // Share: the phone's own share sheet. The page sends nothing itself.
+  // Share: the phone's own share sheet, with the document on show as plain
+  // text, so it lands in notes, mail or a chat and stays editable there.
+  // The page sends nothing itself.
   var shareButton = $("st-share");
-  if (navigator.canShare && navigator.share && typeof File === "function") {
-    try {
-      if (navigator.canShare({ files: [new File(["x"], "test.docx", { type: DOCX })] })) shareButton.hidden = false;
-    } catch (e) { /* not supported */ }
-  }
+  if (navigator.share) shareButton.hidden = false;
   shareButton.addEventListener("click", function () {
-    var s = wordFile("statement");
-    var l = wordFile("letter");
-    navigator.share({
-      files: [new File([s.bytes], s.name, { type: DOCX }), new File([l.bytes], l.name, { type: DOCX })],
-      title: TITLES.statement[lang()]
-    }).catch(function () {});
+    read();
+    navigator.share({ title: TITLES[showing][lang()], text: L.blocksToText(currentBlocks(showing)) }).catch(function () {});
+  });
+
+  // A plain text file of the document on show: opens and edits on any device.
+  $("st-text").addEventListener("click", function () {
+    read();
+    save(L.blocksToText(currentBlocks(showing)) + "\n", "text/plain;charset=utf-8", NAMES[showing][lang()] + "-" + isoDay(new Date()) + ".txt");
   });
 
   $("st-json").addEventListener("click", function () {

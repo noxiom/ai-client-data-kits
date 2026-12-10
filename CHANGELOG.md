@@ -2,6 +2,11 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 9 December 2026 (staff rules on a phone)
+
+- **A client asks how you use AI with their data**: making the staff rules on a phone no longer needs Word. Under Save, a second group works on the document on show (statement, letter or staff rules): "Text file (.txt)" saves it as plain text that opens and edits anywhere, "Share as text" hands the text to the phone's share sheet (notes, mail, chat), next to "Print or PDF" and "Copy as text". On a phone this group comes before the Word buttons. Share used to send the statement and the letter as two Word files; it now sends the text of the tab on show, and the page still sends nothing itself.
+- A link can open the builder on one document: `?doc=rules` (or `?doc=letter`) selects that tab, and for the rules a short note says where the page of rules appears. The website's "example rules" links can point there. No change to the questions, the wording or the Word files. New test in `test/rules.test.mjs`.
+
 ## 2 December 2026 (statement preview, copy button)
 
 - **A client asks how you use AI with their data**: the preview of the statement, letter and staff rules was a near-white panel (#fbfbf9) on the dark page; hovering changed nothing. It now uses the site's dark surface (#161c33, light text, all text at least 8:1 contrast), so there is no white panel on screen. Print (#print-record) and the Word files are unchanged, black on white.

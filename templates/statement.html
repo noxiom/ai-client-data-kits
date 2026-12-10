@@ -62,6 +62,11 @@
               shows what it makes; the questions are listed under
               <a href="#for-assistants">For AI assistants</a>.
             </p>
+            <p class="guide-note" id="rules-note" hidden>
+              <strong>Here for the staff rules?</strong> Answer the questions
+              below. Your one page of AI rules builds in the preview, on the
+              Staff rules tab, and saves as Word, PDF or plain text.
+            </p>
             <div class="kit-layout" id="statement-builder" hidden>
               <div class="kit-form">
                 <section class="kit-assist" aria-labelledby="assist-title">
@@ -107,15 +112,23 @@
                 </div>
                 <div class="kit-card" id="save-card" tabindex="-1">
                   <p class="kit-card-title">Save</p>
-                  <div class="kit-actions">
-                    <button type="button" id="st-download" class="kit-btn kit-btn-primary">Statement (Word)</button>
-                    <button type="button" id="lt-download" class="kit-btn kit-btn-primary">Letter (Word)</button>
-                    <button type="button" id="ru-download" class="kit-btn kit-btn-primary">Staff rules (Word)</button>
-                    <button type="button" id="st-share" class="kit-btn" hidden>Share</button>
-                    <button type="button" id="st-print" class="kit-btn">Print or PDF</button>
-                    <button type="button" id="st-copy" class="kit-btn">Copy as text</button>
+                  <div class="kit-save-group kit-save-word">
+                    <div class="kit-actions">
+                      <button type="button" id="st-download" class="kit-btn kit-btn-primary">Statement (Word)</button>
+                      <button type="button" id="lt-download" class="kit-btn kit-btn-primary">Letter (Word)</button>
+                      <button type="button" id="ru-download" class="kit-btn kit-btn-primary">Staff rules (Word)</button>
+                    </div>
+                    <p class="kit-save-why">Word, so you can edit before you send: add your letterhead and the client's name there, not here. The staff rules are for your own team.</p>
                   </div>
-                  <p class="kit-save-why">Word, so you can edit before you send: add your letterhead and the client's name there, not here. The staff rules are for your own team. Print, PDF and copy use the tab on show below.</p>
+                  <div class="kit-save-group kit-save-any">
+                    <div class="kit-actions">
+                      <button type="button" id="st-share" class="kit-btn" hidden>Share as text</button>
+                      <button type="button" id="st-text" class="kit-btn">Text file (.txt)</button>
+                      <button type="button" id="st-print" class="kit-btn">Print or PDF</button>
+                      <button type="button" id="st-copy" class="kit-btn">Copy as text</button>
+                    </div>
+                    <p class="kit-save-why">No Word on this device? These use the tab on show below, <span id="show-name">the statement</span>: a plain text file opens and edits anywhere, and sharing sends the text to your notes, mail or chat.</p>
+                  </div>
                   <div class="kit-actions kit-actions-quiet">
                     <button type="button" id="st-json" class="kit-btn kit-btn-quiet">Save your answers (.json)</button>
                     <button type="button" id="st-clear" class="kit-btn kit-btn-quiet">Clear</button>

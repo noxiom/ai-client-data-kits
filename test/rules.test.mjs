@@ -253,6 +253,22 @@ test("page: a staff rules tab, a Word button without a click tag, and the exampl
   assert.ok(html.includes("rulesBlocks"), "the logic is inlined");
 });
 
+test("page: without Word, the document on show saves as a text file, shares as text, and ?doc=rules opens on the rules", () => {
+  const html = renderStatementPage(kit, facts, data);
+  // The group that needs no Word: share, text file, print, copy, in that order.
+  const any = html.slice(html.indexOf('class="kit-save-group kit-save-any"'));
+  const order = ["st-share", "st-text", "st-print", "st-copy"].map((id) => any.indexOf(`id="${id}"`));
+  assert.ok(order.every((n, i) => n > -1 && (i === 0 || n > order[i - 1])), "share, text file, print, copy");
+  assert.ok(/id="st-share" class="kit-btn" hidden>Share as text</.test(html), "share stays hidden until the browser can share");
+  assert.ok(html.includes('text/plain;charset=utf-8') && html.includes('".txt"'), "the text file is plain text");
+  assert.ok(html.includes("navigator.share({ title: TITLES[showing][lang()], text: L.blocksToText(currentBlocks(showing)) })"), "share sends text, no file");
+  assert.ok(!html.includes("new File("), "no Word file goes through the share sheet");
+  assert.ok(html.includes("[?&]doc=(letter|rules)"), "a link can open on the rules");
+  assert.ok(/<p class="guide-note" id="rules-note" hidden>/.test(html), "the note for rules visitors is hidden by default");
+  // On a phone the group without Word comes first.
+  assert.ok(/@media \(max-width: 600px\) and \(pointer: coarse\) \{[^@]*#save-card \.kit-save-any \{ order: -1;/.test(html));
+});
+
 test("the example rules (Word) and rules made in the browser are valid Word files", () => {
   const out = mkdtempSync(join(tmpdir(), "kit2-rules-"));
   renderStatement(out);
