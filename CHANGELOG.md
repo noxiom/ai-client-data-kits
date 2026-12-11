@@ -2,6 +2,10 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 11 December 2026 (Copilot Cowork)
+
+- **AI accounts guide** 2.5.0: Microsoft Copilot Cowork added (two FAQ entries, an admin check, a summary sentence, known gaps, 11 Microsoft sources, a changes entry, and a corrected EU Data Boundary line). Brought into `guide/data/ai-accounts.json` from website PR #73 so the next render keeps it; the re-rendered `guide/site/` is byte-identical to that PR's guide pages. 180 sources in all.
+
 ## 9 December 2026 (staff rules on a phone)
 
 - **A client asks how you use AI with their data**: making the staff rules on a phone no longer needs Word. Under Save, a second group works on the document on show (statement, letter or staff rules): "Text file (.txt)" saves it as plain text that opens and edits anywhere, "Share as text" hands the text to the phone's share sheet (notes, mail, chat), next to "Print or PDF" and "Copy as text". On a phone this group comes before the Word buttons. Share used to send the statement and the letter as two Word files; it now sends the text of the tab on show, and the page still sends nothing itself.
