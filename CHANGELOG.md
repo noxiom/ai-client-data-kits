@@ -2,6 +2,12 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 11 December 2026 (AI tool request, English)
+
+- **AI tool request** 1.0.0, new (kit `tool-request`, page `site/free/ai-tools/request-a-tool.html`, served at noxiom.com/free/ai-tools/request-a-tool): an employee asks for one AI tool in a few lines (tool and plan, what for, what would go in, who, paid by, something we already have, using it already, from, to). For the guide's 9 tools and 22 plans the plan's facts, price, "what the guide says it depends on" and admin checks fill in from `guide/data/ai-accounts.json`; a personal plan shows the guide's "keep it out" line and a button to ask for the tool's work plan instead. The terse text, a link and "Email it" hand it over.
+- The link carries the request after the `#`, which browsers never send to a server; the same page opened from it is the decision page: the request, the facts, things to settle, conditions pre-ticked from the guide's admin checks (switching training off first where a plan needs it), what may and must never go in, a review date (three months, capped at three months past the guide's next check), decided by. It never decides: the four decisions are the firm's. Out: Word, print or PDF, copy as text, a reply link, "Email the decision", and one row in the 12 columns of the AI accounts register, tab-separated. It says it is not a signature or an audit trail and that the Word file is the record.
+- Only a slice of the dataset goes into the page (no sources list: each plan links to its card on the guide's tool page). The page weighs about 25 KB gzip, under its budget; the guide's and kit's CSS are pruned to the rules the page uses. No `innerHTML`: the script writes text only as text. New tests in `test/toolrequest.test.mjs`; `scripts/request-check.mjs` drives the page in headless Edge. Dutch follows.
+
 ## 9 December 2026 (staff rules on a phone)
 
 - **A client asks how you use AI with their data**: making the staff rules on a phone no longer needs Word. Under Save, a second group works on the document on show (statement, letter or staff rules): "Text file (.txt)" saves it as plain text that opens and edits anywhere, "Share as text" hands the text to the phone's share sheet (notes, mail, chat), next to "Print or PDF" and "Copy as text". On a phone this group comes before the Word buttons. Share used to send the statement and the letter as two Word files; it now sends the text of the tab on show, and the page still sends nothing itself.

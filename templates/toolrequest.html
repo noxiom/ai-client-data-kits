@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- include: head-meta -->
+    <title>{{seo_title}} | Noxiom</title>
+    <meta name="description" content="{{meta_description}}" />
+    <link rel="canonical" href="{{canonical}}" />
+    <meta property="og:title" content="{{title}}" />
+    <meta property="og:description" content="{{meta_description}}" />
+    <meta property="og:url" content="{{canonical}}" />
+    <meta property="article:modified_time" content="{{checked_iso}}" />
+{{jsonld}}
+    <style>
+{{css}}
+    </style>
+  </head>
+  <body>
+    <!-- include: header -->
+    <main id="main" class="guide">
+      <section class="report-wrap guide-wide">
+        <!-- include: res-{{res_key}}-top -->
+        <article class="report-doc tr-doc">
+          <div class="report-head">
+            <span class="report-eyebrow"><span class="brandname">Noxiom</span> &middot; Free tool</span>
+            <h1>{{title}}</h1>
+            <p class="guide-lead">{{lead}}</p>
+            <p class="guide-meta">
+              <span>Facts from the <a href="{{guide_url}}">AI accounts guide</a>, version {{guide_version}}, checked <strong><time datetime="{{guide_checked_iso}}">{{guide_checked_human}}</time></strong></span>
+            </p>
+          </div>
+
+          <div id="builder-wrap">
+            <p class="kit-privacy">
+              <span class="pill-icon" aria-hidden="true">&#x2713;</span>
+              <span>{{privacy}}</span>
+            </p>
+            <p class="guide-note" id="tr-fallback">The request needs JavaScript. Without it, write the same lines in an email: the tool and plan, what for, what would go in, who would use it, and who you are.</p>
+
+            <div class="kit-form tr-app" id="tr-ask" hidden>
+              <fieldset class="kit-section">
+                <legend>{{form_title}}</legend>
+                <div class="kit-group">
+                  <div class="kit-field" role="radiogroup" aria-labelledby="l-tool">
+                    <span class="kit-label" id="l-tool">{{tool_label}}</span>
+{{tool_chips}}
+                  </div>
+                  <div class="kit-field" role="radiogroup" aria-labelledby="l-plan" id="tr-plan-field" hidden>
+                    <span class="kit-label" id="l-plan">{{plan_label}}</span>
+                    <div class="kit-rows" id="tr-plans"></div>
+                    <div class="tr-warn" id="tr-warn" hidden></div>
+                  </div>
+                  <div class="kit-field" id="tr-other" hidden>
+{{other_fields}}
+                    <p class="kit-hint tr-note">{{other_note}}</p>
+                    <p class="tr-links"><a class="nx-chip" href="/ai-tool-check">{{check_link}} <i aria-hidden="true">&rsaquo;</i></a></p>
+                  </div>
+                  <label class="kit-field"><span class="kit-label">{{for_label}}</span><span class="kit-hint">{{for_hint}}</span>{{for_input}}</label>
+                  <div class="kit-field" role="group" aria-labelledby="l-data">
+                    <span class="kit-label" id="l-data">{{data_label}}</span><span class="kit-hint">{{data_hint}}</span>
+{{data_rows}}
+                  </div>
+                  <div class="kit-field" role="radiogroup" aria-labelledby="l-who">
+                    <span class="kit-label" id="l-who">{{who_label}}</span>
+{{who_chips}}
+                    <div class="tr-two">{{team_input}}<label class="tr-seats"><span class="kit-hint">{{seats_label}}</span>{{seats_input}}</label></div>
+                  </div>
+                  <div class="kit-field" role="radiogroup" aria-labelledby="l-paid">
+                    <span class="kit-label" id="l-paid">{{paid_label}}</span>
+{{paid_chips}}
+                    <p class="kit-hint tr-note" id="tr-paid-note" hidden>{{paid_me_note}}</p>
+                  </div>
+                  <div class="kit-field">
+                    <span class="kit-label">{{price_label}}</span>
+                    <p class="tr-price" id="tr-price" hidden></p>
+                    <label class="kit-field"><span class="kit-hint">{{price_quote}} <span class="kit-optional">{{optional}}</span></span>{{quote_input}}</label>
+                  </div>
+                  <label class="kit-field"><span class="kit-label">{{instead_label}}</span>{{instead_input}}</label>
+                  <div class="kit-field" role="radiogroup" aria-labelledby="l-using">
+                    <span class="kit-label" id="l-using">{{using_label}} <span class="kit-optional">{{optional}}</span></span>
+{{using_chips}}
+                  </div>
+                  <label class="kit-field"><span class="kit-label">{{from_label}}</span>{{from_input}}</label>
+                  <label class="kit-field"><span class="kit-label">{{to_label}}</span>{{to_input}}</label>
+                </div>
+              </fieldset>
+
+              <section class="kit-card tr-facts" aria-live="polite">
+                <p class="kit-card-title">{{facts_title}}</p>
+                <div id="tr-facts"><p class="kit-hint">{{facts_none}}</p></div>
+              </section>
+
+              <section class="kit-card" id="tr-send">
+                <p class="kit-card-title">{{send_title}}</p>
+                <div class="kit-actions">
+                  <button type="button" class="kit-btn kit-btn-primary" id="tr-email">{{email}}</button>
+                  <button type="button" class="kit-btn" id="tr-copy-text">{{copy_text}}</button>
+                  <button type="button" class="kit-btn" id="tr-copy-link">{{copy_link}}</button>
+                  <button type="button" class="kit-btn tr-word" id="tr-word">{{word}}</button>
+                  <button type="button" class="kit-btn" id="tr-print">{{print}}</button>
+                </div>
+                <p class="kit-save-why" id="tr-mail-note" hidden>{{too_long}}</p>
+                <pre class="tr-text" id="tr-text"></pre>
+                <p class="kit-save-why">{{link_note}}</p>
+                <p class="tr-links"><a class="nx-chip" id="tr-open" href="#">{{open_decision}} <i aria-hidden="true">&rsaquo;</i></a></p>
+              </section>
+            </div>
+
+            <div class="kit-form tr-app" id="tr-decide" hidden>
+              <div class="kit-card tr-head">
+                <p class="kit-card-title" id="tr-d-title"></p>
+                <p class="tr-d-tool" id="tr-d-tool"></p>
+                <p class="kit-hint" id="tr-d-from"></p>
+                <p class="tr-changed" id="tr-changed" hidden></p>
+              </div>
+              <fieldset class="kit-section">
+                <legend>{{decision_title}}</legend>
+                <div class="kit-group">
+                  <div class="kit-field" role="radiogroup" aria-labelledby="l-decision">
+                    <span class="kit-label" id="l-decision">{{decision_title}}</span><span class="kit-hint">{{decision_hint}}</span>
+{{decision_rows}}
+                  </div>
+                </div>
+              </fieldset>
+              <section class="kit-card">
+                <p class="kit-card-title">{{request_title}}</p>
+                <dl class="tr-dl" id="tr-d-request"></dl>
+              </section>
+              <section class="kit-card">
+                <p class="kit-card-title" id="tr-d-facts-title">{{facts_title}}</p>
+                <div id="tr-d-facts"></div>
+              </section>
+              <section class="kit-card">
+                <p class="kit-card-title">{{settle_title}}</p>
+                <ul class="tr-list" id="tr-d-settle"></ul>
+                <p class="kit-hint tr-note">{{not_in_guide}}</p>
+                <p class="tr-links"><a class="nx-chip" href="/ai-tool-check">{{check_link}} <i aria-hidden="true">&rsaquo;</i></a></p>
+              </section>
+              <fieldset class="kit-section">
+                <legend>{{conditions_title}}</legend>
+                <div class="kit-group">
+                  <div class="kit-field" role="group" aria-labelledby="l-cond">
+                    <span class="kit-label" id="l-cond">{{conditions_title}}</span><span class="kit-hint">{{conditions_hint}}</span>
+                    <div class="kit-rows" id="tr-d-conds"></div>
+                    <label class="kit-field"><span class="kit-hint">{{add_condition}} <span class="kit-optional">{{optional}}</span></span>{{extra_input}}</label>
+                  </div>
+                  <label class="kit-field"><span class="kit-label">{{may_label}}</span>{{may_input}}</label>
+                  <label class="kit-field"><span class="kit-label">{{never_label}}</span>{{never_input}}</label>
+                  <label class="kit-field"><span class="kit-label">{{review_label}}</span>{{review_input}}</label>
+                  <label class="kit-field"><span class="kit-label">{{by_label}}</span>{{by_input}}</label>
+                </div>
+              </fieldset>
+              <section class="kit-card">
+                <p class="kit-card-title">{{send_title}}</p>
+                <div class="kit-actions">
+                  <button type="button" class="kit-btn kit-btn-primary tr-word" id="tr-d-word">{{word}}</button>
+                  <button type="button" class="kit-btn" id="tr-d-print">{{print}}</button>
+                  <button type="button" class="kit-btn" id="tr-d-copy-text">{{copy_text}}</button>
+                  <button type="button" class="kit-btn" id="tr-d-copy-link">{{reply_link}}</button>
+                  <button type="button" class="kit-btn" id="tr-d-email">{{email_reply}}</button>
+                </div>
+                <p class="kit-save-why" id="tr-d-mail-note" hidden>{{too_long}}</p>
+                <p class="kit-save-why"><strong>{{not_a_record}}</strong></p>
+              </section>
+              <section class="kit-card" id="tr-row-card">
+                <p class="kit-card-title">{{row_title}}</p>
+                <p class="kit-hint">{{row_hint}}</p>
+                <dl class="tr-dl" id="tr-d-row"></dl>
+                <div class="kit-actions"><button type="button" class="kit-btn" id="tr-d-copy-row">{{copy_row}}</button></div>
+              </section>
+              <p class="kit-save-why">{{audit_line}}</p>
+              <p class="tr-links"><a class="nx-chip" href="/services#audit">{{audit_chip}} <i aria-hidden="true">&rsaquo;</i></a><a class="nx-chip" href="#" id="tr-new">{{new_request}} <i aria-hidden="true">&rsaquo;</i></a></p>
+            </div>
+            <div id="print-record"></div>
+          </div>
+
+          <h2>Questions</h2>
+{{faq}}
+
+          <details class="guide-more" id="changes">
+            <summary>About this tool <span class="summary-hint">version {{version}}, CC BY 4.0</span></summary>
+            <p>{{not_a_record}}</p>
+{{changelog}}
+            <p>The source is public on GitHub: <a href="https://github.com/noxiom/ai-client-data-kits" rel="noopener">noxiom/ai-client-data-kits</a>. Spot something wrong? Email <a href="mailto:contact@noxiom.com">contact@noxiom.com</a>.</p>
+          </details>
+
+<!-- include: res-{{res_key}}-more -->
+          <p class="report-footnote">
+            By <span class="brandname">Noxiom</span>, which reviews how small firms use AI tools with client data. Version {{version}}, {{checked_human}}. Not legal advice.
+          </p>
+        </article>
+      </section>
+    </main>
+
+    <!-- include: footer -->
+    <script src="/scripts.js"></script>
+    <script type="application/json" id="kit-data">{{kit_data}}</script>
+    <script>
+{{logic_js}}
+    </script>
+    <script>
+{{docx_js}}
+    </script>
+    <script>
+{{page_js}}
+    </script>
+  </body>
+</html>

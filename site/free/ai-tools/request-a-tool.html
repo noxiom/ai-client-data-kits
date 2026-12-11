@@ -1,0 +1,1325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- include: head-meta -->
+<title>AI tool request form: ask for a tool, get a decision | Noxiom</title>
+<meta name="description" content="Ask your firm for an AI tool in a few lines. Known tools fill in the facts from our guide; whoever decides gets a decision page. Runs in your browser." />
+<link rel="canonical" href="https://noxiom.com/free/ai-tools/request-a-tool" />
+<meta property="og:title" content="Ask for an AI tool at work" />
+<meta property="og:description" content="Ask your firm for an AI tool in a few lines. Known tools fill in the facts from our guide; whoever decides gets a decision page. Runs in your browser." />
+<meta property="og:url" content="https://noxiom.com/free/ai-tools/request-a-tool" />
+<meta property="article:modified_time" content="2026-12-11" />
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "Article",
+"headline": "Ask for an AI tool at work",
+"description": "Ask your firm for an AI tool in a few lines. Known tools fill in the facts from our guide; whoever decides gets a decision page. Runs in your browser.",
+"url": "https://noxiom.com/free/ai-tools/request-a-tool",
+"mainEntityOfPage": "https://noxiom.com/free/ai-tools/request-a-tool",
+"inLanguage": "en",
+"datePublished": "2026-12-11",
+"dateModified": "2026-12-11",
+"author": {
+"@type": "Person",
+"@id": "https://noxiom.com/about#founder",
+"name": "Samuil Gnocchi",
+"url": "https://noxiom.com/about"
+},
+"publisher": {
+"@type": "Organization",
+"name": "Noxiom",
+"url": "https://noxiom.com",
+"logo": {
+"@type": "ImageObject",
+"url": "https://noxiom.com/img/logo.png"
+}
+},
+"isAccessibleForFree": true,
+"license": "https://creativecommons.org/licenses/by/4.0/"
+}
+</script>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "FAQPage",
+"mainEntity": [
+{
+"@type": "Question",
+"name": "Does Noxiom see my request?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "No. The page runs in your browser. The link puts what you typed after the # sign, and browsers never send that part to a website, so it reaches neither our server nor its logs. It does go wherever you send the link, such as your email."
+}
+},
+{
+"@type": "Question",
+"name": "Is the decision page a signed approval?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "No. It is a way to hand a request over and write down a decision. Anyone with a link can change what it says, so it is not a signature or an audit trail. Save the decision as a Word file and keep it with your AI accounts register."
+}
+},
+{
+"@type": "Question",
+"name": "What if the tool isn't in the guide?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Pick Other and name the tool. The request works the same, without the facts. Whoever decides can look the facts up with the ten-question check for a new tool."
+}
+},
+{
+"@type": "Question",
+"name": "Does the page say whether the tool is allowed?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "No. It shows what the AI accounts guide found about the plan, with sources and dates, and what the guide says it depends on. The decision is your firm's."
+}
+}
+]
+}
+</script>
+<style>
+.guide .report-doc {background-image: none;}
+.guide .report-doc h3 {color: #e5e5e5; font-size: 1.05em; margin: 0;}
+.guide .report-doc a {color: var(--accent);}
+.guide-wide {max-width: 1060px;}
+.visually-hidden {position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;}
+.guide .report-head {margin-bottom: 18px; padding-bottom: 16px;}
+.guide .report-doc h1 {font-size: 1.85em; margin-bottom: 10px;}
+.guide-lead {font-size: 1.06em; color: #e5e5e5 !important; line-height: 1.55; margin-bottom: 10px !important;}
+.guide-meta {display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 0.86em; color: var(--text-muted); margin: 0 !important;}
+.guide-meta strong {color: var(--text-soft); font-weight: 600;}
+.guide .report-doc h2 {margin: 30px 0 10px;}
+.tag {display: inline-block; font-size: 0.66em; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; white-space: nowrap;}
+.pill {display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px 3px 4px; border-radius: 14px; font-size: 0.86em; line-height: 1.3; color: #ececec; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); text-align: left;}
+.pill-neutral {padding-left: 10px;}
+.pill-icon {flex: 0 0 auto; width: 18px; height: 18px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 0.72em; font-weight: 800; color: #fff;}
+.pill-good {background: rgba(12, 163, 12, 0.1); border-color: rgba(12, 163, 12, 0.4);}
+.pill-good .pill-icon {background: #0ca30c;}
+.pill-warning {background: rgba(250, 178, 25, 0.08); border-color: rgba(250, 178, 25, 0.35);}
+.pill-warning .pill-icon {background: #fab219; color: #0b0b0b;}
+.pill-critical {background: rgba(208, 59, 59, 0.12); border-color: rgba(208, 59, 59, 0.45);}
+.pill-critical .pill-icon {background: #d03b3b;}
+.pill-unknown {border-style: dashed;}
+.pill-unknown .pill-icon {background: #5b6275;}
+.guide button:focus-visible, .guide summary:focus-visible {outline: 2px solid var(--accent); outline-offset: 2px;}
+.guide tr[hidden] {display: none !important;}
+.guide-note {font-size: 0.86em; color: var(--text-muted) !important;}
+.guide summary {cursor: pointer; list-style: none;}
+.guide summary::-webkit-details-marker {display: none;}
+.guide-accordion {border-top: 1px solid var(--field-border); margin-bottom: 8px;}
+.guide-accordion details {border-bottom: 1px solid var(--field-border);}
+.guide-accordion summary, .guide-more > summary {display: flex; justify-content: space-between; gap: 16px; align-items: center; padding: 13px 2px; font-weight: 600; color: #e5e5e5;}
+.guide-accordion summary::after, .guide-more > summary::after {content: "+"; color: var(--accent); font-size: 1.25em; font-weight: 400; line-height: 1;}
+.guide-accordion details[open] > summary::after, .guide-more[open] > summary::after {content: "\2212";}
+.guide-accordion details > :not(summary), .guide-more > :not(summary) {margin-bottom: 14px;}
+.guide-more {border: 1px solid var(--field-border); border-radius: 12px; padding: 0 16px; margin: 0 0 10px; background: rgba(255, 255, 255, 0.02);}
+.guide-more[open] {padding-bottom: 4px;}
+.guide-more > summary .summary-hint {font-weight: 400; color: var(--text-muted); font-size: 0.86em; margin-left: auto;}
+@media (max-width: 600px) {
+.guide .report-doc {padding: 24px 16px;}
+.guide .report-doc h1 {font-size: 1.5em;}
+}
+body {overflow-x: clip;}
+.kit-privacy {display: flex; gap: 10px; align-items: flex-start; padding: 12px 16px; border-radius: 14px; background: rgba(255, 255, 255, 0.035); font-size: 0.9em; color: var(--text-soft); margin: 0 0 18px;}
+.kit-privacy .pill-icon {background: #0ca30c; margin-top: 2px;}
+.kit-form {display: flex; flex-direction: column; gap: 22px;}
+.kit-section {border: none; padding: 0; margin: 0; min-width: 0;}
+.kit-section legend {float: left; width: 100%; padding: 0 4px; margin: 0 0 8px; font-size: 0.74em; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted);}
+.kit-section legend + * {clear: both;}
+.kit-group {background: rgba(255, 255, 255, 0.035); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 16px; overflow: hidden;}
+.kit-group > .kit-field {padding: 16px 18px; margin: 0;}
+.kit-group > .kit-field + .kit-field {border-top: 1px solid rgba(255, 255, 255, 0.06);}
+.kit-field {display: flex; flex-direction: column; gap: 10px;}
+.kit-label {font-size: 0.95em; font-weight: 600; color: #f2f2f2; letter-spacing: -0.005em;}
+.kit-optional {font-weight: 400; font-size: 0.86em; color: var(--text-muted); margin-left: 6px;}
+.kit-hint {font-size: 0.82em; color: var(--text-muted); line-height: 1.45; margin-top: -4px;}
+.kit-input {font: inherit; font-size: 0.95em; color: #f2f2f2; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 10px; padding: 10px 12px; width: 100%; box-sizing: border-box; color-scheme: dark; transition: border-color 0.15s, box-shadow 0.15s, background 0.15s;}
+.kit-input:hover {background: rgba(255, 255, 255, 0.07);}
+.kit-input:focus {outline: none; border-color: rgba(4, 196, 251, 0.7); box-shadow: 0 0 0 3px rgba(4, 196, 251, 0.16);}
+textarea.kit-input {min-height: 84px; resize: vertical; line-height: 1.5;}
+.kit-input::placeholder {color: var(--text-muted);}
+.kit-chips {display: flex; flex-wrap: wrap; gap: 8px;}
+.kit-chip {position: relative; cursor: pointer;}
+.kit-chip input, .kit-row input {position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none;}
+.kit-chip span {display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 999px; font-size: 0.88em; line-height: 1.2; color: #e8e8e8; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.1); transition: background 0.15s, border-color 0.15s, color 0.15s; user-select: none;}
+.kit-chip:hover span {background: rgba(255, 255, 255, 0.1);}
+.kit-chip input:checked + span {color: #ffffff; background: rgba(4, 196, 251, 0.16); border-color: rgba(4, 196, 251, 0.75);}
+.kit-chip input:checked + span::before {content: "\2713"; font-weight: 700; color: var(--accent); font-size: 0.9em;}
+.kit-chip input:focus-visible + span {box-shadow: 0 0 0 3px rgba(4, 196, 251, 0.3);}
+.kit-rows {border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; overflow: hidden; background: rgba(0, 0, 0, 0.12);}
+.kit-row {position: relative; display: flex; align-items: center; gap: 12px; padding: 11px 14px; cursor: pointer; font-size: 0.9em; line-height: 1.4; color: #e2e2e2; transition: background 0.15s;}
+.kit-row + .kit-row {border-top: 1px solid rgba(255, 255, 255, 0.06);}
+.kit-row:hover {background: rgba(255, 255, 255, 0.04);}
+.kit-row-text {flex: 1 1 auto; min-width: 0;}
+.kit-row .tag {flex: 0 0 auto;}
+.kit-ind {flex: 0 0 auto; width: 20px; height: 20px; box-sizing: border-box; border: 1.5px solid rgba(255, 255, 255, 0.3); display: grid; place-items: center; transition: background 0.15s, border-color 0.15s;}
+.kit-row input[type="radio"] ~ .kit-ind {border-radius: 50%;}
+.kit-row input[type="checkbox"] ~ .kit-ind {border-radius: 6px;}
+.kit-row input:checked ~ .kit-ind {background: var(--accent); border-color: var(--accent);}
+.kit-row input[type="checkbox"]:checked ~ .kit-ind::after {content: "\2713"; color: #00212a; font-size: 0.75em; font-weight: 800;}
+.kit-row input[type="radio"]:checked ~ .kit-ind::after {content: ""; width: 8px; height: 8px; border-radius: 50%; background: #00212a;}
+.kit-row input:checked ~ .kit-row-text {color: #ffffff;}
+.kit-row input:focus-visible ~ .kit-ind {box-shadow: 0 0 0 3px rgba(4, 196, 251, 0.3);}
+.kit-card {border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 16px; padding: 14px 18px; background: rgba(255, 255, 255, 0.035);}
+.kit-card[hidden] {display: none;}
+.kit-card-title {font-size: 0.74em; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted) !important; margin: 0 0 8px !important;}
+.kit-fact {font-size: 0.86em; margin: 6px 0 2px !important; color: var(--text-soft); line-height: 1.45;}
+.kit-actions {display: flex; flex-wrap: wrap; gap: 8px;}
+.kit-save-why {font-size: 0.78em; color: var(--text-muted) !important; margin: 8px 0 0 !important; line-height: 1.45;}
+.kit-btn {display: inline-flex; align-items: center; justify-content: center; font: inherit; font-size: 0.88em; font-weight: 600; border-radius: 999px; padding: 8px 15px; min-height: 38px; box-sizing: border-box; cursor: pointer; border: 1px solid rgba(4, 196, 251, 0.4); color: var(--accent); background: rgba(4, 196, 251, 0.06); transition: background 0.15s, filter 0.15s; text-decoration: none;}
+.kit-btn:hover {background: rgba(4, 196, 251, 0.12);}
+.kit-btn-primary {background: var(--accent); color: #00212a; border-color: var(--accent);}
+.kit-btn-primary:hover {background: var(--accent); filter: brightness(1.06);}
+.kit-btn[hidden] {display: none;}
+.kit-btn:focus-visible, .visually-hidden:focus-visible + .kit-btn {outline: 2px solid var(--accent); outline-offset: 2px;}
+#print-record {display: none;}
+@media (max-width: 600px) {
+.kit-group > .kit-field {padding: 14px 14px;}
+}
+@media (pointer: coarse) {
+.kit-chip span {padding: 11px 16px; min-height: 44px; box-sizing: border-box; font-size: 0.92em;}
+.kit-row {min-height: 48px; padding: 12px 14px;}
+.kit-ind {width: 22px; height: 22px;}
+.kit-input {font-size: 16px; padding: 12px;}
+.kit-btn {min-height: 44px; padding: 10px 18px;}
+}
+@media print {
+body > *:not(main), .guide .report-doc > *:not(#builder-wrap) {display: none !important;}
+#builder-wrap > *:not(#print-record) {display: none !important;}
+body, main, .report-doc, .report-wrap {background: #fff !important; color: #000 !important; border: none !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important;}
+#print-record {display: block !important; color: #111; font: 10.5pt/1.45 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;}
+#print-record h1 {font-size: 18pt; margin: 0 0 8pt; color: #111;}
+#print-record h2 {font-size: 12.5pt; margin: 14pt 0 6pt; padding-bottom: 3pt; border-bottom: 1px solid #ccc; color: #111;}
+#print-record h3 {font-size: 11pt; margin: 10pt 0 4pt; color: #111;}
+#print-record p, #print-record li {color: #111; margin: 0 0 6pt;}
+#print-record .small {font-size: 8.5pt; color: #555;}
+#print-record .kv strong {color: #111;}
+#print-record h4 {font-size: 12.5pt; margin: 14pt 0 6pt; color: #111;}
+#print-record h5 {font-size: 11pt; margin: 10pt 0 4pt; color: #111;}
+}
+.tr-app {max-width: 760px;}
+.tr-app[hidden], .tr-app [hidden] {display: none !important;}
+.tr-app .kit-card {border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 16px; padding: 16px 18px; background: rgba(255, 255, 255, 0.02);}
+.tr-two {display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end;}
+.tr-two > .kit-input {flex: 1 1 220px; width: auto;}
+.tr-seats {display: flex; flex-direction: column; gap: 6px; flex: 0 0 96px;}
+.tr-acct {color: var(--text-muted); font-size: 0.9em;}
+.tr-note {margin: 0 !important;}
+.tr-warn {display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(208, 59, 59, 0.45); background: rgba(208, 59, 59, 0.08);}
+.tr-warn .kit-fact {margin: 0 !important;}
+.tr-price {margin: 0 !important; color: #ececec; font-size: 0.92em;}
+.tr-facts-list {list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-direction: column; gap: 8px;}
+.tr-facts-list li {display: grid; grid-template-columns: 7.5em minmax(0, 1fr) auto; gap: 8px; align-items: center; font-size: 0.92em;}
+.tr-k {color: var(--text-muted); font-size: 0.9em;}
+.tr-facts-list .pill {justify-self: start;}
+.tr-text {white-space: pre-wrap; overflow-wrap: anywhere; font: 0.8em/1.5 ui-monospace, Consolas, monospace; color: #dcdcdc; background: #0b0f1a; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 12px 14px; margin: 12px 0 0; max-height: 22em; overflow: auto;}
+.tr-head .tr-d-tool {font-size: 1.25em; font-weight: 700; color: #f5f5f5; margin: 2px 0 !important;}
+.tr-changed {font-size: 0.88em; color: #f3c35b; margin: 8px 0 0 !important;}
+.tr-dl {display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 12px; margin: 0 0 10px; font-size: 0.92em;}
+.tr-dl dt {color: var(--text-muted);}
+.tr-dl dd {margin: 0; color: #ececec; overflow-wrap: anywhere;}
+.tr-list {list-style: none; margin: 0 0 10px; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.92em;}
+.tr-note .nx-chip, .tr-links .nx-chip {margin-top: 4px;}
+.tr-links {display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0 !important;}
+@media (max-width: 600px) {
+.tr-facts-list li {grid-template-columns: minmax(0, 1fr) auto;}
+.tr-facts-list .tr-k {grid-column: 1 / -1; margin-bottom: -4px;}
+.tr-dl {grid-template-columns: 1fr; gap: 2px;}
+.tr-dl dd {margin-bottom: 8px;}
+.tr-app .kit-card {padding: 14px;}
+}
+@media (max-width: 600px) and (pointer: coarse) {
+.tr-word {display: none;}
+}
+</style>
+</head>
+<body>
+<!-- include: header -->
+<main id="main" class="guide">
+<section class="report-wrap guide-wide">
+<!-- include: res-free-ai-tools-request-a-tool-top -->
+<article class="report-doc tr-doc">
+<div class="report-head">
+<span class="report-eyebrow"><span class="brandname">Noxiom</span> &middot; Free tool</span>
+<h1>Ask for an AI tool at work</h1>
+<p class="guide-lead">Say what you want the tool for and what would go in. For the nine tools in our AI accounts guide the facts fill themselves in. Send the link: whoever decides opens the same page and gets a decision page.</p>
+<p class="guide-meta">
+<span>Facts from the <a href="/ai-accounts">AI accounts guide</a>, version 2.4.0, checked <strong><time datetime="2026-12-01">1 December 2026</time></strong></span>
+</p>
+</div>
+
+<div id="builder-wrap">
+<p class="kit-privacy">
+<span class="pill-icon" aria-hidden="true">&#x2713;</span>
+<span>Runs in your browser. Nothing you type is sent to us or stored, not even on this device. Don't type client data here.</span>
+</p>
+<p class="guide-note" id="tr-fallback">The request needs JavaScript. Without it, write the same lines in an email: the tool and plan, what for, what would go in, who would use it, and who you are.</p>
+
+<div class="kit-form tr-app" id="tr-ask" hidden>
+<fieldset class="kit-section">
+<legend>Your request</legend>
+<div class="kit-group">
+<div class="kit-field" role="radiogroup" aria-labelledby="l-tool">
+<span class="kit-label" id="l-tool">Which tool</span>
+<div class="kit-chips"><label class="kit-chip"><input type="radio" name="tr-tool" value="chatgpt" autocomplete="off" /><span>ChatGPT</span></label><label class="kit-chip"><input type="radio" name="tr-tool" value="copilot" autocomplete="off" /><span>Microsoft Copilot</span></label><label class="kit-chip"><input type="radio" name="tr-tool" value="gemini" autocomplete="off" /><span>Gemini</span></label><label class="kit-chip"><input type="radio" name="tr-tool" value="claude" autocomplete="off" /><span>Claude</span></label><label class="kit-chip"><input type="radio" name="tr-tool" value="deepseek" autocomplete="off" /><span>DeepSeek</span></label><label class="kit-chip"><input type="radio" name="tr-tool" value="deepl" autocomplete="off" /><span>DeepL</span></label><label class="kit-chip"><input type="radio" name="tr-tool" value="grammarly" autocomplete="off" /><span>Grammarly</span></label><label class="kit-chip"><input type="radio" name="tr-tool" value="notion" autocomplete="off" /><span>Notion AI</span></label><label class="kit-chip"><input type="radio" name="tr-tool" value="perplexity" autocomplete="off" /><span>Perplexity</span></label><label class="kit-chip"><input type="radio" name="tr-tool" value="other" autocomplete="off" /><span>Other</span></label></div>
+</div>
+<div class="kit-field" role="radiogroup" aria-labelledby="l-plan" id="tr-plan-field" hidden>
+<span class="kit-label" id="l-plan">Which plan</span>
+<div class="kit-rows" id="tr-plans"></div>
+<div class="tr-warn" id="tr-warn" hidden></div>
+</div>
+<div class="kit-field" id="tr-other" hidden>
+<label class="kit-field"><span class="kit-hint">Tool</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-f="ot" placeholder="" /></label><label class="kit-field"><span class="kit-hint">Made by</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-f="ov" placeholder="" /></label><label class="kit-field"><span class="kit-hint">Plan</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-f="op" placeholder="" /></label>
+<p class="kit-hint tr-note">This tool isn't in the guide, so the facts stay empty. Whoever decides can look them up with the ten-question check.</p>
+<p class="tr-links"><a class="nx-chip" href="/ai-tool-check">The ten-question check <i aria-hidden="true">&rsaquo;</i></a></p>
+</div>
+<label class="kit-field"><span class="kit-label">What for</span><span class="kit-hint">One line, starting with a verb.</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-f="f" placeholder="Draft client emails and proposals" /></label>
+<div class="kit-field" role="group" aria-labelledby="l-data">
+<span class="kit-label" id="l-data">What would go in</span><span class="kit-hint">Tick everything that could.</span>
+<div class="kit-rows"><label class="kit-row"><input type="checkbox" name="tr-data" value="none" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Nothing about clients: our own material or public information</span></label><label class="kit-row"><input type="checkbox" name="tr-data" value="internal" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Internal documents</span></label><label class="kit-row"><input type="checkbox" name="tr-data" value="client" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Client names and project details</span></label><label class="kit-row"><input type="checkbox" name="tr-data" value="personal" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Client personal data</span></label><label class="kit-row"><input type="checkbox" name="tr-data" value="special" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Sensitive data: health data, BSN</span></label><label class="kit-row"><input type="checkbox" name="tr-data" value="financial" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Financial records</span></label><label class="kit-row"><input type="checkbox" name="tr-data" value="secrets" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Passwords or keys</span></label></div>
+</div>
+<div class="kit-field" role="radiogroup" aria-labelledby="l-who">
+<span class="kit-label" id="l-who">Who would use it</span>
+<div class="kit-chips"><label class="kit-chip"><input type="radio" name="tr-who" value="me" autocomplete="off" /><span>Me</span></label><label class="kit-chip"><input type="radio" name="tr-who" value="team" autocomplete="off" /><span>A team</span></label><label class="kit-chip"><input type="radio" name="tr-who" value="all" autocomplete="off" /><span>Everyone</span></label></div>
+<div class="tr-two"><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-f="n" id="tr-team" placeholder="Which team, for example account managers" aria-label="Which team, for example account managers" hidden /><label class="tr-seats"><span class="kit-hint">Seats</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="5" data-f="s" inputmode="numeric" placeholder="5" /></label></div>
+</div>
+<div class="kit-field" role="radiogroup" aria-labelledby="l-paid">
+<span class="kit-label" id="l-paid">Paid by</span>
+<div class="kit-chips"><label class="kit-chip"><input type="radio" name="tr-paid" value="firm" autocomplete="off" /><span>The firm</span></label><label class="kit-chip"><input type="radio" name="tr-paid" value="me" autocomplete="off" /><span>Me</span></label></div>
+<p class="kit-hint tr-note" id="tr-paid-note" hidden>A plan you pay for yourself is still a personal account, as the guide says.</p>
+</div>
+<div class="kit-field">
+<span class="kit-label">Price</span>
+<p class="tr-price" id="tr-price" hidden></p>
+<label class="kit-field"><span class="kit-hint">A different quote <span class="kit-optional">optional</span></span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-f="q" placeholder="" /></label>
+</div>
+<label class="kit-field"><span class="kit-label">Do we already have something that does this?</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-f="i" placeholder="No, or its name, or don't know" /></label>
+<div class="kit-field" role="radiogroup" aria-labelledby="l-using">
+<span class="kit-label" id="l-using">Using it already? <span class="kit-optional">optional</span></span>
+<div class="kit-chips"><label class="kit-chip"><input type="radio" name="tr-using" value="no" autocomplete="off" /><span>No</span></label><label class="kit-chip"><input type="radio" name="tr-using" value="own" autocomplete="off" /><span>Yes, on my own account</span></label><label class="kit-chip"><input type="radio" name="tr-using" value="trial" autocomplete="off" /><span>Yes, a trial</span></label></div>
+</div>
+<label class="kit-field"><span class="kit-label">From</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-f="fr" placeholder="Your name and role" /></label>
+<label class="kit-field"><span class="kit-label">To</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" data-f="to" placeholder="Who decides, for example the office manager" /></label>
+</div>
+</fieldset>
+
+<section class="kit-card tr-facts" aria-live="polite">
+<p class="kit-card-title">What the guide says</p>
+<div id="tr-facts"><p class="kit-hint">Pick a tool to see what the guide found.</p></div>
+</section>
+
+<section class="kit-card" id="tr-send">
+<p class="kit-card-title">Send it</p>
+<div class="kit-actions">
+<button type="button" class="kit-btn kit-btn-primary" id="tr-email">Email it</button>
+<button type="button" class="kit-btn" id="tr-copy-text">Copy text</button>
+<button type="button" class="kit-btn" id="tr-copy-link">Copy link</button>
+<button type="button" class="kit-btn tr-word" id="tr-word">Word</button>
+<button type="button" class="kit-btn" id="tr-print">Print or PDF</button>
+</div>
+<p class="kit-save-why" id="tr-mail-note" hidden>Too long for an email link. Copy the text and paste it into an email instead.</p>
+<pre class="tr-text" id="tr-text"></pre>
+<p class="kit-save-why">The link carries what you typed after the # sign, which browsers never send to a website, so it doesn't reach our server. Anyone you give the link to can read it.</p>
+<p class="tr-links"><a class="nx-chip" id="tr-open" href="#">See the decision page <i aria-hidden="true">&rsaquo;</i></a></p>
+</section>
+</div>
+
+<div class="kit-form tr-app" id="tr-decide" hidden>
+<div class="kit-card tr-head">
+<p class="kit-card-title" id="tr-d-title"></p>
+<p class="tr-d-tool" id="tr-d-tool"></p>
+<p class="kit-hint" id="tr-d-from"></p>
+<p class="tr-changed" id="tr-changed" hidden></p>
+</div>
+<fieldset class="kit-section">
+<legend>Decision</legend>
+<div class="kit-group">
+<div class="kit-field" role="radiogroup" aria-labelledby="l-decision">
+<span class="kit-label" id="l-decision">Decision</span><span class="kit-hint">The page doesn't decide. Write down what your firm decided.</span>
+<div class="kit-rows"><label class="kit-row"><input type="radio" name="tr-decision" value="allowed" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Allowed</span></label><label class="kit-row"><input type="radio" name="tr-decision" value="no-client-data" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Allowed, no client or personal data</span></label><label class="kit-row"><input type="radio" name="tr-decision" value="not-now" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Not now</span></label><label class="kit-row"><input type="radio" name="tr-decision" value="not-allowed" autocomplete="off" /><span class="kit-ind" aria-hidden="true"></span><span class="kit-row-text">Not allowed</span></label></div>
+</div>
+</div>
+</fieldset>
+<section class="kit-card">
+<p class="kit-card-title">The request</p>
+<dl class="tr-dl" id="tr-d-request"></dl>
+</section>
+<section class="kit-card">
+<p class="kit-card-title" id="tr-d-facts-title">What the guide says</p>
+<div id="tr-d-facts"></div>
+</section>
+<section class="kit-card">
+<p class="kit-card-title">Things to settle</p>
+<ul class="tr-list" id="tr-d-settle"></ul>
+<p class="kit-hint tr-note">Not in the guide: sub-processors, what it reads beyond what you type, deletion.</p>
+<p class="tr-links"><a class="nx-chip" href="/ai-tool-check">The ten-question check <i aria-hidden="true">&rsaquo;</i></a></p>
+</section>
+<fieldset class="kit-section">
+<legend>Conditions</legend>
+<div class="kit-group">
+<div class="kit-field" role="group" aria-labelledby="l-cond">
+<span class="kit-label" id="l-cond">Conditions</span><span class="kit-hint">From the guide's admin checks. Untick what doesn't apply, add your own.</span>
+<div class="kit-rows" id="tr-d-conds"></div>
+<label class="kit-field"><span class="kit-hint">Another condition <span class="kit-optional">optional</span></span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="300" id="tr-d-extra" /></label>
+</div>
+<label class="kit-field"><span class="kit-label">May go in</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="400" id="tr-d-may" /></label>
+<label class="kit-field"><span class="kit-label">Never goes in</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="400" id="tr-d-never" /></label>
+<label class="kit-field"><span class="kit-label">Review on</span><input type="date" class="kit-input" autocomplete="off" id="tr-d-review" /></label>
+<label class="kit-field"><span class="kit-label">Decided by</span><input type="text" class="kit-input" autocomplete="off" spellcheck="false" maxlength="200" id="tr-d-by" placeholder="Name and role" /></label>
+</div>
+</fieldset>
+<section class="kit-card">
+<p class="kit-card-title">Send it</p>
+<div class="kit-actions">
+<button type="button" class="kit-btn kit-btn-primary tr-word" id="tr-d-word">Word</button>
+<button type="button" class="kit-btn" id="tr-d-print">Print or PDF</button>
+<button type="button" class="kit-btn" id="tr-d-copy-text">Copy text</button>
+<button type="button" class="kit-btn" id="tr-d-copy-link">Copy reply link</button>
+<button type="button" class="kit-btn" id="tr-d-email">Email the decision</button>
+</div>
+<p class="kit-save-why" id="tr-d-mail-note" hidden>Too long for an email link. Copy the text and paste it into an email instead.</p>
+<p class="kit-save-why"><strong>Not a signature or an audit trail: anyone with the link can change what it says. The Word file is the record: keep it.</strong></p>
+</section>
+<section class="kit-card" id="tr-row-card">
+<p class="kit-card-title">Register row</p>
+<p class="kit-hint">The 12 columns of the AI accounts register, tab-separated: paste it into the spreadsheet.</p>
+<dl class="tr-dl" id="tr-d-row"></dl>
+<div class="kit-actions"><button type="button" class="kit-btn" id="tr-d-copy-row">Copy register row</button></div>
+</section>
+<p class="kit-save-why">This form is one tool at a time. To see every AI tool your team uses and get rules for all of them, there is the audit.</p>
+<p class="tr-links"><a class="nx-chip" href="/services#audit">The audit <i aria-hidden="true">&rsaquo;</i></a><a class="nx-chip" href="#" id="tr-new">Start a new request <i aria-hidden="true">&rsaquo;</i></a></p>
+</div>
+<div id="print-record"></div>
+</div>
+
+<h2>Questions</h2>
+<div class="guide-accordion">
+<details class="guide-faq"><summary>Does Noxiom see my request?</summary><p>No. The page runs in your browser. The link puts what you typed after the # sign, and browsers never send that part to a website, so it reaches neither our server nor its logs. It does go wherever you send the link, such as your email.</p></details>
+<details class="guide-faq"><summary>Is the decision page a signed approval?</summary><p>No. It is a way to hand a request over and write down a decision. Anyone with a link can change what it says, so it is not a signature or an audit trail. Save the decision as a Word file and keep it with your AI accounts register.</p></details>
+<details class="guide-faq"><summary>What if the tool isn't in the guide?</summary><p>Pick Other and name the tool. The request works the same, without the facts. Whoever decides can look the facts up with the ten-question check for a new tool.</p></details>
+<details class="guide-faq"><summary>Does the page say whether the tool is allowed?</summary><p>No. It shows what the AI accounts guide found about the plan, with sources and dates, and what the guide says it depends on. The decision is your firm's.</p></details>
+</div>
+
+<details class="guide-more" id="changes">
+<summary>About this tool <span class="summary-hint">version 1.0.0, CC BY 4.0</span></summary>
+<p>Not a signature or an audit trail: anyone with the link can change what it says. The Word file is the record: keep it.</p>
+<ul class="report-list">
+<li><strong>11 December 2026:</strong> First version, in English: a short request for one AI tool, with the facts filled in from the AI accounts guide for its 9 tools and 22 plans, and a decision page for whoever decides. Hand it over by link or email, or keep it as text, print or Word. One row for the AI accounts register.</li>
+</ul>
+<p>The source is public on GitHub: <a href="https://github.com/noxiom/ai-client-data-kits" rel="noopener">noxiom/ai-client-data-kits</a>. Spot something wrong? Email <a href="mailto:contact@noxiom.com">contact@noxiom.com</a>.</p>
+</details>
+
+<!-- include: res-free-ai-tools-request-a-tool-more -->
+<p class="report-footnote">
+By <span class="brandname">Noxiom</span>, which reviews how small firms use AI tools with client data. Version 1.0.0, 11 December 2026. Not legal advice.
+</p>
+</article>
+</section>
+</main>
+
+<!-- include: footer -->
+<script src="/scripts.js"></script>
+<script type="application/json" id="kit-data">{"v":"1.0.0","g":"2.4.0","gc":"2026-12-01","nr":"2027-01-01","ch":[["2.4.0","2026-12-02"],["2.3.0","2026-12-02"],["2.2.0","2026-12-01"],["2.1.0","2026-12-01"],["2.0.1","2026-12-01"],["2.0.0","2026-12-01"],["1.3.0","2026-11-29"],["1.2.0","2026-11-29"],["1.1.0","2026-11-23"],["1.0.0","2026-11-22"]],"fields":["training","retention","human_review","location","contract","admin"],"tones":{"good":["✓","In your favour"],"warning":["!","Has a catch"],"critical":["✕","A problem for client data"],"unknown":["?","The vendor doesn't say"]},"notRecord":"Not a signature or an audit trail: anyone with the link can change what it says. The Word file is the record: keep it.","T":{"lang":"en-GB","other":"Other","other_note":"This tool isn't in the guide, so the facts stay empty. Whoever decides can look them up with the ten-question check.","work":"work account","personal":"personal account","keep_out":"Keep it out","guide_says":"The guide","switch_to":"Ask for {plan} instead","data":[["none","nothing about clients"],["internal","internal documents"],["client","client names, project details"],["personal","client personal data"],["special","health data, BSN"],["financial","financial records"],["secrets","passwords, keys"]],"sensitive":["personal","special","financial","secrets"],"who":[["me","Me"],["team","A team"],["all","Everyone"]],"paid":[["firm","The firm"],["me","Me"]],"using":[["no","No"],["own","Yes, on my own account"],["trial","Yes, a trial"]],"facts_title":"What the guide says","facts_none":"Pick a tool to see what the guide found.","depends":"What the guide says it depends on","copied":"Copied","decision_title":"Decision","decisions":[["allowed","Allowed"],["no-client-data","Allowed, no client or personal data"],["not-now","Not now"],["not-allowed","Not allowed"]],"no_decision":"Not decided yet","request_title":"The request","settle_title":"Things to settle","settle_none":"The guide found nothing with a catch for this plan.","settle_more":"Why, with sources","not_in_guide":"Not in the guide: sub-processors, what it reads beyond what you type, deletion.","conditions_title":"Conditions","switch_off":"Switch training off: {steps}","may_label":"May go in","never_label":"Never goes in","review_label":"Review on","by_label":"Decided by","row_title":"Register row","changed":"The guide's facts changed on {date} (version {version}), after this request was made. These are today's facts.","decided":"Decided on {date}.","unknown_plan":"This plan is no longer in the guide.","label":{"tool":"Tool","for":"For","data":"Data","not":"Not","who":"Who","price":"Price","instead":"Instead","using":"Using","facts":"Facts","decide":"Decide","from":"From","to":"To","decision":"Decision","conditions":"Conditions","may":"May go in","never":"Never","review":"Review","by":"By","request":"Request"},"fact_labels":{"training":"Training","retention":"Kept","human_review":"Read by staff","location":"Stored","contract":"Contract","admin":"Admin"},"seats":"{n} seats","seat":"1 seat","firm_pays":"firm pays","self_pays":"paid by the employee","everyone":"everyone","me":"the requester","price_from_guide":"{price} (guide, {date})","quote":"quote: {price}","text_title":"AI TOOL REQUEST, {date}","text_decision_title":"AI TOOL DECISION, {date}","conditions_in_link":"{n}, listed on the page the link opens","mail_subject":"AI tool request: {tool}","mail_reply_subject":"AI tool decision: {tool}: {decision}","record_title":"AI tool request: {tool}","record_meta":"Requested {date}","record_facts":"What the guide says (version {version}, checked {date})","record_footer":"Made with noxiom.com/free/ai-tools/request-a-tool, version {version}, facts from the AI accounts guide {guide}. CC BY 4.0. Not legal advice.","register":["Tool","Account (work or personal)","Plan","Who uses it","What for","Data that may go in","Data that must not go in","Training setting checked (date)","Processor agreement (DPA) in place","Decision","Next check","Notes"],"row_work":"Work","row_personal":"Personal","row_training":"Guide: {short} (checked {date})","row_training_other":"Not in the guide: check it","row_dpa_condition":"Not yet: a condition","row_dpa_guide":"Guide: {short}","row_notes":"Requested {date} by {from}; decided by {by}","unknown":"not given"},"tools":[{"i":"chatgpt","n":"ChatGPT","v":"OpenAI","s":"/chatgpt-personal-vs-business","k":[["Sign OpenAI's Data Processing Addendum: OpenAI asks Business and Enterprise customers to complete its DPA form.",null],["Choose the storage region when you create a Business workspace, if one is offered. OpenAI says an existing Business workspace can't switch region later.",null],["Compare the member list with your staff list, invite people by their work address, and ask them to stop using personal accounts for client work.",null],["Tell staff plainly what admins can and can't see. OpenAI's pages disagree for Business (see the questions below), so don't promise privacy you can't confirm.",null],["Enterprise only: set a retention period and decide whether you need the Compliance API audit log.",["chatgpt-enterprise"]]],"p":[{"i":"chatgpt-personal","n":"Free, Go, Plus, Pro","a":"personal","f":{"training":["Yes, by default","critical","2026-12-02"],"retention":["Until deleted","warning","2026-12-01"],"human_review":["Not stated","unknown","2026-12-01"],"location":["Outside the EEA","warning","2026-12-01"],"contract":["None with your firm","critical","2026-12-01"],"admin":["No","critical","2026-12-01"]},"pr":["Plus: $20 a month","2026-12-01"],"vs":"not-for-client-data","vt":"There is no processor contract between OpenAI and your firm, training is **on** unless each person switches it **off**, and the firm has no control over the account. Switching training **off** fixes only the second point.","so":["On chatgpt.com, open your profile menu and select Settings.","Select Data controls.","Turn **off** Improve the model for everyone."]},{"i":"chatgpt-business","n":"Business","a":"work","f":{"training":["No, by default","good","2026-12-02"],"retention":["Admins decide","good","2026-12-01"],"human_review":["Limited","warning","2026-12-01"],"location":["New workspaces pick a region","warning","2026-12-01"],"contract":["DPA available","good","2026-12-01"],"admin":["Yes","good","2026-12-01"]},"pr":["$25 monthly, $20 annual","2026-12-01"],"vs":"conditional","vt":"If the DPA is signed, your firm has written down which data may go in, staff actually use the company workspace instead of personal accounts, and your client agreements allow it.","so":[]},{"i":"chatgpt-enterprise","n":"Enterprise","a":"work","f":{"training":["No, by default","good","2026-12-02"],"retention":["Admins decide","good","2026-12-01"],"human_review":["Incidents only","good","2026-12-01"],"location":["EU residency option","good","2026-12-01"],"contract":["DPA available","good","2026-12-01"],"admin":["Yes","good","2026-12-01"]},"pr":["On request","2026-12-01"],"vs":"conditional","vt":"The same conditions as Business, with more control: European data residency, an audit log and retention settings.","so":[]}]},{"i":"copilot","n":"Microsoft Copilot","v":"Microsoft","s":"/copilot-personal-vs-work","k":[["Make sure people use Copilot signed in with their work account. Ask them to look for the green shield.",null],["Decide on web search. Queries sent to Bing aren't covered by the DPA or the EU Data Boundary. The \"Allow web search in Copilot\" policy switches it **off**.",null],["Stop personal-account sign-in to Copilot on company devices with tenant restrictions. Microsoft advises against simply blocking the Copilot address.",null],["Check the Copilot Chat usage report to see who uses it.",null],["Before buying Microsoft Copilot licences (formerly Microsoft 365 Copilot), review who can open which SharePoint sites, Teams and shared files. Copilot surfaces everything a user can open.",null]],"p":[{"i":"copilot-personal","n":"Copilot app (personal)","a":"personal","f":{"training":["No (foundation models)","warning","2026-12-02"],"retention":["Not stated","unknown","2026-12-01"],"human_review":["Not stated","unknown","2026-12-01"],"location":["Not stated","unknown","2026-12-01"],"contract":["None with your firm","critical","2026-12-01"],"admin":["No","critical","2026-12-01"]},"pr":["Free","2026-12-01"],"vs":"not-for-client-data","vt":"Microsoft's training change helps, but there is still no contract with your firm and no admin control, and retention and review aren't stated for the updated app.","so":[]},{"i":"copilot-chat-work","n":"Copilot Chat (work)","a":"work","f":{"training":["No","good","2026-12-02"],"retention":["Your policies","good","2026-12-01"],"human_review":["Opted out","good","2026-12-01"],"location":["EU, except web search","warning","2026-12-01"],"contract":["DPA included","good","2026-12-01"],"admin":["Yes","good","2026-12-01"]},"pr":["Included","2026-12-01"],"vs":"conditional","vt":"If staff are signed in with their work account (green shield), your firm has decided which data may go in, and you have made a decision about web search, which falls outside the DPA.","so":[]},{"i":"m365-copilot","n":"Microsoft Copilot","a":"work","f":{"training":["No","good","2026-12-02"],"retention":["Your policies","good","2026-12-01"],"human_review":["Opted out","good","2026-12-01"],"location":["EU, with exceptions","warning","2026-12-01"],"contract":["DPA included","good","2026-12-01"],"admin":["Yes","good","2026-12-01"]},"pr":["Business: $21 per user a month","2026-12-01"],"vs":"conditional","vt":"The same conditions as Copilot Chat, plus one more: fix file and mailbox permissions before rollout, because Copilot shows people whatever they already have access to.","so":[]}]},{"i":"gemini","n":"Gemini","v":"Google","s":"/gemini-personal-vs-workspace","k":[["Decide whether the Gemini app should be available: Google turns it **on** by default as a core service.",null],["Set how long Gemini conversations are kept. The default for the Gemini app is 18 months.",null],["On Business Standard and higher editions, set the data region to Europe if you want data at rest in the EU. Gemini Notebook isn't covered by data regions.",null],["Ask staff to use Gemini for work only while signed in with their work account, not a personal Gmail address.",null]],"p":[{"i":"gemini-personal","n":"Gemini (personal)","a":"personal","f":{"training":["Yes, by default","critical","2026-12-02"],"retention":["18 months by default","warning","2026-12-01"],"human_review":["Yes","critical","2026-12-01"],"location":["Not stated","unknown","2026-12-01"],"contract":["None with your firm","critical","2026-12-01"],"admin":["No","critical","2026-12-01"]},"pr":["Free; AI Pro €21.99 a month","2026-12-01"],"vs":"not-for-client-data","vt":"Training is **on** by default, people may read chats, and Google itself asks users not to enter confidential information.","so":["On your computer, go to gemini.google.com.","Click Settings, then Gemini History.","Next to \"Chat content including text & uploads\", uncheck the box.","Click Turn **off**."]},{"i":"gemini-workspace","n":"Gemini (Workspace)","a":"work","f":{"training":["No, without permission","good","2026-12-02"],"retention":["Admins decide","good","2026-12-01"],"human_review":["Not outside your domain","good","2026-12-01"],"location":["EU option, most editions","good","2026-12-01"],"contract":["DPA included","good","2026-12-01"],"admin":["Yes","good","2026-12-01"]},"pr":["Included, from €6.80 per user a month","2026-12-01"],"vs":"conditional","vt":"If staff use their work account, your firm has decided which data may go in, and you have set retention and, where needed, a European data region.","so":[]}]},{"i":"claude","n":"Claude","v":"Anthropic","s":"/claude-personal-vs-team","k":[["Leave the Development Partner Program **off** unless you mean to share your data with Anthropic for training.",null],["Decide whether staff may send feedback (thumbs up or down) on chats: Anthropic may train on chats sent as feedback. Owners can switch it **off** under Organization settings > Data and Privacy > \"Rate chats\".",null],["Verify your domain and switch **on** single sign-on (both available on Team).",null],["Team has no custom retention setting. If you need a retention limit, that is an Enterprise feature.",null],["Enterprise: use domain capture to bring personal accounts created with your work domain into the organisation.",["claude-work"]],["Data is stored in the US. Check that the standard contractual clauses in Anthropic's DPA fit what your client agreements say about transfers.",null]],"p":[{"i":"claude-personal","n":"Free, Pro, Max, Ultra","a":"personal","f":{"training":["Yes, unless switched **off**","critical","2026-12-02"],"retention":["30 days, or up to 5 years","warning","2026-12-01"],"human_review":["Not stated","unknown","2026-12-01"],"location":["Not stated","unknown","2026-12-01"],"contract":["None with your firm","critical","2026-12-01"],"admin":["No","critical","2026-12-01"]},"pr":["Pro: $20 a month","2026-12-01"],"vs":"not-for-client-data","vt":"There is no processor contract with your firm, training is **on** unless each person switches it **off**, and retention can run to five years.","so":["Select your name in the settings menu and click the drop-down button.","Select Settings, then Privacy.","Under Help Improve our AI models, click the button to toggle it **off**."]},{"i":"claude-work","n":"Team, Enterprise","a":"work","f":{"training":["No, by default","good","2026-12-02"],"retention":["Until deleted; Enterprise can limit","warning","2026-12-01"],"human_review":["Not stated","unknown","2026-12-01"],"location":["Stored in the US","warning","2026-12-01"],"contract":["DPA included","good","2026-12-01"],"admin":["Yes","good","2026-12-01"]},"pr":["Team: $25 monthly, $20 annual","2026-12-01"],"vs":"conditional","vt":"If your firm has decided which data may go in and staff use the organisation's accounts. Data is stored in the US, so the transfer rests on the standard contractual clauses in the DPA; check that fits your client agreements.","so":["Optional, as Primary Owner or Owner: open Organization settings > Data and Privacy.","Switch **off** Rate chats, so members can't send chats as feedback, which Anthropic may train on."]}]},{"i":"deepseek","n":"DeepSeek","v":"DeepSeek","s":"/deepseek-business-data","k":[["There is no work version to configure. Decide whether DeepSeek is allowed at all, write the decision into your rules, and tell staff.",null],["If you block it on company devices or the office network, remember that blocking doesn't reach personal phones.",null]],"p":[{"i":"deepseek-app","n":"DeepSeek app","a":"personal","f":{"training":["Yes","critical","2026-12-02"],"retention":["While the account exists","warning","2026-12-01"],"human_review":["Not stated","unknown","2026-12-01"],"location":["China","critical","2026-12-01"],"contract":["None","critical","2026-12-01"],"admin":["No","critical","2026-12-01"]},"pr":["Free app","2026-12-01"],"vs":"not-for-client-data","vt":"Data is stored in China, it is used for training unless you opt out by email, and there is no business contract. In February 2025 the Dutch data protection authority warned users to think twice before entering personal or sensitive information into DeepSeek.","so":["Email privacy@deepseek.com: say you object to your personal data being used to train DeepSeek's models, and give the account's email address or phone number, since DeepSeek may ask you to verify your account details.","Keep a copy of the email and the reply in your records."]}]},{"i":"deepl","n":"DeepL","v":"DeepL","s":"/deepl-free-vs-pro","k":[["Switch **off** free access for team members without a licence (Settings, Security). DeepL has it **on** by default, and says free access doesn't have DeepL Pro's data protection.",null],["Give everyone who uses DeepL a licence, including Write Pro for anyone using DeepL Write: on Team it is a separate add-on.",null],["Make people sign in: enforce login on the company network or through the browser extension, and on Business or Enterprise use domain capture to find free accounts on your email domain.",null],["Check the Account access setting, which lets DeepL's staff into your account data. DeepL has it **on** by default.",null]],"p":[{"i":"deepl-free","n":"Free","a":"personal","f":{"training":["Yes","critical","2026-12-02"],"retention":["\"A limited period\"","unknown","2026-12-01"],"human_review":["Not stated","unknown","2026-12-01"],"location":["DeepL's data centres in the EEA","good","2026-12-01"],"contract":["None; personal data not allowed","critical","2026-12-01"],"admin":["No","critical","2026-12-01"]},"pr":["Free","2026-12-01"],"vs":"not-for-client-data","vt":"DeepL's own terms say the free version may not be used for confidential or personal data, and what you enter trains its models.","so":["Keep confidential and personal data out of the free version: DeepL's free terms don't allow it.","For client work, use a DeepL Pro plan, which DeepL says doesn't use your texts for training."]},{"i":"deepl-individual","n":"Pro Individual","a":"personal","f":{"training":["No","good","2026-12-02"],"retention":["Deleted after translation","good","2026-12-01"],"human_review":["Only to fix technical faults","good","2026-12-01"],"location":["DeepL decides: EU, US or Japan","warning","2026-12-01"],"contract":["DPA on request; the firm has no control","warning","2026-12-01"],"admin":["No","critical","2026-12-01"]},"pr":["€7.49 a month, billed annually","2026-12-01"],"vs":"conditional","vt":"No training, texts deleted after translation, and a processor agreement DeepL concludes on request. But it is one person's licence that your firm can't manage: it only fits if the firm orders it in its own name and keeps control of the login.","so":[]},{"i":"deepl-team","n":"Team, Business, Enterprise","a":"work","f":{"training":["No","good","2026-12-02"],"retention":["Deleted after translation","good","2026-12-01"],"human_review":["Only to fix technical faults","good","2026-12-01"],"location":["EU, US or Japan by default","warning","2026-12-01"],"contract":["DPA on request","good","2026-12-01"],"admin":["Yes","good","2026-12-01"]},"pr":["Team €24.99 per user a month","2026-12-01"],"vs":"conditional","vt":"No training, texts deleted after translation, and a processor agreement DeepL concludes on request. By default data may be processed in the US or Japan, and team members without a licence fall back to the free version unless an admin turns that **off**.","so":["As team admin, go to the Settings tab in your account and scroll down to the Security section.","Click the toggles to disable DeepL Translator (free version) and DeepL Write (free version)."]}]},{"i":"grammarly","n":"Grammarly","v":"Grammarly (Superhuman)","s":"/grammarly-personal-vs-work","k":[["Switch **off** \"Product Improvement and Training\" in the admin data settings (account.grammarly.com/admin/data_settings). On team plans bought on Grammarly's website it starts **on**, and only an admin can change it.",null],["Decide on the generative AI features (Organization, Feature access): the AI assistant, strategic suggestions and paragraph-level rewrites can each be switched **off**.",null],["Set who can join: only invited colleagues, rather than anyone with your email domain.",null],["When someone leaves, remove them from the team, and remember that their account and documents stay with them.",null]],"p":[{"i":"grammarly-personal","n":"Free, Pro (one person)","a":"personal","f":{"training":["Yes, unless switched **off**","critical","2026-12-02"],"retention":["Until deleted","warning","2026-12-01"],"human_review":["Only with your permission","good","2026-12-01"],"location":["US","warning","2026-12-01"],"contract":["None with your firm","critical","2026-12-01"],"admin":["No","critical","2026-12-01"]},"pr":["Free; Pro $12 a month, billed annually","2026-12-01"],"vs":"not-for-client-data","vt":"What you write trains Grammarly's models unless the user switches that **off**, saved documents are kept until deleted, and there is no contract with your firm.","so":["Free or Premium: go to account.grammarly.com/security/privacy. Single-user Pro: go to account.grammarly.com/admin/data_settings.","Click the \"Product Improvement and Training\" toggle to turn it **off**."]},{"i":"grammarly-team","n":"Pro for teams","a":"work","f":{"training":["Yes, until an admin switches it **off**","warning","2026-12-02"],"retention":["Until deleted","warning","2026-12-01"],"human_review":["Only with your permission","good","2026-12-01"],"location":["US","warning","2026-12-01"],"contract":["DPA included","good","2026-12-01"],"admin":["Yes, without single sign-on","good","2026-12-01"]},"pr":["$12 per member a month, billed annually","2026-12-01"],"vs":"conditional","vt":"A processor agreement and admin control, but training is **on** until an admin switches it **off**, data is processed in the US, and people who leave keep their documents.","so":["As admin, go to account.grammarly.com/admin/data_settings.","Click the \"Product Improvement and Training\" toggle. A green checkmark means it is **on**; clicking it turns training **off**."]},{"i":"grammarly-enterprise","n":"Enterprise","a":"work","f":{"training":["No, by default","good","2026-12-02"],"retention":["Your firm decides","good","2026-12-01"],"human_review":["Only with your permission","good","2026-12-01"],"location":["US","warning","2026-12-01"],"contract":["DPA included","good","2026-12-01"],"admin":["Yes","good","2026-12-01"]},"pr":["On request","2026-12-01"],"vs":"conditional","vt":"No training by default, a processor agreement and the most admin control. Data is processed in the US.","so":[]}]},{"i":"notion","n":"Notion AI","v":"Notion","s":"/notion-ai-personal-vs-business","k":[["Check \"Share data to improve Notion AI\" under Settings, Notion AI, and leave it **off** unless you decided otherwise.",null],["Decide which AI connectors may link Notion AI to other apps. Only workspace owners can set them up.",null],["Decide on AI web search and AI Meeting Notes: owners can switch either **off** for the whole workspace.",null],["Tell staff which client data stays out: Notion's processor agreement rules out financial information such as tax return data, health and biometric information, government ID numbers, credit reports, payment card data, information about children under 16 and GDPR special-category data. That matters for HR, health care and childcare clients.",null]],"p":[{"i":"notion-personal","n":"Own workspace","a":"personal","f":{"training":["No, by default","good","2026-12-02"],"retention":["Until deleted; AI providers 30 days","warning","2026-12-01"],"human_review":["Only with your permission","good","2026-12-01"],"location":["US; AI providers worldwide","warning","2026-12-01"],"contract":["None your firm controls","critical","2026-12-01"],"admin":["No","critical","2026-12-01"]},"pr":["Free; Plus €9.50 per seat a month","2026-12-01"],"vs":"not-for-client-data","vt":"Your firm has no role in a workspace an employee owns: no processor agreement it controls, and no way to manage or remove what is in it.","so":["In your sidebar, go to Settings.","Under Workspace, select General.","Toggle **off** Share data to improve Notion AI."]},{"i":"notion-business","n":"Business","a":"work","f":{"training":["No, by default","good","2026-12-02"],"retention":["Until deleted; AI providers 30 days","warning","2026-12-01"],"human_review":["Only with your permission","good","2026-12-01"],"location":["US; AI providers worldwide","warning","2026-12-01"],"contract":["DPA, excluding sensitive data","warning","2026-12-01"],"admin":["Yes","good","2026-12-01"]},"pr":["€19.50 per seat a month, yearly","2026-12-01"],"vs":"conditional","vt":"No training by default, a processor agreement and admin control. The AI providers keep data for up to 30 days, data is in the US, and the agreement rules out sensitive personal data, from tax return data and ID numbers to health data, data about children under 16 and GDPR special-category data.","so":["In your sidebar, go to Settings.","Under Workspace, select General.","Toggle **off** Share data to improve Notion AI."]},{"i":"notion-enterprise","n":"Enterprise","a":"work","f":{"training":["No, by default","good","2026-12-02"],"retention":["Zero retention at most AI providers","good","2026-12-01"],"human_review":["Only with your permission","good","2026-12-01"],"location":["EU storage option, free","good","2026-12-01"],"contract":["DPA, excluding sensitive data","warning","2026-12-01"],"admin":["Yes","good","2026-12-01"]},"pr":["On request","2026-12-01"],"vs":"conditional","vt":"No training by default, zero retention at most AI providers, an EU storage option and the most admin control. The processor agreement still rules out sensitive personal data, from tax return data and ID numbers to health data, data about children under 16 and GDPR special-category data.","so":["In your sidebar, go to Settings.","Under Workspace, select General.","Toggle **off** Share data to improve Notion AI."]}]},{"i":"perplexity","n":"Perplexity","v":"Perplexity","s":"/perplexity-personal-vs-enterprise","k":[["Set up single sign-on with your verified domains, so nobody joins the organisation with a personal email address.",null],["Decide on public sharing: anyone with the link can open a shared session or page. Switch it **off** unless you need it.",null],["With 50 or more seats, or one Enterprise Max seat: set a data retention period and turn **on** audit logs. Below that, sessions are kept until someone deletes them.",null],["Add removing people from the organisation to your leavers checklist. Their sessions aren't deleted when they leave; they just lose access.",null]],"p":[{"i":"perplexity-personal","n":"Free, Pro, Max","a":"personal","f":{"training":["Yes, unless switched **off**","critical","2026-12-02"],"retention":["While the account exists","warning","2026-12-01"],"human_review":["Not stated","unknown","2026-12-01"],"location":["US","warning","2026-12-01"],"contract":["None with your firm","critical","2026-12-01"],"admin":["No","critical","2026-12-01"]},"pr":["Free; Pro $20 a month","2026-12-01"],"vs":"not-for-client-data","vt":"What you type trains Perplexity's AI unless you switch that **off**, and switching it **off** doesn't remove what was already collected. There is no contract with your firm.","so":["Go to your Settings.","Go to the Preferences page.","Under Artificial Intelligence, find the AI data retention toggle.","Toggle it **off**."]},{"i":"perplexity-enterprise","n":"Enterprise","a":"work","f":{"training":["No","good","2026-12-02"],"retention":["Until deleted; files 7 days","warning","2026-12-01"],"human_review":["Not stated","unknown","2026-12-01"],"location":["US","warning","2026-12-01"],"contract":["DPA included","good","2026-12-01"],"admin":["Yes","good","2026-12-01"]},"pr":["Enterprise Pro: $40 per seat a month","2026-12-01"],"vs":"conditional","vt":"No training on your data, a processor agreement and admin control. Data is processed in the US, and below 50 seats admins can't set a retention period: chats are kept until someone deletes them.","so":[]}]}]}</script>
+<script>
+(function (root) {
+"use strict";
+
+var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+var MAX = 200;
+var MAIL_MAX = 1800;
+
+function pad(n) { return (n < 10 ? "0" : "") + n; }
+function isoDay(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+function parseIso(s) {
+var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || ""));
+return m ? new Date(+m[1], +m[2] - 1, +m[3], 12) : null;
+}
+function shortDate(d) {
+if (typeof d === "string") d = parseIso(d);
+return d ? d.getDate() + " " + MONTHS[d.getMonth()] + " " + d.getFullYear() : "";
+}
+function addMonths(d, n) {
+var x = new Date(d.getFullYear(), d.getMonth() + n, 1, 12);
+var last = new Date(x.getFullYear(), x.getMonth() + 1, 0).getDate();
+x.setDate(Math.min(d.getDate(), last));
+return x;
+}
+function clean(s, max) {
+return String(s == null ? "" : s).replace(/[\s\u0000-\u001f]+/g, " ").trim().slice(0, max || MAX);
+}
+function plain(s) { return String(s).replace(/\*\*/g, ""); }
+function fill(t, v) { return String(t).replace(/\{(\w+)\}/g, function (m, k) { return v[k] != null ? v[k] : m; }); }
+function pairs(list, id) {
+for (var i = 0; i < list.length; i++) if (list[i][0] === id) return list[i];
+return null;
+}
+
+var B64 = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_";
+
+function utf8(s) {
+var out = [];
+for (var i = 0; i < s.length; i++) {
+var c = s.charCodeAt(i);
+if (c >= 0xd800 && c < 0xdc00 && i + 1 < s.length) {
+var c2 = s.charCodeAt(i + 1);
+if (c2 >= 0xdc00 && c2 < 0xe000) { c = 0x10000 + ((c - 0xd800) << 10) + (c2 - 0xdc00); i++; }
+}
+if (c < 0x80) out.push(c);
+else if (c < 0x800) out.push(0xc0 | (c >> 6), 0x80 | (c & 63));
+else if (c < 0x10000) out.push(0xe0 | (c >> 12), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63));
+else out.push(0xf0 | (c >> 18), 0x80 | ((c >> 12) & 63), 0x80 | ((c >> 6) & 63), 0x80 | (c & 63));
+}
+return out;
+}
+function fromUtf8(b) {
+var s = "";
+for (var i = 0; i < b.length; ) {
+var c = b[i++];
+if (c >= 0xf0) c = ((c & 7) << 18) | ((b[i++] & 63) << 12) | ((b[i++] & 63) << 6) | (b[i++] & 63);
+else if (c >= 0xe0) c = ((c & 15) << 12) | ((b[i++] & 63) << 6) | (b[i++] & 63);
+else if (c >= 0xc0) c = ((c & 31) << 6) | (b[i++] & 63);
+if (c >= 0x10000) { c -= 0x10000; s += String.fromCharCode(0xd800 + (c >> 10), 0xdc00 + (c & 1023)); }
+else s += String.fromCharCode(c);
+}
+return s;
+}
+function b64(s) {
+var b = utf8(s), out = "";
+for (var i = 0; i < b.length; i += 3) {
+var n = (b[i] << 16) | ((b[i + 1] || 0) << 8) | (b[i + 2] || 0);
+out += B64[n >> 18] + B64[(n >> 12) & 63] + (i + 1 < b.length ? B64[(n >> 6) & 63] : "") + (i + 2 < b.length ? B64[n & 63] : "");
+}
+return out;
+}
+function unb64(s) {
+var b = [], bits = 0, acc = 0;
+for (var i = 0; i < s.length; i++) {
+var v = B64.indexOf(s[i]);
+if (v < 0) throw new Error("bad link");
+acc = (acc << 6) | v;
+bits += 6;
+if (bits >= 8) { bits -= 8; b.push((acc >> bits) & 255); }
+}
+return fromUtf8(b);
+}
+
+var REQ_TEXT = ["ot", "ov", "op", "f", "n", "s", "q", "i", "fr", "to"];
+var DEC_TEXT = ["m", "nv", "by"];
+
+function emptyRequest() {
+return { p: "", ot: "", ov: "", op: "", f: "", d: [], w: "", n: "", s: "", b: "", q: "", i: "", u: "", fr: "", to: "", t: "", g: "" };
+}
+function emptyDecision() {
+return { c: "", k: [], x: [], m: "", nv: "", r: "", by: "", dt: "" };
+}
+
+function sanitizeRequest(K, raw) {
+var T = K.T, r = emptyRequest();
+raw = raw && typeof raw === "object" ? raw : {};
+REQ_TEXT.forEach(function (k) { r[k] = clean(raw[k]); });
+r.s = r.s.replace(/[^0-9]/g, "").slice(0, 5);
+r.p = typeof raw.p === "string" && (raw.p === "other" || find(K, raw.p)) ? raw.p : "";
+if (!r.p && typeof raw.p === "string" && raw.p) r.p = "gone:" + clean(raw.p, 40);
+r.d = (Array.isArray(raw.d) ? raw.d : []).filter(function (id) { return pairs(T.data, id); });
+r.w = pairs(T.who, raw.w) ? raw.w : "";
+r.b = pairs(T.paid, raw.b) ? raw.b : "";
+r.u = pairs(T.using, raw.u) ? raw.u : "";
+r.t = parseIso(raw.t) ? raw.t : "";
+r.g = /^\d+\.\d+\.\d+$/.test(raw.g) ? raw.g : "";
+return r;
+}
+
+function sanitizeDecision(K, raw, plan) {
+var d = emptyDecision();
+raw = raw && typeof raw === "object" ? raw : {};
+DEC_TEXT.forEach(function (k) { d[k] = clean(raw[k], 400); });
+d.c = pairs(K.T.decisions, raw.c) ? raw.c : "";
+var n = plan ? conditions(K, plan).length : 0;
+d.k = (Array.isArray(raw.k) ? raw.k : []).filter(function (i) { return typeof i === "number" && i >= 0 && i < n && i % 1 === 0; });
+d.x = (Array.isArray(raw.x) ? raw.x : []).map(function (s) { return clean(s, 300); }).filter(Boolean).slice(0, 10);
+d.r = parseIso(raw.r) ? raw.r : "";
+d.dt = parseIso(raw.dt) ? raw.dt : "";
+return d;
+}
+
+function compact(o) {
+var out = {};
+Object.keys(o).forEach(function (k) {
+var v = o[k];
+if (v === "" || v == null || (Array.isArray(v) && !v.length)) return;
+out[k] = v;
+});
+return out;
+}
+
+function encode(req, dec) {
+var h = "r=" + b64(JSON.stringify(compact(req)));
+if (dec) h += "&d=" + b64(JSON.stringify(compact(dec)));
+return h;
+}
+
+function decode(K, hash) {
+var m = /(?:^|&)r=([A-Za-z0-9_-]+)/.exec(hash || "");
+if (!m) return null;
+try {
+var req = sanitizeRequest(K, JSON.parse(unb64(m[1])));
+var dm = /(?:^|&)d=([A-Za-z0-9_-]+)/.exec(hash);
+var plan = find(K, req.p);
+var dec = dm ? sanitizeDecision(K, JSON.parse(unb64(dm[1])), plan && plan.plan) : null;
+return { req: req, dec: dec };
+} catch (e) {
+return null;
+}
+}
+
+
+function find(K, id) {
+for (var i = 0; i < K.tools.length; i++) {
+var t = K.tools[i];
+for (var j = 0; j < t.p.length; j++) if (t.p[j].i === id) return { tool: t, plan: t.p[j] };
+}
+return null;
+}
+
+function workPlan(K, id) {
+var f = find(K, id);
+if (!f || f.plan.a === "work") return null;
+for (var j = 0; j < f.tool.p.length; j++) if (f.tool.p[j].a === "work") return f.tool.p[j];
+return null;
+}
+
+function planName(K, req) {
+var f = find(K, req.p);
+if (f) return f.tool.n + " " + f.plan.n;
+if (req.p === "other") return clean([req.ot, req.op].join(" ")) || K.T.other;
+return K.T.other;
+}
+
+function facts(K, plan) {
+return K.fields.map(function (id) {
+var f = plan.f[id];
+return { id: id, label: K.T.fact_labels[id], short: f[0], tone: f[1], checked: f[2] };
+});
+}
+
+var WORST = { critical: 0, unknown: 1, warning: 2 };
+function settle(K, plan) {
+return facts(K, plan)
+.filter(function (f) { return f.tone !== "good"; })
+.sort(function (a, b) { return WORST[a.tone] - WORST[b.tone]; });
+}
+
+function conditions(K, plan) {
+var tool = null;
+K.tools.forEach(function (t) { if (t.p.indexOf(plan) !== -1) tool = t; });
+var out = [];
+if (plan.so && plan.so.length) out.push({ text: fill(K.T.switch_off, { steps: plan.so.join(" ") }), on: true });
+(tool ? tool.k : []).forEach(function (c) {
+var forPlan = !c[1] || c[1].indexOf(plan.i) !== -1;
+out.push({ text: c[0], on: forPlan && plan.a === "work" });
+});
+return out;
+}
+
+function reviewDefault(K, today) {
+var a = addMonths(today, 3);
+var nr = parseIso(K.nr);
+var b = nr ? addMonths(nr, 3) : a;
+return isoDay(a < b ? a : b);
+}
+
+function newer(a, b) {
+var x = a.split(".").map(Number), y = b.split(".").map(Number);
+for (var i = 0; i < 3; i++) if (x[i] !== y[i]) return x[i] > y[i];
+return false;
+}
+function changedSince(K, version) {
+if (!version || !newer(K.g, version)) return null;
+for (var i = 0; i < K.ch.length; i++) if (newer(K.ch[i][0], version)) return { version: K.ch[i][0], date: K.ch[i][1] };
+return null;
+}
+
+
+function dataWords(T, ids) {
+return T.data.filter(function (d) { return ids.indexOf(d[0]) !== -1; }).map(function (d) { return d[1]; });
+}
+function notWords(T, ids) {
+if (!ids.length) return [];
+return T.data.filter(function (d) { return T.sensitive.indexOf(d[0]) !== -1 && ids.indexOf(d[0]) === -1; }).map(function (d) { return d[1]; });
+}
+
+function toolLine(K, req) {
+var T = K.T, f = find(K, req.p);
+if (f) return f.tool.n + " " + f.plan.n + " (" + f.tool.v + "), " + (f.plan.a === "work" ? T.work : T.personal);
+if (req.p === "other") return clean([req.ot, req.op].join(" ")) + (req.ov ? " (" + req.ov + ")" : "");
+return "";
+}
+
+function whoLine(K, req) {
+var T = K.T, parts = [];
+if (req.w === "team") parts.push(req.n || pairs(T.who, "team")[1].toLowerCase());
+else if (req.w === "all") parts.push(T.everyone);
+else if (req.w === "me") parts.push(T.me);
+var n = req.w === "me" && !req.s ? "1" : req.s;
+if (n) parts.push(n === "1" ? T.seat : fill(T.seats, { n: n }));
+if (req.b) parts.push(req.b === "firm" ? T.firm_pays : T.self_pays);
+return parts.join(", ");
+}
+
+function priceLine(K, req) {
+var f = find(K, req.p), parts = [];
+if (f) parts.push(fill(K.T.price_from_guide, { price: f.plan.pr[0], date: shortDate(f.plan.pr[1]) }));
+if (req.q) parts.push(fill(K.T.quote, { price: req.q }));
+return parts.join("; ");
+}
+
+function factsLine(K, req) {
+var f = find(K, req.p);
+if (!f) return "";
+return facts(K, f.plan).map(function (x) { return x.label.toLowerCase() + ": " + plain(x.short); }).join(" | ");
+}
+
+function requestPairs(K, req) {
+var T = K.T, L = T.label;
+var data = dataWords(T, req.d).join(", ");
+var not = notWords(T, req.d);
+if (not.length) data += ". " + L.not + ": " + not.join(", ");
+var using = pairs(T.using, req.u);
+return [
+[L.tool, toolLine(K, req)],
+[L["for"], req.f],
+[L.data, data],
+[L.who, whoLine(K, req)],
+[L.price, priceLine(K, req)],
+[L.instead, req.i],
+[L.using, using ? using[1] : ""],
+[L.facts, factsLine(K, req)],
+[L.from, req.fr],
+[L.to, req.to]
+];
+}
+
+function aligned(rows) {
+var w = 0;
+rows.forEach(function (r) { if (r[1]) w = Math.max(w, r[0].length + 1); });
+return rows
+.filter(function (r) { return r[1]; })
+.map(function (r) { var k = r[0] + ":"; while (k.length < w + 1) k += " "; return k + plain(r[1]); })
+.join("\n");
+}
+
+function requestText(K, req, link, date) {
+var rows = requestPairs(K, req);
+if (link) rows.splice(rows.length - 2, 0, [K.T.label.decide, link]);
+return fill(K.T.text_title, { date: shortDate(date) }) + "\n" + aligned(rows) + "\n";
+}
+
+function decisionLabel(K, dec) {
+var d = dec && pairs(K.T.decisions, dec.c);
+return d ? d[1] : K.T.no_decision;
+}
+
+function chosenConditions(K, req, dec) {
+var f = find(K, req.p);
+var all = f ? conditions(K, f.plan) : [];
+return dec.k.map(function (i) { return all[i] && all[i].text; }).filter(Boolean).concat(dec.x);
+}
+
+function decisionPairs(K, req, dec, short) {
+var L = K.T.label;
+var c = chosenConditions(K, req, dec);
+return [
+[L.tool, toolLine(K, req)],
+[L.decision, decisionLabel(K, dec)],
+[L.conditions, short && c.length ? fill(K.T.conditions_in_link, { n: c.length }) : c.map(function (x) { return plain(x).replace(/\.$/, ""); }).join("; ")],
+[L.may, dec.m],
+[L.never, dec.nv],
+[L.review, dec.r ? shortDate(dec.r) : ""],
+[L.by, dec.by]
+];
+}
+
+function decisionText(K, req, dec, link, date, short) {
+var rows = decisionPairs(K, req, dec, short);
+if (link) rows.push([K.T.label.request, link]);
+return fill(K.T.text_decision_title, { date: shortDate(date) }) + "\n" + aligned(rows) + "\n";
+}
+
+function mailto(subject, body) {
+var url = "mailto:?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body.replace(/\n/g, "\r\n"));
+return url.length > MAIL_MAX ? null : url;
+}
+
+
+function registerRow(K, req, dec) {
+var T = K.T, f = find(K, req.p);
+var plan = f ? f.plan : null;
+var seats = req.w === "me" && !req.s ? "1" : req.s;
+var planCell = plan ? plan.n : clean([req.op].join(""));
+var extra = [];
+if (seats) extra.push(seats === "1" ? T.seat : fill(T.seats, { n: seats }));
+if (req.b === "me") extra.push(T.self_pays);
+if (extra.length) planCell += " (" + extra.join(", ") + ")";
+var who = req.w === "team" ? req.n : req.w === "all" ? T.everyone : req.w === "me" ? req.fr : "";
+var fact = function (id) { return plan ? plan.f[id] : null; };
+var training = plan ? fill(T.row_training, { short: plain(fact("training")[0]), date: fact("training")[2] }) : T.row_training_other;
+var conds = chosenConditions(K, req, dec);
+var dpaCond = conds.some(function (c) { return /\bDPA\b|Data Processing|processor agreement/i.test(c); });
+var dpa = dpaCond ? T.row_dpa_condition : plan ? fill(T.row_dpa_guide, { short: plain(fact("contract")[0]) }) : "";
+var notes = conds.map(function (c) { return plain(c).replace(/\.$/, ""); });
+notes.push(fill(T.row_notes, { date: req.t || "", from: req.fr || T.unknown, by: dec.by || T.unknown }));
+return [
+f ? f.tool.n : req.ot,
+plan ? (plan.a === "work" ? T.row_work : T.row_personal) : "",
+planCell,
+who,
+req.f,
+dec.m,
+dec.nv,
+training,
+dpa,
+dec.c ? decisionLabel(K, dec) : "",
+dec.r,
+notes.join("; ")
+].map(function (v) { return clean(v, 2000); });
+}
+
+function rowTsv(row) {
+return row.map(function (v) { return String(v).replace(/[\t\r\n]+/g, " "); }).join("\t");
+}
+
+function dataDefaults(K, req) {
+var T = K.T;
+var cap = function (s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; };
+return { m: cap(dataWords(T, req.d).join(", ")), nv: cap(notWords(T, req.d).join(", ")) };
+}
+
+
+function recordBlocks(K, req, dec, date) {
+var T = K.T, f = find(K, req.p);
+var name = planName(K, req);
+var b = [{ type: "title", text: fill(T.record_title, { tool: name }) }];
+b.push({ type: "p", text: fill(T.record_meta, { date: shortDate(req.t || date) }) + (req.fr ? ", " + T.label.from.toLowerCase() + " " + req.fr : "") + (req.to ? ", " + T.label.to.toLowerCase() + " " + req.to : "") + "." });
+b.push({ type: "h1", text: T.request_title });
+requestPairs(K, req).slice(0, 7).forEach(function (r) { if (r[1]) b.push({ type: "p", text: "**" + r[0] + ":** " + r[1] }); });
+if (f) {
+b.push({ type: "h1", text: fill(T.record_facts, { version: K.g, date: shortDate(K.gc) }) });
+b.push({ type: "bullets", items: facts(K, f.plan).map(function (x) { return "**" + x.label + ":** " + x.short + " (" + shortDate(x.checked) + ")"; }) });
+b.push({ type: "p", text: "**" + T.depends + ":** " + f.plan.vt });
+var s = settle(K, f.plan);
+b.push({ type: "h1", text: T.settle_title });
+b.push({ type: "bullets", items: s.map(function (x) { return "**" + x.label + ":** " + x.short; }).concat([T.not_in_guide]) });
+} else {
+b.push({ type: "p", text: T.other_note });
+}
+if (dec) {
+b.push({ type: "h1", text: T.decision_title });
+b.push({ type: "p", text: "**" + decisionLabel(K, dec) + "**" + (dec.dt ? ". " + fill(T.decided, { date: shortDate(dec.dt) }) : "") });
+var c = chosenConditions(K, req, dec);
+if (c.length) {
+b.push({ type: "p", text: "**" + T.conditions_title + ":**" });
+b.push({ type: "bullets", items: c });
+}
+[[T.may_label, dec.m], [T.never_label, dec.nv], [T.review_label, dec.r ? shortDate(dec.r) : ""], [T.by_label, dec.by]].forEach(function (r) {
+if (r[1]) b.push({ type: "p", text: "**" + r[0] + ":** " + r[1] });
+});
+b.push({ type: "h1", text: T.row_title });
+var row = registerRow(K, req, dec);
+b.push({ type: "bullets", items: T.register.map(function (h, i) { return "**" + h + ":** " + (row[i] || "-"); }) });
+}
+b.push({ type: "small", text: K.notRecord + " " + fill(T.record_footer, { version: K.v, guide: K.g }) });
+return b;
+}
+
+var api = {
+isoDay: isoDay,
+shortDate: shortDate,
+addMonths: addMonths,
+b64: b64,
+unb64: unb64,
+emptyRequest: emptyRequest,
+emptyDecision: emptyDecision,
+sanitizeRequest: sanitizeRequest,
+sanitizeDecision: sanitizeDecision,
+encode: encode,
+decode: decode,
+find: find,
+workPlan: workPlan,
+planName: planName,
+facts: facts,
+settle: settle,
+conditions: conditions,
+reviewDefault: reviewDefault,
+changedSince: changedSince,
+requestPairs: requestPairs,
+requestText: requestText,
+decisionLabel: decisionLabel,
+decisionText: decisionText,
+mailto: mailto,
+registerRow: registerRow,
+rowTsv: rowTsv,
+dataDefaults: dataDefaults,
+recordBlocks: recordBlocks,
+MAIL_MAX: MAIL_MAX
+};
+if (typeof module === "object" && module.exports) module.exports = api;
+else root.ToolRequestLogic = api;
+})(this);
+</script>
+<script>
+(function (root) {
+"use strict";
+
+function xmlEsc(s) {
+return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+function runs(text) {
+var S = root.NoxStates || api.states;
+return (S ? S.markText(text) : String(text))
+.split(/(\*\*[^*]+\*\*)/)
+.filter(Boolean)
+.map(function (part) {
+var bold = part.slice(0, 2) === "**" && part.slice(-2) === "**";
+var t = bold ? part.slice(2, -2) : part;
+var inner = t
+.split("\t")
+.map(function (p, i) { return (i ? "<w:tab/>" : "") + '<w:t xml:space="preserve">' + xmlEsc(p) + "</w:t>"; })
+.join("");
+return "<w:r>" + (bold ? "<w:rPr><w:b/></w:rPr>" : "") + inner + "</w:r>";
+})
+.join("");
+}
+
+function para(text, o) {
+o = o || {};
+var props = (o.style ? '<w:pStyle w:val="' + o.style + '"/>' : "") +
+(o.keepNext ? "<w:keepNext/>" : "") +
+(o.indent ? '<w:ind w:left="' + o.indent + '" w:hanging="300"/>' : "");
+return "<w:p>" + (props ? "<w:pPr>" + props + "</w:pPr>" : "") + runs(text) + "</w:p>";
+}
+
+function line(n) {
+var out = "";
+for (var i = 0; i < n; i++) out += para(new Array(61).join("_"));
+return out;
+}
+
+function blockXml(b) {
+switch (b.type) {
+case "title": return para(b.text, { style: "Title" });
+case "h1": return para(b.text, { style: "Heading1", keepNext: true });
+case "h2": return para(b.text, { style: "Heading2", keepNext: true });
+case "p": return para(b.text);
+case "small": return para(b.text, { style: "Small" });
+case "bullets": return b.items.map(function (i) { return para("•\t" + i, { indent: 300 }); }).join("");
+case "numbers": return b.items.map(function (i, n) { return para((n + 1) + ".\t" + i, { indent: 300 }); }).join("");
+case "checks": return b.items.map(function (i) { return para("☐\t" + i, { indent: 300 }); }).join("");
+case "field":
+return para("**" + b.label + "**", { keepNext: true }) + (b.hint ? para(b.hint, { style: "Small" }) : "") + line(b.lines == null ? 1 : b.lines);
+case "kv":
+return para("**" + b.label + "**", { keepNext: true }) + para(b.value);
+default: throw new Error("unknown docx block type: " + b.type);
+}
+}
+
+var STYLES = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n' +
+'<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">' +
+'<w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:eastAsia="Calibri" w:cs="Calibri"/><w:sz w:val="22"/><w:szCs w:val="22"/><w:lang w:val="%LANG%"/></w:rPr></w:rPrDefault>' +
+'<w:pPrDefault><w:pPr><w:spacing w:after="120" w:line="276" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults>' +
+'<w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/><w:qFormat/></w:style>' +
+'<w:style w:type="paragraph" w:styleId="Title"><w:name w:val="Title"/><w:basedOn w:val="Normal"/><w:next w:val="Normal"/><w:qFormat/><w:pPr><w:spacing w:after="240"/></w:pPr><w:rPr><w:b/><w:sz w:val="40"/><w:szCs w:val="40"/><w:color w:val="1F2937"/></w:rPr></w:style>' +
+'<w:style w:type="paragraph" w:styleId="Heading1"><w:name w:val="heading 1"/><w:basedOn w:val="Normal"/><w:next w:val="Normal"/><w:qFormat/><w:pPr><w:keepNext/><w:spacing w:before="240" w:after="80"/><w:outlineLvl w:val="0"/></w:pPr><w:rPr><w:b/><w:sz w:val="28"/><w:szCs w:val="28"/><w:color w:val="1F2937"/></w:rPr></w:style>' +
+'<w:style w:type="paragraph" w:styleId="Heading2"><w:name w:val="heading 2"/><w:basedOn w:val="Normal"/><w:next w:val="Normal"/><w:qFormat/><w:pPr><w:keepNext/><w:spacing w:before="160" w:after="60"/><w:outlineLvl w:val="1"/></w:pPr><w:rPr><w:b/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr></w:style>' +
+'<w:style w:type="paragraph" w:styleId="Small"><w:name w:val="Small"/><w:basedOn w:val="Normal"/><w:qFormat/><w:rPr><w:sz w:val="18"/><w:szCs w:val="18"/><w:color w:val="555555"/></w:rPr></w:style>' +
+"</w:styles>";
+
+var COMPACT = [
+['<w:sz w:val="22"/><w:szCs w:val="22"/><w:lang', '<w:sz w:val="20"/><w:szCs w:val="20"/><w:lang'],
+['<w:spacing w:after="120" w:line="276" w:lineRule="auto"/>', '<w:spacing w:after="50" w:line="252" w:lineRule="auto"/>'],
+['<w:spacing w:after="240"/></w:pPr><w:rPr><w:b/><w:sz w:val="40"/><w:szCs w:val="40"/>', '<w:spacing w:after="40"/></w:pPr><w:rPr><w:b/><w:sz w:val="32"/><w:szCs w:val="32"/>'],
+['<w:spacing w:before="240" w:after="80"/>', '<w:spacing w:before="140" w:after="40"/>'],
+['<w:b/><w:sz w:val="28"/><w:szCs w:val="28"/>', '<w:b/><w:sz w:val="24"/><w:szCs w:val="24"/>'],
+['<w:spacing w:before="160" w:after="60"/>', '<w:spacing w:before="80" w:after="20"/>'],
+['<w:b/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Small">', '<w:b/><w:sz w:val="21"/><w:szCs w:val="21"/></w:rPr></w:style><w:style w:type="paragraph" w:styleId="Small">'],
+['<w:sz w:val="18"/><w:szCs w:val="18"/><w:color w:val="555555"/>', '<w:sz w:val="16"/><w:szCs w:val="16"/><w:color w:val="555555"/>']
+];
+
+function styles(meta) {
+var s = STYLES.replace("%LANG%", meta.lang || "en-GB");
+if (meta.compact) COMPACT.forEach(function (r) {
+if (s.indexOf(r[0]) === -1) throw new Error("compact style not found: " + r[0]);
+s = s.replace(r[0], r[1]);
+});
+return s;
+}
+
+function parts(blocks, meta) {
+var body = blocks.map(blockXml).join("");
+var date = meta.date;
+return [
+{ name: "[Content_Types].xml", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/><Override PartName="/docProps/core.xml" ContentType="application/vnd.openxmlformats-package.core-properties+xml"/></Types>' },
+{ name: "_rels/.rels", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="docProps/core.xml"/></Relationships>' },
+{ name: "docProps/core.xml", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>' + xmlEsc(meta.title) + '</dc:title><dc:creator>Noxiom</dc:creator><dcterms:created xsi:type="dcterms:W3CDTF">' + date + 'T12:00:00Z</dcterms:created><dcterms:modified xsi:type="dcterms:W3CDTF">' + date + "T12:00:00Z</dcterms:modified></cp:coreProperties>" },
+{ name: "word/_rels/document.xml.rels", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>' },
+{ name: "word/document.xml", data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>' + body + '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="567" w:footer="567" w:gutter="0"/></w:sectPr></w:body></w:document>' },
+{ name: "word/styles.xml", data: styles(meta) }
+];
+}
+
+var CRC_TABLE = (function () {
+var t = [];
+for (var n = 0; n < 256; n++) {
+var c = n;
+for (var k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1;
+t[n] = c >>> 0;
+}
+return t;
+})();
+
+function crc32(bytes) {
+var c = 0xffffffff;
+for (var i = 0; i < bytes.length; i++) c = CRC_TABLE[(c ^ bytes[i]) & 0xff] ^ (c >>> 8);
+return (c ^ 0xffffffff) >>> 0;
+}
+
+function utf8(s) {
+if (typeof TextEncoder !== "undefined") return new TextEncoder().encode(s);
+return Uint8Array.from(Buffer.from(s, "utf8"));
+}
+
+function zipStored(files, isoDate) {
+var ymd = isoDate.split("-").map(Number);
+var time = 12 << 11;
+var date = ((ymd[0] - 1980) << 9) | (ymd[1] << 5) | ymd[2];
+var entries = files.map(function (f) {
+var data = typeof f.data === "string" ? utf8(f.data) : f.data;
+return { name: utf8(f.name), data: data, crc: crc32(data) };
+});
+var size = 22;
+entries.forEach(function (e) { size += 30 + e.name.length + e.data.length + 46 + e.name.length; });
+var out = new Uint8Array(size);
+var view = new DataView(out.buffer);
+var p = 0;
+var central = [];
+entries.forEach(function (e) {
+var offset = p;
+view.setUint32(p, 0x04034b50, true); view.setUint16(p + 4, 20, true); view.setUint16(p + 6, 0x0800, true);
+view.setUint16(p + 8, 0, true); view.setUint16(p + 10, time, true); view.setUint16(p + 12, date, true);
+view.setUint32(p + 14, e.crc, true); view.setUint32(p + 18, e.data.length, true); view.setUint32(p + 22, e.data.length, true);
+view.setUint16(p + 26, e.name.length, true); view.setUint16(p + 28, 0, true);
+out.set(e.name, p + 30); out.set(e.data, p + 30 + e.name.length);
+p += 30 + e.name.length + e.data.length;
+central.push({ e: e, offset: offset });
+});
+var cdStart = p;
+central.forEach(function (c) {
+var e = c.e;
+view.setUint32(p, 0x02014b50, true); view.setUint16(p + 4, 20, true); view.setUint16(p + 6, 20, true);
+view.setUint16(p + 8, 0x0800, true); view.setUint16(p + 10, 0, true); view.setUint16(p + 12, time, true);
+view.setUint16(p + 14, date, true); view.setUint32(p + 16, e.crc, true); view.setUint32(p + 20, e.data.length, true);
+view.setUint32(p + 24, e.data.length, true); view.setUint16(p + 28, e.name.length, true);
+view.setUint32(p + 42, c.offset, true);
+out.set(e.name, p + 46);
+p += 46 + e.name.length;
+});
+view.setUint32(p, 0x06054b50, true); view.setUint16(p + 8, entries.length, true); view.setUint16(p + 10, entries.length, true);
+view.setUint32(p + 12, p - cdStart, true); view.setUint32(p + 16, cdStart, true);
+return out;
+}
+
+var api = { parts: parts, blockXml: blockXml, crc32: crc32, zipStored: zipStored };
+if (typeof module === "object" && module.exports) module.exports = api;
+else root.DocxCore = api;
+})(this);
+</script>
+<script>
+(function () {
+"use strict";
+var K = JSON.parse(document.getElementById("kit-data").textContent);
+var L = window.ToolRequestLogic;
+var D = window.DocxCore;
+var T = K.T;
+var $ = function (id) { return document.getElementById(id); };
+var ask = $("tr-ask"), decide = $("tr-decide");
+if (!ask || !decide || !L || !D) return;
+$("tr-fallback").hidden = true;
+
+function h(tag, attrs, kids) {
+var el = document.createElement(tag);
+Object.keys(attrs || {}).forEach(function (k) {
+if (k === "text") el.textContent = attrs[k];
+else if (k === "hidden" || k === "checked") el[k] = !!attrs[k];
+else el.setAttribute(k, attrs[k]);
+});
+(kids || []).forEach(function (c) { if (c != null) el.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
+return el;
+}
+function rich(text) {
+var frag = document.createDocumentFragment();
+String(text).split(/(\*\*[^*]+\*\*)/).forEach(function (part) {
+if (!part) return;
+if (/^\*\*[^*]+\*\*$/.test(part)) frag.appendChild(h("strong", { text: part.slice(2, -2) }));
+else frag.appendChild(document.createTextNode(part));
+});
+return frag;
+}
+function put(el, kids) {
+el.textContent = "";
+kids.forEach(function (k) { if (k) el.appendChild(k); });
+}
+function pill(text, tone) {
+var t = K.tones[tone] || K.tones.unknown;
+return h("span", { "class": "pill pill-" + tone }, [h("span", { "class": "pill-icon", "aria-hidden": "true", text: t[0] }), h("span", { "class": "visually-hidden", text: t[1] + ": " }), rich(text)]);
+}
+function chip(href, text) { return h("a", { "class": "nx-chip", href: href }, [text + " ", h("i", { "aria-hidden": "true", text: "\u203a" })]); }
+function flash(button, label) {
+button.textContent = T.copied;
+setTimeout(function () { button.textContent = label; }, 2000);
+}
+function copy(button, text) {
+if (!navigator.clipboard) return;
+var label = button.textContent;
+navigator.clipboard.writeText(text).then(function () { flash(button, label); });
+}
+
+var req = L.emptyRequest();
+var tool = null;
+var inputs = function (sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); };
+var val = function (name) { var c = ask.querySelector('input[name="' + name + '"]:checked'); return c ? c.value : ""; };
+
+function planRows(t) {
+var box = $("tr-plans");
+put(box, t.p.map(function (p) {
+var input = h("input", { type: "radio", name: "tr-plan", value: p.i, autocomplete: "off" });
+input.checked = req.p === p.i || t.p.length === 1;
+return h("label", { "class": "kit-row" }, [input, h("span", { "class": "kit-ind", "aria-hidden": "true" }), h("span", { "class": "kit-row-text" }, [h("strong", { text: p.n }), h("span", { "class": "tr-acct", text: " " + (p.a === "work" ? T.work : T.personal) })])]);
+}));
+}
+
+function read() {
+var t = val("tr-tool");
+var r = L.emptyRequest();
+inputs("#tr-ask [data-f]").forEach(function (el) { r[el.getAttribute("data-f")] = el.value; });
+r.d = inputs('#tr-ask input[name="tr-data"]:checked').map(function (el) { return el.value; });
+r.w = val("tr-who");
+r.b = val("tr-paid");
+r.u = val("tr-using");
+if (t === "other") r.p = "other";
+else if (t) r.p = val("tr-plan");
+r.t = L.isoDay(new Date());
+r.g = K.g;
+req = L.sanitizeRequest(K, r);
+return t;
+}
+
+function factsBlock(found) {
+var plan = found.plan;
+var rows = L.facts(K, plan).map(function (f) {
+return h("li", {}, [h("span", { "class": "tr-k", text: f.label }), pill(f.short, f.tone)]);
+});
+return h("div", {}, [
+h("ul", { "class": "tr-facts-list" }, rows),
+h("p", { "class": "kit-fact" }, [h("strong", { text: T.depends + ": " }), rich(plan.vt)]),
+h("p", { "class": "tr-links" }, [chip(found.tool.s + "#plan-" + plan.i, T.settle_more + ": " + found.tool.n + " " + plan.n)]),
+]);
+}
+
+function update() {
+var t = val("tr-tool");
+tool = null;
+K.tools.forEach(function (x) { if (x.i === t) tool = x; });
+$("tr-plan-field").hidden = !tool;
+$("tr-other").hidden = t !== "other";
+if (tool && !$("tr-plans").querySelector('input[value="' + tool.p[0].i + '"]')) planRows(tool);
+read();
+var found = L.find(K, req.p);
+var warn = $("tr-warn");
+if (found && found.plan.vs === "not-for-client-data") {
+var alt = L.workPlan(K, found.plan.i);
+var kids = [pill(T.keep_out, "critical"), h("p", { "class": "kit-fact" }, [h("strong", { text: T.guide_says + ": " }), rich(found.plan.vt)])];
+if (alt) {
+var b = h("button", { type: "button", "class": "kit-btn", text: T.switch_to.replace("{plan}", found.tool.n + " " + alt.n) });
+b.addEventListener("click", function () {
+var r = $("tr-plans").querySelector('input[value="' + alt.i + '"]');
+if (r) { r.checked = true; r.focus(); update(); }
+});
+kids.push(b);
+}
+put(warn, kids);
+warn.hidden = false;
+} else {
+warn.hidden = true;
+warn.textContent = "";
+}
+var team = $("tr-team");
+team.hidden = req.w !== "team";
+$("tr-paid-note").hidden = req.b !== "me";
+var price = $("tr-price");
+price.hidden = !found;
+price.textContent = found ? L.requestPairs(K, req)[4][1].split("; ")[0] : "";
+put($("tr-facts"), [found ? factsBlock(found) : h("p", { "class": "kit-hint", text: t === "other" ? T.other_note : T.facts_none })]);
+var link = linkFor(req, null);
+$("tr-text").textContent = L.requestText(K, req, link, new Date());
+$("tr-open").setAttribute("href", "#" + L.encode(req, null));
+var mail = L.mailto(T.mail_subject.replace("{tool}", L.planName(K, req)), L.requestText(K, req, link, new Date()));
+$("tr-email").setAttribute("data-href", mail || "");
+$("tr-email").hidden = !mail;
+$("tr-mail-note").hidden = !!mail;
+}
+
+function linkFor(r, d) {
+return location.origin + location.pathname + "#" + L.encode(r, d);
+}
+
+function mail(e) { var u = e.currentTarget.getAttribute("data-href"); if (u) window.location.href = u; }
+$("tr-email").addEventListener("click", mail);
+$("tr-d-email").addEventListener("click", mail);
+ask.addEventListener("input", update);
+ask.addEventListener("change", update);
+$("tr-copy-text").addEventListener("click", function (e) { read(); copy(e.currentTarget, L.requestText(K, req, linkFor(req, null), new Date())); });
+$("tr-copy-link").addEventListener("click", function (e) { read(); copy(e.currentTarget, linkFor(req, null)); });
+
+var DOCX = "application/vnd.openxmlformats-officedocument.wordprocessingml.document";
+function save(bytes, filename) {
+var a = h("a", { download: filename });
+a.href = URL.createObjectURL(new Blob([bytes], { type: DOCX }));
+document.body.appendChild(a);
+a.click();
+setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 0);
+}
+function word(dec) {
+var now = new Date(), day = L.isoDay(now);
+var blocks = L.recordBlocks(K, req, dec, now);
+save(D.zipStored(D.parts(blocks, { title: blocks[0].text, date: day, lang: T.lang }), day), "ai-tool-request-" + day + ".docx");
+}
+function blocksDom(blocks) {
+return blocks.map(function (b) {
+if (b.type === "title") return h("h1", {}, [rich(b.text)]);
+if (b.type === "h1") return h("h2", {}, [rich(b.text)]);
+if (b.type === "bullets") return h("ul", {}, b.items.map(function (i) { return h("li", {}, [rich(i)]); }));
+if (b.type === "small") return h("p", { "class": "small" }, [rich(b.text)]);
+return h("p", {}, [rich(b.text)]);
+});
+}
+function printRecord(dec) {
+put($("print-record"), blocksDom(L.recordBlocks(K, req, dec, new Date())));
+window.print();
+}
+$("tr-word").addEventListener("click", function () { read(); word(null); });
+$("tr-print").addEventListener("click", function () { read(); printRecord(null); });
+
+var dec = L.emptyDecision();
+var dplan = null;
+
+function dl(box, rows) {
+var kids = [];
+rows.forEach(function (r) {
+if (!r[1]) return;
+kids.push(h("dt", { text: r[0] }), h("dd", {}, [rich(r[1])]));
+});
+put(box, kids);
+}
+
+function readDecision() {
+var d = L.emptyDecision();
+var c = decide.querySelector('input[name="tr-decision"]:checked');
+d.c = c ? c.value : "";
+d.k = inputs('#tr-d-conds input:checked').map(function (el) { return +el.value; });
+var extra = $("tr-d-extra").value;
+d.x = extra ? [extra] : [];
+d.m = $("tr-d-may").value;
+d.nv = $("tr-d-never").value;
+d.r = $("tr-d-review").value;
+d.by = $("tr-d-by").value;
+d.dt = L.isoDay(new Date());
+dec = L.sanitizeDecision(K, d, dplan);
+return dec;
+}
+
+function updateDecision() {
+readDecision();
+dl($("tr-d-row"), T.register.map(function (head, i) { return [head, L.registerRow(K, req, dec)[i]]; }));
+var subject = T.mail_reply_subject.replace("{tool}", L.planName(K, req)).replace("{decision}", L.decisionLabel(K, dec));
+var link = linkFor(req, dec);
+var mail = L.mailto(subject, L.decisionText(K, req, dec, link, new Date())) || L.mailto(subject, L.decisionText(K, req, dec, link, new Date(), true));
+$("tr-d-email").setAttribute("data-href", mail || "");
+$("tr-d-email").hidden = !mail;
+$("tr-d-mail-note").hidden = !!mail;
+}
+
+function showDecision(got) {
+req = got.req;
+var found = L.find(K, req.p);
+dplan = found ? found.plan : null;
+$("tr-d-title").textContent = T.text_title.replace("{date}", L.shortDate(req.t || new Date()));
+var seats = L.requestPairs(K, req)[3][1];
+$("tr-d-tool").textContent = L.planName(K, req) + (seats ? ", " + seats : "");
+$("tr-d-from").textContent = [req.fr && T.label.from + ": " + req.fr, req.to && T.label.to + ": " + req.to].filter(Boolean).join(". ");
+var changed = L.changedSince(K, req.g);
+$("tr-changed").hidden = !changed;
+$("tr-changed").textContent = changed ? T.changed.replace("{date}", L.shortDate(changed.date)).replace("{version}", changed.version) : "";
+dl($("tr-d-request"), L.requestPairs(K, req).slice(1, 7));
+var settle = $("tr-d-settle");
+if (found) {
+$("tr-d-facts-title").textContent = T.facts_title + " (" + K.g + ", " + L.shortDate(K.gc) + ")";
+put($("tr-d-facts"), [factsBlock(found)]);
+var items = L.settle(K, found.plan).map(function (f) {
+return h("li", {}, [pill(f.label + ": " + f.short, f.tone)]);
+});
+put(settle, items.length ? items : [h("li", { "class": "kit-hint", text: T.settle_none })]);
+} else {
+put($("tr-d-facts"), [h("p", { "class": "kit-hint", text: req.p.indexOf("gone:") === 0 ? T.unknown_plan : T.other_note })]);
+put(settle, []);
+}
+var conds = dplan ? L.conditions(K, dplan) : [];
+var d = got.dec || L.emptyDecision();
+put($("tr-d-conds"), conds.map(function (c, i) {
+var input = h("input", { type: "checkbox", name: "tr-cond", value: String(i), autocomplete: "off" });
+input.checked = got.dec ? d.k.indexOf(i) !== -1 : c.on;
+return h("label", { "class": "kit-row" }, [input, h("span", { "class": "kit-ind", "aria-hidden": "true" }), h("span", { "class": "kit-row-text" }, [rich(c.text)])]);
+}));
+var def = L.dataDefaults(K, req);
+inputs('#tr-decide input[name="tr-decision"]').forEach(function (el) { el.checked = el.value === d.c; });
+$("tr-d-extra").value = d.x.join("; ");
+$("tr-d-may").value = got.dec ? d.m : def.m;
+$("tr-d-never").value = got.dec ? d.nv : def.nv;
+$("tr-d-review").value = d.r || L.reviewDefault(K, new Date());
+$("tr-d-by").value = d.by;
+ask.hidden = true;
+decide.hidden = false;
+updateDecision();
+}
+
+decide.addEventListener("input", updateDecision);
+decide.addEventListener("change", updateDecision);
+$("tr-d-word").addEventListener("click", function () { word(readDecision()); });
+$("tr-d-print").addEventListener("click", function () { printRecord(readDecision()); });
+$("tr-d-copy-text").addEventListener("click", function (e) { readDecision(); copy(e.currentTarget, L.decisionText(K, req, dec, linkFor(req, dec), new Date())); });
+$("tr-d-copy-link").addEventListener("click", function (e) { readDecision(); copy(e.currentTarget, linkFor(req, dec)); });
+$("tr-d-copy-row").addEventListener("click", function (e) { readDecision(); copy(e.currentTarget, L.rowTsv(L.registerRow(K, req, dec))); });
+
+function route() {
+var got = L.decode(K, location.hash.slice(1));
+if (got) {
+showDecision(got);
+window.scrollTo(0, 0);
+} else {
+decide.hidden = true;
+ask.hidden = false;
+update();
+}
+}
+$("tr-new").addEventListener("click", function (e) {
+e.preventDefault();
+history.pushState(null, "", location.pathname);
+route();
+});
+window.addEventListener("hashchange", route);
+route();
+})();
+</script>
+</body>
+</html>
