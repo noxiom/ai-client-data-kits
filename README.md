@@ -9,6 +9,7 @@ Free, maintained templates and checklists for the moments a 10-50 person firm ac
 | Someone put client data into an AI tool | [For the firm](https://noxiom.com/ai-data-incident) and [for staff](https://noxiom.com/pasted-company-data-into-ai) | Live (1.0.0, 23 Nov 2026) |
 | What AI tools do with business data, per account (9 tools) | [noxiom.com/ai-accounts](https://noxiom.com/ai-accounts) (source in [`guide/`](guide/)); what changed at [noxiom.com/ai-accounts-changes](https://noxiom.com/ai-accounts-changes), also as an [Atom feed](https://noxiom.com/ai-accounts-changes.xml) | Live, checked monthly |
 | A colleague wants to use a new AI tool | [noxiom.com/ai-tool-check](https://noxiom.com/ai-tool-check) (ten questions, browser only) | Live (1.1.0, 2 Dec 2026) |
+| A colleague asks for an AI tool, and someone has to decide | noxiom.com/free/ai-tools/request-a-tool (a short request; the same page from its link is the decision page, browser only) | Built (1.0.0, 11 Dec 2026), English; Dutch next |
 | A client asks how you use AI with their data, and staff need rules | [noxiom.com/client-asks-about-ai](https://noxiom.com/client-asks-about-ai) (a statement, a letter and one page of staff rules from one set of answers, browser only) | Live (1.1.1); 1.2.0 adds the staff rules |
 
 More are planned: see [`kits/README.md`](kits/README.md).

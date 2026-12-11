@@ -615,4 +615,6 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   execFileSync(process.execPath, [join(ROOT, "src", "statement.mjs"), out], { stdio: "inherit" });
   // Kit 4 (the new-tool check), the same way.
   execFileSync(process.execPath, [join(ROOT, "src", "toolcheck.mjs"), out], { stdio: "inherit" });
+  // Kit 5 (the AI tool request), the same way.
+  execFileSync(process.execPath, [join(ROOT, "src", "toolrequest.mjs"), out], { stdio: "inherit" });
 }
