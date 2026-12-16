@@ -229,7 +229,7 @@ export function linkedinDraft(data, { since } = {}) {
   const [lead, ...others] = picks;
   const post = [
     lead.text,
-    `That's one of the changes in my free guide to AI accounts since ${humanDate(recent.at(-1).date)}. The guide is checked against the vendors' own pages every month.`,
+    `That's one of the changes in my free guide to AI accounts since ${humanDate(recent.at(-1).date)}. Every fact in the guide comes from the vendors' own pages and carries the date it was checked.`,
     ...(others.length ? ["Others that stood out:", ...others.map((i) => i.text)] : []),
     "The rest are on one page, each linked to the tool it is about.",
     "The same tool can do very different things with your data, depending on the account someone is signed in to.",

@@ -2,7 +2,7 @@
 
 **What it is.** A free, sourced reference on what nine AI tools (ChatGPT, Microsoft Copilot, Gemini, Claude, DeepSeek, DeepL, Grammarly, Notion AI and Perplexity) do with business data, organised around the question small firms actually face: is a colleague using a **personal account** or the company's **work account**? One data file drives eleven web pages, a page and an Atom feed of what changed, an open dataset and a one-page register.
 
-**Status:** version 2.4.0 (full check on 1 December 2026; on 2 December 2026 the training pages of all nine vendors re-read, with switch-off steps per plan, and their account, terms and help pages read for which account you are on, shared logins and settings per device). 169 sources; the next full check is due by 1 January 2027. First published 23 November 2026 (noxiom.com/website PR #9). To publish an update, re-render and copy `site/` into the website repo (steps in Noxiom's research notes, `first-public-asset/publishing-checklist.md`). This folder moved here, into the kits repository, on 23 Nov 2026.
+**Status:** version 2.4.0 (full check on 1 December 2026; on 2 December 2026 the training pages of all nine vendors re-read, with switch-off steps per plan, and their account, terms and help pages read for which account you are on, shared logins and settings per device). 169 sources; no date is set for the next full check. First published 23 November 2026 (noxiom.com/website PR #9). To publish an update, re-render and copy `site/` into the website repo (steps in Noxiom's research notes, `first-public-asset/publishing-checklist.md`). This folder moved here, into the kits repository, on 23 Nov 2026.
 
 ## What's here
 
