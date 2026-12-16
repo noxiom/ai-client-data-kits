@@ -7,7 +7,7 @@ import assert from "node:assert/strict";
 import { readFileSync, mkdtempSync, rmSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { render, loadData, latestCheck, CTA_TAGS, EXISTING_PAGES, states, firstSentence, esc } from "../src/render.mjs";
+import { render, loadData, publishedData, latestCheck, CTA_TAGS, EXISTING_PAGES, states, firstSentence, esc } from "../src/render.mjs";
 import { changes, CHANGES_SLUG, FEED_FILE } from "../src/changes.mjs";
 
 const data = loadData();
@@ -236,3 +236,20 @@ test("tool pages show the account signs, sharing and devices; the hub has the on
   assert.ok(!/<script/.test(check), "hub: the check works without JavaScript");
 });
 
+// A dated "Checked" line stays true by itself; a date for the next check needs
+// a person to keep it. So the pages, the feed and the published dataset say
+// when things were checked and never when the next check will be.
+test("nothing published says when the next check will be", () => {
+  const PROMISE = /next check|next review|every month|checked monthly|monthly check/i;
+  for (const p of pages) assert.ok(!PROMISE.test(p.html), `${p.file}: promises a next or monthly check`);
+  assert.ok(!PROMISE.test(readFileSync(join(out, FEED_FILE), "utf8")), "the feed promises a next or monthly check");
+
+  const source = readFileSync(new URL("../data/ai-accounts.json", import.meta.url), "utf8");
+  const published = readFileSync(join(out, "data", "ai-accounts.json"), "utf8");
+  assert.equal(published, publishedData(source));
+  assert.ok(!published.includes("next_review"), "the published dataset carries no next_review");
+  const { next_review, ...rest } = JSON.parse(source);
+  assert.match(next_review, /^\d{4}-\d{2}-\d{2}$/, "the source keeps the date for src/stale.mjs");
+  assert.deepEqual(JSON.parse(published), rest, "the published dataset is the source without that one field");
+  assert.equal(source.split("\n").length - published.split("\n").length, 1, "one line left out, nothing reformatted");
+});

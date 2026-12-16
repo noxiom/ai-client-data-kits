@@ -3,7 +3,6 @@
   "description": "What nine AI tools do with business data, per account type: ChatGPT, Microsoft Copilot, Gemini, Claude, DeepSeek, DeepL, Grammarly, Notion AI and Perplexity. Training, retention, human review, storage location, contract and admin control, every fact sourced to the vendor's own page and dated.",
   "version": "2.4.0",
   "checked": "2026-12-01",
-  "next_review": "2027-01-01",
   "publisher": {
     "name": "Noxiom",
     "url": "https://noxiom.com"

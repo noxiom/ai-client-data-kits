@@ -508,7 +508,6 @@ function common(data) {
       lastChanged(data) > data.checked
         ? `<span>Corrected <strong><time datetime="${data.corrected}">${humanDate(data.corrected)}</time></strong></span>`
         : "",
-    next_review_human: humanDate(data.next_review),
     // Tools added after the last full check, with the day they were checked.
     added_note: laterChecks(data)
       .map((c) => `<span>${esc(listJoin(c.names))} added <strong><time datetime="${c.date}">${humanDate(c.date)}</time></strong></span>`)
@@ -642,6 +641,19 @@ export function pageList(data) {
   ];
 }
 
+// The dataset as published at /data/ai-accounts.json: the source file, to the
+// letter, without the line that says when the next check is due. That date is
+// a working note for whoever runs the check (src/stale.mjs reads it); the
+// published file and the pages state only the dates things were checked.
+export function publishedData(text) {
+  const line = /^[ \t]*"next_review":[ \t]*"\d{4}-\d{2}-\d{2}",[ \t]*\r?\n/gm;
+  const found = text.match(line) || [];
+  if (found.length !== 1) throw new Error(`expected one top-level next_review line in the dataset, found ${found.length}`);
+  const out = text.replace(line, "");
+  if ("next_review" in JSON.parse(out)) throw new Error("next_review is still in the published dataset");
+  return out;
+}
+
 export function render(outDir = join(ROOT, "site"), data = loadData()) {
   rmSync(outDir, { recursive: true, force: true });
   mkdirSync(join(outDir, "data"), { recursive: true });
@@ -652,7 +664,7 @@ export function render(outDir = join(ROOT, "site"), data = loadData()) {
   writeFileSync(join(outDir, `${CHANGES_SLUG}.html`), renderChangesPage(data));
   writeFileSync(join(outDir, FEED_FILE), renderFeed(data));
 
-  copyFileSync(join(ROOT, "data", "ai-accounts.json"), join(outDir, "data", "ai-accounts.json"));
+  writeFileSync(join(outDir, "data", "ai-accounts.json"), publishedData(readFileSync(join(ROOT, "data", "ai-accounts.json"), "utf8")));
   // The CSV stays at its old address for anyone who saved the link; pages link the Excel file.
   copyFileSync(join(ROOT, "downloads", "ai-accounts-register.csv"), join(outDir, "downloads", "ai-accounts-register.csv"));
   writeFileSync(join(outDir, "downloads", "ai-accounts-register.xlsx"), registerXlsx(data));

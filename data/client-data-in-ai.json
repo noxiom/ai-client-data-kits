@@ -355,7 +355,7 @@
     "changelog": [
       {
         "date": "2026-12-02",
-        "change": "De notities per AI-tool noemen nu precies waar de traininginstelling staat, uit de gids over AI-accounts 2.3.0 (de trainingspagina's van de leveranciers opnieuw gelezen op 2 december 2026): bij Claude \"Help Improve our AI models\" onder Settings > Privacy, bij Grammarly de schakelaar op account.grammarly.com/security/privacy, bij Perplexity \"AI data retention\" onder Settings > Preferences, en bij DeepSeek de instelling die de voorwaarden noemen zonder te zeggen waar die staat. Door AI geschreven voor een Nederlandse lezer."
+        "change": "De notities per AI-tool noemen nu precies waar de trainingsinstelling staat, uit de gids over AI-accounts 2.3.0 (de trainingspagina's van de leveranciers opnieuw gelezen op 2 december 2026): bij Claude \"Help Improve our AI models\" onder Settings > Privacy, bij Grammarly de schakelaar op account.grammarly.com/security/privacy, bij Perplexity \"AI data retention\" onder Settings > Preferences, en bij DeepSeek de instelling die de voorwaarden noemen zonder te zeggen waar die staat. Door AI geschreven voor een Nederlandse lezer."
       },
       {
         "date": "2026-12-01",

@@ -116,7 +116,7 @@ test("'vendor default, not checked' never becomes a rule that the setting is off
       const all = firmTexts(state).join("\n");
       assert.ok(!OFF.test(all), `${p.id} ${lang}: nothing reads as off`);
       assert.ok(!/not used (for|to) train|no training|niet gebruikt om te trainen|geen training/i.test(all), `${p.id} ${lang}: no 'no training' claim of the firm's own`);
-      const open = c.open.find((t) => t.startsWith(lang === "nl" ? "De traininginstelling in" : "The training setting in"));
+      const open = c.open.find((t) => t.startsWith(lang === "nl" ? "De trainingsinstelling in" : "The training setting in"));
       assert.ok(open && /nobody has checked|nog niemand gecontroleerd/.test(open), `${p.id} ${lang}: the unchecked setting is an open point`);
       assert.ok(c.tools[0].vendor && vendorLine(lang).test(c.tools[0].vendor.text), `${p.id} ${lang}: the vendor's statement is labelled as the vendor's`);
       if (p.facts.training.short.startsWith("No")) vendorNo++;

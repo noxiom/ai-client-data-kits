@@ -17,7 +17,7 @@ const days = (a, b) => (Date.parse(a) - Date.parse(b)) / 86400000;
 const DASHES = new RegExp(`[${String.fromCharCode(0x2013)}${String.fromCharCode(0x2014)}]`);
 
 // A fact may be at most this many days older than the last full check before
-// the tests fail. The guide promises a monthly check; this leaves slack.
+// the tests fail. The check is planned about once a month; this leaves slack.
 const MAX_FACT_AGE_DAYS = 45;
 
 test("top-level metadata is complete", () => {

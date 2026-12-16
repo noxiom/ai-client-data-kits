@@ -69,7 +69,6 @@ function common(kit, data) {
     kit_css: tpl("kit.css").trim(),
     checked_iso: kit.checked,
     checked_human: humanDate(kit.checked),
-    next_review_human: humanDate(kit.next_review),
     guide_url: `/${HUB_SLUG}`,
     guide_checked_human: checkedPhrase(data),
     owner_url: `/${kit.owner.slug}`,

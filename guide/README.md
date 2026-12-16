@@ -63,6 +63,7 @@ node src/stale.mjs             # is the monthly check due?
 - Each tool page shows near the top the dates its facts and steps were checked (generated, never typed) and "Not known yet": the facts whose tone is unknown, linked to their row, and the known gaps tagged with the tool (`known_gaps` entries are `{ tools, text }`).
 - A tool added between full checks carries its own `checked` date (later than the last full check, no later than `next_review`); its facts may be dated up to that day, its page shows it, and its change log line starts with "Added". Remove the tool's `checked` at the next full check.
 - No fact or source is dated after the dataset's last full check (`checked`) or a later correction (`corrected`), and no fact more than 45 days before the last full check. A correction between checks sets `corrected`, and its change log line starts with "Correction"; the pages then show it next to the check date.
+- Nothing published says when the next check will be: not the pages, not the feed, not the dataset at `/data/ai-accounts.json`. A dated "Checked" line stays true by itself; a date for the next check needs a person to keep it. `next_review` stays in `data/ai-accounts.json` as a working note for `src/stale.mjs`, and the renderer publishes the dataset without that one line (`publishedData` in `src/render.mjs`).
 - Every listed source is cited somewhere, every cited source is listed, and every URL is https.
 - No tool is called safe, compliant, certified or guaranteed in the facts, summaries or verdicts.
 - A tool without a work plan says so.
@@ -80,7 +81,7 @@ About 60 to 90 minutes a month: 40 sources at roughly two minutes each, plus wri
 2. Open each source URL in a browser. Several vendor sites block automated fetching, so this is a manual job by design. Compare what the page says with the `text` of each fact that cites it.
 3. If a fact changed: edit its `short` and `text`, set its `checked` to today, and add an entry to `changelog` (newest first): `date`, `version`, `kind` (check, correction, added or editorial), a short `title`, the full `change` text for the hub, and one `items` sentence per change, tagged with its `tools`, `fields` and, for one plan, `plan`. Say when the vendor changed it, if known. Mark the newsworthy items `"highlight": true`. If a fact didn't change, set its `checked` to today anyway.
 4. Update the source's `checked` date, and its `page_date` if the vendor shows one.
-5. Set top-level `checked` to today and `next_review` to about a month later. Bump `version`: patch for wording, minor for a changed fact, major for added or removed tools.
+5. Set top-level `checked` to today and `next_review` to about a month later (a working note: it is not shown on the pages or in the published dataset). Bump `version`: patch for wording, minor for a changed fact, major for added or removed tools.
 6. Run the tests, render, preview, then publish (see the checklist).
 7. The changes page and the feed update with the render. For the month's LinkedIn post, run `node src/changes.mjs linkedin --since <date of the last one>`: it prints the post (the highlighted items, no prices, no link) and the first comment with the link, ready to review and post on Noxiom's LinkedIn page.
 

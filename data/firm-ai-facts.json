@@ -1118,7 +1118,7 @@
       },
       "default": {
         "en": "The training setting in {tool}: nobody has checked it yet. Until someone does, go by what {vendor} states.",
-        "nl": "De traininginstelling in {tool}: die heeft nog niemand gecontroleerd. Tot dat gebeurt, ga je uit van wat {vendor} zegt.",
+        "nl": "De trainingsinstelling in {tool}: die heeft nog niemand gecontroleerd. Tot dat gebeurt, ga je uit van wat {vendor} zegt.",
         "check": true
       },
       "on": {
@@ -1127,7 +1127,7 @@
       },
       "unsure": {
         "en": "The training setting in {tool}.",
-        "nl": "De traininginstelling in {tool}.",
+        "nl": "De trainingsinstelling in {tool}.",
         "check": true
       }
     }

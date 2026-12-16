@@ -150,8 +150,6 @@ export function renderChangesPage(data) {
     added_note: laterChecks(data)
       .map((c) => `<span>${esc(listJoin(c.names))} added <strong><time datetime="${c.date}">${humanDate(c.date)}</time></strong></span>`)
       .join("\n              "),
-    next_review_iso: data.next_review,
-    next_review_human: humanDate(data.next_review),
     entry_count: String(list.length),
     first_iso: first,
     first_human: humanDate(first),
@@ -197,7 +195,7 @@ export function renderFeed(data) {
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <id>tag:noxiom.com,2026:${CHANGES_SLUG}</id>
   <title>${x(FEED_TITLE)}</title>
-  <subtitle>Changes to Noxiom's guide to what AI tools do with business data, per account: training, retention, people reading it, storage, contracts and admin control. Checked monthly against the vendors' own pages.</subtitle>
+  <subtitle>Changes to Noxiom's guide to what AI tools do with business data, per account: training, retention, people reading it, storage, contracts and admin control. Checked against the vendors' own pages; each entry carries its date.</subtitle>
   <link rel="self" type="application/atom+xml" href="${SITE_ORIGIN}/${FEED_FILE}"/>
   <link rel="alternate" type="text/html" href="${page}"/>
   <updated>${stamp(data, list[0])}</updated>

@@ -171,7 +171,6 @@ export function renderCheckPage(kit, data) {
     checked_iso: kit.checked,
     examples_checked: examplesChecked(kit, data),
     checked_human: humanDate(kit.checked),
-    next_review_human: humanDate(kit.next_review),
     version: esc(kit.version),
     answer: `${esc(p.answer)}${cite(p.answer_sources)}`,
     guide_url: `/${HUB_SLUG}`,

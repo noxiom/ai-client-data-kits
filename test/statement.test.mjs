@@ -401,3 +401,10 @@ test("page: the preview is dark on screen and has a copy button with a live stat
   assert.ok(!/^(#fff|#ffffff|white|#fbfbf9)$/.test(bg), `the preview background is ${bg}`);
   assert.match(html, /@media print[\s\S]*#print-record \{ display: block !important; color: #111;/, "print keeps black on white");
 });
+
+// The page says which version it is, never when the next check will be: a
+// date like that needs a person to keep it. next_review stays in the data as
+// a working note only.
+test("page: nothing says when the next check will be", () => {
+  assert.ok(!/next check|next review/i.test(html), "the page promises a next check");
+});
