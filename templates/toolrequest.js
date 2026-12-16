@@ -265,7 +265,7 @@
     $("tr-d-extra").value = d.x.join("; ");
     $("tr-d-may").value = got.dec ? d.m : def.m;
     $("tr-d-never").value = got.dec ? d.nv : def.nv;
-    $("tr-d-review").value = d.r || L.reviewDefault(K, new Date());
+    $("tr-d-review").value = d.r || L.reviewDefault(new Date());
     $("tr-d-by").value = d.by;
     ask.hidden = true;
     decide.hidden = false;

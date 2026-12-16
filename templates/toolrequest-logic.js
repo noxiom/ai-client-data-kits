@@ -225,13 +225,10 @@
     return out;
   }
 
-  // Review in three months, and never later than three months after the
-  // guide's own next check.
-  function reviewDefault(K, today) {
-    var a = addMonths(today, 3);
-    var nr = parseIso(K.nr);
-    var b = nr ? addMonths(nr, 3) : a;
-    return isoDay(a < b ? a : b);
+  // Review in three months. The firm can change the date; the page carries
+  // no date for the guide's own next check to measure it against.
+  function reviewDefault(today) {
+    return isoDay(addMonths(today, 3));
   }
 
   function newer(a, b) {

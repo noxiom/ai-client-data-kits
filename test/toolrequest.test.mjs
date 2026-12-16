@@ -228,11 +228,12 @@ test("things to settle: each fact with a catch, worst first; nothing with a catc
   assert.deepEqual(plain(L.settle(K, L.find(K, "gemini-workspace").plan)), []);
 });
 
-test("review date: three months on, never more than three months past the guide's next check", () => {
-  assert.equal(L.reviewDefault(K, new Date(2026, 11, 11, 12)), "2027-03-11");
-  assert.equal(L.reviewDefault(K, new Date(2026, 10, 30, 12)), "2027-02-28", "end of month");
-  const late = L.reviewDefault(K, new Date(2027, 5, 1, 12));
-  assert.ok(late <= "2027-04-01", `a stale guide caps it: ${late}`);
+test("review date: three months on, whatever the day", () => {
+  assert.equal(L.reviewDefault(new Date(2026, 11, 11, 12)), "2027-03-11");
+  assert.equal(L.reviewDefault(new Date(2026, 10, 30, 12)), "2027-02-28", "end of month");
+  // It never depends on a date someone has to keep: long after the guide's
+  // last check it is still three months from the day of the decision.
+  assert.equal(L.reviewDefault(new Date(2027, 5, 1, 12)), "2027-09-01");
 });
 
 test("guide changed since the request: the newest change is named", () => {
@@ -312,8 +313,30 @@ test("page: says what it is: not a signature, the Word file is the record, the a
   assert.ok(text.includes("Not a signature or an audit trail"));
   assert.ok(text.includes("never send to a website"), "the link's # part, said plainly");
   assert.equal((text.match(/href="\/services#audit"/g) || []).length, 1);
+  // The service by its name, as on every other kit page; no call to book.
+  assert.ok(text.includes("there is the AI usage audit."));
+  assert.ok(text.includes(">The AI usage audit <"));
+  assert.ok(!/AI usage review|30-minute|intake call/i.test(text));
   assert.ok(!/data-cta=/.test(html), "no counted buttons");
   for (const re of [...BANNED, ...NO_MONEY]) assert.ok(!re.test(text.replace(/<[^>]+>/g, " ")), `${re}`);
+});
+
+// The page says when the guide's facts were checked, never when the next
+// check will be: a date like that needs a person to keep it. So the guide's
+// next_review is not in the page's data either, and nothing on the page is
+// measured against it. "Next check" stays as what it is in the AI accounts
+// register: the name of the firm's own column, in the register row.
+test("page: nothing says when the next check will be", () => {
+  const text = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, " ");
+  assert.ok(!/next check|next review/i.test(text), "the page promises a next check");
+  assert.ok(!/every month|monthly/i.test(text), "the page promises a rhythm");
+  assert.ok(!html.includes("next_review"), "carries next_review in its data");
+  assert.ok(!("nr" in K), "the guide's next check date is in the page's data");
+  assert.ok(!html.includes(data.next_review), "the guide's next check date is on the page");
+  assert.ok(!html.includes(kit.next_review), "the kit's next check date is on the page");
+  const mentions = JSON.stringify(K).match(/next check/gi) || [];
+  assert.deepEqual(mentions, ["Next check"], "only the register's column name");
+  assert.equal(T.register[10], "Next check");
 });
 
 test("page: internal links resolve", () => {

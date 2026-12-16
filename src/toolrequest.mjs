@@ -86,7 +86,6 @@ export function pageData(kit, data, lang = "en") {
     v: kit.version,
     g: data.version,
     gc: data.checked,
-    nr: data.next_review,
     ch: data.changelog.map((c) => [c.version, c.date]),
     fields: FACT_FIELDS,
     tones: Object.fromEntries(Object.entries(TONES).filter(([k]) => k !== "neutral").map(([k, t]) => [k, [t.icon, t.sr]])),

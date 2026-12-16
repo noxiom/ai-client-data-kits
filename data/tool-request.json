@@ -3,7 +3,7 @@
   "title": "AI tool request",
   "description": "A colleague asks for an AI tool in a few lines; whoever decides opens the same page from a link and gets a decision page with the guide's facts. Runs in the browser, sends and stores nothing.",
   "version": "1.0.0",
-  "status": "draft",
+  "status": "release",
   "checked": "2026-12-11",
   "next_review": "2027-01-01",
   "uses_dataset": "guide/data/ai-accounts.json",
@@ -26,7 +26,7 @@
     "privacy": "Runs in your browser. Nothing you type is sent to us or stored, not even on this device. Don't type client data here.",
     "link_note": "The link carries what you typed after the # sign, which browsers never send to a website, so it doesn't reach our server. Anyone you give the link to can read it.",
     "not_a_record": "Not a signature or an audit trail: anyone with the link can change what it says. The Word file is the record: keep it.",
-    "audit_line": "This form is one tool at a time. To see every AI tool your team uses and get rules for all of them, there is the audit.",
+    "audit_line": "This form is one tool at a time. To see every AI tool your team uses and get rules for all of them, there is the AI usage audit.",
     "faq": [
       {
         "q": "Does Noxiom see my request?",
@@ -136,7 +136,7 @@
     "row_title": "Register row",
     "row_hint": "The 12 columns of the AI accounts register, tab-separated: paste it into the spreadsheet.",
     "new_request": "Start a new request",
-    "audit_chip": "The audit",
+    "audit_chip": "The AI usage audit",
     "changed": "The guide's facts changed on {date} (version {version}), after this request was made. These are today's facts.",
     "decided": "Decided on {date}.",
     "unknown_plan": "This plan is no longer in the guide.",
