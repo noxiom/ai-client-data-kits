@@ -14,4 +14,4 @@ The reasoning behind this list is in Noxiom's research notes; the short version:
 
 Kits 2 and 3 share one fact model about the firm's own AI tools: `data/firm-ai-facts.json` (questions, allowed answers, and one sentence per answer in English and Dutch, for the statement and, in `staff_lines`, for the staff rules). A firm saves its answers once and reuses them.
 
-All kits share one dataset of vendor facts per account type: the [AI accounts guide](https://noxiom.com/ai-accounts), checked monthly.
+All kits share one dataset of vendor facts per account type: the [AI accounts guide](https://noxiom.com/ai-accounts), each fact with the date it was checked.

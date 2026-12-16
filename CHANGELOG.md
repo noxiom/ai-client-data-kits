@@ -2,6 +2,15 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 16 December 2026 (checked dates only, the audit by its name)
+
+- **AI accounts guide**: nothing published says when the next check will be. A dated "Checked" line stays true by itself; a date for the next check needs a person to keep it. Each tool page's footnote now reads "Checked 1 December 2026. Vendors change their terms without notice: open the source next to a fact before you rely on it." (it ended "next check by 1 January 2027"). The hub's change log fold shows "last checked 1 December 2026". The changes page drops its "Next check by" item and opens with "The AI accounts guide is checked against the vendors' own pages, and every check is dated." (it said "Every month"). The feed's subtitle ends "Checked against the vendors' own pages; each entry carries its date." (it said "Checked monthly"). Every "Checked" date is as it was.
+- The published dataset (`/data/ai-accounts.json`) is the source file without its `next_review` line (`publishedData` in `guide/src/render.mjs`). The source keeps the field as a working note for `guide/src/stale.mjs`. No fact, source, version or change log entry changes, and the feed's entries are untouched.
+- **Kit pages**: the change log fold of the incident page shows "last checked 1 December 2026", and those of the client statement and the new-tool check show their version only (they ended "next check by 1 January 2027" and "next check by 29 December 2026").
+- **Every page's closing block** calls the service by its name, "AI usage audit" (it said "AI usage review"), and its link to the intake reads "Request a free intake call" or "Or request a free intake call" (it said "Book a 30-minute call"; the call takes 30 to 45 minutes).
+- **Dutch spelling**: "trainingsinstelling" (it said "traininginstelling") in the staff rules' open point about the training setting (`data/firm-ai-facts.json`) and in the 2 December change log line of the Dutch staff page.
+- New tests: `guide/test/render.test.mjs` (no next or monthly check on any page or in the feed; the published dataset is the source without that one field) and one each in `test/kit.test.mjs`, `test/statement.test.mjs` and `test/toolcheck.test.mjs`. Templates, wording and the renderer only: no Word file changes.
+
 ## 9 December 2026 (staff rules on a phone)
 
 - **A client asks how you use AI with their data**: making the staff rules on a phone no longer needs Word. Under Save, a second group works on the document on show (statement, letter or staff rules): "Text file (.txt)" saves it as plain text that opens and edits anywhere, "Share as text" hands the text to the phone's share sheet (notes, mail, chat), next to "Print or PDF" and "Copy as text". On a phone this group comes before the Word buttons. Share used to send the statement and the letter as two Word files; it now sends the text of the tab on show, and the page still sends nothing itself.

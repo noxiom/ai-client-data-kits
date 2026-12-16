@@ -247,3 +247,10 @@ test("files: the blank checklist is a valid Word file with every question and an
 test("the page gives the header's skip link its target", () => {
   assert.equal((html.match(/<main id="main"[ >]/g) || []).length, 1);
 });
+
+// The page says which version it is, never when the next check will be: a
+// date like that needs a person to keep it. next_review stays in the data as
+// a working note only.
+test("page: nothing says when the next check will be", () => {
+  assert.ok(!/next check|next review/i.test(html), "the page promises a next check");
+});

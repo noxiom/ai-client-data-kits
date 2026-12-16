@@ -261,7 +261,6 @@ export function renderStatementPage(kit, facts, data) {
     jsonld: jsonLd(ld),
     checked_iso: kit.checked,
     checked_human: humanDate(kit.checked),
-    next_review_human: humanDate(kit.next_review),
     version: esc(kit.version),
     answer: esc(p.answer),
     asks_intro: esc(p.asks_intro),

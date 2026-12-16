@@ -490,3 +490,13 @@ test("every kit page carries the site's breadcrumb and 'more in this topic' incl
     assert.ok(!/"BreadcrumbList"/.test(html), `${name}: the breadcrumb markup comes from the site's index, not the page`);
   }
 });
+
+// The pages say when they were checked, never when the next check will be: a
+// date like that needs a person to keep it. next_review stays in the data as
+// a working note only.
+test("no kit page says when the next check will be", () => {
+  for (const [name, html] of Object.entries(pages)) {
+    assert.ok(!/next check|next review|volgende controle/i.test(html), `${name}: promises a next check`);
+    assert.ok(!html.includes("next_review"), `${name}: carries next_review in its data`);
+  }
+});

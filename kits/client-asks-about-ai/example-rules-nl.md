@@ -41,7 +41,7 @@ Ons bedrijf biedt deze AI-accounts aan of staat ze toe voor het werk:
 
 Zolang een punt niet is besloten, vraag het eerst na: onze officemanager, privacy@example.nl.
 
-- De traininginstelling in ChatGPT Business: die heeft nog niemand gecontroleerd. Tot dat gebeurt, ga je uit van wat OpenAI zegt.
+- De trainingsinstelling in ChatGPT Business: die heeft nog niemand gecontroleerd. Tot dat gebeurt, ga je uit van wat OpenAI zegt.
 
 ### Bronnen bij wat de leveranciers zeggen
 
