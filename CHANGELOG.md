@@ -2,6 +2,14 @@
 
 Newest first. Each kit also shows its own change log on its web page.
 
+## 16 December 2026 (guide 2.5.0 and the AI tool request, on the day's rules)
+
+- The two changes of 11 December below (pull requests #19 and #20) are merged onto the 16 December rules and rendered again. No fact changes, and no vendor page was read again.
+- **AI accounts guide** 2.5.0: `guide/site/` is rendered with today's templates, so the Cowork pages say when they were checked and not when the next check will be. `guide/README.md` says "no date is set for the next full check".
+- **Kit pages that show the guide's latest check or correction date** follow it to 11 December 2026: the incident page, both staff pages, the client statement and the two example Word files. The Cowork change had not rendered them.
+- **AI tool request**: the decision page's review date is three months from the day of the decision. It was capped at three months past the guide's next check, which put that date into the page's data; it is gone from there (`pageData` in `src/toolrequest.mjs`, `reviewDefault` in `templates/toolrequest-logic.js`). "Next check" remains only as the name of the firm's own column in the register row. The closing line calls the service by its name: "there is the AI usage audit", chip "The AI usage audit". The kit's status is "release".
+- New test in `test/toolrequest.test.mjs`: nothing on the request page says when the next check will be, and neither the guide's nor the kit's next check date is anywhere in it.
+
 ## 16 December 2026 (checked dates only, the audit by its name)
 
 - **AI accounts guide**: nothing published says when the next check will be. A dated "Checked" line stays true by itself; a date for the next check needs a person to keep it. Each tool page's footnote now reads "Checked 1 December 2026. Vendors change their terms without notice: open the source next to a fact before you rely on it." (it ended "next check by 1 January 2027"). The hub's change log fold shows "last checked 1 December 2026". The changes page drops its "Next check by" item and opens with "The AI accounts guide is checked against the vendors' own pages, and every check is dated." (it said "Every month"). The feed's subtitle ends "Checked against the vendors' own pages; each entry carries its date." (it said "Checked monthly"). Every "Checked" date is as it was.
@@ -10,6 +18,16 @@ Newest first. Each kit also shows its own change log on its web page.
 - **Every page's closing block** calls the service by its name, "AI usage audit" (it said "AI usage review"), and its link to the intake reads "Request a free intake call" or "Or request a free intake call" (it said "Book a 30-minute call"; the call takes 30 to 45 minutes).
 - **Dutch spelling**: "trainingsinstelling" (it said "traininginstelling") in the staff rules' open point about the training setting (`data/firm-ai-facts.json`) and in the 2 December change log line of the Dutch staff page.
 - New tests: `guide/test/render.test.mjs` (no next or monthly check on any page or in the feed; the published dataset is the source without that one field) and one each in `test/kit.test.mjs`, `test/statement.test.mjs` and `test/toolcheck.test.mjs`. Templates, wording and the renderer only: no Word file changes.
+
+## 11 December 2026 (Copilot Cowork)
+
+- **AI accounts guide** 2.5.0: Microsoft Copilot Cowork added (two FAQ entries, an admin check, a summary sentence, known gaps, 11 Microsoft sources, a changes entry, and a corrected EU Data Boundary line). Brought into `guide/data/ai-accounts.json` from website PR #73 so the next render keeps it. 180 sources in all. Every fact it adds was read on Microsoft's pages on 11 December 2026 and keeps that date.
+
+## 11 December 2026 (AI tool request, English)
+
+- **AI tool request** 1.0.0, new (kit `tool-request`, page `site/free/ai-tools/request-a-tool.html`, served at noxiom.com/free/ai-tools/request-a-tool): an employee asks for one AI tool in a few lines (tool and plan, what for, what would go in, who, paid by, something we already have, using it already, from, to). For the guide's 9 tools and 22 plans the plan's facts, price, "what the guide says it depends on" and admin checks fill in from `guide/data/ai-accounts.json`; a personal plan shows the guide's "keep it out" line and a button to ask for the tool's work plan instead. The terse text, a link and "Email it" hand it over.
+- The link carries the request after the `#`, which browsers never send to a server; the same page opened from it is the decision page: the request, the facts, things to settle, conditions pre-ticked from the guide's admin checks (switching training off first where a plan needs it), what may and must never go in, a review date (three months on; see 16 December for the cap it first had), decided by. It never decides: the four decisions are the firm's. Out: Word, print or PDF, copy as text, a reply link, "Email the decision", and one row in the 12 columns of the AI accounts register, tab-separated. It says it is not a signature or an audit trail and that the Word file is the record.
+- Only a slice of the dataset goes into the page (no sources list: each plan links to its card on the guide's tool page). The page weighs about 25 KB gzip, under its budget; the guide's and kit's CSS are pruned to the rules the page uses. No `innerHTML`: the script writes text only as text. New tests in `test/toolrequest.test.mjs`; `scripts/request-check.mjs` drives the page in headless Edge. Dutch follows.
 
 ## 9 December 2026 (staff rules on a phone)
 

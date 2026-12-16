@@ -1,7 +1,7 @@
 {
   "title": "Personal or work account? What AI tools do with your business data",
   "description": "What nine AI tools do with business data, per account type: ChatGPT, Microsoft Copilot, Gemini, Claude, DeepSeek, DeepL, Grammarly, Notion AI and Perplexity. Training, retention, human review, storage location, contract and admin control, every fact sourced to the vendor's own page and dated.",
-  "version": "2.4.0",
+  "version": "2.5.0",
   "checked": "2026-12-01",
   "next_review": "2027-01-01",
   "publisher": {
@@ -467,7 +467,7 @@
       "page_title": "Copilot personal vs work account: what happens to your business data",
       "seo_title": "Copilot green shield: personal vs work account",
       "meta_description": "Free Copilot Chat on a work account, consumer Copilot and paid Microsoft Copilot treat what you paste or upload differently. The green shield, sourced.",
-      "summary": "\"Copilot\" is three different products. The consumer app with a personal Microsoft account has no contract with your firm. Copilot Chat (now Microsoft Copilot Chat), used with a work account, is covered by Microsoft's Data Protection Addendum, shows a green shield and costs nothing extra. The paid Microsoft Copilot licence (formerly Microsoft 365 Copilot) adds access to your organisation's mail and files. In both work versions, web search queries sit outside the DPA.",
+      "summary": "\"Copilot\" is three different products. The consumer app with a personal Microsoft account has no contract with your firm. Copilot Chat (now Microsoft Copilot Chat), used with a work account, is covered by Microsoft's Data Protection Addendum, shows a green shield and costs nothing extra. The paid Microsoft Copilot licence (formerly Microsoft 365 Copilot) adds access to your organisation's mail and files. In both work versions, web search queries sit outside the DPA. Copilot Cowork, the part of the paid licence that carries out tasks for you, works under the same terms, with plugins and some model choices as the exceptions.",
       "how_to_tell": [
         "Work account with enterprise data protection: Microsoft shows a green shield at the top of Copilot, next to the New Chat button.",
         "Microsoft has renamed its work products: Microsoft 365 Copilot is now Microsoft Copilot, and Microsoft 365 Copilot Chat is now Microsoft Copilot Chat. The personal app is also called Microsoft Copilot, so the name alone doesn't tell you which one someone uses. The green shield does.",
@@ -479,7 +479,8 @@
         "Decide on web search. Queries sent to Bing aren't covered by the DPA or the EU Data Boundary. The \"Allow web search in Copilot\" policy switches it off.",
         "Stop personal-account sign-in to Copilot on company devices with tenant restrictions. Microsoft advises against simply blocking the Copilot address.",
         "Check the Copilot Chat usage report to see who uses it.",
-        "Before buying Microsoft Copilot licences (formerly Microsoft 365 Copilot), review who can open which SharePoint sites, Teams and shared files. Copilot surfaces everything a user can open."
+        "Before buying Microsoft Copilot licences (formerly Microsoft 365 Copilot), review who can open which SharePoint sites, Teams and shared files. Copilot surfaces everything a user can open.",
+        "If you use Copilot Cowork, decide who gets it (a spending policy that selects Cowork grants access), which plugins are allowed (Agents > Tools in the Microsoft 365 admin center) and which AI models are on (Copilot > Settings). Grok and Anthropic models with Data Retention run under their providers' own terms and stay off until an admin opts in."
       ],
       "incident_note": "In the consumer app, delete the conversation from the chat list. Microsoft's pages for the updated app don't state how long deleted or kept chats are retained, so record that you could not confirm it.",
       "incident_sources": [
@@ -507,10 +508,11 @@
         },
         {
           "q": "Is Microsoft 365 Copilot GDPR compliant?",
-          "a": "No tool is compliant on its own; compliance depends on how your firm uses it. Microsoft Copilot (formerly Microsoft 365 Copilot) gives you what compliant use needs from the vendor: a DPA with Microsoft as processor, no training on your prompts, and EU Data Boundary processing for EU customers. Two things fall outside: web search queries sent to Bing, and Anthropic models, which Microsoft lists as currently excluded from the EU Data Boundary.",
+          "a": "No tool is compliant on its own; compliance depends on how your firm uses it. Microsoft Copilot (formerly Microsoft 365 Copilot) gives you what compliant use needs from the vendor: a DPA with Microsoft as processor, no training on your prompts, and EU Data Boundary processing for EU customers. Two things fall outside: web search queries sent to Bing, and Claude models from Anthropic unless an admin limits them to the models hosted in the EU (Claude Opus 5.5 and Sonnet 5.5, since 9 December 2026).",
           "sources": [
             "ms-m365-privacy",
-            "ms-chat-privacy"
+            "ms-chat-privacy",
+            "ms-anthropic"
           ]
         },
         {
@@ -520,6 +522,31 @@
             "ms-consumer-history",
             "ms-consumer-controls",
             "ms-old-controls"
+          ]
+        },
+        {
+          "q": "What is Microsoft Copilot Cowork?",
+          "a": "Copilot Cowork is the part of Microsoft Copilot (formerly Microsoft 365 Copilot) that does the work instead of describing it. You describe a task; Cowork plans the steps and carries them out across Outlook, Teams, Word, Excel, PowerPoint, OneDrive and SharePoint, and asks for your approval before sensitive actions such as sending an email, posting in Teams or scheduling a meeting. It works from Work IQ: your mail, meetings, chats and files. Microsoft built it with Anthropic, on the technology behind Claude Cowork. It has been generally available for work accounts since 16 June 2026 and needs a Microsoft 365 Copilot licence, with Cowork use billed on top by usage; a version for personal accounts is in preview.",
+          "sources": [
+            "ms-cowork-overview",
+            "ms-cowork-product",
+            "ms-cowork-launch",
+            "ms-cowork-ga",
+            "ms-cowork-admin"
+          ]
+        },
+        {
+          "q": "Does Copilot Cowork handle data the same way as Microsoft Copilot?",
+          "a": "Yes, for its standard setup. Microsoft says Cowork inherits Microsoft Copilot's security, privacy and compliance protections: it sees only what the user can see, your data isn't used to train foundation models, files are processed in a temporary environment inside the Microsoft 365 service boundary, and prompts, responses and the files it creates fall under Microsoft Purview audit, eDiscovery and your retention policies. What is new comes from it acting for you. Approvals: sensitive actions wait for a person, but a user can skip the prompt for similar actions, and scheduled or event-driven tasks can be allowed to act without asking. Plugins: their connectors reach services outside Microsoft 365 and can be sent the files you point to, after your approval. Models: Grok runs outside Microsoft under xAI's terms, and Anthropic models with Data Retention are kept by Anthropic for up to 30 days under Anthropic's terms; both are off until an admin opts in. Microsoft says Cowork's actions are auditable.",
+          "sources": [
+            "ms-cowork-product",
+            "ms-cowork-admin",
+            "ms-cowork-faq",
+            "ms-cowork-plugins",
+            "ms-cowork-purview",
+            "ms-cowork-models",
+            "ms-anthropic",
+            "ms-independent-models"
           ]
         }
       ],
@@ -741,13 +768,13 @@
             "location": {
               "short": "EU, with exceptions",
               "tone": "warning",
-              "text": "For EU customers it is an EU Data Boundary service. Exceptions: web search queries sent to Bing, and Anthropic models, which Microsoft lists as currently excluded from the EU Data Boundary.",
+              "text": "For EU customers it is an EU Data Boundary service. Exceptions: web search queries sent to Bing, and Claude models from Anthropic: since 9 December 2026 only Claude Opus 5.5 and Sonnet 5.5 are processed within the EU Data Boundary, and only when an admin chooses \"Models hosted within the EU\"; tenants that switched Claude on before then are set to models hosted within and outside the EU.",
               "sources": [
                 "ms-m365-privacy",
                 "ms-chat-privacy",
-                "ms-edp"
+                "ms-anthropic"
               ],
-              "checked": "2026-12-01"
+              "checked": "2026-12-11"
             },
             "contract": {
               "short": "DPA included",
@@ -3234,9 +3261,54 @@
         "perplexity"
       ],
       "text": "Perplexity Enterprise: its help pages say uploaded files are deleted after 7 days, while its Enterprise page says \"automatic file deletion up to 1 day\"."
+    },
+    {
+      "tools": [
+        "copilot"
+      ],
+      "text": "Copilot Cowork: Microsoft's pages don't say whose terms cover what a third-party plugin's connector receives once Cowork sends it a file or a request. Check each plugin's publisher terms before allowing it."
+    },
+    {
+      "tools": [
+        "copilot"
+      ],
+      "text": "Copilot Cowork for personal Microsoft accounts is in preview; the guide covers the work version only."
+    },
+    {
+      "tools": [
+        "copilot"
+      ],
+      "text": "Copilot Cowork in the EU: its FAQ says prompts and responses stay within the EU Data Boundary for models hosted by Microsoft, OpenAI and Anthropic, while Microsoft's Anthropic page says only Claude Opus 5.5 and Sonnet 5.5 are covered, and only when an admin chooses \"Models hosted within the EU\". We follow the narrower statement."
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-11",
+      "version": "2.5.0",
+      "kind": "correction",
+      "title": "Copilot Cowork on the Copilot page; Claude in the EU Data Boundary",
+      "change": "Correction and addition after reading Microsoft's Copilot Cowork, Copilot privacy and Anthropic pages on 11 December 2026. The Copilot page now covers Copilot Cowork, the part of Microsoft Copilot that plans and carries out tasks across Microsoft 365 (generally available since 16 June 2026): it works under the same data terms as Microsoft Copilot, and what changes is that it acts, so approvals, plugins and the models an admin allows need a decision. Correction: since 9 December 2026, Claude Opus 5.5 and Sonnet 5.5 can be processed within the EU Data Boundary when an admin chooses \"Models hosted within the EU\"; Microsoft no longer lists all Anthropic models as excluded. Sources we didn't re-read keep their earlier dates.",
+      "items": [
+        {
+          "tools": [
+            "copilot"
+          ],
+          "fields": [],
+          "text": "Copilot Cowork, the part of Microsoft Copilot that carries out tasks for you, is on the Copilot page: same data terms as Microsoft Copilot, plus approvals, plugins and model choices to decide on.",
+          "highlight": true
+        },
+        {
+          "tools": [
+            "copilot"
+          ],
+          "fields": [
+            "location"
+          ],
+          "plan": "m365-copilot",
+          "text": "Since 9 December 2026, Claude Opus 5.5 and Sonnet 5.5 can be processed within the EU Data Boundary when an admin chooses \"Models hosted within the EU\"."
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "version": "2.4.0",
@@ -4133,8 +4205,8 @@
       "publisher": "Microsoft",
       "title": "Data, privacy, and security for Microsoft Copilot",
       "url": "https://learn.microsoft.com/en-us/copilot/plan/microsoft-365-copilot-privacy",
-      "page_date": "2026-11-04",
-      "checked": "2026-12-02"
+      "page_date": "2026-12-09",
+      "checked": "2026-12-11"
     },
     {
       "id": "ms-license",
@@ -5223,7 +5295,95 @@
       "url": "https://www.perplexity.ai/help-center/en/articles/11187370-managing-users-and-access-control",
       "page_date": "2026-11-23",
       "checked": "2026-12-02"
+    },
+    {
+      "id": "ms-cowork-overview",
+      "publisher": "Microsoft",
+      "title": "Copilot Cowork overview",
+      "url": "https://learn.microsoft.com/en-us/copilot/cowork/",
+      "page_date": "2026-11-18",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "ms-cowork-faq",
+      "publisher": "Microsoft",
+      "title": "Copilot Cowork common questions",
+      "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-faq",
+      "page_date": "2026-12-10",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "ms-cowork-admin",
+      "publisher": "Microsoft",
+      "title": "Manage Copilot Cowork for your organization",
+      "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-admin-governance",
+      "page_date": "2026-12-02",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "ms-cowork-plugins",
+      "publisher": "Microsoft",
+      "title": "Use plugins with Copilot Cowork",
+      "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-plugins",
+      "page_date": "2026-12-09",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "ms-cowork-models",
+      "publisher": "Microsoft",
+      "title": "Choose a model for Copilot Cowork",
+      "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-models",
+      "page_date": "2026-12-10",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "ms-cowork-purview",
+      "publisher": "Microsoft",
+      "title": "Use Microsoft Purview to manage data security and compliance for Microsoft 365 Copilot Cowork",
+      "url": "https://learn.microsoft.com/en-us/purview/ai-copilot-cowork",
+      "page_date": "2026-12-08",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "ms-cowork-product",
+      "publisher": "Microsoft",
+      "title": "Copilot Cowork (product page)",
+      "url": "https://www.microsoft.com/en-us/microsoft-365-copilot/cowork",
+      "page_date": null,
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "ms-cowork-launch",
+      "publisher": "Microsoft",
+      "title": "Copilot Cowork: A new way of getting work done (Microsoft 365 blog, 9 March 2026)",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/03/09/copilot-cowork-a-new-way-of-getting-work-done/",
+      "page_date": "2026-03-09",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "ms-cowork-ga",
+      "publisher": "Microsoft",
+      "title": "Copilot Cowork is now generally available (Microsoft 365 blog, 16 June 2026)",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/16/copilot-cowork-is-now-generally-available/",
+      "page_date": "2026-06-16",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "ms-anthropic",
+      "publisher": "Microsoft",
+      "title": "Claude models from Anthropic in Microsoft Online Services",
+      "url": "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-subprocessor",
+      "page_date": "2026-12-09",
+      "checked": "2026-12-11"
+    },
+    {
+      "id": "ms-independent-models",
+      "publisher": "Microsoft",
+      "title": "Connect to SpaceXSI models (as an independent processor)",
+      "url": "https://learn.microsoft.com/en-us/copilot/implement/connect-to-ai-models",
+      "page_date": "2026-12-08",
+      "checked": "2026-12-11"
     }
   ],
-  "corrected": "2026-12-02"
+  "corrected": "2026-12-11"
 }

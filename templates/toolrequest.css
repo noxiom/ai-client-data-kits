@@ -1,0 +1,37 @@
+/* AI tool request: additions to guide.css and kit.css. One column on every
+   screen: the request is filled in on a phone as often as at a desk. */
+.tr-app { max-width: 760px; }
+.tr-app[hidden], .tr-app [hidden] { display: none !important; }
+.tr-app .kit-card { border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 16px; padding: 16px 18px; background: rgba(255, 255, 255, 0.02); }
+.tr-two { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
+.tr-two > .kit-input { flex: 1 1 220px; width: auto; }
+.tr-seats { display: flex; flex-direction: column; gap: 6px; flex: 0 0 96px; }
+.tr-acct { color: var(--text-muted); font-size: 0.9em; }
+.tr-note { margin: 0 !important; }
+.tr-warn { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding: 12px 14px; border-radius: 12px; border: 1px solid rgba(208, 59, 59, 0.45); background: rgba(208, 59, 59, 0.08); }
+.tr-warn .kit-fact { margin: 0 !important; }
+.tr-price { margin: 0 !important; color: #ececec; font-size: 0.92em; }
+.tr-facts-list { list-style: none; margin: 0 0 8px; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.tr-facts-list li { display: grid; grid-template-columns: 7.5em minmax(0, 1fr) auto; gap: 8px; align-items: center; font-size: 0.92em; }
+.tr-k { color: var(--text-muted); font-size: 0.9em; }
+.tr-facts-list .pill { justify-self: start; }
+.tr-text { white-space: pre-wrap; overflow-wrap: anywhere; font: 0.8em/1.5 ui-monospace, Consolas, monospace; color: #dcdcdc; background: #0b0f1a; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 10px; padding: 12px 14px; margin: 12px 0 0; max-height: 22em; overflow: auto; }
+.tr-head .tr-d-tool { font-size: 1.25em; font-weight: 700; color: #f5f5f5; margin: 2px 0 !important; }
+.tr-changed { font-size: 0.88em; color: #f3c35b; margin: 8px 0 0 !important; }
+.tr-dl { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 12px; margin: 0 0 10px; font-size: 0.92em; }
+.tr-dl dt { color: var(--text-muted); }
+.tr-dl dd { margin: 0; color: #ececec; overflow-wrap: anywhere; }
+.tr-list { list-style: none; margin: 0 0 10px; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 0.92em; }
+.tr-note .nx-chip, .tr-links .nx-chip { margin-top: 4px; }
+.tr-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0 !important; }
+@media (max-width: 600px) {
+  .tr-facts-list li { grid-template-columns: minmax(0, 1fr) auto; }
+  .tr-facts-list .tr-k { grid-column: 1 / -1; margin-bottom: -4px; }
+  .tr-dl { grid-template-columns: 1fr; gap: 2px; }
+  .tr-dl dd { margin-bottom: 8px; }
+  .tr-app .kit-card { padding: 14px; }
+}
+/* On a phone, Word files are awkward: print or PDF instead. */
+@media (max-width: 600px) and (pointer: coarse) {
+  .tr-word { display: none; }
+}

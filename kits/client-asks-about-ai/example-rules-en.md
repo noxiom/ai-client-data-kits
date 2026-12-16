@@ -55,4 +55,4 @@ _4. Microsoft: Microsoft Copilot Chat privacy and protections. https://learn.mic
 
 _5. Microsoft: Enterprise data protection in Microsoft Copilot and Microsoft Copilot Chat. https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection (checked 2 December 2026)_
 
-_What the vendors state comes from their own pages, as collected in the AI accounts guide at noxiom.com/ai-accounts (checked 2 December 2026). It is the vendors' wording, not a check of the firm's own accounts. Made with noxiom.com/client-asks-about-ai (CC BY 4.0)._
+_What the vendors state comes from their own pages, as collected in the AI accounts guide at noxiom.com/ai-accounts (checked 11 December 2026). It is the vendors' wording, not a check of the firm's own accounts. Made with noxiom.com/client-asks-about-ai (CC BY 4.0)._
